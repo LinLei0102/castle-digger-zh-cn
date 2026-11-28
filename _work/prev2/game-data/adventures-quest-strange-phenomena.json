@@ -1,0 +1,2364 @@
+{
+  "type": "PrefabAdventures",
+  "items": {
+    "strange-phenomena-silver": {
+      "type": "quest",
+      "names": [
+        "Investigate Unnatural Events",
+        "Study Bizarre Occurrences",
+        "Examine Mystical Anomalies",
+        "Research Unexplained Phenomena",
+        "Probe the Impossible",
+        "Unravel Strange Mysteries"
+      ],
+      "coordinates": [
+        {
+          "x": 678,
+          "y": 1042,
+          "region": "region-north"
+        },
+        {
+          "x": 939,
+          "y": 1229,
+          "region": "region-south-east"
+        },
+        {
+          "x": 497,
+          "y": 1069,
+          "region": "region-west"
+        },
+        {
+          "x": 393,
+          "y": 1306,
+          "region": "region-south-west"
+        },
+        {
+          "x": 932,
+          "y": 1248,
+          "region": "region-south-east"
+        },
+        {
+          "x": 755,
+          "y": 1044,
+          "region": "region-north"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-1.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-2.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-3.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-4.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-5.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-6.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-7.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-8.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-9.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-10.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-11.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-12.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-13.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-14.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-silver.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-1.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-2.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-3.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-4.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-5.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-6.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-7.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-8.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-9.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-10.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-11.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-12.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-13.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-14.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-15.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-16.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-17.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-18.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-19.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-20.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-21.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-22.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-23.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-24.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-25.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-26.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-27.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-28.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-29.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-30.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-31.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-32.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-33.webp"
+      ],
+      "preview": "Send two people deep into the mists to investigate reports of unnatural occurrences. Sanity is at risk.",
+      "good": [
+        "In the heart of a warped cave, [we] found a glowing cube made of silver suspended in midair, gently rotating without visible support. It resisted all attempts to weigh it down, but followed [us] back like a curious pet rock. When we left the thickest of the mists, it slowly lost its glow and we had to start carrying it. Should [we] dare to smelt it?"
+      ],
+      "bad": [
+        "Our footsteps echoed ahead of us. Then behind us. Then beside us."
+      ],
+      "found_person": [],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnFail": true,
+          "content": "</em>was <em>wounded"
+        },
+        {
+          "type": "resource",
+          "id": "silver-ore",
+          "baseAmount": 222,
+          "maxAmount": 222,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "buff",
+          "id": "mist-apprehension-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "buff",
+          "id": "faced-their-fears-x",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.25
+        },
+        {
+          "type": "report-style-change",
+          "id": "lunatic",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnFail": true,
+          "content": "One of the two has gone insane. This will affect written reports."
+        },
+        {
+          "type": "trait",
+          "id": "educated",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "skill",
+          "id": "skillBuilder",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.75
+        },
+        {
+          "type": "skill",
+          "id": "skillWorker",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.75
+        },
+        {
+          "type": "skill",
+          "id": "skillForager",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.75
+        },
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 3,
+          "maxAmount": 10
+        },
+        {
+          "type": "resource",
+          "id": "money-albus",
+          "baseAmount": 1,
+          "maxAmount": 4
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 6,
+        "skillForager": 5,
+        "skillWorker": 6
+      },
+      "helpfulTraits": [
+        "educated",
+        "undead"
+      ],
+      "requiredPersonsMin": 2,
+      "requiredPersonsMax": 2,
+      "duration": 1800,
+      "powerLevelMin": 1300,
+      "powerLevelMax": 99999,
+      "onlyOnce": true,
+      "onlyUntilSuccess": false,
+      "locked": false,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "",
+      "overwritesQuest": "strange-phenomena"
+    },
+    "strange-phenomena-quarry": {
+      "type": "quest",
+      "names": [
+        "Investigate Unnatural Events",
+        "Study Bizarre Occurrences",
+        "Examine Mystical Anomalies",
+        "Research Unexplained Phenomena",
+        "Probe the Impossible",
+        "Unravel Strange Mysteries"
+      ],
+      "coordinates": [
+        {
+          "x": 939,
+          "y": 1229,
+          "region": "region-south-east"
+        },
+        {
+          "x": 497,
+          "y": 1069,
+          "region": "region-west"
+        },
+        {
+          "x": 714,
+          "y": 1053,
+          "region": "region-north"
+        },
+        {
+          "x": 932,
+          "y": 1248,
+          "region": "region-south-east"
+        },
+        {
+          "x": 740,
+          "y": 1062,
+          "region": "region-north"
+        },
+        {
+          "x": 393,
+          "y": 1306,
+          "region": "region-south-west"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-1.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-2.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-3.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-4.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-5.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-6.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-7.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-8.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-9.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-10.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-11.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-12.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-13.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-14.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-orange-lady-thunderstorm.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-orange-lady-thunderstorm.webp"
+      ],
+      "preview": "Send two people deep into the mists to investigate reports of unnatural occurrences. Sanity is at risk.",
+      "good": [
+        "A storm struck without warning, Your Majesty. Lightning split the sky as [we] took shelter beneath gnarled trees. Then she appeared - first as a corpse, pale and still in tattered orange silk, emerging from the mist like a fever dream. She gazed upon [us] with hollow eyes before dropping a weathered parchment and dissolving back into nothing. But the storm was not finished with its revelries. A second apparition materialized - the same woman, alive now but twisted, her face a blur of impossible angles that hurt to perceive. 'The line! Search for it!' she cried, her voice carried on thunder. 'Please, you must help!' Again and again she appeared with each lightning flash, always pleading, always fading. When dawn broke and the storm passed, only the parchment remained - covered in intricate diagrams of some curious construction."
+      ],
+      "bad": [
+        "The storm trapped [us] in a nightmare, Your Majesty. She came with each lightning strike - sometimes dead, sometimes alive, always wrong somehow. Her pleas for help echoed in [our] minds even as reality bent around her presence. [We] tried desperately to reach her, to understand, but she vanished before [we] could act. No answers - only the memory of her tortured cries and that impossible, shifting face."
+      ],
+      "found_person": [],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.75,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnFail": true,
+          "content": "</em>was <em>wounded by lightning"
+        },
+        {
+          "type": "building",
+          "id": [
+            "building-quarry-a"
+          ],
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "resource",
+          "id": "sun-crystal",
+          "baseAmount": 0,
+          "maxAmount": 2,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "buff",
+          "id": "mist-apprehension-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "buff",
+          "id": "faced-their-fears-x",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.25
+        },
+        {
+          "type": "report-style-change",
+          "id": "lunatic",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnFail": true,
+          "content": "One of the two has gone insane. This will affect written reports."
+        },
+        {
+          "type": "trait",
+          "id": "creative",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "skill",
+          "id": "skillBuilder",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.75
+        },
+        {
+          "type": "skill",
+          "id": "skillWorker",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.75
+        },
+        {
+          "type": "skill",
+          "id": "skillForager",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.75
+        },
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 3,
+          "maxAmount": 10
+        },
+        {
+          "type": "resource",
+          "id": "money-albus",
+          "baseAmount": 1,
+          "maxAmount": 4
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 7,
+        "skillForager": 7,
+        "skillWorker": 6
+      },
+      "helpfulTraits": [
+        "educated",
+        "creative",
+        "undead",
+        "Archon"
+      ],
+      "requiredPersonsMin": 2,
+      "requiredPersonsMax": 2,
+      "duration": 1800,
+      "powerLevelMin": 1500,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": true,
+      "locked": false,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "",
+      "overwritesQuest": "strange-phenomena"
+    },
+    "strange-phenomena-sorsaj": {
+      "type": "quest",
+      "names": [
+        "Investigate Unnatural Events",
+        "Study Bizarre Occurrences",
+        "Examine Mystical Anomalies",
+        "Research Unexplained Phenomena",
+        "Probe the Impossible",
+        "Unravel Strange Mysteries"
+      ],
+      "coordinates": [
+        {
+          "x": 393,
+          "y": 1306,
+          "region": "region-south-west"
+        },
+        {
+          "x": 695,
+          "y": 1047,
+          "region": "region-north"
+        },
+        {
+          "x": 939,
+          "y": 1229,
+          "region": "region-south-east"
+        },
+        {
+          "x": 726,
+          "y": 1049,
+          "region": "region-north"
+        },
+        {
+          "x": 497,
+          "y": 1069,
+          "region": "region-west"
+        },
+        {
+          "x": 932,
+          "y": 1248,
+          "region": "region-south-east"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-1.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-2.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-3.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-4.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-5.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-6.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-7.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-8.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-9.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-10.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-11.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-12.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-13.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-14.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-sorsaj.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-1.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-2.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-3.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-4.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-5.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-6.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-7.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-8.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-9.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-10.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-11.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-12.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-13.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-14.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-15.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-16.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-17.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-18.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-19.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-20.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-21.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-22.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-23.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-24.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-25.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-26.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-27.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-28.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-29.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-30.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-31.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-32.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-33.webp"
+      ],
+      "preview": "Send two people deep into the mists to investigate reports of unnatural occurrences. Sanity is at risk.",
+      "good": [
+        "Among the crumbling stones of forgotten ruins, [we] discovered a single leather hat of most peculiar design - its brim curved in ways that defied conventional craftsmanship. It was obviously placed there for [us] to find, lying top of some equally suspicious tattered handkerchief. As [we] examined the arrangement, whispers began echoing from the distance. Shadows moved without owners, and footsteps followed [us] long after [we] left the cursed place. [We] dropped the hat and fled, Your Majesty, for some discoveries are not worth the price of sanity."
+      ],
+      "bad": [
+        "Phantom children invited [us] to join games where losing meant forgetting [our] names. One of them had a most peculiar leather hat. Their innocent laughter masked reality-violating rules. [We] declined and backed away slowly."
+      ],
+      "found_person": [],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "visitor",
+          "id": "visitor-3",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "buff",
+          "id": "mist-apprehension-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "buff",
+          "id": "faced-their-fears-x",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.25
+        },
+        {
+          "type": "report-style-change",
+          "id": "lunatic",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnFail": true,
+          "content": "One of the two has gone insane. This will affect written reports."
+        },
+        {
+          "type": "trait",
+          "id": "educated",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "skill",
+          "id": "skillBuilder",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.75
+        },
+        {
+          "type": "skill",
+          "id": "skillWorker",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.75
+        },
+        {
+          "type": "skill",
+          "id": "skillForager",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.75
+        },
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 3,
+          "maxAmount": 10
+        },
+        {
+          "type": "resource",
+          "id": "money-albus",
+          "baseAmount": 1,
+          "maxAmount": 4
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 6,
+        "skillForager": 8,
+        "skillWorker": 7
+      },
+      "helpfulTraits": [
+        "educated",
+        "stubborn",
+        "drunkard"
+      ],
+      "requiredPersonsMin": 2,
+      "requiredPersonsMax": 2,
+      "duration": 1800,
+      "powerLevelMin": 1180,
+      "powerLevelMax": 99999,
+      "onlyOnce": true,
+      "onlyUntilSuccess": false,
+      "locked": false,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "",
+      "overwritesQuest": "strange-phenomena"
+    },
+    "strange-phenomena-iron": {
+      "type": "quest",
+      "names": [
+        "Investigate Unnatural Events",
+        "Study Bizarre Occurrences",
+        "Examine Mystical Anomalies",
+        "Research Unexplained Phenomena",
+        "Probe the Impossible",
+        "Unravel Strange Mysteries"
+      ],
+      "coordinates": [
+        {
+          "x": 678,
+          "y": 1042,
+          "region": "region-north"
+        },
+        {
+          "x": 939,
+          "y": 1229,
+          "region": "region-south-east"
+        },
+        {
+          "x": 497,
+          "y": 1069,
+          "region": "region-west"
+        },
+        {
+          "x": 393,
+          "y": 1306,
+          "region": "region-south-west"
+        },
+        {
+          "x": 932,
+          "y": 1248,
+          "region": "region-south-east"
+        },
+        {
+          "x": 755,
+          "y": 1044,
+          "region": "region-north"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-1.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-2.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-3.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-4.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-5.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-6.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-7.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-8.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-9.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-10.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-11.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-12.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-13.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-14.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-iron.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-1.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-2.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-3.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-4.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-5.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-6.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-7.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-8.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-9.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-10.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-11.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-12.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-13.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-14.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-15.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-16.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-17.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-18.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-19.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-20.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-21.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-22.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-23.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-24.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-25.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-26.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-27.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-28.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-29.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-30.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-31.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-32.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-33.webp"
+      ],
+      "preview": "Send two people deep into the mists to investigate reports of unnatural occurrences. Sanity is at risk.",
+      "good": [
+        "In a shimmering pool within a strange cave, [we] discovered iron in a liquid state — cool to the touch yet flowing. When captured, it immediately shrunk in size and turned solid. [We] brought most of this interesting material back to the castle, Your Majesty."
+      ],
+      "bad": [
+        "Some things are strange for good reason. [We] learned that the hard way."
+      ],
+      "found_person": [],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnFail": true,
+          "content": "</em>was <em>wounded"
+        },
+        {
+          "type": "resource",
+          "id": "iron-ore",
+          "baseAmount": 333,
+          "maxAmount": 333,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "buff",
+          "id": "mist-apprehension-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "buff",
+          "id": "faced-their-fears-x",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.25
+        },
+        {
+          "type": "report-style-change",
+          "id": "lunatic",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnFail": true,
+          "content": "One of the two has gone insane. This will affect written reports."
+        },
+        {
+          "type": "trait",
+          "id": "educated",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "skill",
+          "id": "skillBuilder",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.75
+        },
+        {
+          "type": "skill",
+          "id": "skillWorker",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.75
+        },
+        {
+          "type": "skill",
+          "id": "skillForager",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.75
+        },
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 3,
+          "maxAmount": 10
+        },
+        {
+          "type": "resource",
+          "id": "money-albus",
+          "baseAmount": 1,
+          "maxAmount": 4
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 6,
+        "skillForager": 6,
+        "skillWorker": 5
+      },
+      "helpfulTraits": [
+        "educated",
+        "undergrounder"
+      ],
+      "requiredPersonsMin": 2,
+      "requiredPersonsMax": 2,
+      "duration": 1800,
+      "powerLevelMin": 1250,
+      "powerLevelMax": 99999,
+      "onlyOnce": true,
+      "onlyUntilSuccess": false,
+      "locked": false,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "",
+      "overwritesQuest": "strange-phenomena"
+    },
+    "strange-phenomena": {
+      "type": "quest",
+      "names": [
+        "Investigate Unnatural Events",
+        "Study Bizarre Occurrences",
+        "Examine Mystical Anomalies",
+        "Research Unexplained Phenomena",
+        "Probe the Impossible",
+        "Unravel Strange Mysteries"
+      ],
+      "coordinates": [
+        {
+          "x": 939,
+          "y": 1229,
+          "region": "region-south-east"
+        },
+        {
+          "x": 497,
+          "y": 1069,
+          "region": "region-west"
+        },
+        {
+          "x": 714,
+          "y": 1053,
+          "region": "region-north"
+        },
+        {
+          "x": 932,
+          "y": 1248,
+          "region": "region-south-east"
+        },
+        {
+          "x": 393,
+          "y": 1306,
+          "region": "region-south-west"
+        },
+        {
+          "x": 755,
+          "y": 1044,
+          "region": "region-north"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-1.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-2.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-3.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-4.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-5.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-6.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-7.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-8.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-9.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-10.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-11.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-12.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-13.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-14.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-1.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-2.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-3.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-4.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-5.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-6.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-7.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-8.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-9.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-10.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-11.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-12.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-13.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-14.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-15.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-16.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-17.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-18.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-19.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-20.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-21.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-22.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-23.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-24.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-25.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-26.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-27.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-28.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-29.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-30.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-31.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-32.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-33.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-1.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-2.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-3.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-4.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-5.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-6.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-7.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-8.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-9.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-10.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-11.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-12.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-13.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-14.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-15.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-16.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-17.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-18.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-19.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-20.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-21.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-22.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-23.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-24.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-25.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-26.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-27.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-28.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-29.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-30.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-31.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-32.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-33.webp"
+      ],
+      "preview": "Send two people deep into the mists to investigate reports of unnatural occurrences. Sanity is at risk.",
+      "good": [
+        "Phantom bells rang from empty air, revealing that mist carries echoes of destroyed settlements. [We] learned to interpret their ghostly chimes as warnings of dangerous areas where villages once vanished.",
+        "Impossible geometries proved to be reality bent by concentrated fog. [We] discovered shortcuts through valleys that compress days of travel into mere hours.",
+        "Dancing lights terrorizing farmers were fragments of starlight trapped in mist. [We] learned to harvest these luminous droplets, creating lanterns that reveal hidden dangers in deep fog.",
+        "Ghostly figures reaching through fog were shadows cast by distant people walking through connected mist banks. [We] now communicate with far settlements through shadow-gestures.",
+        "Weeping stones revealed themselves as mist-touched minerals that bleed crimson when fog thickens. [We] discovered these bloodstones predict mist movements days in advance.",
+        "Voices from empty fields weren't spirits but mist learning to speak, mimicking absorbed sounds. [We] can now distinguish its innocent mimicry from real human voices.",
+        "Floating debris showed that mist suspends time around certain objects. [We] learned to recognize temporal pockets that preserve pre-Burn artifacts in perfect condition.",
+        "Mirrors in fog banks were windows into mist's memory. [We] mastered reading glimpses of the past to navigate by pre-Burn landmarks.",
+        "Impossible summer cold revealed pockets where mist remembers ancient winters. [We] mapped these anomalies to find fresh ice in any season.",
+        "Phantom battle sounds taught [us] that mist preserves intense emotions. [We] learned to interpret these echoes to locate abandoned battlefields.",
+        "Flowers blooming in barren mist-touched soil showed that vapor carries seeds across vast distances. [We] can now predict where edible plants will grow.",
+        "Shadows moving without casters revealed mist briefly separates souls from bodies. [We] learned this marks places where reality grows thin.",
+        "The strange phenomena revealed profound secrets about the nature of the mist itself. [We] discovered that the swirling patterns weren't random — they follow ancient currents of power that still flow beneath the earth. This understanding will help [us] predict the mist's behavior and navigate its dangers more safely.",
+        "[Our] investigation into the temporal distortions yielded extraordinary insights. [We] learned that certain areas where the mist is thickest actually slow the passage of time, explaining many mysteries of the post-Burn world. Armed with this knowledge, [we] can better understand [our] strange reality.",
+        "The reports of impossible sights in the fog led to a breakthrough understanding. [We] discovered that the mist acts as a lens, showing glimpses of what was and what might be. By learning to read these visions, [we] gained invaluable knowledge about the world before the Great Burn.",
+        "What seemed like terrifying apparitions were actually the mist's way of preserving memories. [We] learned to interpret these spectral echoes, gaining deep understanding of the forces that shaped [our] world and the courage to face similar challenges.",
+        "The mysterious lights dancing in the fog revealed themselves as markers — the mist's own navigation system. [We] now understand how to read these signs, giving [us] safe passage through even the densest banks of blue vapor.",
+        "The impossible geometries hidden in the mist taught [us] that reality itself has changed since the Great Burn. This knowledge helps [us] understand why familiar places seem different and gives [us] confidence to explore without fear.",
+        "[We] faced the unknown and emerged with wisdom beyond price. The mist no longer holds terror for [us].",
+        "The impossible became comprehensible. [We] understand the mist's true nature now.",
+        "Strange events revealed profound truths. [We] returned with courage and clarity.",
+        "The mysteries unfolded before [us]. [We] gained wisdom and lost [our] fear.",
+        "Bizarre occurrences, brilliant insights. [We] mastered [our] terror of the unknown.",
+        "The phenomena were teachers in disguise. [We] learned their lessons well.",
+        "Birds flew backwards through solid walls. [We] learned mist reverses natural laws in predictable patterns.",
+        "Coins turned to ice when fog touched them. [We] discovered how to predict dangerous cold pockets.",
+        "Whispers emerged from our own shadows. [We] mastered shadow-speech to communicate across great distances.",
+        "Flowers grew downward into stone. [We] learned these inverted blooms mark safe shelter spots.",
+        "Our footsteps echoed before we took them. [We] can now hear temporal distortions that reveal shortcuts.",
+        "Water flowed uphill in spiraling columns. [We] mapped these gravity wells as reliable navigation markers.",
+        "Dead languages spoke from empty bottles. [We] deciphered ancient warnings about mist behavior.",
+        "Compasses pointed to yesterday's sun. [We] learned to read temporal directions through thick fog.",
+        "Spider webs caught falling stars. [We] discovered how to harvest light from crystalline strands.",
+        "Bones sang lullabies in abandoned fields. [We] interpret these melodies to locate buried supplies.",
+        "Rain fell sideways in perfect squares. [We] use geometric precipitation to predict weather changes.",
+        "Moths emerged from solid rock. [We] follow their stone-paths to find hidden cave networks.",
+        "Fog sang old hymns that matched pre-Burn lullabies. [We] can now use these songs to calm frightened friends. Or was it fiends?",
+        "Lanterns flickered blue before danger struck. [We] learned to read their pulses like warnings.",
+        "Faint music led [us] to intact cellars full of preserved supplies. Mist echoes now guide our scavenging.",
+        "Mist traced maps in frost on stone. [We] copied these routes and found safer roads.",
+        "Trees whispered true names of things. [We] listen to the forest now when choosing paths.",
+        "Lost time reappeared as vivid dreams. [We] sleep in misty fields to recover forgotten knowledge.",
+        "A single snowflake glowed for hours. [We] learned to find power stored in frozen mist.",
+        "Footprints in reverse led [us] to those who vanished. [We] now follow backward trails to rescue the lost.",
+        "Mist wrapped around [us] like a cocoon. When it lifted, we understood forgotten languages.",
+        "Sleeping near singing stones brought visions of old cities. [We] chart ancient ruins from those dreams.",
+        "Blue fog parted on its own, forming paths. [We] now trust its guidance more than our maps.",
+        "Someone had built a perfect sundial underground. It tracked moonlight. [We] can now use it to time our ventures whenever we venture exactly here.",
+        "Echoes from collapsed tunnels replayed ancient laughter. [We] mapped their pattern to avoid cave-ins.",
+        "A broken automaton saluted [us] once. Its hand pointed toward a stash of untouched gear.",
+        "A shimmer in the dust revealed a staircase that hadn’t existed yesterday. [We] took notes before it vanished.",
+        "Old ruins hummed a low chord when approached. [We] found supplies hidden at the resonance’s peak.",
+        "[We] walked for hours, but no one tired. The mist had stolen our fatigue — for now.",
+        "An empty helmet nodded when passed. Underneath it: clean water and preserved food, still warm.",
+        "An ancient bell rang on its own. [We] waited. Minutes later, a wounded traveler stumbled into view.",
+        "A forgotten campfire was still warm. [We] borrowed its luck and made it home early.",
+        "The mist parted to show bones arranged in a map. [We] followed it and came back fed.",
+        "Faint laughter led [us] into a fogbank. We came out richer, though no one had spoken.",
+        "Someone had labeled a sealed crate <em>DO NOT OPEN – DEFINITELY NOT FOOD</em>. [We] opened it. It was food. Good food.",
+        "A curious squirrel skull had been fitted with a crown. [We] took it. Now it's my mascot.",
+        "We found a boot filled with dried meat. The boot fit no one, but the meat was excellent.",
+        "[We] found a journal with only one entry: 'They never look up.' [We] looked up. Nothing happened. <em>Or did it?</em>",
+        "A cracked statue had been holding a basket. Inside: snacks, perfectly preserved. And a note: 'Good try.'",
+        "A voice shouted 'Wrong turn!' We turned anyway. Found gear and a very smug-looking skull.",
+        "Someone had built a tiny shrine to a spoon. [We] paid respects. Nearby, a hidden cache awaited.",
+        "A stone door read <em>DO NOT FEED THE SHADOWS</em>. [We] didn’t. That was probably one of my wiser decisions, Your Majesty."
+      ],
+      "regular": [
+        "Floating stones clicked together like wind chimes, creating melodies that seemed like warnings. [We] couldn't decode their meaning but no longer fear their strange songs in the fog.",
+        "Phantom footprints appeared in mud without any walker, always pointing toward safer routes. While [we] can't explain how air leaves tracks, [we] learned to trust their guidance.",
+        "Trees grew backward with roots skyward and branches underground. [We] confirmed the phenomenon is real and learned these groves mark unpredictable mist behavior.",
+        "A pond reflected different skies depending on the viewer. Though [we] couldn't tell truth from illusion, [we] learned that mist changes how [we] understand reality itself.",
+        "Animals walked through solid rock like air, foxes phasing through boulders. [We] couldn't replicate it but now expect the impossible in thick fog.",
+        "Our compass spun wildly before pointing to nothing visible. Though [we] never found its target, [we] learned normal navigation fails in thick mist.",
+        "Echoes answered questions before they were asked. [We] documented precognitive sounds but couldn't find patterns — at least [we] know mist affects time strangely.",
+        "Perfectly preserved flowers bloomed in fields of ash. [We] brought back specimens that never age but can't explain why only these blooms were spared.",
+        "Books wrote themselves with indecipherable script as [we] watched. Though [we] couldn't read the text, [we] learned mist influences objects in subtle ways.",
+        "Children's laughter echoed from abandoned playgrounds with no visible source. [We] confirmed these phantom voices cause no harm and no longer flee in terror.",
+        "Doorways appeared in solid cliffs, sometimes opening to reveal more stone. [We] confirmed these phantom portals but couldn't predict when they manifest.",
+        "The investigation provided partial answers to the strange phenomena. [We] documented several unusual events and gathered evidence, but the underlying causes remain mysterious. The information [we] collected will be useful for future research, even if [we] couldn't fully explain or control the anomalies.",
+        "[Our] study of the reported phenomena yielded mixed results. [We] confirmed that unusual events are indeed occurring, but [we] could only partially understand their nature. [We] collected some useful materials affected by the anomalies, though their properties remain largely unpredictable.",
+        "The strange occurrences proved real but difficult to harness. [We] observed fascinating effects that defy normal understanding, but [we] couldn't reliably reproduce or control them. Still, the knowledge gained will contribute to [our] growing understanding of the post-Burn world.",
+        "The phenomena were real but elusive. [We] gathered evidence and some affected materials, but couldn't fully unlock their secrets. The research continues.",
+        "Strange things are definitely happening, but [we] only scratched the surface. [We] brought back samples and observations, though more study is needed.",
+        "The mysteries remain mostly unsolved, but [we] collected valuable data and some unusual materials that might prove useful later.",
+        "Confirmed the weirdness, couldn't explain it. [We] got some interesting samples though.",
+        "The phenomena are real, the answers are not. [We] brought back mysteries.",
+        "Saw impossible things, couldn't make them work for [us]. Yet.",
+        "The strangeness continues, but [we] learned something from it.",
+        "More questions than answers, but [we] didn't come back empty-handed.",
+        "Glowing mushrooms hummed in harmonies. [We] documented the songs but couldn't decode their meaning.",
+        "Puddles reflected places that don't exist. [We] confirmed the visions but can't reach those locations.",
+        "Clockwork butterflies emerged from fog. [We] followed them briefly before they vanished into mist.",
+        "Books rewrote themselves as [we] read. [We] copied some pages but the text keeps changing.",
+        "Bells rang thirteen times at midnight. [We] counted carefully but found no bell towers.",
+        "Fish swam through air above our heads. [We] observed them closely but couldn't catch any.",
+        "Doors opened in empty space. [We] confirmed they're real but lead nowhere visible.",
+        "Children's toys moved without wind. [We] watched them play but found no children.",
+        "Candles lit themselves in patterns. [We] memorized the sequences but can't replicate them.",
+        "Armor walked without bodies inside. [We] followed the empty suits until they collapsed.",
+        "Roses bloomed in winter snow. [We] picked some petals but they crumbled to ash.",
+        "Rain whispered half-formed words. [We] listened, but their meaning remains unclear.",
+        "Shadow puppets danced without puppeteers. [We] watched in silence, unsure if they were warnings or art.",
+        "A breeze carried scents of meals never cooked. [We] followed it to nowhere.",
+        "Time repeated for a few minutes. [We] experienced the same conversation twice, but changed nothing.",
+        "Footsteps echoed long after stopping. [We] measured the delay but found no pattern.",
+        "Mist flickered like firelight, though no flame burned. [We] studied it but couldn’t explain the glow.",
+        "A rusted gate opened for no one. [We] marked it, in case it opens again.",
+        "A child’s voice hummed lullabies in reverse. [We] felt unease but heard no threat.",
+        "Mist shaped itself into vague silhouettes. [We] watched them walk, unsure if they were us.",
+        "The fog turned our voices into whispers of others. [We] couldn't tell who was speaking anymore.",
+        "Burned trees bled amber that crystallized instantly. [We] collected samples, but they dissolved at dawn.",
+        "A door in the ground refused to open, but whispered every time [we] walked by.",
+        "Soft humming from the rocks matched no tune [we] knew. Still, it quieted arguments.",
+        "The fog felt thin and dry. One of [us] said it smelled like burnt parchment.",
+        "[We] found a message carved into the wall: 'Almost There.' There was nothing nearby.",
+        "A lantern stayed lit without fuel, but only while upside down. No one touched it again.",
+        "Something unseen offered [us] a coin. No hand. No voice. Just a coin on the path.",
+        "Chalk drawings covered a stone wall — games, maybe. [We] didn’t win or lose. They erased themselves.",
+        "An old skeleton was seated like a guest. [We] left quietly, unsure what dinner had been.",
+        "The wind spoke in countdowns, but never reached zero.",
+        "Every compass spun differently. [We] picked one and arrived somewhere ordinary.",
+        "A distant horn blew just once. The mist thickened, then calmed. We carried on.",
+        "A rock kept following [us]. Rolled a few meters behind whenever we weren’t looking. Eventually, we named it Greg. But then we lost it.",
+        "An empty helmet was making snoring sounds. [We] tiptoed past. No one wanted to test it.",
+        "A bat dropped a pebble into someone’s hood. It seemed deliberate. [We] took it as a mild threat."
+      ],
+      "bad": [
+        "Screaming stones wailed when touched by moonlight, each shriek burrowing into [our] minds with splitting headaches. [We] retreated before the alien sound could drive [us] completely insane.",
+        "Mirror-mist reflected [our] worst possible futures instead of faces, showing vivid deaths that felt like prophecy. [We] fled before these nightmare visions could convince [us] they were inevitable.",
+        "Gravity-defying waterfalls flowed upward, pelting [us] with acid-like droplets that left welts and supernatural dread. [We] sought shelter, learning that defying nature comes with painful consequences.",
+        "A phantom marketplace materialized in empty fields, spectral merchants offering trades for [our] memories and years. [We] ran before temptation could unmake [us] entirely.",
+        "Singing flowers harmonized in impossible chords, creating beauty so intense it became torture. [We] fled with hands over ears, all other sounds now harsh by comparison.",
+        "Walking shadows with no owners pursued [us] with malevolent intent, their ice-cold dark fingers reaching hungrily. [We] barely outran these mysteries too dangerous to investigate.",
+        "Backwards-flowing rivers carried debris from the future, including corpses wearing [our] faces with tracking dead eyes. [We] fled in existential terror from [our] own deaths.",
+        "Nameless color painted surfaces with madness-inducing hues that caused severe nausea and disorientation. [We] retreated with eyes shut tight, unable to look directly at the impossible pigment.",
+        "Phantom children invited [us] to join games where losing meant forgetting [our] names. Their innocent laughter masked reality-violating rules. [We] declined and backed away slowly.",
+        "Clockwork rain fell upward in geometric patterns, each droplet aging whatever it touched by years. [We] fled with patches of grey hair before we could age to death.",
+        "Crystalline spiders spun webs of solid light that could snare thoughts themselves. [We] watched memories being pulled into gleaming threads and ran before forgetting who [we] were.",
+        "Reversed fires froze instead of burned, creating ice so cold it felt molten against skin. [We] escaped with frostbite and hard-won respect for impossible dangers.",
+        "The investigation into strange phenomena nearly cost [us] [our] sanity. The anomalies proved far more dangerous than expected, with reality-warping effects that left several team members disoriented and confused. [We] retreated before worse harm could befall [us], learning that some mysteries are better left unexplored.",
+        "[Our] attempt to study the reported phenomena ended in disaster. The anomalies were not just strange but actively hostile, seeming to respond to [our] presence with increasing intensity. [We] barely escaped as the distortions threatened to trap [us] in impossible geometries.",
+        "The phenomena investigation was a catastrophic failure. What [we] found defied not just explanation but safety — the anomalies began affecting [our] equipment and people in dangerous ways. [We] lost valuable gear and nearly lost team members to effects [we] still don't understand.",
+        "The strange events turned hostile when [we] tried to study them. [We] fled as reality itself seemed to turn against [us]. Some knowledge comes at too high a price.",
+        "The phenomena were more dangerous than mysterious. [We] barely escaped with [our] lives as the anomalies grew more violent. [We] learned to stay away from such places.",
+        "What seemed like scientific opportunity became a nightmare. The phenomena fought back, and [we] retreated with nothing but terror and confusion.",
+        "The mysteries tried to make [us] part of them. [We] ran before they succeeded.",
+        "Investigated the impossible, nearly became impossible [ourselves]. Terrifying failure.",
+        "The phenomena studied [us] instead. [We] didn't like the results.",
+        "Some things are strange for good reason. [We] learned that the hard way.",
+        "The anomalies turned predatory. [We] barely escaped their embrace.",
+        "Reality got angry at [our] questions. [We] stopped asking.",
+        "Screaming winds stole [our] voices. [We] fled mute and terrified from the sound-hungry gales.",
+        "Living paintings reached out to drag [us] inside. [We] ran before becoming trapped art ourselves.",
+        "Mirrors showed [us] aging rapidly to death. [We] smashed them and fled from [our] reflected doom.",
+        "Phantom hands emerged from walls to clutch at [us]. [We] barely escaped their cold, desperate grasp.",
+        "Colors that don't exist burned [our] eyes. [We] stumbled away blind until normal sight returned.",
+        "Time flowed backwards, unmaking [our] memories. [We] retreated before forgetting [our] own names.",
+        "Gravity reversed and tried to fling [us] skyward. [We] clung to trees until the effect passed.",
+        "Our shadows tried to strangle [us]. [We] fled into bright sunlight where they couldn't follow.",
+        "Phantom children sang lullabies that induced nightmares. [We] covered [our] ears and ran from their cursed melodies.",
+        "Ice-fire froze and burned simultaneously. [We] escaped with contradictory wounds that still ache.",
+        "Invisible thorns tore at [our] flesh. [We] fled bleeding from the unseen brambles.",
+        "Reality folded inward like closing books. [We] ran before being compressed between the pages.",
+        "A fog-born reflection begged for help — then screamed when [we] turned away. Its face was familiar.",
+        "Mist swallowed [our] shadows. They returned later... altered and wrong.",
+        "A tunnel stretched endlessly, then snapped back, breaking [our] sense of direction. I for one still feel lost.",
+        "Echoes mocked [us] in [our] own voices. One said it would take [our] place. We fled.",
+        "Mist turned solid underfoot, then vanished. One scout dropped and didn’t resurface.",
+        "A voice called each of [our] names in perfect imitation. No one dared answer back.",
+        "A mirror caught [our] reflections, then kept them. [We] moved, but they stayed behind.",
+        "Blood froze mid-vein when mist thickened. [We] barely escaped before breath turned to frost.",
+        "Every step felt heavier until one scout collapsed under unseen weight. We carried them home, silent.",
+        "A gust of mist peeled memories like bark. One of [us] forgot their own name.",
+        "The fog bled downward from the sky. It tasted of metal and regret. [We] refused to drink again.",
+        "A pit opened beneath [us], lined with teeth made of broken tools. So we turned around.",
+        "The fog clung to our skin, whispering names we hadn’t told anyone. One name wasn’t ours. Am I going insane?",
+        "Something laughed when [we] turned back. None of us had made a sound.",
+        "A mirror cracked in a room with no walls. Our reflections kept walking.",
+        "Blood seeped from the stone underfoot. It wasn’t ours — at first.",
+        "The path back home circled twice before letting [us] go. One scout now walks in loops at night.",
+        "The mist blinked. When it opened again, one of [us] had aged a decade.",
+        "Rusted armor stood upright, filled with nothing. Still, it screamed when [we] touched it.",
+        "Our footsteps echoed ahead of us. Then behind us. Then beside us.",
+        "Eyes blinked in the stone, then vanished. One of [us] hasn’t spoken since.",
+        "A rope bridge swayed, though there was no wind. Halfway across, it wept quietly.",
+        "A rat stared [us] down until we left. I think it had a tiny spear. We didn’t ask questions.",
+        "One of [us] waved at a shadow. It waved back, then slapped him. Not hard, just disrespectfully."
+      ],
+      "found_person": [
+        "While tracing a rift echo, [we] found [NAME], a [PROFESSION] meditating at its epicenter. [He] claimed to have achieved partial attunement to the anomaly and offered to guide [us] through its patterns.",
+        "In a warped stretch of ruined ground, [we] stumbled upon [NAME], a disoriented [PROFESSION] who had been mapping the disturbances. [He] eagerly joined [our] team to continue the work with proper support.",
+        "Caught between overlapping time echoes, [NAME], a seasoned [PROFESSION], had been watching the distortion loops unfold. [He] emerged when [we] approached, ready to collaborate on decoding the event.",
+        "As shadows moved against the flow of light, [we] encountered [NAME], a [PROFESSION] who had survived on instinct and scattered notes. [He] saw [our] arrival as a sign and joined [us] without hesitation.",
+        "Deep in the anomaly’s spiral, [we] found [NAME], a [PROFESSION] who’d been studying the shifts alone for weeks. [He] considered [our] methods impressive and saw the potential in joining forces.",
+        "Within the soundless zone, [we] located [NAME], a [PROFESSION] conducting solitary experiments. Impressed by [our] resilience, [he] brought [his] instruments and observations to aid the cause.",
+        "[We] met [NAME] beneath a sky that blinked out of sync with reality. A [PROFESSION] by training, [he] had been waiting for others who understood the anomaly’s rhythm — like [us]."
+      ],
+      "found_person_multiple": [
+        "[We] discovered a scattered research group attempting to triangulate the epicenter. Reunited and grateful, they merged into [our] team and brought a wealth of raw data and hypotheses.",
+        "A team of weary explorers had been surviving on predictive anomaly patterns. Once [we] found them, they eagerly joined [us], trading hard-earned knowledge for stability and direction.",
+        "[We] encountered a caravan of rogue academics who had made a mobile base within the shifting zones. Their theories were wild, but useful — and they saw promise in [our] structure.",
+        "Among the twisted reflections, [we] found a group of dreamwalkers and scribes. They had been decoding the signals left in static echoes, and joined [us] once they saw [our] instruments.",
+        "A cluster of independent researchers had anchored themselves near a recurring loop. When [we] offered collaboration and safety, they merged with [our] operation, eager for a shared breakthrough.",
+        "[We] encountered a network of specialists who’d been following the anomaly from opposite directions. When paths converged, they joined [our] expedition, forming a more complete picture together."
+      ],
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of touching a backwards shadow and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of breathing crystallized time and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of stepping through a phantom doorway and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of hearing colors too loudly and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of being kissed by frozen fire and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of being bitten by invisible teeth and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of drinking liquid starlight and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of being caressed by thorned mist and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of looking at impossible geometry and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of being embraced by a weeping stone and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of tasting the echo of screams and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of being scratched by solid music and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of walking through reversed gravity and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of being licked by phantom flames and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of shaking hands with empty air and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of being stung by crystalline bees and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of stepping on floating glass and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of being hugged by burning ice and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of being cut by folded light and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of touching a singing wound and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of being pierced by solid whispers and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of dancing with spectral thorns and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of being clawed by temporal scratches and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of catching pneumonia from ghost breath and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of being pricked by needle-sharp silence and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of swallowing backwards rain and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of being burned by cold lightning and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of touching wet stone that bled and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of being cut by paper-thin reality and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of sitting on a chair of hardened screams and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of being stabbed by triangular darkness and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of inhaling powdered nightmares and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of being grazed by meteoric dust and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of touching a mirror that bit back and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of being tickled by razor-edged giggles and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of drinking from a cup of liquid regret and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of being abraded by sandpaper fog and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of being pinched by crab-handed shadows and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of being nibbled by carnivorous cobwebs and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of touching a flower that screamed and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of being splashed by acidic moonbeams and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of walking into a wall of solid laughter and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of being slapped by an indignant ghost and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of catching frostbite from summer snow and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of being pecked by birds made of broken glass and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of touching rust that spread like infection and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of being stung by butterflies and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.005,
+          "content": "</em> had the rare misfortune of drinking tea brewed from liquid sadness and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "mist-apprehension-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "buff",
+          "id": "faced-their-fears-x",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.25
+        },
+        {
+          "type": "report-style-change",
+          "id": "lunatic",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnFail": true,
+          "content": "One of the two has gone insane. This will affect written reports."
+        },
+        {
+          "type": "trait",
+          "id": "educated",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "building",
+          "id": "any",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "resource",
+          "id": "sun-crystal",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.1,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "skill",
+          "id": "skillBuilder",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.75
+        },
+        {
+          "type": "skill",
+          "id": "skillWorker",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.75
+        },
+        {
+          "type": "skill",
+          "id": "skillForager",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.75
+        },
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 3,
+          "maxAmount": 10
+        },
+        {
+          "type": "resource",
+          "id": "money-albus",
+          "baseAmount": 1,
+          "maxAmount": 4
+        },
+        {
+          "type": "person",
+          "id": "any",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 6,
+        "skillForager": 5,
+        "skillWorker": 5
+      },
+      "helpfulTraits": [
+        "educated",
+        "undead"
+      ],
+      "requiredPersonsMin": 2,
+      "requiredPersonsMax": 2,
+      "duration": 1800,
+      "powerLevelMin": 1100,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": false,
+      "locked": false,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "",
+      "overwritesQuest": ""
+    },
+    "strange-phenomena-gold": {
+      "type": "quest",
+      "names": [
+        "Investigate Unnatural Events",
+        "Study Bizarre Occurrences",
+        "Examine Mystical Anomalies",
+        "Research Unexplained Phenomena",
+        "Probe the Impossible",
+        "Unravel Strange Mysteries"
+      ],
+      "coordinates": [
+        {
+          "x": 497,
+          "y": 1069,
+          "region": "region-west"
+        },
+        {
+          "x": 695,
+          "y": 1047,
+          "region": "region-north"
+        },
+        {
+          "x": 393,
+          "y": 1306,
+          "region": "region-south-west"
+        },
+        {
+          "x": 726,
+          "y": 1049,
+          "region": "region-north"
+        },
+        {
+          "x": 939,
+          "y": 1229,
+          "region": "region-south-east"
+        },
+        {
+          "x": 932,
+          "y": 1248,
+          "region": "region-south-east"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-1.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-2.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-3.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-4.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-5.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-6.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-7.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-8.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-9.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-10.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-11.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-12.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-13.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-14.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-gold.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-1.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-2.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-3.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-4.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-5.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-6.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-7.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-8.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-9.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-10.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-11.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-12.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-13.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-14.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-15.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-16.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-17.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-18.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-19.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-20.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-21.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-22.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-23.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-24.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-25.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-26.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-27.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-28.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-29.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-30.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-31.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-32.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-33.webp"
+      ],
+      "preview": "Send two people deep into the mists to investigate reports of unnatural occurrences. Sanity is at risk.",
+      "good": [
+        "Amidst the swirling mists, [we] uncovered a small cube of gold that shimmered and shifted through hues like a living flame - or was it ice? I always confuse these two things... This mysterious artifact now rests in the royal collection, Your Majesty. Please don't smelt it. It's so very nice and shimmery."
+      ],
+      "bad": [
+        "Phantom children invited [us] to join games where losing meant forgetting [our] names. Their innocent laughter masked reality-violating rules. [We] declined and backed away slowly."
+      ],
+      "found_person": [],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnFail": true,
+          "content": "</em>was <em>wounded"
+        },
+        {
+          "type": "resource",
+          "id": "gold-ore",
+          "baseAmount": 111,
+          "maxAmount": 111,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "buff",
+          "id": "mist-apprehension-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "buff",
+          "id": "faced-their-fears-x",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.25
+        },
+        {
+          "type": "report-style-change",
+          "id": "lunatic",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnFail": true,
+          "content": "One of the two has gone insane. This will affect written reports."
+        },
+        {
+          "type": "trait",
+          "id": "educated",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "skill",
+          "id": "skillBuilder",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.75
+        },
+        {
+          "type": "skill",
+          "id": "skillWorker",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.75
+        },
+        {
+          "type": "skill",
+          "id": "skillForager",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.75
+        },
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 3,
+          "maxAmount": 10
+        },
+        {
+          "type": "resource",
+          "id": "money-albus",
+          "baseAmount": 1,
+          "maxAmount": 4
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 7,
+        "skillForager": 7,
+        "skillWorker": 6
+      },
+      "helpfulTraits": [
+        "educated",
+        "creative"
+      ],
+      "requiredPersonsMin": 2,
+      "requiredPersonsMax": 2,
+      "duration": 1800,
+      "powerLevelMin": 1350,
+      "powerLevelMax": 99999,
+      "onlyOnce": true,
+      "onlyUntilSuccess": false,
+      "locked": false,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "",
+      "overwritesQuest": "strange-phenomena"
+    },
+    "strange-phenomena-coal": {
+      "type": "quest",
+      "names": [
+        "Investigate Unnatural Events",
+        "Study Bizarre Occurrences",
+        "Examine Mystical Anomalies",
+        "Research Unexplained Phenomena",
+        "Probe the Impossible",
+        "Unravel Strange Mysteries"
+      ],
+      "coordinates": [
+        {
+          "x": 678,
+          "y": 1042,
+          "region": "region-north"
+        },
+        {
+          "x": 393,
+          "y": 1306,
+          "region": "region-south-west"
+        },
+        {
+          "x": 939,
+          "y": 1229,
+          "region": "region-south-east"
+        },
+        {
+          "x": 932,
+          "y": 1248,
+          "region": "region-south-east"
+        },
+        {
+          "x": 497,
+          "y": 1069,
+          "region": "region-west"
+        },
+        {
+          "x": 755,
+          "y": 1044,
+          "region": "region-north"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-1.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-2.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-3.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-4.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-5.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-6.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-7.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-8.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-9.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-10.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-11.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-12.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-13.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-14.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-coal.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-1.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-2.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-3.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-4.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-5.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-6.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-7.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-8.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-9.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-10.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-11.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-12.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-13.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-14.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-15.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-16.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-17.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-18.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-19.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-20.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-21.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-22.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-23.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-24.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-25.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-26.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-27.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-28.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-29.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-30.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-31.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-32.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-33.webp"
+      ],
+      "preview": "Send two people deep into the mists to investigate reports of unnatural occurrences. Sanity is at risk.",
+      "good": [
+        "In a collapsed cave lit by flickering anomalies, [we] encountered a lump of coal that shimmered like polished obsidian. The smell is indescribable... One piece pulsed faintly when held and was covered in fumes and mist. Naturally, [we] brought it back — by now it lost most of its glow, but it's still warm to the touch and refuses to smudge fingers. The Quartermaster insists it hums when no one’s looking."
+      ],
+      "bad": [
+        "Blood froze mid-vein when mist thickened. [We] barely escaped before breath turned to frost."
+      ],
+      "found_person": [],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnFail": true,
+          "content": "</em>was <em>wounded"
+        },
+        {
+          "type": "resource",
+          "id": "coal",
+          "baseAmount": 444,
+          "maxAmount": 444,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "buff",
+          "id": "mist-apprehension-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "buff",
+          "id": "faced-their-fears-x",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.25
+        },
+        {
+          "type": "report-style-change",
+          "id": "lunatic",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnFail": true,
+          "content": "One of the two has gone insane. This will affect written reports."
+        },
+        {
+          "type": "trait",
+          "id": "educated",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "skill",
+          "id": "skillBuilder",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.75
+        },
+        {
+          "type": "skill",
+          "id": "skillWorker",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.75
+        },
+        {
+          "type": "skill",
+          "id": "skillForager",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.75
+        },
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 3,
+          "maxAmount": 10
+        },
+        {
+          "type": "resource",
+          "id": "money-albus",
+          "baseAmount": 1,
+          "maxAmount": 4
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 6,
+        "skillForager": 5,
+        "skillWorker": 5
+      },
+      "helpfulTraits": [
+        "educated",
+        "musician"
+      ],
+      "requiredPersonsMin": 2,
+      "requiredPersonsMax": 2,
+      "duration": 1800,
+      "powerLevelMin": 1200,
+      "powerLevelMax": 99999,
+      "onlyOnce": true,
+      "onlyUntilSuccess": false,
+      "locked": false,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "",
+      "overwritesQuest": "strange-phenomena"
+    },
+    "strange-phenomena-stone": {
+      "type": "quest",
+      "names": [
+        "Investigate Unnatural Events",
+        "Study Bizarre Occurrences",
+        "Examine Mystical Anomalies",
+        "Research Unexplained Phenomena",
+        "Probe the Impossible",
+        "Unravel Strange Mysteries"
+      ],
+      "coordinates": [
+        {
+          "x": 939,
+          "y": 1229,
+          "region": "region-south-east"
+        },
+        {
+          "x": 393,
+          "y": 1306,
+          "region": "region-south-east"
+        },
+        {
+          "x": 714,
+          "y": 1053,
+          "region": "region-north"
+        },
+        {
+          "x": 393,
+          "y": 1306,
+          "region": "region-south-west"
+        },
+        {
+          "x": 740,
+          "y": 1062,
+          "region": "region-north"
+        },
+        {
+          "x": 497,
+          "y": 1069,
+          "region": "region-west"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-1.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-2.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-3.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-4.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-5.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-6.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-7.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-8.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-9.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-10.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-11.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-12.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-13.webp",
+        "adventures/quest-strange-phenomena/webp/preview-strange-phenomena-landscape-14.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-stone.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-1.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-2.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-3.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-4.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-5.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-6.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-7.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-8.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-9.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-10.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-11.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-12.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-13.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-14.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-15.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-16.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-17.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-18.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-19.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-20.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-21.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-22.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-23.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-24.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-25.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-26.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-27.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-28.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-29.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-30.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-31.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-32.webp",
+        "adventures/quest-strange-phenomena/webp/strange-phenomena-landscape-33.webp"
+      ],
+      "preview": "Send two people deep into the mists to investigate reports of unnatural occurrences. Sanity is at risk.",
+      "good": [
+        "The anomaly led [us] to a cluster of levitating stones humming with faint resonance. Against better judgment — but driven by curiosity — [we] extracted some smaller shards. They stopped floating when we left the thickest of the mists, but they still seem oddly reactive to certain sounds."
+      ],
+      "bad": [
+        "Screaming stones wailed when touched by moonlight, each shriek burrowing into [our] minds with splitting headaches. [We] retreated before the alien sound could drive [us] completely insane."
+      ],
+      "found_person": [],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 555,
+          "maxAmount": 555,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "buff",
+          "id": "mist-apprehension-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "buff",
+          "id": "faced-their-fears-x",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.25
+        },
+        {
+          "type": "report-style-change",
+          "id": "lunatic",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnFail": true,
+          "content": "One of the two has gone insane. This will affect written reports."
+        },
+        {
+          "type": "trait",
+          "id": "educated",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "skill",
+          "id": "skillBuilder",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.75
+        },
+        {
+          "type": "skill",
+          "id": "skillWorker",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.75
+        },
+        {
+          "type": "skill",
+          "id": "skillForager",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.75
+        },
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 3,
+          "maxAmount": 10
+        },
+        {
+          "type": "resource",
+          "id": "money-albus",
+          "baseAmount": 1,
+          "maxAmount": 4
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 6,
+        "skillForager": 5,
+        "skillWorker": 5
+      },
+      "helpfulTraits": [
+        "educated",
+        "animal"
+      ],
+      "requiredPersonsMin": 2,
+      "requiredPersonsMax": 2,
+      "duration": 1800,
+      "powerLevelMin": 1150,
+      "powerLevelMax": 99999,
+      "onlyOnce": true,
+      "onlyUntilSuccess": false,
+      "locked": false,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "",
+      "overwritesQuest": "strange-phenomena"
+    }
+  }
+}

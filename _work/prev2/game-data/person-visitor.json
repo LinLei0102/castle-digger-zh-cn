@@ -1,0 +1,79 @@
+{
+  "type": "PrefabPersons",
+  "items": {
+    "female-visitor-1": {
+      "name": "Joan",
+      "profession": "Unknown",
+      "skillBuilder": 3,
+      "skillForager": 4,
+      "skillWorker": 4,
+      "specialTraits": [
+        "popular"
+      ],
+      "allowRandomUnlock": false,
+      "reportStyle": "default",
+      "hunger": 1,
+      "wageMultiplier": 0,
+      "flavorText": "A mysterious woman who saved countless survivors from the mist but never speaks of what she saw in there. She unconsciously touches old scars when fog rolls in.",
+      "bgColor": "#b6738c",
+      "imageName": "portraits/webp/female-visitor-1.webp",
+      "invisibleTags": [
+        "willLeaveIfSubjectSoldIntoSlavery"
+      ]
+    },
+    "male-visitor-1": {
+      "name": "Fenn",
+      "profession": "Thief",
+      "skillBuilder": 1,
+      "skillForager": 3,
+      "skillWorker": 1,
+      "specialTraits": [
+        "negotiator"
+      ],
+      "allowRandomUnlock": false,
+      "reportStyle": "default",
+      "hunger": 1,
+      "wageMultiplier": 1,
+      "flavorText": "A reformed lockpick who counts his wages twice — old habits from dividing spoils. He keeps bent hairpins as \"retirement mementos\" and can appraise anything at a glance.",
+      "bgColor": "#4b8196",
+      "imageName": "portraits/webp/male-visitor-1.webp",
+      "invisibleTags": [
+        "willLeaveIfUnderpaid"
+      ]
+    },
+    "male-visitor-2": {
+      "name": "Vorn",
+      "profession": "Scoundrel",
+      "skillBuilder": 1,
+      "skillForager": 3,
+      "skillWorker": 1,
+      "specialTraits": [],
+      "allowRandomUnlock": false,
+      "reportStyle": "sad",
+      "hunger": 1,
+      "wageMultiplier": 1,
+      "flavorText": "A bitter scoundrel who mourns his own fate, not his victims. The people do not like him.",
+      "bgColor": "#8c7a99",
+      "imageName": "portraits/webp/male-visitor-2.webp",
+      "invisibleTags": []
+    },
+    "male-visitor-3": {
+      "name": "Sorsaj",
+      "profession": "Bailiff",
+      "skillBuilder": 5,
+      "skillForager": 5,
+      "skillWorker": 5,
+      "specialTraits": [
+        "negotiator"
+      ],
+      "allowRandomUnlock": false,
+      "reportStyle": "default",
+      "hunger": 1,
+      "wageMultiplier": 0,
+      "flavorText": "A displaced bailiff who sketches rapid drawings on scraps of parchment. He has dozens of these quick illustrations tucked into his sleeves for every occasion.",
+      "bgColor": "#4b8196",
+      "imageName": "portraits/webp/male-visitor-3.webp",
+      "invisibleTags": []
+    }
+  }
+}

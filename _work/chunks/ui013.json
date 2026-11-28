@@ -1,0 +1,146 @@
+{
+ "id": "ui013",
+ "cat": "ui",
+ "units": [
+  {
+   "k": "L|game.building.visitors.talkTo",
+   "e": "Talk to {name}"
+  },
+  {
+   "k": "L|tooltip.currentTime.phase.midnight",
+   "e": "Midnight"
+  },
+  {
+   "k": "L|tooltip.currentTime.phase.predawn",
+   "e": "Predawn"
+  },
+  {
+   "k": "L|tooltip.currentTime.phase.dawn",
+   "e": "Dawn"
+  },
+  {
+   "k": "L|tooltip.currentTime.phase.aurora",
+   "e": "Aurora"
+  },
+  {
+   "k": "L|tooltip.currentTime.phase.sunup",
+   "e": "Sunup"
+  },
+  {
+   "k": "L|tooltip.currentTime.phase.morning",
+   "e": "Morning"
+  },
+  {
+   "k": "L|tooltip.currentTime.phase.midday",
+   "e": "Midday"
+  },
+  {
+   "k": "L|tooltip.currentTime.phase.afternoon",
+   "e": "Afternoon"
+  },
+  {
+   "k": "L|tooltip.currentTime.phase.sunset",
+   "e": "Sunset"
+  },
+  {
+   "k": "L|tooltip.currentTime.phase.eventide",
+   "e": "Eventide"
+  },
+  {
+   "k": "L|tooltip.currentTime.phase.twilight",
+   "e": "Twilight"
+  },
+  {
+   "k": "L|tooltip.currentTime.phase.gloaming",
+   "e": "Gloaming"
+  },
+  {
+   "k": "L|tooltip.currentTime.phase.dusk",
+   "e": "Dusk"
+  },
+  {
+   "k": "L|tooltip.currentTime.phase.nightfall",
+   "e": "Nightfall"
+  },
+  {
+   "k": "L|tooltip.currentTime.phase.night",
+   "e": "Night"
+  },
+  {
+   "k": "L|tooltip.currentTime.phase.invalid",
+   "e": "Invalid"
+  },
+  {
+   "k": "L|ui.castle.defaultName",
+   "e": "Select a name for your castle"
+  },
+  {
+   "k": "L|ui.options.mods.error.notObject",
+   "e": "Game data is not an object."
+  },
+  {
+   "k": "L|ui.options.mods.error.missingWrapper",
+   "e": "Game data{type} is missing the { type, items } wrapper."
+  },
+  {
+   "k": "L|ui.options.mods.error.emptyUrl",
+   "e": "Please enter the URL of a mod file (JSON or CSS)."
+  },
+  {
+   "k": "L|ui.options.mods.error.invalidUrl",
+   "e": "This is not a valid URL. Mods must be loaded via http:// or https://."
+  },
+  {
+   "k": "L|ui.options.mods.error.duplicateUrl",
+   "e": "This URL is already in the list."
+  },
+  {
+   "k": "L|ui.options.mods.error.listTooLarge",
+   "e": "The mod list is limited to {kilobytes} kB. Remove a mod before adding another one."
+  },
+  {
+   "k": "L|ui.options.mods.error.timeout",
+   "e": "The request timed out after {seconds} seconds."
+  },
+  {
+   "k": "L|ui.options.mods.error.cors",
+   "e": "The file could not be read. The host most likely does not allow cross-origin requests (it needs to send an \"Access-Control-Allow-Origin\" header) or it cannot be reached at all."
+  },
+  {
+   "k": "L|ui.options.mods.error.invalidJson",
+   "e": "The file does not contain valid JSON."
+  },
+  {
+   "k": "L|ui.options.mods.error.http",
+   "e": "The server responded with HTTP {status}."
+  },
+  {
+   "k": "L|ui.options.mods.error.packNested",
+   "e": "A mod pack may not list other packs."
+  },
+  {
+   "k": "L|ui.options.mods.error.packItems",
+   "e": "The \"items\" entry of the mod pack is not a list of mod URLs."
+  },
+  {
+   "k": "L|ui.options.mods.error.unknownType",
+   "e": "The type \"{type}\" is not used by the game."
+  },
+  {
+   "k": "L|ui.options.mods.error.stylesheet",
+   "e": "The stylesheet could not be loaded. The host may be unreachable or may not allow cross-origin requests."
+  },
+  {
+   "k": "L|ui.options.mods.status.stylesheetLoaded",
+   "e": "Stylesheet loaded."
+  },
+  {
+   "k": "L|ui.options.mods.status.pack",
+   "e": "Mod pack{label}: {loaded} of {total} mod(s) loaded."
+  },
+  {
+   "k": "L|ui.options.mods.status.loaded",
+   "e": "Loaded {count} item(s) of type \"{type}\"."
+  }
+ ]
+}

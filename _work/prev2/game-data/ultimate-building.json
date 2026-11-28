@@ -1,0 +1,455 @@
+{
+  "type": "UltimateBuilding",
+  "items": {
+    "building-rationers-workshop": {
+      "buildingId": "building-rationers-workshop",
+      "condition": {
+        "tracker": "resource-at-once",
+        "target": "travel-rations",
+        "amount": 10000
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 100
+        }
+      ],
+      "innovationId": "ultimate-building-rationers-workshop"
+    },
+    "building-quarry-a": {
+      "buildingId": "building-quarry-a",
+      "condition": {
+        "tracker": "resource-earned",
+        "target": "stone",
+        "amount": 50000
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 100
+        }
+      ],
+      "innovationId": "ultimate-building-quarry-a"
+    },
+    "building-sunforge-smelter": {
+      "buildingId": "building-sunforge-smelter",
+      "condition": {
+        "tracker": "ore-smelted",
+        "target": "any",
+        "amount": 10000
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 50
+        }
+      ],
+      "innovationId": "ultimate-building-sunforge-smelter"
+    },
+    "building-stonemasons-guild": {
+      "buildingId": "building-stonemasons-guild",
+      "condition": {
+        "tracker": "resource-earned",
+        "target": "stone",
+        "amount": 30000
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 100
+        }
+      ],
+      "innovationId": "ultimate-building-stonemasons-guild"
+    },
+    "building-collector-food": {
+      "buildingId": "building-collector-food",
+      "condition": {
+        "tracker": "production-resource-used",
+        "target": "food",
+        "amount": 10000
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 100
+        }
+      ],
+      "innovationId": "ultimate-building-collector-food"
+    },
+    "building-hospital": {
+      "buildingId": "building-hospital",
+      "condition": {
+        "tracker": "person-arrived",
+        "target": "any",
+        "amount": 250
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 100
+        }
+      ],
+      "innovationId": "ultimate-building-hospital"
+    },
+    "building-bedroom-servants": {
+      "buildingId": "building-bedroom-servants",
+      "condition": {
+        "tracker": "building-built",
+        "target": "building-bedroom-servants",
+        "amount": 200
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 100
+        }
+      ],
+      "innovationId": "ultimate-building-bedroom-servants"
+    },
+    "building-mint": {
+      "buildingId": "building-mint",
+      "condition": {
+        "tracker": "resource-produced",
+        "target": "money-florin",
+        "amount": 1000
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 100
+        }
+      ],
+      "innovationId": "ultimate-building-mint"
+    },
+    "building-infinite-silver-ore": {
+      "buildingId": "building-infinite-silver-ore",
+      "condition": {
+        "tracker": "resource-earned",
+        "target": "silver-ore",
+        "amount": 20000
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 500
+        }
+      ],
+      "innovationId": "ultimate-building-infinite-silver-ore"
+    },
+    "building-collector-wood": {
+      "buildingId": "building-collector-wood",
+      "condition": {
+        "tracker": "resource-at-once",
+        "target": "wood",
+        "amount": 10000
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 100
+        }
+      ],
+      "innovationId": "ultimate-building-collector-wood"
+    },
+    "building-toolsmithy": {
+      "buildingId": "building-toolsmithy",
+      "condition": {
+        "tracker": "resource-earned",
+        "target": "tools",
+        "amount": 20000
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 100
+        }
+      ],
+      "innovationId": "ultimate-building-toolsmithy"
+    },
+    "building-chapel": {
+      "buildingId": "building-chapel",
+      "condition": {
+        "tracker": "person-arrived",
+        "target": "any",
+        "amount": 500
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 100
+        }
+      ],
+      "innovationId": "ultimate-building-chapel"
+    },
+    "building-visitors-hall": {
+      "buildingId": "building-visitors-hall",
+      "condition": {
+        "tracker": "person-arrived",
+        "target": "any",
+        "amount": 200
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 100
+        }
+      ],
+      "innovationId": "ultimate-building-visitors-hall"
+    },
+    "building-school-forage": {
+      "buildingId": "building-school-forage",
+      "condition": {
+        "tracker": "school-lessons",
+        "target": "skillForager",
+        "amount": 300
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 100
+        }
+      ],
+      "innovationId": "ultimate-building-school-forage"
+    },
+    "building-school-work": {
+      "buildingId": "building-school-work",
+      "condition": {
+        "tracker": "school-lessons",
+        "target": "skillWorker",
+        "amount": 300
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 100
+        }
+      ],
+      "innovationId": "ultimate-building-school-work"
+    },
+    "building-smelter": {
+      "buildingId": "building-smelter",
+      "condition": {
+        "tracker": "ore-smelted",
+        "target": "any",
+        "amount": 1000
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 100
+        }
+      ],
+      "innovationId": "ultimate-building-smelter"
+    },
+    "building-mushroom-farm": {
+      "buildingId": "building-mushroom-farm",
+      "condition": {
+        "tracker": "building-built",
+        "target": "building-mushroom-farm",
+        "amount": 80
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 100
+        }
+      ],
+      "innovationId": "ultimate-building-mushroom-farm"
+    },
+    "building-bedroom": {
+      "buildingId": "building-bedroom",
+      "condition": {
+        "tracker": "resource-at-once",
+        "target": "bedsCapacity",
+        "amount": 100
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 100
+        }
+      ],
+      "innovationId": "ultimate-building-bedroom"
+    },
+    "building-storage": {
+      "buildingId": "building-storage",
+      "condition": {
+        "tracker": "production-storage-at-once",
+        "target": "any",
+        "amount": 10000
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 100
+        }
+      ],
+      "innovationId": "ultimate-building-storage"
+    },
+    "building-infinite-iron-ore": {
+      "buildingId": "building-infinite-iron-ore",
+      "condition": {
+        "tracker": "resource-earned",
+        "target": "iron-ore",
+        "amount": 10000
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 250
+        }
+      ],
+      "innovationId": "ultimate-building-infinite-iron-ore"
+    },
+    "building-farmstead": {
+      "buildingId": "building-farmstead",
+      "condition": {
+        "tracker": "resource-at-once",
+        "target": "food",
+        "amount": 10000
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 100
+        }
+      ],
+      "innovationId": "ultimate-building-farmstead"
+    },
+    "building-infinite-gold-ore": {
+      "buildingId": "building-infinite-gold-ore",
+      "condition": {
+        "tracker": "resource-earned",
+        "target": "gold-ore",
+        "amount": 30000
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 1000
+        }
+      ],
+      "innovationId": "ultimate-building-infinite-gold-ore"
+    },
+    "building-collector-coal": {
+      "buildingId": "building-collector-coal",
+      "condition": {
+        "tracker": "resource-at-once",
+        "target": "coal",
+        "amount": 10000
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 100
+        }
+      ],
+      "innovationId": "ultimate-building-collector-coal"
+    },
+    "building-school-build": {
+      "buildingId": "building-school-build",
+      "condition": {
+        "tracker": "school-lessons",
+        "target": "skillBuilder",
+        "amount": 300
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 100
+        }
+      ],
+      "innovationId": "ultimate-building-school-build"
+    },
+    "building-adventurers-guild": {
+      "buildingId": "building-adventurers-guild",
+      "condition": {
+        "tracker": "adventure-completed",
+        "target": "any",
+        "amount": 1000
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 100
+        }
+      ],
+      "innovationId": "ultimate-building-adventurers-guild"
+    },
+    "building-lifter": {
+      "buildingId": "building-lifter",
+      "condition": {
+        "tracker": "lifter-collected",
+        "target": "any",
+        "amount": 100000
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 100
+        }
+      ],
+      "innovationId": "ultimate-building-lifter"
+    },
+    "building-workshop": {
+      "buildingId": "building-workshop",
+      "condition": {
+        "tracker": "production-resource-used",
+        "target": "tools",
+        "amount": 10000
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 100
+        }
+      ],
+      "innovationId": "ultimate-building-workshop"
+    },
+    "building-sheepfold": {
+      "buildingId": "building-sheepfold",
+      "condition": {
+        "tracker": "resource-at-once",
+        "target": "textiles",
+        "amount": 10000
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 100
+        }
+      ],
+      "innovationId": "ultimate-building-sheepfold"
+    },
+    "building-tavern": {
+      "buildingId": "building-tavern",
+      "condition": {
+        "tracker": "person-arrived",
+        "target": "any",
+        "amount": 250
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 100
+        }
+      ],
+      "innovationId": "ultimate-building-tavern"
+    },
+    "building-artificial-sun": {
+      "buildingId": "building-artificial-sun",
+      "condition": {
+        "tracker": "building-built",
+        "target": "building-artificial-sun",
+        "amount": 10
+      },
+      "cost": [
+        {
+          "resource": "money-florin",
+          "value": 250
+        }
+      ],
+      "innovationId": "ultimate-building-artificial-sun"
+    }
+  }
+}

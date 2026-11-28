@@ -1,0 +1,265 @@
+{
+  "type": "Innovations",
+  "items": {
+    "minor-adventures-per-region-1": {
+      "category": [
+        "Adventuring Upgrade"
+      ],
+      "priceInDenar": 9600,
+      "name": "+1 Minor Adventures per Region",
+      "requireGameResetCount": 1,
+      "positive": true,
+      "source": "visitor-drifter",
+      "target": "global-variable",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "MinorAdventuresPerRegion"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "clairvoyance-1": {
+      "category": [
+        "Knowledge Upgrade"
+      ],
+      "priceInDenar": 38400,
+      "name": "+1 Clairvoyance (see further down)",
+      "requireGameResetCount": 2,
+      "positive": true,
+      "source": "visitor-drifter",
+      "target": "global-variable",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "LookAheadCells"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "person-traits-max-1": {
+      "category": [
+        "Knowledge Upgrade"
+      ],
+      "priceInDenar": 38400,
+      "name": "+1 Max Trait Limit",
+      "requireGameResetCount": 1,
+      "positive": true,
+      "source": "visitor-drifter",
+      "target": "global-variable",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "PersonTraitsMax"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "minor-adventures-per-region-2": {
+      "category": [
+        "Adventuring Upgrade"
+      ],
+      "priceInDenar": 19200,
+      "name": "+1 Minor Adventures per Region",
+      "requireGameResetCount": 3,
+      "positive": true,
+      "source": "visitor-drifter",
+      "target": "global-variable",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "MinorAdventuresPerRegion"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "person-skill-max-1": {
+      "category": [
+        "Knowledge Upgrade"
+      ],
+      "priceInDenar": 9600,
+      "name": "+1 Max Skill Limit",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "visitor-drifter",
+      "target": "global-variable",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "PersonSkillMax"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "clairvoyance-3": {
+      "category": [
+        "Knowledge Upgrade"
+      ],
+      "priceInDenar": 90000,
+      "name": "+1 Clairvoyance (see further down)",
+      "requireGameResetCount": 4,
+      "positive": true,
+      "source": "visitor-drifter",
+      "target": "global-variable",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "LookAheadCells"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "clairvoyance-2": {
+      "category": [
+        "Knowledge Upgrade"
+      ],
+      "priceInDenar": 72000,
+      "name": "+1 Clairvoyance (see further down)",
+      "requireGameResetCount": 3,
+      "positive": true,
+      "source": "visitor-drifter",
+      "target": "global-variable",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "LookAheadCells"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "max-concurrent-adventures-1": {
+      "category": [
+        "Adventuring Upgrade"
+      ],
+      "priceInDenar": 19200,
+      "name": "+1 Adventure Choice",
+      "requireGameResetCount": 1,
+      "positive": true,
+      "source": "visitor-drifter",
+      "target": "global-variable",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "MaxConcurrentAdventures"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "camp-upgrade-additional-adventure-choice-1": {
+      "category": [
+        "Adventuring Upgrade"
+      ],
+      "priceInDenar": 0,
+      "name": "+1 Adventure Choice",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "overworld-structure",
+      "target": "global-variable",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "MaxConcurrentAdventures"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "camp-upgrade-additional-adventure-choice-2": {
+      "category": [
+        "Adventuring Upgrade"
+      ],
+      "priceInDenar": 0,
+      "name": "+1 Adventure Choice",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "overworld-structure",
+      "target": "global-variable",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "MaxConcurrentAdventures"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "camp-upgrade-additional-minor-adventures-1": {
+      "category": [
+        "Adventuring Upgrade"
+      ],
+      "priceInDenar": 0,
+      "name": "+1 Minor Adventures per Region",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "overworld-structure",
+      "target": "global-variable",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "MinorAdventuresPerRegion"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "person-skill-max-2": {
+      "category": [
+        "Knowledge Upgrade"
+      ],
+      "priceInDenar": 72000,
+      "name": "+1 Max Skill Limit",
+      "requireGameResetCount": 4,
+      "positive": true,
+      "source": "visitor-drifter",
+      "target": "global-variable",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "PersonSkillMax"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "adventure-choices-amount-1": {
+      "category": [
+        "Adventuring Upgrade"
+      ],
+      "priceInDenar": 60000,
+      "name": "+1 Adventure Choice",
+      "requireGameResetCount": 3,
+      "positive": true,
+      "source": "visitor-drifter",
+      "target": "global-variable",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "MaxConcurrentAdventures"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    }
+  }
+}

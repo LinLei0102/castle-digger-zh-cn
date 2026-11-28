@@ -1,0 +1,116 @@
+{
+  "type": "REPORT_CONDITIONS",
+  "items": {
+    "mood": [
+      {
+        "all": [
+          "beds-deficiency"
+        ],
+        "any": [
+          "food-deficiency-3",
+          "food-deficiency-4",
+          "food-deficiency-5"
+        ],
+        "options": [
+          {
+            "chance": 0.5,
+            "after": ". ",
+            "text": "... I was <u>tired and malnourished</u>. "
+          }
+        ]
+      },
+      {
+        "any": [
+          "food-deficiency-3",
+          "food-deficiency-4",
+          "food-deficiency-5"
+        ],
+        "options": [
+          {
+            "chance": 0.5,
+            "after": ". ",
+            "text": "... My stomach was growling because <u>I had to leave for this mission without a meal</u>. "
+          },
+          {
+            "chance": 0.5,
+            "after": ". ",
+            "text": "... I was quite <u>hungry</u>, because we had nothing to eat at the castle. "
+          }
+        ]
+      },
+      {
+        "any": [
+          "food-deficiency-5"
+        ],
+        "options": [
+          {
+            "chance": 0.5,
+            "after": ". ",
+            "text": "... During all of this I felt like starving, because <u>I had not eaten in days</u>. "
+          }
+        ]
+      },
+      {
+        "all": [
+          "beds-deficiency"
+        ],
+        "options": [
+          {
+            "chance": 1,
+            "after": ". ",
+            "text": "... Did I mention how tired I was during all of this? "
+          }
+        ]
+      },
+      {
+        "all": [
+          "underpaid"
+        ],
+        "options": [
+          {
+            "chance": 0.5,
+            "after": ". ",
+            "text": "... I was also watching out for coin, because <u>the last payday was a disappointment</u>. "
+          }
+        ]
+      }
+    ],
+    "emphasis": [
+      {
+        "all": [
+          "underpaid"
+        ],
+        "chance": 0.25,
+        "from": "coins",
+        "to": "coins (some of which I kept for my pending wages)"
+      },
+      {
+        "any": [
+          "food-deficiency-3",
+          "food-deficiency-4",
+          "food-deficiency-5"
+        ],
+        "chance": 0.25,
+        "from": "food",
+        "to": "<u>FOOD</u>"
+      }
+    ],
+    "castlePlaceholders": [
+      {
+        "token": "[the castle]",
+        "withName": "{castle}",
+        "withoutName": "the castle"
+      },
+      {
+        "token": "[new castle]",
+        "withName": "new castle {castle}",
+        "withoutName": "new castle"
+      },
+      {
+        "token": "[home]",
+        "withName": "home to {castle}",
+        "withoutName": "home"
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "type": "Traits",
+  "items": {
+    "stubborn": {
+      "name": "Stubborn",
+      "description": "Very situational. Helpful in just a few adventures."
+    },
+    "quantum-uncertainty": {
+      "name": "Quantum Uncertainty",
+      "description": "This is not a helpful survival trait."
+    },
+    "undead": {
+      "name": "Undead",
+      "description": "Very situational. Helpful in just a few adventures. Immune to many buffs and debuffs. Never tires, never starves and is never wounded. May be healed by a mighty spell-caster.",
+      "aliases": [
+        "Zombie"
+      ]
+    },
+    "trope-awareness": {
+      "name": "Trope Awareness",
+      "description": "Not a helpful trait if you are part of the simulation."
+    },
+    "negotiator": {
+      "name": "Negotiator",
+      "description": "Helpful in a variety of adventures."
+    },
+    "tasty": {
+      "name": "Tasty",
+      "description": "Being tasty to others is not a helpful survival trait."
+    },
+    "scavenger": {
+      "name": "Scavenger",
+      "description": "Helpful in a variety of adventures."
+    },
+    "musician": {
+      "name": "Musician",
+      "description": "Very situational. Helpful in just a few adventures."
+    },
+    "storyteller": {
+      "name": "Storyteller",
+      "description": "Narrates the adventures of heroes. Rarely survives their own."
+    },
+    "thrall": {
+      "name": "Thrall",
+      "description": "Very situational. Helpful in just a few adventures. This is an unfree character."
+    },
+    "creative": {
+      "name": "Creative",
+      "description": "Very situational. Helpful in just a few adventures."
+    },
+    "animal": {
+      "name": "Animal",
+      "description": "Very situational. Helpful in just a few adventures. Cannot receive a few human buffs."
+    },
+    "drunkard": {
+      "name": "Drunkard",
+      "description": "Very situational. Helpful in just a few adventures. Addicted to alcohol."
+    },
+    "gardener": {
+      "name": "Gardener",
+      "description": "Very situational. Helpful in just a few adventures."
+    },
+    "warrior": {
+      "name": "Warrior",
+      "description": "Helpful in a variety of adventures."
+    },
+    "educated": {
+      "name": "Educated",
+      "description": "Helpful in a variety of adventures."
+    },
+    "survivalist": {
+      "name": "Survivalist",
+      "description": "Helpful in a variety of adventures. Cannot be burned."
+    },
+    "undergrounder": {
+      "name": "Undergrounder",
+      "description": "Very situational. Helpful in just a few adventures."
+    },
+    "caravaner": {
+      "name": "Caravaner",
+      "description": "Helpful in a variety of adventures."
+    },
+    "underground-navigation": {
+      "name": "Underground Navigation",
+      "description": "This is not a helpful survival trait."
+    },
+    "cheese-connoisseur": {
+      "name": "Cheese Connoisseur",
+      "description": "This is not a helpful survival trait."
+    },
+    "popular": {
+      "name": "Popular",
+      "description": "Liked by almost everyone in your castle. Is this helpful?"
+    }
+  }
+}

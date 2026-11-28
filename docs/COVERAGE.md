@@ -1,8 +1,8 @@
 # 翻译覆盖率报告
 
-生成时间：2026-11-28T09:45:58.354Z
+生成时间：2026-11-28T10:47:16.693Z
 
-总计：**6600 / 6600** 条译文（100%），原文合计 650930 字符。
+总计：**6637 / 6637** 条译文（100%），原文合计 652090 字符。
 
 | 文件 | 条目 | 已译 | 覆盖率 | 原文字符 |
 |---|---:|---:|---:|---:|
@@ -14,9 +14,9 @@
 | locales-en-messages.json | 406 | 406 | 100% | 29740 |
 | adventures-quest-blooming-hulks.json | 144 | 144 | 100% | 19716 |
 | person-female.json | 375 | 375 | 100% | 16830 |
-| person-male.json | 345 | 345 | 100% | 15605 |
+| person-male.json | 345 | 345 | 100% | 15603 |
+| locales-en-ui.json | 437 | 437 | 100% | 14931 |
 | locales-en-help.json | 162 | 162 | 100% | 14768 |
-| locales-en-ui.json | 417 | 417 | 100% | 13890 |
 | adventures-quest-regions.json | 70 | 70 | 100% | 13157 |
 | visitors.json | 163 | 163 | 100% | 12640 |
 | adventures-minor-pois.json | 291 | 291 | 100% | 10063 |
@@ -24,14 +24,14 @@
 | buildings.json | 132 | 132 | 100% | 7500 |
 | tooltip-enrichments.json | 70 | 70 | 100% | 4293 |
 | flavor-tutorial-greeting.json | 50 | 50 | 100% | 3956 |
-| locales-en-gameplay.json | 103 | 103 | 100% | 3787 |
+| locales-en-gameplay.json | 104 | 104 | 100% | 3801 |
 | buffs.json | 134 | 134 | 100% | 3637 |
 | flavor-building-skill.json | 49 | 49 | 100% | 3204 |
 | flavor-working-skill.json | 49 | 49 | 100% | 3093 |
 | flavor-foraging-skill.json | 49 | 49 | 100% | 2863 |
 | overworld-structures.json | 84 | 84 | 100% | 2414 |
 | innovations-ultimate-building.json | 63 | 63 | 100% | 2334 |
-| locales-en-tooltips.json | 61 | 61 | 100% | 1931 |
+| locales-en-tooltips.json | 77 | 77 | 100% | 2038 |
 | traits.json | 44 | 44 | 100% | 1453 |
 | resource.json | 38 | 38 | 100% | 1320 |
 | flavor-zombie-names.json | 153 | 153 | 100% | 1193 |

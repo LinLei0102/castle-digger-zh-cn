@@ -1,0 +1,946 @@
+{
+  "type": "Innovations",
+  "items": {
+    "recipe-value-building-artificial-sun": {
+      "priceInDenar": 0,
+      "name": "+1 Additional Ores",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-artificial-sun",
+        "building-artificial-sun-2x2"
+      ],
+      "target": "building",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "production.value"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "double-storage-building-sheepfold": {
+      "priceInDenar": 0,
+      "name": "Double Storage Capacity",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-sheepfold"
+      ],
+      "target": "building",
+      "additions": [
+        0
+      ],
+      "properties": [
+        "production.maxStorage"
+      ],
+      "multiplierBonuses": [
+        1
+      ]
+    },
+    "extra-slot-building-smelter": {
+      "priceInDenar": 0,
+      "name": "+1 Worker Slot",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-smelter",
+        "building-sunforge-smelter"
+      ],
+      "target": "building",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "slots"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "extra-slot-building-school-forage": {
+      "priceInDenar": 0,
+      "name": "+1 Student Slot",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-school-forage"
+      ],
+      "target": "building",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "slots"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "extra-slot-building-collector-wood": {
+      "priceInDenar": 0,
+      "name": "+1 Worker Slot",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-collector-wood"
+      ],
+      "target": "building",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "slots"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "recipe-time-building-mint": {
+      "priceInDenar": 0,
+      "name": "-25% Recipe Time",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-mint"
+      ],
+      "target": "building",
+      "additions": [
+        0
+      ],
+      "properties": [
+        "production.time"
+      ],
+      "multiplierBonuses": [
+        -0.25
+      ]
+    },
+    "extra-slot-building-lifter": {
+      "priceInDenar": 0,
+      "name": "+1 Worker Slot",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-lifter",
+        "building-workshop-lifter",
+        "building-storage-lifter"
+      ],
+      "target": "building",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "slots"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "extra-slot-building-collector-food": {
+      "priceInDenar": 0,
+      "name": "+1 Worker Slot",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-collector-food"
+      ],
+      "target": "building",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "slots"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "double-storage-building-smelter": {
+      "priceInDenar": 0,
+      "name": "Double Storage Capacity",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-smelter",
+        "building-sunforge-smelter"
+      ],
+      "target": "building",
+      "additions": [
+        0
+      ],
+      "properties": [
+        "production.maxStorage"
+      ],
+      "multiplierBonuses": [
+        1
+      ]
+    },
+    "extra-rent-building-bedroom-servants": {
+      "priceInDenar": 38400,
+      "name": "+1 Rent",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "visitor-drifter",
+      "affectedBuildings": [
+        "building-bedroom-servants"
+      ],
+      "target": "building",
+      "descriptionOverwrite": "A place to sleep for multiple subjects. Prevents tiredness.",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "rent"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "recipe-value-building-toolsmithy": {
+      "priceInDenar": 0,
+      "name": "+2 Additional Tools",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-toolsmithy"
+      ],
+      "target": "building",
+      "additions": [
+        2
+      ],
+      "properties": [
+        "production.value"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "recipe-time-building-sheepfold": {
+      "priceInDenar": 0,
+      "name": "-25% Recipe Time",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-sheepfold"
+      ],
+      "target": "building",
+      "additions": [
+        0
+      ],
+      "properties": [
+        "production.time"
+      ],
+      "multiplierBonuses": [
+        -0.25
+      ]
+    },
+    "recipe-time-building-farmstead": {
+      "priceInDenar": 0,
+      "name": "-25% Recipe Time",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-farmstead"
+      ],
+      "target": "building",
+      "additions": [
+        0
+      ],
+      "properties": [
+        "production.time"
+      ],
+      "multiplierBonuses": [
+        -0.25
+      ]
+    },
+    "double-storage-building-farmstead": {
+      "priceInDenar": 0,
+      "name": "Double Storage Capacity",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-farmstead"
+      ],
+      "target": "building",
+      "additions": [
+        0
+      ],
+      "properties": [
+        "production.maxStorage"
+      ],
+      "multiplierBonuses": [
+        1
+      ]
+    },
+    "slot-aura-building-workshop": {
+      "priceInDenar": 19200,
+      "name": "+1 Worker Slot for All Neighbouring Rooms (max. +2)",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "visitor-drifter",
+      "newSpecial": {
+        "name": "vicinity-building-workshop",
+        "appliesTo": [
+          "all",
+          "all"
+        ],
+        "additions": [
+          0,
+          1
+        ],
+        "properties": [
+          "production.time",
+          "slots"
+        ],
+        "special": "vicinityAura",
+        "multiplierBonuses": [
+          -0.1,
+          0
+        ]
+      },
+      "affectedBuildings": [
+        "building-workshop",
+        "building-workshop-lifter"
+      ],
+      "target": "building",
+      "additions": [
+        0
+      ],
+      "properties": [
+        "add-new-special"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "bonus-rent-in-upper-floors-building-bedroom-servants": {
+      "priceInDenar": 48000,
+      "name": "Bonus Rent in Upper Floors",
+      "requireGameResetCount": 1,
+      "positive": true,
+      "source": "visitor-drifter",
+      "newSpecial": {
+        "extraRentPerDepth": -0.1,
+        "extraProductionValuePerDepth": 0,
+        "special": "depthBonus"
+      },
+      "affectedBuildings": [
+        "building-bedroom-servants"
+      ],
+      "target": "building",
+      "additions": [
+        0,
+        3
+      ],
+      "properties": [
+        "add-new-special",
+        "rent"
+      ],
+      "multiplierBonuses": [
+        0,
+        0
+      ]
+    },
+    "bonus-rent-next-to-nonbedrooms-building-bedroom": {
+      "priceInDenar": 60000,
+      "name": "+1 Rent next to Non-Bedrooms",
+      "requireGameResetCount": 1,
+      "positive": true,
+      "source": "visitor-drifter",
+      "newSpecial": {
+        "name": "vicinity-building-bedroom-non-bed-neighbour-bonus",
+        "bonusAppliedToCasterInstead": true,
+        "appliesTo": [
+          "all-except-beds"
+        ],
+        "additions": [
+          1
+        ],
+        "properties": [
+          "rent"
+        ],
+        "special": "vicinityAura",
+        "multiplierBonuses": [
+          0
+        ]
+      },
+      "affectedBuildings": [
+        "building-bedroom"
+      ],
+      "target": "building",
+      "descriptionOverwrite": "A place to call home. Prevents tiredness. Rent is deducted from their wages.",
+      "additions": [
+        0
+      ],
+      "properties": [
+        "add-new-special"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "recipe-time-building-rationers-workshop": {
+      "priceInDenar": 0,
+      "name": "-25% Recipe Time",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-rationers-workshop"
+      ],
+      "target": "building",
+      "additions": [
+        0
+      ],
+      "properties": [
+        "production.time"
+      ],
+      "multiplierBonuses": [
+        -0.25
+      ]
+    },
+    "double-storage-building-collector-coal": {
+      "priceInDenar": 0,
+      "name": "Double Storage Capacity",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-collector-coal"
+      ],
+      "target": "building",
+      "additions": [
+        0
+      ],
+      "properties": [
+        "production.maxStorage"
+      ],
+      "multiplierBonuses": [
+        1
+      ]
+    },
+    "recipe-time-building-artificial-sun": {
+      "priceInDenar": 0,
+      "name": "-25% Recipe Time",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-artificial-sun",
+        "building-artificial-sun-2x2"
+      ],
+      "target": "building",
+      "additions": [
+        0
+      ],
+      "properties": [
+        "production.time"
+      ],
+      "multiplierBonuses": [
+        -0.25
+      ]
+    },
+    "recipe-time-building-collector-coal": {
+      "priceInDenar": 0,
+      "name": "-25% Recipe Time",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-collector-coal"
+      ],
+      "target": "building",
+      "additions": [
+        0
+      ],
+      "properties": [
+        "production.time"
+      ],
+      "multiplierBonuses": [
+        -0.25
+      ]
+    },
+    "extra-slot-building-toolsmithy": {
+      "priceInDenar": 0,
+      "name": "+1 Worker Slot",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-toolsmithy"
+      ],
+      "target": "building",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "slots"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "recipe-time-building-smelter": {
+      "priceInDenar": 0,
+      "name": "-25% Recipe Time",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-smelter",
+        "building-sunforge-smelter"
+      ],
+      "target": "building",
+      "additions": [
+        0
+      ],
+      "properties": [
+        "production.time"
+      ],
+      "multiplierBonuses": [
+        -0.25
+      ]
+    },
+    "double-storage-building-toolsmithy": {
+      "priceInDenar": 0,
+      "name": "Double Storage Capacity",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-toolsmithy"
+      ],
+      "target": "building",
+      "additions": [
+        0
+      ],
+      "properties": [
+        "production.maxStorage"
+      ],
+      "multiplierBonuses": [
+        1
+      ]
+    },
+    "recipe-time-building-toolsmithy": {
+      "priceInDenar": 0,
+      "name": "-25% Recipe Time",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-toolsmithy"
+      ],
+      "target": "building",
+      "additions": [
+        0
+      ],
+      "properties": [
+        "production.time"
+      ],
+      "multiplierBonuses": [
+        -0.25
+      ]
+    },
+    "extra-slot-building-artificial-sun": {
+      "priceInDenar": 0,
+      "name": "+1 Worker Slot",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-artificial-sun",
+        "building-artificial-sun-2x2"
+      ],
+      "target": "building",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "slots"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "extra-slot-building-collector-coal": {
+      "priceInDenar": 0,
+      "name": "+1 Worker Slot",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-collector-coal"
+      ],
+      "target": "building",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "slots"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "double-storage-building-mint": {
+      "priceInDenar": 0,
+      "name": "Double Storage Capacity",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-mint"
+      ],
+      "target": "building",
+      "additions": [
+        0
+      ],
+      "properties": [
+        "production.maxStorage"
+      ],
+      "multiplierBonuses": [
+        1
+      ]
+    },
+    "double-storage-building-collector-food": {
+      "priceInDenar": 0,
+      "name": "Double Storage Capacity",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-collector-food"
+      ],
+      "target": "building",
+      "additions": [
+        0
+      ],
+      "properties": [
+        "production.maxStorage"
+      ],
+      "multiplierBonuses": [
+        1
+      ]
+    },
+    "recipe-time-building-collector-food": {
+      "priceInDenar": 0,
+      "name": "-25% Recipe Time",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-collector-food"
+      ],
+      "target": "building",
+      "additions": [
+        0
+      ],
+      "properties": [
+        "production.time"
+      ],
+      "multiplierBonuses": [
+        -0.25
+      ]
+    },
+    "double-storage-building-artificial-sun": {
+      "priceInDenar": 0,
+      "name": "Double Storage Capacity",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-artificial-sun",
+        "building-artificial-sun-2x2"
+      ],
+      "target": "building",
+      "additions": [
+        0
+      ],
+      "properties": [
+        "production.maxStorage"
+      ],
+      "multiplierBonuses": [
+        1
+      ]
+    },
+    "slot-aura-building-storage": {
+      "priceInDenar": 48000,
+      "name": "+1 Worker Slot for All Neighbouring Rooms (max. +2)",
+      "requireGameResetCount": 2,
+      "positive": true,
+      "source": "visitor-drifter",
+      "newSpecial": {
+        "name": "vicinity-building-storage",
+        "appliesTo": [
+          "all",
+          "all"
+        ],
+        "additions": [
+          0,
+          1
+        ],
+        "properties": [
+          "production.maxStorage",
+          "slots"
+        ],
+        "special": "vicinityAura",
+        "multiplierBonuses": [
+          3,
+          0
+        ]
+      },
+      "affectedBuildings": [
+        "building-storage",
+        "building-storage-lifter"
+      ],
+      "target": "building",
+      "additions": [
+        0
+      ],
+      "properties": [
+        "add-new-special"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "recipe-time-building-collector-wood": {
+      "priceInDenar": 0,
+      "name": "-25% Recipe Time",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-collector-wood"
+      ],
+      "target": "building",
+      "additions": [
+        0
+      ],
+      "properties": [
+        "production.time"
+      ],
+      "multiplierBonuses": [
+        -0.25
+      ]
+    },
+    "bunk-beds-building-tavern": {
+      "priceInDenar": 38400,
+      "name": "Bunk Beds",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-tavern"
+      ],
+      "target": "building",
+      "additions": [
+        0,
+        0
+      ],
+      "properties": [
+        "beds",
+        "rent"
+      ],
+      "multiplierBonuses": [
+        1,
+        1
+      ]
+    },
+    "double-storage-building-rationers-workshop": {
+      "priceInDenar": 0,
+      "name": "Double Storage Capacity",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-rationers-workshop"
+      ],
+      "target": "building",
+      "additions": [
+        0
+      ],
+      "properties": [
+        "production.maxStorage"
+      ],
+      "multiplierBonuses": [
+        1
+      ]
+    },
+    "extra-slot-building-sheepfold": {
+      "priceInDenar": 0,
+      "name": "+1 Worker Slot",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-sheepfold"
+      ],
+      "target": "building",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "slots"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "double-storage-building-collector-wood": {
+      "priceInDenar": 0,
+      "name": "Double Storage Capacity",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-collector-wood"
+      ],
+      "target": "building",
+      "additions": [
+        0
+      ],
+      "properties": [
+        "production.maxStorage"
+      ],
+      "multiplierBonuses": [
+        1
+      ]
+    },
+    "extra-slot-building-school-build": {
+      "priceInDenar": 0,
+      "name": "+1 Student Slot",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-school-build"
+      ],
+      "target": "building",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "slots"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "extra-slot-building-farmstead": {
+      "priceInDenar": 0,
+      "name": "+1 Worker Slot",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-farmstead"
+      ],
+      "target": "building",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "slots"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "extra-slot-building-school-work": {
+      "priceInDenar": 0,
+      "name": "+1 Student Slot",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-school-work"
+      ],
+      "target": "building",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "slots"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "extra-slot-building-rationers-workshop": {
+      "priceInDenar": 0,
+      "name": "+1 Worker Slot",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-rationers-workshop"
+      ],
+      "target": "building",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "slots"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "extra-slot-building-mint": {
+      "priceInDenar": 0,
+      "name": "+1 Worker Slot",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-mint"
+      ],
+      "target": "building",
+      "additions": [
+        1
+      ],
+      "properties": [
+        "slots"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "extra-rent-building-chapel": {
+      "priceInDenar": 38400,
+      "name": "Tithe (+5 denar)",
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "dungeon-ruin",
+      "affectedBuildings": [
+        "building-chapel"
+      ],
+      "target": "building",
+      "additions": [
+        5
+      ],
+      "properties": [
+        "rent"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    }
+  }
+}

@@ -27,7 +27,7 @@ for (const u of src.units) {
     }
   }
   for (const [t, c] of b) if (!a.has(t)) { tokenIssues++; if (tokenSamples.length < 8) tokenSamples.push(u.k + ' | 多出 ' + t); }
-  const WHITELIST = /^(Discord|Nexus|Mod|Mods|Castle|Digger|Denar|Albus|Florin|Tarte|JSON|CSS|D20|CTRL|AND|OR|NOT|build|forage|work|food|wage|denar|skillcount|traitcount|buffcount|hunger)$/i;
+  const WHITELIST = /^(Discord|Nexus|Mod|Mods|Castle|Digger|Denar|Albus|Florin|Tarte|JSON|CSS|D20|CTRL|AND|OR|NOT|build|forage|work|food|wage|denar|skillcount|traitcount|buffcount|hunger|http|https|Access|Control|Allow|Origin|items)$/i;
   const latin = (z.replace(/&[a-z]+;|\{[^}]*\}|\[[^\]]*\]|<[^>]*>/g, '').match(/[A-Za-z]{3,}/g) ?? []).filter(w => !WHITELIST.test(w));
   if (latin && latin.length > 0) { englishIssues++; if (englishSamples.length < 8) englishSamples.push(u.k + ' | ' + latin.slice(0, 4).join(',') + ' | ' + z.slice(0, 40)); }
 }

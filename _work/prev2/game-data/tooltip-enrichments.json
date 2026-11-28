@@ -1,0 +1,151 @@
+{
+  "type": "TooltipEnrichments",
+  "items": {
+    "neighbouringRooms": {
+      "name": "Neighbouring Rooms",
+      "description": "Any room to the top, left, right or bottom of this room - not diagonally.",
+      "aliases": [
+        "Neighbouring Room"
+      ]
+    },
+    "artificialSunlight": {
+      "name": "Artificial Sunlight",
+      "description": "Artificial sunlight is provided by special buildings like an artificial sun for all neighbouring rooms."
+    },
+    "forage": {
+      "name": "Forage",
+      "description": "Very helpful during adventures. Also helpful for workers that collect resources from the outside.",
+      "aliases": [
+        "Forage Skill",
+        "Forager"
+      ]
+    },
+    "bonusRentInUpperFloors": {
+      "name": "Bonus rent in upper floors",
+      "description": "+3 denar at the very top. Reduced by -1 per 10 levels."
+    },
+    "money": {
+      "name": "Money",
+      "description": "Florin, albus, and denar.<br/> 1 florin = 30 albus = 240 denar.",
+      "aliases": [
+        "Coins"
+      ]
+    },
+    "undeadBrain": {
+      "name": "Undead Brain",
+      "description": "This undead somehow regained their old face. Still undead inside, though! Immune to many buffs and debuffs. Never tires, never starves and is never wounded. May be healed by a mighty spell-caster."
+    },
+    "betterRecipes": {
+      "name": "Better Recipes",
+      "description": "You can change the recipe of many producing buildings by selecting them and pressing the \"change production\" button. Some recipes require specialized neighbouring rooms."
+    },
+    "innovations": {
+      "name": "Innovations",
+      "description": "Permanent bonus that you will keep forever.",
+      "aliases": [
+        "Innovation"
+      ]
+    },
+    "rent": {
+      "name": "Rent",
+      "description": "You can charge your subjects money for certain commodities. They have very little, but you can deduct it from their wages. If you have more beds than required, they will be assigned to the most expensive ones first."
+    },
+    "wages": {
+      "name": "Wages",
+      "description": "This is what you pay your subjects at the start of each new day. It is paid in denar."
+    },
+    "subject": {
+      "name": "Subject",
+      "description": "As a ruler, all characters in your castle are considered your subjects. More often than not, your ruler can also fill in for subject assignments if need be.",
+      "aliases": [
+        "Subjects"
+      ]
+    },
+    "greatBurn": {
+      "name": "Great Burn",
+      "description": "The devastating cataclysm that destroyed this world. Or so they say..."
+    },
+    "workers": {
+      "name": "Workers",
+      "description": "Persons assigned to working at a building. Drag them on a slot to assign them."
+    },
+    "storageCapacity": {
+      "name": "Storage Capacity",
+      "description": "The bigger the storage capacity of a room, the less often you have to claim the resources."
+    },
+    "smelted": {
+      "name": "Smelted",
+      "description": "To smelt ores, you need to construct a smelter building, assign workers and provide them with coal."
+    },
+    "build": {
+      "name": "Build",
+      "description": "Improves construction, deconstruction and digging tunnels.",
+      "aliases": [
+        "Build Skill",
+        "Builder"
+      ]
+    },
+    "digging": {
+      "name": "Digging",
+      "description": "A formidable recreational activity for all your loyal subjects, certainly. Simply drag a character onto rock and they will do the rest."
+    },
+    "metallurgyBuilding": {
+      "name": "Metallurgy Buildings",
+      "description": "Mint, smelter, and toolsmithy"
+    },
+    "animalHeart": {
+      "name": "Animal Heart",
+      "description": "This cursed animal somehow regained their old face. Still an animal on the inside, though! Cannot receive a few human buffs. May be healed by a mighty spell-caster."
+    },
+    "worker": {
+      "name": "Worker",
+      "description": "A person assigned to working at a building. Drag them on a slot to assign them."
+    },
+    "UndergroundAgriculture": {
+      "name": "Underground Agriculture",
+      "description": "Buildings like the farmstead or sheepfold are called agriculture buildings. They require artificial sunlight to operate."
+    },
+    "personSlot": {
+      "name": "Worker Slot",
+      "description": "You can assign one person per worker slot of that room."
+    },
+    "hospitalWoundRecovery": {
+      "name": "Significantly speeds up wound recovery",
+      "description": "A Hospital speeds up the wound recovery process by +200% (10 seconds instead of 30 seconds per wound). It also doubles the healing chance from 25% to 50%, thereby further improving the overall recovery speed.<br/>Each healing attempt incurs a cost of 10 textiles."
+    },
+    "work": {
+      "name": "Work",
+      "description": "Increases production efficiency of rooms.",
+      "aliases": [
+        "Work Skill"
+      ]
+    },
+    "hiddenCommandFeatures": {
+      "name": "Hidden Command Features",
+      "description": "(1) You can type '!unassign all' in the Roster of the Realm search bar to try to immediately unassign ALL subjects. Be sure you want this before typing it. (2) To find subjects by amount of trait you can use 'traitcount=0' or 'traitcount>=2' etc. (also works with 'buffcount' and 'skillcount'). (3) More commands shall be added upon player request."
+    },
+    "beds": {
+      "name": "Beds",
+      "description": "Without beds your subjects will grow tired. Construct a bedroom or quarters, to increase the available amount. Depending on the room and your innovation progress, they might even pay you rent."
+    },
+    "bonusProductionIfPlacedInGreatDepths": {
+      "name": "Bonus production if placed in great depths",
+      "description": "+1 item per 10 levels."
+    },
+    "travelRationsExplainedInDetail": {
+      "name": "Travel Rations Usage",
+      "description": "Travel Rations are spend like this: If an adventure would take 50 minutes and required 3 subjects, you would pay 30 rations (50 / 5 * 3 = 30) to reduce the total adventure time by 50% (25 minutes in this case).<br/>Furthermore:<ul><li>If you use the \"search every nook and cranny\" option, it will still only provide 50% of the base time (25 minutes).</li><li>If you do not have enough rations, travel time will be reduced proportionate.</li><li>If you abort an adventure, the travel rations are not refunded.</li></ul>",
+      "aliases": [
+        "Issued at departure per adventurer"
+      ]
+    },
+    "recipeTime": {
+      "name": "Recipe Time",
+      "description": "Shorter recipe times greatly improve the production efficiency."
+    },
+    "reducedEffectiveness": {
+      "name": "Reduced Effectiveness",
+      "description": "The bonus amount is divided by the count of said bonus that is affecting a room."
+    }
+  }
+}

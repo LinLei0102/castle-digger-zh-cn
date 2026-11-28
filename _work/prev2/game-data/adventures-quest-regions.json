@@ -1,0 +1,450 @@
+{
+  "type": "PrefabAdventures",
+  "items": {
+    "region-unlock-west": {
+      "type": "quest",
+      "disallowedAdventureOptions": {
+        "extra-long": "This is an expedition into the unknown! Not a loot quest. Saving you the trouble here, because there simply is no reward that could be multiplied. :-)"
+      },
+      "names": [
+        "Send an Expedition into the West"
+      ],
+      "coordinates": [
+        {
+          "x": 493,
+          "y": 1148,
+          "region": "region-castle"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-regions/webp/preview-explore-west.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-regions/webp/region-unlock-success-west.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-regions/webp/region-unlock-fail-1.webp",
+        "adventures/quest-regions/webp/region-unlock-fail-2.webp",
+        "adventures/quest-regions/webp/region-unlock-fail-3.webp"
+      ],
+      "preview": "Explore the western shore, where a drowned city lies half-buried beneath the waves.",
+      "good": [
+        "[We] reached the western coastline to find an entire medieval city swallowed by the sea. Buildings and towers stand like tombstones beneath the water, their foundations carpeted with coral and seaweed. Scattered trees cling to life on small islands of dry land. [We] dove beneath the waves, recovering artifacts that shed light on this drowned settlement's fate.",
+        "The shoreline opened to reveal a submerged metropolis stretching beyond the horizon. [We] ventured out in small boats, rowing between drowned city blocks carpeted with coral. Scattered islands of dry land host trees that have taken root in the ruins. [We] recovered several artifacts from the sunken architecture and confirmed this was no ordinary disaster.",
+        "The drowned city sprawls beneath the waves like a necropolis of stone. [We] spent hours diving between what were once bustling market squares, now carpeted with coral and sea anemones. Scattered islands of dry land offer respite, their ancient trees growing defiantly from the ruins. [We] recovered pottery and jewelry that tell of lives lost to the tide."
+      ],
+      "regular": [
+        "The western expedition reached the coast but couldn't fully explore the sunken ruins. [We] could see drowned buildings beneath the waves and scattered islands of dry land with standing trees. [We] gathered some floating debris and confirmed the region holds a submerged city, though full investigation awaits.",
+        "From the shoreline, [we] glimpsed the outlines of a drowned city beneath the waves — towers and rooftops barely visible through the water. Scattered trees dot small patches of dry land. [We] collected floating debris and confirmed the region contains a sunken city, but deeper exploration was impossible from shore.",
+        "[We] reached the western coast and could see the drowned ruins clearly in the shallows, but treacherous currents prevented closer approach. [We] collected floating debris and confirmed the presence of a submerged city. Scattered islands of dry land with trees were visible, but the deeper structures remained out of reach."
+      ],
+      "bad": [
+        "The fog hid everything. [We] pushed forward blindly until retreat became [our] only hope. The drowned city stayed hidden beneath the waves.",
+        "Mist engulfed [us] entirely. [We] stumbled through an invisible maze for hours, returning with nothing but confusion.",
+        "The fog won. [We] were lost within minutes, defeated by an enemy [we] could not see. The coastline offered [us] nothing worth carrying home."
+      ],
+      "found_person": [],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "region",
+          "id": "region-west",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Unlocked a new region"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnFail": true,
+          "content": "</em>was <em>wounded"
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 3,
+        "skillForager": 3,
+        "skillWorker": 3
+      },
+      "helpfulTraits": [
+        "educated",
+        "caravaner"
+      ],
+      "requiredPersonsMin": 3,
+      "requiredPersonsMax": 3,
+      "duration": 600,
+      "powerLevelMin": 150,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": true,
+      "locked": false,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "",
+      "overwritesQuest": ""
+    },
+    "region-unlock-south-west": {
+      "type": "quest",
+      "disallowedAdventureOptions": {
+        "extra-long": "This is an expedition into the unknown! Not a loot quest. Saving you the trouble here, because there simply is no reward that could be multiplied. :-)"
+      },
+      "names": [
+        "Explore the South-Western Fogs"
+      ],
+      "coordinates": [
+        {
+          "x": 507,
+          "y": 1322,
+          "region": "region-castle"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-regions/webp/preview-explore-south-west.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-regions/webp/region-unlock-success-south-west.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-regions/webp/region-unlock-fail-1.webp",
+        "adventures/quest-regions/webp/region-unlock-fail-2.webp",
+        "adventures/quest-regions/webp/region-unlock-fail-3.webp"
+      ],
+      "preview": "Pierce the swirling mists of the south-west, where reality itself seems to bend and shift.",
+      "good": [
+        "[We] ventured into the south-western mists and discovered a valley untouched by devastation — trees still green, grass still alive, as though time itself passed this place by. Scattered stone formations jut from the earth in impossible arrangements, and the air carries a strange resonance. [We] confirmed this region exists in some kind of temporal pocket, protected from the world beyond.",
+        "The fog banks of the south-west proved both obstacle and revelation. Beyond the mist, [we] found a valley defying explanation — lush greenery where ash should reign, flowing water where rivers ran dry. Scattered rock formations and ancient stonework peek through, their surfaces unmarked by time. [We] confirmed this region exists outside normal temporal flow.",
+        "The valley defies explanation — trees bloom in colors [we] have never seen, their leaves shimmering with an otherworldly hue. Scattered stone formations rise in impossible spirals, untouched by the erosion that has scoured the rest of the world. [We] confirmed this region exists in a pocket outside normal temporal flow, protected by forces beyond [our] understanding."
+      ],
+      "regular": [
+        "The expedition into the south-western fog made slow progress, revealing a landscape caught between what was and what is. Patches of unnaturally green vegetation cling to life amid twisted stone formations that seem to shift when unobserved. [We] confirmed the region holds anomalies worth investigating.",
+        "South-westward, the mist grew thicker and the landscape stranger. [We] found scattered clearings with green grass and standing trees seemingly untouched by the Great Burn. Jagged stone formations rise in arrangements defying explanation. [We] confirmed something remarkable lies beyond the veil.",
+        "[We] pushed through the fog to glimpsed patches of unnaturally verdant growth among scattered stone formations. The fog itself seemed to pulse and shift, as if alive. [We] confirmed the area holds anomalies but couldn't approach the formations closely enough for proper study."
+      ],
+      "bad": [
+        "The fog swallowed everything. [We] were lost within minutes, [our] own thoughts turning against [us]. The valley remained a rumor, nothing more.",
+        "Mist consumed [us] entirely. [We] stumbled blindly through shifting shadows, unable to distinguish forward from backward.",
+        "The swirling fog was an enemy [we] could not fight. Confused and hollow, [we] retreated before [we] could even begin to understand it."
+      ],
+      "found_person": [],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "region",
+          "id": "region-south-west",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Unlocked a new region"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnFail": true,
+          "content": "</em>was <em>wounded"
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 3,
+        "skillForager": 3,
+        "skillWorker": 3
+      },
+      "helpfulTraits": [
+        "educated",
+        "caravaner"
+      ],
+      "requiredPersonsMin": 3,
+      "requiredPersonsMax": 3,
+      "duration": 600,
+      "powerLevelMin": 200,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": true,
+      "locked": false,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "",
+      "overwritesQuest": ""
+    },
+    "region-unlock-north": {
+      "type": "quest",
+      "disallowedAdventureOptions": {
+        "extra-long": "This is an expedition into the unknown! Not a loot quest. Saving you the trouble here, because there simply is no reward that could be multiplied. :-)"
+      },
+      "names": [
+        "Send Your Local Subjects Into the Unknown"
+      ],
+      "coordinates": [
+        {
+          "x": 608,
+          "y": 1071,
+          "region": "region-castle"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-regions/webp/preview-explore-north.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-regions/webp/region-unlock-success-north.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-regions/webp/region-unlock-fail-1.webp",
+        "adventures/quest-regions/webp/region-unlock-fail-2.webp",
+        "adventures/quest-regions/webp/region-unlock-fail-3.webp"
+      ],
+      "preview": "Venture into the north, where ash-choked forests and unnatural mists conceal hidden dangers.",
+      "good": [
+        "[We] entered the northern forest — a graveyard of blackened, twisted trees standing sentinel beneath an ashen sky. The unnatural fog clings to every surface, muffling all sound. Deep within, [we] discovered a swamp fed by murky waters, centered around warped ruins of ancient stone. [We] collected samples and confirmed this region holds mysteries worth investigating.",
+        "The expedition pushed through the haunted forest, where twisted trees and unnatural fog obscure the path. [We] found a small swamp at the heart of the woods, its murky waters surrounding the crumbling remains of an ancient temple. The architecture is warped beyond recognition, as if reality itself bends here. [We] confirmed the region holds deep mysteries.",
+        "The northern woods revealed their secrets grudgingly. Twisted trees bow beneath ash-laden skies, and unnatural fog muffles every sound. At the forest's heart, murky swamp waters pool around warped stone ruins. [We] collected fungi samples that glow faintly in the dim light — evidence that this place defies natural law."
+      ],
+      "regular": [
+        "The northern expedition reached the ash-choked forest but couldn't penetrate the unnatural fog. [We] glimpsed twisted tree trunks and heard the distant sound of running water — possibly a swamp. [We] marked the area and confirmed the route is passable, though deeper exploration awaits better preparation.",
+        "Through thick fog, [we] discerned the outlines of a forest transformed — once-green trees now skeletal and blackened. [We] found signs of a swamp deeper within but the mist was too dense to investigate. [We] returned with basic observations and a respect for this region's hostility.",
+        "[We] entered the forest but the unnatural fog grew impenetrable after only a short distance. [We] could hear water sloshing somewhere beyond — perhaps the swamp locals spoke of. [We] marked the general area and retreated before the fog could disorient [us] further."
+      ],
+      "bad": [
+        "Thick fog blinded [us] from the start. [We] wandered aimlessly before retreat became [our] only choice. The forest kept its secrets.",
+        "The fog consumed [our] expedition, leaving [us] lost and disoriented. [We] stumbled back hours later, no wiser than when [we] left.",
+        "[We] were defeated by nothing but mist. Empty-handed and hollow, [we] found only a few traces of swamp and some ruins."
+      ],
+      "found_person": [],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "region",
+          "id": "region-north",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Unlocked a new region"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnFail": true,
+          "content": "</em>was <em>wounded"
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 3,
+        "skillForager": 3,
+        "skillWorker": 3
+      },
+      "helpfulTraits": [
+        "educated",
+        "caravaner"
+      ],
+      "requiredPersonsMin": 3,
+      "requiredPersonsMax": 3,
+      "duration": 600,
+      "powerLevelMin": 100,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": true,
+      "locked": false,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "",
+      "overwritesQuest": ""
+    },
+    "region-unlock-south-east": {
+      "type": "quest",
+      "disallowedAdventureOptions": {
+        "extra-long": "This is an expedition into the unknown! Not a loot quest. Saving you the trouble here, because there simply is no reward that could be multiplied. :-)"
+      },
+      "names": [
+        "Discover the South-East of Your Domain"
+      ],
+      "coordinates": [
+        {
+          "x": 796,
+          "y": 1280,
+          "region": "region-castle"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-regions/webp/preview-explore-south-east.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-regions/webp/region-unlock-success-south-east.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-regions/webp/region-unlock-fail-1.webp",
+        "adventures/quest-regions/webp/region-unlock-fail-2.webp",
+        "adventures/quest-regions/webp/region-unlock-fail-3.webp"
+      ],
+      "preview": "Explore the south-east, where frozen peaks and coastal wildernesses hold icy ruins and strange wrecks.",
+      "good": [
+        "The expedition reached the south-east, discovering towering mountain peaks with ice-encrusted slopes and a coastal plain where shipwrecks lie half-buried in earth. [We] found a frozen citadel clinging to the mountainside, its architecture encased in thick ice. Crows circle the coastal wrecks in silent columns. [We] confirmed both sites hold mysteries worth investigating.",
+        "The south-east revealed a land of stark contrasts — frozen mountains rising into permanent snow and a coastal plain scattered with shipwrecks. [We] approached the ice-encrusted citadel, its spires barely visible through the frost. The coastal wrecks sit in lavender-drenched earth, watched by silent crows. [We] mapped the key landmarks and confirmed the region's potential.",
+        "The mountains rise like jagged teeth against the sky, their peaks capped with eternal ice. At their base, a frozen citadel clings to the mountainside, every surface encased in thick frost. Along the coast, shipwrecks litter the earth in lavender-choked earth, their hulls twisted and weathered. Silently, crows wheel above the wrecks like dark omens."
+      ],
+      "regular": [
+        "The south-eastern expedition encountered the region's defining features. [We] could see an ice-encrusted citadel clinging to mountain slopes and a coastal plain with shipwrecks visible through the mist. [We] marked landmarks and confirmed the route is viable, though deeper exploration awaits.",
+        "The mountains of the south-east rise steep and unforgiving, their peaks capped with ice that never melts. [We] could make out ruins encased in frost and glimpsed shipwrecks along the coast. [We] conducted surface-level observation and confirmed both features exist. The crows were very present and very watching.",
+        "The expedition glimpsed both features of the south-east — an ice-encrusted ruin clinging to mountain slopes and shipwrecks scattered along the coast. [We] marked the landmarks and confirmed the area holds potential, though the frozen peaks and coastal terrain require careful approach."
+      ],
+      "bad": [
+        "The fog blinded [us] completely. [We] stumbled blindly until retreat became [our] only choice. Neither citadel nor wreck revealed itself to [us].",
+        "White mist consumed [our] expedition. [We] stumbled through an invisible maze for hours, returning with nothing but confusion.",
+        "The fog won. [We] were lost within minutes, defeated by an enemy [we] could not see. [We] came back with cold hands and empty pockets."
+      ],
+      "found_person": [],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "region",
+          "id": "region-south-east",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Unlocked a new region"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnFail": true,
+          "content": "</em>was <em>wounded"
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 3,
+        "skillForager": 3,
+        "skillWorker": 3
+      },
+      "helpfulTraits": [
+        "educated",
+        "caravaner"
+      ],
+      "requiredPersonsMin": 3,
+      "requiredPersonsMax": 3,
+      "duration": 600,
+      "powerLevelMin": 250,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": true,
+      "locked": false,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "",
+      "overwritesQuest": ""
+    },
+    "region-unlock-north-east": {
+      "type": "quest",
+      "disallowedAdventureOptions": {
+        "extra-long": "This is an expedition into the unknown! Not a loot quest. Saving you the trouble here, because there simply is no reward that could be multiplied. :-)"
+      },
+      "names": [
+        "Send Explorers to the North-East"
+      ],
+      "coordinates": [
+        {
+          "x": 816,
+          "y": 1138,
+          "region": "region-castle"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-regions/webp/preview-explore-north-east.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-regions/webp/region-unlock-success-north-east.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-regions/webp/region-unlock-fail-1.webp",
+        "adventures/quest-regions/webp/region-unlock-fail-2.webp",
+        "adventures/quest-regions/webp/region-unlock-fail-3.webp"
+      ],
+      "preview": "Chart the uncharted lands to the north-east.",
+      "good": [
+        "[We] reached the north-eastern highlands, where twisted stone formations rise from an endless sea of ash beneath a permanent blue haze. Ancient stonework juts from the ground — remnants of a forgotten age. [We] collected several carved tablets and confirmed this region holds forgotten secrets worth unearthing.",
+        "The expedition pushed through ash-choked terrain to discover weathered ruins of an ancient civilization. Twisted rock formations and broken archways dot the highlands, their architecture unlike anything seen before. [We] gathered several carved tablets that may tell their story.",
+        "The highlands rewarded [us] richly — twisted spires of black stone rise from the ash like petrified trees, and ancient foundations lie exposed to the sky. [We] mapped several structures and recovered carved stonework that speaks of a long-vanished people. The silence here is profound, broken only by wind through empty archways."
+      ],
+      "regular": [
+        "[We] reached the north-eastern highlands but could only survey from the edges. Twisted stone formations and ancient stonework dot the ash-covered landscape, their origins unclear. [We] marked key landmarks and confirmed the area is navigable, though deeper exploration awaits.",
+        "The expedition reached the highlands but thick fog limited visibility. [We] could see fragments of ancient stonework among the twisted rock formations, but couldn't properly investigate. [We] confirmed the route is passable and marked the area for future expeditions.",
+        "[We] entered the highlands but the ash storms grew worse as [we] advanced. [We] could only glimpse twisted stone formations and weathered ruins before turning back. [We] confirmed the area exists and marked its boundaries, though visibility was too poor for thorough investigation."
+      ],
+      "bad": [
+        "The fog choked all visibility. [We] stumbled blindly before retreat became [our] only option. The expedition returned with empty hands and heavier hearts.",
+        "[We] were swallowed by the fog, wandering lost for hours before escaping. Not a single discovery justified the ordeal.",
+        "The thick haze defeated [us] before [we] could begin. [We] returned empty-handed, [our] own frustration the only companion."
+      ],
+      "found_person": [],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "region",
+          "id": "region-north-east",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Unlocked a new region"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnFail": true,
+          "content": "</em>was <em>wounded"
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 3,
+        "skillForager": 3,
+        "skillWorker": 3
+      },
+      "helpfulTraits": [
+        "educated",
+        "caravaner"
+      ],
+      "requiredPersonsMin": 3,
+      "requiredPersonsMax": 3,
+      "duration": 600,
+      "powerLevelMin": 50,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": true,
+      "locked": false,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "",
+      "overwritesQuest": ""
+    }
+  }
+}
