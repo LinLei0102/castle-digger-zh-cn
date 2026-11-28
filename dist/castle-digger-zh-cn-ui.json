@@ -1153,6 +1153,8 @@
     "ui.general.king": "国王",
     "ui.general.sovereign": "统治者",
     "ui.general.lord": "领主",
+    "ui.pause.heading": "已暂停",
+    "ui.pause.hint": "点击下方的暂停按钮即可继续",
     "ui.options.languageWithCoverage": "{language}（{percent}%）"
    }
   }

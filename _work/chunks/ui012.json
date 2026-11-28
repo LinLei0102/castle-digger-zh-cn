@@ -1,0 +1,14 @@
+{
+ "id": "ui012",
+ "cat": "ui",
+ "units": [
+  {
+   "k": "L|ui.pause.heading",
+   "e": "PAUSED"
+  },
+  {
+   "k": "L|ui.pause.hint",
+   "e": "Continue by clicking the pause button below"
+  }
+ ]
+}
