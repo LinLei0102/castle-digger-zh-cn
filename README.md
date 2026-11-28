@@ -79,6 +79,7 @@ dist/               发布产物（MOD 文件 + mod pack）
 ```bash
 bash tools/mirror.sh              # 重新抓 manifest + game-data
 node tools/extract-units.mjs      # 重新抽取（会输出总条数，和上次对比就知道差多少）
+node tools/check-drift.mjs        # 找出「英文改了但译文没跟」的条目（改完加 --update 刷新基线）
 node tools/chunk.mjs              # 重新分块；新 key 会落在新 chunk 里
 # 只翻新增 chunk，然后：
 node tools/build-mod.mjs && node tools/verify-merge.mjs
