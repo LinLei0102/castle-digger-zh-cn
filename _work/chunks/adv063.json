@@ -1,0 +1,142 @@
+{
+ "id": "adv063",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|preview",
+   "e": "A dense fog has settled over the ruins of the destroyed kingdom. With some luck, there are other survivors."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|names.0",
+   "e": "Search the Foggy Ruins"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|names.1",
+   "e": "Missing in the Mists"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|names.2",
+   "e": "Search the Village for Survivors"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|names.3",
+   "e": "Search for Survivors in the Ruins"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|names.4",
+   "e": "Track the Lost in the Misty Ruins"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|names.5",
+   "e": "Wander Around Looking for Survivors"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|good.0",
+   "e": "The fog swallowed everything but desperate cries for help. [We] followed the sounds through the blinding mist, discovering survivors huddled in the ruins' embrace. Their faces lit with hope as [we] guided them to safety. Grateful beyond words, they showered [us] with valuable trinkets saved from the chaos. In their eyes, [we] weren’t just rescuers — [we] were legends rising from the ashes of our fallen kingdom."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|good.1",
+   "e": "Distress calls pierced the oppressive silence as [we] entered the fog-shrouded ruins. [Our] persistence paid off when [we] found survivors sheltering among the wreckage. Their joy was unmistakable as [we] led them to safety. They rewarded [us] handsomely, insisting that [our] arrival was an omen that better days would follow these dark times."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|good.2",
+   "e": "The fog parted like a curtain as [we] sought those who survived the Great Burn. Fortune smiled upon [our] quest as [we] located several refugees trembling but unharmed. Their tearful gratitude warmed even this cold, dead place. Generous rewards accompanied their vows of loyalty — a promising start to rebuilding what was lost."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|good.3",
+   "e": "Whispers of movement drew [us] deeper into the fog-choked ruins. [We] discovered survivors who had nearly given up hope. They wept with relief at [our] approach, clinging to [us] as [we] led them {home}. Their generous offerings were matched only by their pledges of service to [our] cause. Even in darkness, loyalty burns bright."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|good.4",
+   "e": "Ghostly voices called through curtains of mist, guiding [us] to survivors hiding in the rubble. Their faces transformed from fear to elation upon [our] arrival. [We] escorted them to safety with reassuring words. They bestowed valuable treasures upon [us] — relics salvaged from their former lives — and promised to help rebuild [our] shattered realm."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|good.5",
+   "e": "The eerie silence of the ruins broke with pleas for salvation. [We] answered the call, navigating the blinding fog with determination. The survivors [we] found embraced [us] as saviors sent by providence. They eagerly followed [us] back, offering precious tokens and undying gratitude. In this broken world, [we] had given them something rare — hope."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|good.6",
+   "e": "Survivors clung to [us] like barnacles to hope. They paid in trinkets and tears."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|good.7",
+   "e": "The fog gave up its lost. Their hands were full of gratitude—and valuables."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|good.8",
+   "e": "Crying, cheering, clapping—[we] led them out. They repaid [us] with relics."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|good.9",
+   "e": "Ruins whispered. Survivors answered. [We] took them {home}, pockets heavier."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|good.10",
+   "e": "They rose from rubble like ghosts, then handed over treasures like grateful peasants."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|good.11",
+   "e": "The lost were found. They followed [us] with joy, leaving offerings behind."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|regular.0",
+   "e": "Mist clung to [our] clothes as [we] navigated the skeletal remains of the kingdom. The survivors [we] eventually found were weary but alive, their relief palpable as [we] led them through the fog's cold embrace. They offered modest thanks and meager tokens — all they could spare from their limited possessions. A small victory in a world that rarely grants them anymore."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|regular.1",
+   "e": "The fog dampened sounds and spirits alike as [we] searched for signs of life. After hours of methodical searching, [we] located survivors — exhausted but uninjured. They followed [us] back with cautious optimism. Their modest gifts reflected their circumstances: limited but sincere. At least some still lived to tell tales of what once was."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|regular.2",
+   "e": "Dawn brought no relief from the fog as [we] embarked on [our] grim task. The search proved arduous, but [we] eventually discovered survivors huddled together for warmth. Their tired smiles spoke volumes as [we] guided them {home}. They shared what little they had in thanks — stale bread and bent trinkets that seemed like treasures now."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|regular.3",
+   "e": "The silence of the ruins felt heavier than the fog itself. [We] persevered, eventually finding survivors who greeted [us] with weary recognition. Their gratitude was genuine if subdued by trauma. Small tokens of appreciation changed hands as they promised to visit [the castle] when their strength returned. Small comforts in uncomfortable times."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|regular.4",
+   "e": "Answering distant calls for help, [we] pushed through the suffocating fog. The survivors [we] discovered were scared but intact, their faces lighting with subdued hope. They followed [us] back with tired steps, offering what little they could spare as thanks. Not the bounty of better days, but enough to justify the effort."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|regular.5",
+   "e": "The fog turned familiar landmarks into alien terrain as [we] searched for those left behind. [We] found survivors who had almost given up. Relief overshadowed their exhaustion as they joined [our] return journey. A shared meal of stale provisions sealed our new bond — a modest beginning to the long road of rebuilding."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|regular.6",
+   "e": "The rescued were tired, polite, and poor. Bread and buttons changed hands."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|regular.7",
+   "e": "They came quietly, grateful but worn. Their gifts were humble, but sincere."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|regular.8",
+   "e": "The living huddled in corners. [We] gave direction, they gave crumbs."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|regular.9",
+   "e": "They followed [us] without words. A nod, a sigh, a bent trinket."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|regular.10",
+   "e": "The fog was kind. The people were kind. The gifts... less so."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|regular.11",
+   "e": "Few words were spoken. A meal was shared. A bond, of sorts, was formed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|bad.0",
+   "e": "The fog played cruel tricks as [we] stumbled through the ruins. When [we] finally located survivors, many nursed injuries from exposure and fear. Their faces showed more resignation than relief. The few tokens they reluctantly offered barely justified the perilous journey. Most spoke of abandoning these cursed lands entirely. [We] came seeking to inspire hope, but found its absence instead."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|bad.1",
+   "e": "The fog thickened maliciously as [we] navigated the treacherous ruins. [Our] disorientation cost precious time — by the time [we] found survivors, suffering had taken its toll. Their hollow gratitude couldn’t mask their desire to leave these haunted lands forever. The meager compensation felt more like obligation than appreciation."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|bad.2",
+   "e": "The mist deceived [us] at every turn, stretching minutes into hours. The survivors [we] eventually located were broken in body and spirit. Some nursed wounds from their ordeal while others simply stared through [us]. Their half-hearted thanks came with bitter tales of all they'd lost. Few saw reason to stay in this kingdom of ghosts."
+  }
+ ]
+}

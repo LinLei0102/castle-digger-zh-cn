@@ -1,0 +1,66 @@
+{
+ "id": "short026",
+ "cat": "short",
+ "units": [
+  {
+   "k": "Visitors|visitors.json|trader-woodseeker-1|profession",
+   "e": "Woodseeker"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-woodseeker-1|introFirst",
+   "e": "Your Highness, A woodseeker named Cassius is waiting for you. He says his men are scouring the countryside for deadwood and snag trees — and he’s willing to trade their haul for a bite to eat."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-woodseeker-1|introRepeat.0",
+   "e": "Your Highness, Cassius and his woodseekers have returned with more timber to trade."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-woodseeker-1|introRepeat.1",
+   "e": "The woodseeker Cassius awaits your audience. His men have gathered more deadwood from the countryside."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-woodseeker-1|introRepeat.2",
+   "e": "Cassius has arrived with fresh timber, Your Highness. His stomach growls as loudly as his cart wheels."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-woodseeker-1|introRepeat.3",
+   "e": "Your Highness, the woodseeker and his band have returned, their carts heavy with lumber and their bellies empty."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-woodseeker-1|introRepeat.4",
+   "e": "Cassius stands at your gates again, offering the deadwood his men have salvaged in exchange for provisions."
+  },
+  {
+   "k": "Visitors|visitors.json|visitor-3|name",
+   "e": "Sorsaj"
+  },
+  {
+   "k": "Visitors|visitors.json|visitor-3|profession",
+   "e": "Bailiff"
+  },
+  {
+   "k": "Visitors|visitors.json|visitor-3|introFirst",
+   "e": "Your Highness, a weary traveler with only a fistful of coins approaches the gates. He introduces himself as Sorsaj, a bailiff who became lost in the mists. He offers his unique skills in service to your realm for free. Mighty suspicious."
+  },
+  {
+   "k": "Visitors|visitors.json|visitor-3|introRepeat.0",
+   "e": "Your Highness, Sorsaj the bailiff has returned, still seeking purpose after his ordeal in the mists. He once again offers his services to help manage your domain."
+  },
+  {
+   "k": "Visitors|visitors.json|visitor-3|trade.0.label",
+   "e": "Take into your service"
+  },
+  {
+   "k": "Visitors|visitors.json|visitor-3|trade.0.description",
+   "e": "Sorsaj will become a member of your castle. He does not ask for any wage, but looks a bit suspicious."
+  },
+  {
+   "k": "Visitors|visitors.json|visitor-3|trade.1.label",
+   "e": "Send away"
+  },
+  {
+   "k": "Visitors|visitors.json|visitor-3|trade.1.description",
+   "e": "Sorsaj will leave and never return."
+  }
+ ]
+}

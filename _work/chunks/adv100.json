@@ -1,0 +1,222 @@
+{
+ "id": "adv100",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-quarry|bad.0",
+   "e": "The storm trapped [us] in a nightmare, Your Majesty. She came with each lightning strike - sometimes dead, sometimes alive, always wrong somehow. Her pleas for help echoed in [our] minds even as reality bent around her presence. [We] tried desperately to reach her, to understand, but she vanished before [we] could act. No answers - only the memory of her tortured cries and that impossible, shifting face."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-quarry|possibleRewardsBase.0.content",
+   "e": "</em>was <em>wounded by lightning"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-quarry|possibleRewardsBase.5.content",
+   "e": "One of the two has gone insane. This will affect written reports."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-sorsaj|preview",
+   "e": "Send two people deep into the mists to investigate reports of unnatural occurrences. Sanity is at risk."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-sorsaj|names.0",
+   "e": "Investigate Unnatural Events"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-sorsaj|names.1",
+   "e": "Study Bizarre Occurrences"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-sorsaj|names.2",
+   "e": "Examine Mystical Anomalies"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-sorsaj|names.3",
+   "e": "Research Unexplained Phenomena"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-sorsaj|names.4",
+   "e": "Probe the Impossible"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-sorsaj|names.5",
+   "e": "Unravel Strange Mysteries"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-sorsaj|good.0",
+   "e": "Among the crumbling stones of forgotten ruins, [we] discovered a single leather hat of most peculiar design - its brim curved in ways that defied conventional craftsmanship. It was obviously placed there for [us] to find, lying top of some equally suspicious tattered handkerchief. As [we] examined the arrangement, whispers began echoing from the distance. Shadows moved without owners, and footsteps followed [us] long after [we] left the cursed place. [We] dropped the hat and fled, Your Majesty, for some discoveries are not worth the price of sanity."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-sorsaj|bad.0",
+   "e": "Phantom children invited [us] to join games where losing meant forgetting [our] names. One of them had a most peculiar leather hat. Their innocent laughter masked reality-violating rules. [We] declined and backed away slowly."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-sorsaj|possibleRewardsBase.3.content",
+   "e": "One of the two has gone insane. This will affect written reports."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-iron|preview",
+   "e": "Send two people deep into the mists to investigate reports of unnatural occurrences. Sanity is at risk."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-iron|names.0",
+   "e": "Investigate Unnatural Events"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-iron|names.1",
+   "e": "Study Bizarre Occurrences"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-iron|names.2",
+   "e": "Examine Mystical Anomalies"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-iron|names.3",
+   "e": "Research Unexplained Phenomena"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-iron|names.4",
+   "e": "Probe the Impossible"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-iron|names.5",
+   "e": "Unravel Strange Mysteries"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-iron|good.0",
+   "e": "In a shimmering pool within a strange cave, [we] discovered iron in a liquid state — cool to the touch yet flowing. When captured, it immediately shrunk in size and turned solid. [We] brought most of this interesting material back to the castle, Your Majesty."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-iron|bad.0",
+   "e": "Some things are strange for good reason. [We] learned that the hard way."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-iron|possibleRewardsBase.0.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-iron|possibleRewardsBase.4.content",
+   "e": "One of the two has gone insane. This will affect written reports."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|preview",
+   "e": "Send two people deep into the mists to investigate reports of unnatural occurrences. Sanity is at risk."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|names.0",
+   "e": "Investigate Unnatural Events"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|names.1",
+   "e": "Study Bizarre Occurrences"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|names.2",
+   "e": "Examine Mystical Anomalies"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|names.3",
+   "e": "Research Unexplained Phenomena"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|names.4",
+   "e": "Probe the Impossible"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|names.5",
+   "e": "Unravel Strange Mysteries"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.0",
+   "e": "Phantom bells rang from empty air, revealing that mist carries echoes of destroyed settlements. [We] learned to interpret their ghostly chimes as warnings of dangerous areas where villages once vanished."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.1",
+   "e": "Impossible geometries proved to be reality bent by concentrated fog. [We] discovered shortcuts through valleys that compress days of travel into mere hours."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.2",
+   "e": "Dancing lights terrorizing farmers were fragments of starlight trapped in mist. [We] learned to harvest these luminous droplets, creating lanterns that reveal hidden dangers in deep fog."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.3",
+   "e": "Ghostly figures reaching through fog were shadows cast by distant people walking through connected mist banks. [We] now communicate with far settlements through shadow-gestures."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.4",
+   "e": "Weeping stones revealed themselves as mist-touched minerals that bleed crimson when fog thickens. [We] discovered these bloodstones predict mist movements days in advance."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.5",
+   "e": "Voices from empty fields weren't spirits but mist learning to speak, mimicking absorbed sounds. [We] can now distinguish its innocent mimicry from real human voices."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.6",
+   "e": "Floating debris showed that mist suspends time around certain objects. [We] learned to recognize temporal pockets that preserve pre-Burn artifacts in perfect condition."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.7",
+   "e": "Mirrors in fog banks were windows into mist's memory. [We] mastered reading glimpses of the past to navigate by pre-Burn landmarks."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.8",
+   "e": "Impossible summer cold revealed pockets where mist remembers ancient winters. [We] mapped these anomalies to find fresh ice in any season."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.9",
+   "e": "Phantom battle sounds taught [us] that mist preserves intense emotions. [We] learned to interpret these echoes to locate abandoned battlefields."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.10",
+   "e": "Flowers blooming in barren mist-touched soil showed that vapor carries seeds across vast distances. [We] can now predict where edible plants will grow."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.11",
+   "e": "Shadows moving without casters revealed mist briefly separates souls from bodies. [We] learned this marks places where reality grows thin."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.12",
+   "e": "The strange phenomena revealed profound secrets about the nature of the mist itself. [We] discovered that the swirling patterns weren't random — they follow ancient currents of power that still flow beneath the earth. This understanding will help [us] predict the mist's behavior and navigate its dangers more safely."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.13",
+   "e": "[Our] investigation into the temporal distortions yielded extraordinary insights. [We] learned that certain areas where the mist is thickest actually slow the passage of time, explaining many mysteries of the post-Burn world. Armed with this knowledge, [we] can better understand [our] strange reality."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.14",
+   "e": "The reports of impossible sights in the fog led to a breakthrough understanding. [We] discovered that the mist acts as a lens, showing glimpses of what was and what might be. By learning to read these visions, [we] gained invaluable knowledge about the world before the Great Burn."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.15",
+   "e": "What seemed like terrifying apparitions were actually the mist's way of preserving memories. [We] learned to interpret these spectral echoes, gaining deep understanding of the forces that shaped [our] world and the courage to face similar challenges."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.16",
+   "e": "The mysterious lights dancing in the fog revealed themselves as markers — the mist's own navigation system. [We] now understand how to read these signs, giving [us] safe passage through even the densest banks of blue vapor."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.17",
+   "e": "The impossible geometries hidden in the mist taught [us] that reality itself has changed since the Great Burn. This knowledge helps [us] understand why familiar places seem different and gives [us] confidence to explore without fear."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.18",
+   "e": "[We] faced the unknown and emerged with wisdom beyond price. The mist no longer holds terror for [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.19",
+   "e": "The impossible became comprehensible. [We] understand the mist's true nature now."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.20",
+   "e": "Strange events revealed profound truths. [We] returned with courage and clarity."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.21",
+   "e": "The mysteries unfolded before [us]. [We] gained wisdom and lost [our] fear."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.22",
+   "e": "Bizarre occurrences, brilliant insights. [We] mastered [our] terror of the unknown."
+  }
+ ]
+}

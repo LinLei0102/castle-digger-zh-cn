@@ -1,0 +1,170 @@
+{
+ "id": "adv075",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.27",
+   "e": "A hunter swore he found a fat badger. Turned out to be a pile of moldy cloaks. [We] let him lead no more."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.28",
+   "e": "[We] chased shadows. They chased back. Nothing was caught, but someone cried a little."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.29",
+   "e": "Something shrieked from the trees. Then [we] remembered: there are no trees."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.30",
+   "e": "[We] found a carcass untouched by rot. It blinked. [We] fled."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|found_person.0",
+   "e": "While navigating the desolate ruins, [we] encountered a lone [PROFESSION] named [NAME], who seemed lost and in need of aid. [We] offered a portion of [our] catch, hoping to gain a new ally in this harsh world."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|found_person.1",
+   "e": "In the midst of the ashen wasteland, [we] found [NAME], a solitary figure seeking shelter in a crumbling building. [He] was grateful for a share of [our] game, and [we] offered assistance in hopes of forming a beneficial relationship."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|found_person.2",
+   "e": "Amidst the fog and ruins, [we] came across [NAME], a [PROFESSION] struggling to survive. [He] accepted some of [our] bounty with gratitude, and [we] saw an opportunity to establish a potential alliance."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|found_person_multiple.0",
+   "e": "During the hunt, [we] encountered a small group of survivors scavenging through the ruins. They were in dire need, so [we] decided to share some of [our] game, hoping to forge a mutual support system."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|found_person_multiple.1",
+   "e": "In the midst of the desolate landscape, [we] discovered a band of people huddled in a ruined structure. They appeared in poor condition, so [we] offered a portion of [our] bounty, aiming to build trust and cooperation."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|found_person_multiple.2",
+   "e": "While traversing the ashen plains, [we] found a group of survivors camped amidst the wreckage. Seeing their desperate situation, [we] shared part of [our] hunt with them, hoping for mutual benefit and solidarity."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|preview",
+   "e": "Hunt the last of the roaming wildlife for food."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|names.0",
+   "e": "Track the last Animals"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|names.1",
+   "e": "Hunt the Elusive Prey in the Ashlands"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|names.2",
+   "e": "Hunt Among the Ruins"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|good.0",
+   "e": "[We] crept through the urban graveyard — a maze of twisted metal and shattered glass. In the hollow belly of a fallen tower, [we] discovered a thriving ecosystem. Strange beasts, adapted to the Burn's legacy, provided rich meat with peculiar but pleasant flavors. [Our] success brings both nourishment and wonder."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|good.1",
+   "e": "Shadow-cloaked ruins concealed unexpected bounty. Among fallen skyscrapers, [we] tracked beasts that had claimed the corpse of civilization as their domain. These city-dwellers proved fat and plentiful. [We] return laden with prime cuts and renewed hope — the rubble yields life after all."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|good.2",
+   "e": "The city's bones creaked as [we] stalked our prey through crumbling monuments to the old world. Beneath a collapsed transport station, [we] discovered a colony of mutated creatures — their meat abundant and surprisingly sweet. [Our] triumphant return will silence growling stomachs tonight."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|good.3",
+   "e": "Beyond the ashen fields, [we] discovered a verdant glade untouched by the Burn. Deer grazed peacefully, and [we] returned with ample meat."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|good.4",
+   "e": "Our journey led [us] to a hidden valley where wildlife thrived. [We] hunted responsibly, ensuring both our survival and the continuation of life there."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|good.5",
+   "e": "In the ruins of an old village, nature had reclaimed its place. [We] found wild pigs roaming freely and secured enough to feed the entire camp."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|good.6",
+   "e": "A river, clear and teeming with fish, crossed our path. [We] caught a bounty, their silvery scales a rare sight in these times."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|good.7",
+   "e": "The forest, though scarred, offered gifts. [We] gathered mushrooms, berries, and trapped game, returning with baskets full."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|good.8",
+   "e": "A herd of elk, majestic and unafraid, grazed near our path. [We] took one down, its size providing meat for days."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|good.9",
+   "e": "Birdsong guided [us] to a grove where turkeys roamed. [We] captured several, their presence a sign of nature's resilience."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|good.10",
+   "e": "[We] followed the tracks of a large predator, only to find it had fallen prey to age. Its carcass, fresh and untainted, provided unexpected sustenance."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|good.11",
+   "e": "The plains revealed a burrow of fat rabbits. [We] harvested carefully, ensuring the colony's survival."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|good.12",
+   "e": "A sudden downpour led [us] to seek shelter in a cave, where [we] discovered a cache of preserved food—an old hunter's stash, now ours to share."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|regular.0",
+   "e": "The dead city's streets formed a labyrinth of shadows and ruins. After hours of cautious tracking, [we] cornered several lean creatures amid the debris. Their meat is tough but untainted — enough to supplement our stores without celebration. [We] survive another day in the Burn's aftermath."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|regular.1",
+   "e": "Fog wrapped the broken towers as [we] hunted through urban ruins. [Our] efforts yielded a modest catch — a few adapted creatures making homes in civilization's corpse. Not the feast we'd hoped for, but their meat will stretch our dwindling supplies another few days."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|regular.2",
+   "e": "[We] tracked strange prints through the concrete jungle. The hunt proved challenging, but [we] eventually captured several small beasts nesting in a collapsed structure. Their flesh is stringy but nourishing — a passable result for a day's difficult work."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|regular.3",
+   "e": "[We] followed faint tracks through the ash-laden plains. Our efforts yielded a handful of lean hares—scant, but sufficient for a day's sustenance."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|regular.4",
+   "e": "The desolate landscape offered little, yet [we] managed to snare a few birds nesting amidst the ruins. Their meat, though tough, will keep hunger at bay."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|regular.5",
+   "e": "Amidst the charred remnants of the forest, [we] discovered a small herd of goats. [We] secured one before the rest vanished into the mist."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|regular.6",
+   "e": "Our hunt led [us] to a shallow stream where fish still lingered. [We] caught enough to provide a modest meal for the camp."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|regular.7",
+   "e": "The ruins concealed a warren of rabbits. [We] captured a few, their thin frames a testament to the harshness of this world."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|regular.8",
+   "e": "[We] stumbled upon a lone deer, weakened but alert. Our arrows found their mark, granting [us] meat for several days."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|regular.9",
+   "e": "A flock of birds took flight as [we] approached. [We] felled a couple, their feathers singed but their flesh intact."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|regular.10",
+   "e": "The plains were barren, yet a solitary boar crossed our path. The chase was arduous, but [we] prevailed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|regular.11",
+   "e": "In the shadow of a crumbling tower, [we] found a nest of pheasants. [We] took what [we] could, leaving the rest to nature."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|regular.12",
+   "e": "The day's efforts yielded little—a few squirrels and a hedgehog. Not a feast, but enough to share among us."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|bad.0",
+   "e": "The city's skeleton offered nothing but dust and memories. Hours of searching yielded only two sickly creatures, their flesh barely worth preserving. [We] return with empty pouches and hollow excuses. The Great Burn has transformed even mighty urban centers into barren wastelands."
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "adv044",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-gala|bad.0",
+   "e": "Flickering lights spilled from beneath the forgotten cubbyhole door, casting strange shadows on the underground corridor walls. From inside came the sound of someone enthusiastically narrating their every move, occasionally punctuated by shouts of 'GOAL!' Curiosity getting the better of [us], [we] approached the mysterious chamber. The tower contained a disheveled man — Gala — surrounded by blank canvases. 'And now I add a majestic dragon to the skyline!' he proclaimed, waving his empty brush at an empty canvas. He paused frequently in conversation, as if waiting for laughs or gasps that never came. He kept glancing past [us], but whenever [we] turned to look, there was nothing there. [We] made [our] excuses and backed slowly toward the door. Gala hardly seemed to notice, already narrating [our] departure to his imaginary audience. 'And thus our special guests make their exit, perhaps to return in a future episode!' he declared, followed by an awkward silence where he clearly expected some reaction. [We] closed the door quietly, leaving him to his delusions."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-gala|bad.1",
+   "e": "The castle servants whispered of peculiar happenings in the abandoned cubbyhole. 'It's been empty for years,' they said, 'but now someone's in there talking to the walls as if they're windows to another world.' As [we] neared the door, [we] heard animated chatter about 'composition' and 'the perfect harvest season.' Gala barely acknowledged [our] entrance, too busy narrating his cooking process to an invisible audience. 'Notice how I sear the meat to lock in the flavors!' he exclaimed to an empty corner. The 'meal' was just painted stones arranged on plates. Whenever he made what he thought was a joke, he'd pause expectantly, looking past [us] at absolutely nothing. Deciding that Gala was too unstable for [our] journey, [we] politely declined his company. 'Plot twist!' he gasped to the empty air. 'The heroes reject their comedic relief character!' As [we] left, [we] heard him reassuring his non-existent viewers, 'Don't worry, folks! I'll be back for the season finale! They always bring back fan favorites!'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-gala|bad.2",
+   "e": "'And now I shall mix the cerulean with just a hint of midnight blue!' proclaimed a voice from the old cubbyhole, followed by a dramatic pause. Then: 'Notice how the audience leans forward in anticipation  —  just like when watching knights compete with their horsecarts!' [We] exchanged bewildered glances before deciding to investigate this most peculiar subterranean mystery. [We] interrupted Gala in the middle of what seemed to be a game tournament with himself. 'And the crowd goes wild!' he shouted, moving pieces on both sides of the board. He kept leaving awkward pauses in conversation, as if waiting for reactions from people who weren't there. [We] couldn't help but feel sorry for the delusional artist. [We] had seen enough. As [we] retreated from the tower, Gala called after [us], 'The protagonists leave, building suspense for their inevitable return!' followed by a long pause. Then, in a stage whisper to absolutely no one: 'They'll be back. The writers always bring threads like this full circle.' Some mysteries of the realm are best left unexplored."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-gala|found_person.0",
+   "e": "'A companion character unlocked!' Gala announced, looking directly at you, the player. He bowed with a flourish, then gathered his cooking utensils and favorite games. 'The audience will love this development,' he assured [us]. 'Especially that one.' He pointed straight at the screen."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-gala|possibleRewardsBase.1.content",
+   "e": "Invisible Masterpiece"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-gala|possibleRewardsBase.2.content",
+   "e": "Plot Armor Pauldrons"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-gala|possibleRewardsBase.3.content",
+   "e": "Streaming Equipment"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-1|preview",
+   "e": "A wandering wine merchant arrives at your castle, seeking an escort. He promises you nothing in return for your protection."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-1|names.0",
+   "e": "Escort the Wine Merchant"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-1|good.0",
+   "e": "[We] were dutifully heading out on [our] assigned mission when a peculiar aroma wafted from the old wine cellar. 'Just a quick investigation,' [we] told [ourselves]. What [we] found was a forgotten cache of the finest vintage wine, practically begging to be quality-tested. Hours later, thoroughly... educated about wine appreciation, [we] had a brilliant epiphany! Between hiccups and philosophical debates about the aerodynamic properties of cheese wheels, [we] sketched out plans for 'The Ultimate Feast Hall of Legendary Proportions.' The blueprint (wine-stained but legible) detailed a magnificent chamber with self-refilling goblets, dancing tables, and walls lined with portrait holes for sneaky food delivery. 'Player!' [we] called out to you through our wine-induced clarity, 'This room will boost happiness by at least 200%! Also, do you happen to have any crackers? [We're] asking for a friend.' The blueprint was so ingenious that [we] immediately forgot [our] original mission entirely."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-1|good.1",
+   "e": "As [we] prepared to depart on [our] duties, an intriguing bouquet led [us] to investigate the wine cellar. 'Purely for safety reasons,' [we] assured [ourselves]. The cellar contained row upon row of dusty bottles that clearly needed immediate sampling to ensure they hadn't turned to vinegar. Several 'quality control tests' later, [our] minds were brilliantly illuminated with architectural inspiration! Through the creative haze of excellent wine, [we] designed 'The Grand Library of Edible Knowledge' - a room where cookbooks could be consulted while actually eating the recipes described within. The blueprint (featuring artistic wine ring stains) included reading nooks shaped like giant soup bowls, bookshelf ladders that doubled as spice racks, and a center table that rotated to match whatever dish was being studied. 'Dear player controlling our destiny,' [we] giggled while adding finishing touches to the design, 'this room will make your subjects 47% more educated AND well-fed! Also, [we] may have accidentally drawn a tiny dragon in the corner, but that's probably just the wine talking. Or is it?'"
+  }
+ ]
+}

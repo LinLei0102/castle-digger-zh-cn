@@ -1,0 +1,142 @@
+{
+ "id": "adv055",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|found_person_multiple.1",
+   "e": "[We] discovered an ancient funeral society still conducting their duties, despite having passed on centuries ago. Intrigued by the scholar's work, they offered their collective knowledge and assistance."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|found_person_multiple.2",
+   "e": "A group of ghostly figures emerged from the mist, revealing themselves as the cemetery's former caretakers. Still devoted to their duties, they agreed to aid [our] research with their unique insights."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|found_person_multiple.3",
+   "e": "Within a circular arrangement of mysteriously lit candles, [we] found a congregation of spirits holding what seemed to be a midnight vigil. Drawn to [our] scholarly pursuit, they chose to accompany [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|found_person_multiple.4",
+   "e": "[We] stumbled upon an assembly of undead scholars in an underground library beneath the graveyard. Their centuries of accumulated knowledge made them eager participants in [our] research."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|found_person_multiple.5",
+   "e": "A council of spectral figures materialized around an ancient grave marker, each from a different era of the cemetery's history. United by their interest in preserving knowledge, they joined [our] cause."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|possibleRewardsBase.0.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|possibleRewardsBase.2.content",
+   "e": "is restored, the corruption undone"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|possibleRewardsBase.3.content",
+   "e": "was freed from this animalistic curse"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|possibleRewardsBase.4.content",
+   "e": "</em> was completely <em>healed of all wounds"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|possibleRewardsBase.5.content",
+   "e": "</em> was completely <em>healed of all wounds"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|possibleRewardsBase.6.content",
+   "e": "</em> was completely <em>healed of all wounds"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|possibleRewardsBase.7.content",
+   "e": "</em>was blessed by the sorceress with <em>an architect’s insight"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|possibleRewardsBase.8.content",
+   "e": "</em>was blessed by the sorceress with <em>a gatherer’s fortune"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|possibleRewardsBase.9.content",
+   "e": "</em>was blessed by the sorceress with <em>an industrious spirit"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|preview",
+   "e": "Gather charcoal from the remnants of the Great Burn. It's abundant nowadays."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|names.0",
+   "e": "Collect Charcoal"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|names.1",
+   "e": "Collect Charcoal"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|names.2",
+   "e": "Collect Charcoal"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|names.3",
+   "e": "Collect Charcoal"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|good.0",
+   "e": "The Great Burn left one ironic gift — charcoal, everywhere. [We] gathered sacks full of high-quality material from the blackened landscape, though unseen eyes seemed to track our every move. The sensation of being watched was unsettling, but the abundant fuel made it worthwhile. At least something beneficial came from all this destruction."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|good.1",
+   "e": "Ashen wasteland stretched in all directions, a treasure trove of charcoal for the taking. [We] filled our bags with premium fuel while ignoring the prickling sensation of hidden watchers. Whatever lurks in these burned lands allowed [us] to leave with our bounty. A small victory in this new, strange world."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|good.2",
+   "e": "Crunching across the charred landscape, [we] harvested an impressive haul of quality charcoal. The entire time, something observed from the shadows, never revealing itself. The weight of unseen gazes was worth enduring for such plentiful fuel. One must accept the new rules of this changed world."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|good.3",
+   "e": "The forest's remains offered charcoal of unexpected purity — the Great Burn's intense heat had created perfect material. [We] worked efficiently despite the constant feeling of being scrutinized by something just beyond sight. [Our] sacks bulged with black treasure. Worth enduring a few ghosts, real or imagined."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|good.4",
+   "e": "What was once a thriving woodland now offered different bounty — premium charcoal requiring mere collection. [We] loaded our carts until the axles creaked, all while pretending not to notice the occasional movement at the periphery of vision. An unspoken agreement: [we] take the fuel, they keep their distance."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|good.5",
+   "e": "The charred remains of ancient oaks yielded exceptional charcoal — dense and perfect for forging. [We] harvested until our backs ached, though whispers seemed to follow every movement. Whatever entities claim these ashen wastes allowed our trespass. A generous haul and all limbs intact — a fair bargain in these times."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|good.6",
+   "e": "Twisted, blackened trunks provided abundant charcoal requiring minimal processing. [We] worked methodically, filling sack after sack while pointedly ignoring the sensation of countless eyes upon [us]. The new inhabitants of these burned lands seem content to watch rather than intervene. Their restraint is our gain."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|good.7",
+   "e": "The collapsed remnants of a massive old-growth forest had been transformed into a charcoal miner's dream. [We] gathered material of exceptional quality, though shadows seemed to move independent of light sources. [Our] unprecedented haul will fuel the settlement through winter. Some questions are best left unasked when survival is at stake."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|good.8",
+   "e": "A region where the Burn's fury had been most intense yielded charcoal of startling purity. [We] collected until our conveyances groaned under the weight, all while feeling unseen presences circling our position. The watchers — whatever they are — seem to understand necessity. A mutually beneficial arrangement, however unnerving."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|good.9",
+   "e": "What was once a sacred grove now stands as blackened pillars — perfect charcoal requiring no further processing. [We] harvested reverently, acknowledging both what was lost and what was gained. The sensation of being observed felt almost respectful, as though passing judgment on [our] methods. [Our] bountiful return will keep fires burning for months."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|regular.0",
+   "e": "The burned landscape offered plenty of charcoal for gathering, though invisible eyes followed our every move. [We] collected a decent amount before the creeping sensation became too distracting. The fuel will serve our needs, but the experience left [us] glancing over our shoulders. Some resources come with unseen costs."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|regular.1",
+   "e": "Charcoal gathering proved straightforward but unnerving. [We] managed a reasonable haul while fighting the constant feeling of being silently observed. Whatever watches these burned lands allowed [us] to take what [we] needed — this time. The materials are useful, but was it worth the lingering dread?"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|regular.2",
+   "e": "The ashen fields yielded a fair amount of usable charcoal, though the hair-raising sensation of being watched never subsided. [We] worked quickly, gathering what [we] could while maintaining awareness of our surroundings. The fuel will serve our needs, but none of [us] are eager to return to those haunted wastes."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|regular.3",
+   "e": "Gathering charcoal should have been simple — the burn-scarred landscape littered with it. Yet [we] worked with constant distraction, unable to shake the feeling of evaluation by hidden observers. [Our] modest collection will suffice for immediate needs. The question remains whether the psychological toll justifies return trips."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|regular.4",
+   "e": "What began as efficient harvesting gradually slowed as the sensation of being studied intensified. [We] gathered enough to justify the journey, though [our] nerves frayed with each passing hour. The charcoal will serve adequately for cooking and minor smithing. The watchers, whatever they are, exact their tax in comfort and peace of mind."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "adv050",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-potato|found_person.1",
+   "e": "'Well, well,' the potato mused, finding its way into [our] castle. 'Promoted from random object to companion NPC. I bet the player didn't see that coming... or maybe they did.'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-potato|found_person.2",
+   "e": "The potato somehow maneuvered into [our] castle. 'This will be interesting,' it declared. 'I've always wanted to see beyond this cubbyhole and become master of all potatoes... please don't eat me. That would be a rather anticlimactic end to such a great character arc.'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-potato|possibleRewardsBase.1.content",
+   "e": "Peeler of Destiny"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-potato|possibleRewardsBase.2.content",
+   "e": "Recipe: Glitch Gnocchi"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-potato|possibleRewardsBase.3.content",
+   "e": "Beta Tester Handbook"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-potato|possibleRewardsBase.4.content",
+   "e": "Completionist’s Compass"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|preview",
+   "e": "Investigate melodious sounds coming from the old cubbyhole."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|names.0",
+   "e": "A Tune Beyond the Veil"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|good.0",
+   "e": "The haunting strains of a lute drifted through the castle corridors, leading [our] curious ears toward the old cubbyhole. It wasn't the usual castle minstrel — this melody had a certain... agricultural quality to it. Inside the cubbyhole, [we] discovered a bard named Dormeus, strumming his lute with dramatic flair. 'Ah! My audience grows!' he exclaimed, before launching into 'The Ballad of Wooly Wonder.' Strangely, he kept looking past [us], directly at... wait, is he singing to you, the person controlling this game? 'Yes, noble player, this verse is especially for you!' Dormeus joined [our] party with a flourish, declaring himself 'the soundtrack to [our] adventure.' As [we] left the cubbyhole, he whispered, 'Between us, I'm writing a special sheep-herding sonata for the one with the mouse and keyboard. I think they'll give [us] better quest rewards if I butter them up!'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|good.1",
+   "e": "A peculiar song about the joys of sheep shearing echoed from the direction of the old cubbyhole. [We] exchanged puzzled glances, wondering who could be performing such rustic ballads in this forgotten corner of the castle. [We] found Dormeus in the cubbyhole, surrounded by musical instruments. 'Perfect timing!' he declared. 'I was just about to debut my masterpiece: \"Cluck Cluck Revolution\"!' As he performed, his eyes darted between [us] and... something beyond. 'The one with the mouse and keyboard deserves my finest chorus!' he announced, staring directly at you, the player, with a knowing wink. As [we] exited the cubbyhole, Dormeus followed, lute in hand. 'I shall score your epic journey!' he declared. Then, with a wink toward you, the player, he added, 'And I'll be watching how you distribute those skill points. Nothing says \"I appreciate fine music about poultry\" like maxing out my character stats!'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|good.2",
+   "e": "'By the gods, is that someone singing about chicken feed?' [We] followed the oddly captivating melody to the old cubbyhole, bracing [ourselves] for whatever eccentric performer awaited within. The cubbyhole revealed a bard named Dormeus, who jumped up excitedly upon [our] arrival. 'My in-game audience arrives!' he cheered, before pointing his lute toward... you? 'And let's not forget the REAL hero who's been clicking all those buttons! This next song, \"Shepherd's Lament in D Minor,\" is for YOU, oh controller of fates!' [We] gained a musical companion as Dormeus eagerly joined [our] group. 'This will make an excellent addition to my saga: \"The Player, The Party, and The Perfectly Pastoral Parables,\"' he announced, strumming triumphantly. He kept glancing at you through the screen, humming, 'Oh player dear, don't use that save file, I'm quite attached to my current stats...'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|regular.0",
+   "e": "The haunting strains of a lute drifted through the castle corridors, leading [our] curious ears toward the old cubbyhole. It wasn't the usual castle minstrel — this melody had a certain... agricultural quality to it. Inside the cubbyhole, Dormeus was tuning his lute. 'Oh, hello NPCs,' he said with mild interest. 'Just preparing for my REAL audience.' He gestured vaguely at the wall behind [us], then squinted. 'Are you there, player? I'm sensing you might be rushing through dialogue boxes again. My sheep ballads deserve full attention, you know!' Dormeus decided to accompany [us], though he seemed more interested in performing for his 'real audience.' As [we] left the cubbyhole, he kept glancing over his shoulder, muttering, 'They're still watching, you know. The one with the controller. I can feel their cursor hovering over my dialogue options.'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|regular.1",
+   "e": "A peculiar song about the joys of sheep shearing echoed from the direction of the old cubbyhole. [We] exchanged puzzled glances, wondering who could be performing such rustic ballads in this forgotten corner of the castle. Dormeus acknowledged [our] presence with a quick nod before returning his focus to an apparently empty space beyond [us]. 'The sheep go baa, the chickens cluck, and the player goes click-click-click,' he sang, somewhat off-key. 'Do you like that one? I wrote it for whoever's really pulling the strings around here.' [We] gained a somewhat distracted bard as Dormeus joined [our] party. 'I'll come along,' he sighed, 'but only because the player probably selected the \"recruit\" option.' He strummed a melancholy chord. 'I wonder if they'll enjoy my twelve-verse epic about proper sheep vaccination techniques...'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|regular.2",
+   "e": "'By the gods, is that someone singing about chicken feed?' [We] followed the oddly captivating melody to the old cubbyhole, bracing [ourselves] for whatever eccentric performer awaited within. The cubbyhole housed Dormeus, who seemed more interested in the wall than in [us]. 'Ah, the supporting cast arrives,' he muttered. 'But where is my star audience?' He peered intensely past [our] shoulders. 'You there! Person staring at the screen! Are you enjoying my agricultural opus? I have seventeen more verses about proper chicken coop maintenance!' As Dormeus followed [us] out of the cubbyhole, he kept stopping to address someone [we] couldn't see. 'Are you coming too, oh clicker of mice?' he'd ask the empty air. 'I've got a new composition about egg-collecting baskets that I think you'll find both informative and emotionally moving!'"
+  }
+ ]
+}

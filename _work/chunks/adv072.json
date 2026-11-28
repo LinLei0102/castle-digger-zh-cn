@@ -1,0 +1,162 @@
+{
+ "id": "adv072",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|bad.7",
+   "e": "The artifact [we] were protecting teleported itself and half our caravan into a ravine. The trader paid [us] in apologies — worth their weight in nothing."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|bad.8",
+   "e": "The cargo whispered promises to our scout. [We] found his body surrounded by empty wrappings. No payment can compensate for what we've witnessed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|bad.9",
+   "e": "The glowing package transformed the trader into something with too many limbs and insufficient humanity. [We] ran. Payment became irrelevant around the time it started following [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|bad.10",
+   "e": "Bandits took the cargo and left [us] with concussions and wounded pride. The trader's payment reflected his disappointment and [our] bruises."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|found_person.0",
+   "e": "While on the road, a person approached [us]. Luckily, [he] meant [us] no harm and introduced [himself] as [NAME], a [PROFESSION]. Even [he] wasn't quite sure how [he] had ended up out here, but after a while [he] offered to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|found_person.1",
+   "e": "At [our] target location a person called [NAME] came to [us]. After talking to [him] for a while [we] persuaded [him] to join [us], though [he] never did explain where [he] had originally come from."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|found_person.2",
+   "e": "A [PROFESSION] called [NAME] was watching [us] the whole time. Just as [we] [were] leaving [he] approached [us] and offered to join [our] cause."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|found_person_multiple.0",
+   "e": "Just as [we] [were] about to leave, a small group of people approached [us]. After talking for a while, some of them asked if they could join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|possibleRewardsBase.0.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|preview",
+   "e": "Legends speak of forgotten secrets buried deep in the abandoned quarry. We could also use some stones and ores."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|names.0",
+   "e": "Investigate the Abandoned Quarry"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|names.1",
+   "e": "Send an Expedition to the Stone Quarry"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|names.2",
+   "e": "Examine the Old Stone Quarry"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|good.0",
+   "e": "Crumbling archways marked the quarry's entrance, nature reclaiming what men once carved with sweat and blood. Legends spoke of treasures within. Hidden chambers revealed pristine stone untouched since the Burn, alongside caches of abandoned tools and valuable metal scraps. [Our] triumphant return with abundant materials was met with celebration. The quarry has surrendered its bounty — enough to strengthen our growing underground fortress."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|good.1",
+   "e": "Overgrown paths led to the forgotten quarry where ancient stonecutters once plied their trade. Silence hung heavy where hammers once rang. Beyond collapsed tunnels, [we] discovered intact chambers with high-quality stone ripe for harvesting. Scattered tools and metal scraps added to our fortune. The expedition yielded far more than expected — stone enough for major construction and metal to forge new tools. [Our] success promises new possibilities for expansion."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|good.2",
+   "e": "The quarry's gaping maw seemed to whisper ancient secrets as [we] approached. Few had ventured here since the Burn scorched the world. [Our] systematic exploration revealed surprising wealth — untouched stone deposits, well-preserved tools, and veins of metal the original miners had nearly reached. [We] return laden with precious building materials and salvaged treasures. The quarry has proven a valuable resource worth controlling and defending."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|good.3",
+   "e": "The quarry's depths hid untouched stone, smooth and strong. [We] returned with carts full — enough to reshape the fortress."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|good.4",
+   "e": "Ancient tunnels led to forgotten wealth. Metal veins glinted in torchlight, and stone broke cleanly beneath our tools. A rich find."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|good.5",
+   "e": "A hidden passage revealed a motherlode of prime stone. The expedition paid off better than expected — spirits are high."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|good.6",
+   "e": "Old scaffolds creaked, but held firm as [we] worked. By day’s end, wagons groaned with precious stone and rusted but salvageable tools."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|good.7",
+   "e": "Past the rubble, [we] struck solid stone and usable scrap. The quarry still has a heart — and we’ve found it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|good.8",
+   "e": "A vein of rare ore shimmered behind a cracked wall. The find earned cheers — and a well-deserved bonus on return."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|good.9",
+   "e": "Rubble cleared, stone gleamed like fresh-cut marble. The quarry has more to give than anyone guessed. Today was proof."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|good.10",
+   "e": "Even the tools [we] found were worth their weight. This place wasn’t just useful — it was generous."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|good.11",
+   "e": "A perfect excavation. No injuries, no delays, just valuable stone and a smooth trip {home}. Rare luck."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|good.12",
+   "e": "The quarry gave freely this time — stone by the ton and metal glinting in the dust. A rare and welcome success."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|regular.0",
+   "e": "Shadows played across weathered stone as [we] entered the abandoned quarry. Years of neglect had transformed it into something both dangerous and promising. [Our] search yielded modest rewards — workable stone and scattered metal scraps among decaying equipment. Nothing extraordinary, but useful nonetheless. [We] gathered enough materials to justify the expedition, though the findings fell short of hopes. The quarry retains some value, if limited."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|regular.1",
+   "e": "Faded warning signs hung from rusted chains at the quarry entrance. Nature had begun the slow process of reclaiming what men had carved away. The day's labor produced adequate results — serviceable stone and occasional metal scraps worth salvaging. The effort matched the reward. [Our] return with usable materials was met with measured appreciation. The quarry offers resources, though not the abundance once imagined."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|regular.2",
+   "e": "Collapsed supports and precarious overhangs made the quarry's exploration a constant balance of risk and reward. Valuable materials might lie anywhere. [We] extracted what stone [we] could safely reach and collected metal scraps from abandoned equipment. The yield was acceptable if unremarkable. The expedition produced useful materials without extraordinary success or failure. Further expeditions might be warranted, though expectations should remain modest."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|regular.3",
+   "e": "Some stone was worth hauling, some not. Nothing exceptional, but enough to justify the trip."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|regular.4",
+   "e": "The quarry didn’t fight us, but it didn’t help much either. [We] took what [we] could reach safely and left."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|regular.5",
+   "e": "A slow dig yielded just enough to call it worth it. Not every day is glory — some are just work."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|regular.6",
+   "e": "Stone came loose in small chunks, tools rusted but recoverable. The site still has scraps, if not riches."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|regular.7",
+   "e": "Beneath the vines and rot, a little good stone remained. A fair return, but nothing to toast."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|regular.8",
+   "e": "Not much was easy to reach, but [we] chipped out some usable blocks. The effort matched the outcome."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|regular.9",
+   "e": "Familiar paths gave familiar rewards. The quarry’s not empty, just stingy."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|regular.10",
+   "e": "The ground was stable, the haul modest. A routine mission with routine results."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|regular.11",
+   "e": "What [we] found filled half a cart and half our hopes. Still, it’s better than coming back empty-handed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|regular.12",
+   "e": "The quarry yielded a quiet sort of success — useful materials, no surprises, and a long walk {home}."
+  }
+ ]
+}

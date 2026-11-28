@@ -1,0 +1,370 @@
+{
+ "id": "ui006",
+ "cat": "ui",
+ "units": [
+  {
+   "k": "L|message.ruins.flavor.reality.7",
+   "e": "Ghostly figures went about their ancient duties, walking through walls that didn't exist in their version of reality."
+  },
+  {
+   "k": "L|message.ruins.flavor.reality.8",
+   "e": "The air shimmered, and for a heartbeat, we saw these halls as they once were, bright with magical light and filled with purpose."
+  },
+  {
+   "k": "L|message.ruins.flavor.reality.9",
+   "e": "An echo of ancient chants drifted through the corridors, accompanied by the shuffle of robes that hadn't existed for millennia."
+  },
+  {
+   "k": "L|message.ruins.killed",
+   "e": "{name} was killed. But did not die. How? Why?"
+  },
+  {
+   "k": "L|message.ruins.lunatic",
+   "e": "{name} has turned lunatic. This will affect written reports."
+  },
+  {
+   "k": "L|message.ruins.mindAged",
+   "e": "{name} has uncovered things never meant to be seen by human eyes. Their mind aged by {years} years."
+  },
+  {
+   "k": "L|message.ruins.morphed",
+   "e": "{name} was morphed into an animal. Seriously?"
+  },
+  {
+   "k": "L|message.ruins.name.blackenedReliquary",
+   "e": "Blackened Reliquary"
+  },
+  {
+   "k": "L|message.ruins.name.buriedBastion",
+   "e": "Buried Bastion"
+  },
+  {
+   "k": "L|message.ruins.name.deep",
+   "e": "Ruins of the Deep"
+  },
+  {
+   "k": "L|message.ruins.name.echoingCrypts",
+   "e": "Echoing Crypts"
+  },
+  {
+   "k": "L|message.ruins.name.forgottenHollow",
+   "e": "Forgotten Hollow"
+  },
+  {
+   "k": "L|message.ruins.name.sunkenVault",
+   "e": "Sunken Vault"
+  },
+  {
+   "k": "L|message.ruins.sad",
+   "e": "{name} has turned sad. This will affect written reports."
+  },
+  {
+   "k": "L|message.ruins.unknownFlavor",
+   "e": "Unknown ruin name."
+  },
+  {
+   "k": "L|message.tutorial.alternative.close",
+   "e": "Here we go again"
+  },
+  {
+   "k": "L|message.tutorial.bedroom.body",
+   "e": "Time to make myself comfortable.{rewards}"
+  },
+  {
+   "k": "L|message.tutorial.congratulations.body",
+   "e": "You have laid the foundation stone for your castle.{rewards}"
+  },
+  {
+   "k": "L|message.tutorial.congratulations.heading",
+   "e": "Congratulations!"
+  },
+  {
+   "k": "L|message.tutorial.finished.reward",
+   "e": "Tutorial finished"
+  },
+  {
+   "k": "L|message.tutorial.heading",
+   "e": "Tutorial {current}/{total}"
+  },
+  {
+   "k": "L|message.tutorial.hint",
+   "e": "Hint: {text}"
+  },
+  {
+   "k": "L|message.tutorial.objective",
+   "e": "Objective: {text}"
+  },
+  {
+   "k": "L|message.tutorial.optional",
+   "e": "Optional: {text}"
+  },
+  {
+   "k": "L|message.tutorial.servantsQuarters.body",
+   "e": "Your people need a place to sleep.{rewards}"
+  },
+  {
+   "k": "L|message.tutorial.skipped.body",
+   "e": "Wow! You seem very capable ...and certainly unpredictable. You probably fell in deep love with that wine cellar room and do not want to deconstruct it. Well, let's find out how that will play out, will you? Keep it! The majority of the tutorial has been skipped. Here are all the rewards you would have gained.{rewards}"
+  },
+  {
+   "k": "L|message.tutorial.skipped.close",
+   "e": "Bow before my power"
+  },
+  {
+   "k": "L|message.tutorial.skipped.heading",
+   "e": "Tutorial skipped"
+  },
+  {
+   "k": "L|message.tutorial.stage0.objective0",
+   "e": "Demolish the wine cellar with the demolish tool to gain resources."
+  },
+  {
+   "k": "L|message.tutorial.stage0.text",
+   "e": "Day 100. My kingdom was destroyed by the great burn. And now the wine is gone, too!\nNow this <u>is</u> an emergency."
+  },
+  {
+   "k": "L|message.tutorial.stage1.objective0",
+   "e": "Construct a bedroom."
+  },
+  {
+   "k": "L|message.tutorial.stage1.optional0",
+   "e": "Demolish the cubbyhole."
+  },
+  {
+   "k": "L|message.tutorial.stage1.text",
+   "e": "That was exhausting. Maybe I could rebuild my royal bedroom down here.\nOr something other than the floor to sleep on at least."
+  },
+  {
+   "k": "L|message.tutorial.stage2.objective0",
+   "e": "Go on adventures until you find wine... maybe even survivors?"
+  },
+  {
+   "k": "L|message.tutorial.stage2.text",
+   "e": "Ahhh. Good sleep is so important!\nBut a proper ruler needs wine. I shall venture out to find more... and bless whatever loyal subjects I still have with my royal presence."
+  },
+  {
+   "k": "L|message.tutorial.stage3.objective0",
+   "e": "Extend your castle by digging into the hard rock. This gives you resources."
+  },
+  {
+   "k": "L|message.tutorial.stage3.objective1",
+   "e": "Construct some servants' quarters."
+  },
+  {
+   "k": "L|message.tutorial.stage3.text",
+   "e": "I went looking for wine and found no wine — but survivors who adore me and beg to follow me.\nThey seem a wee bit lunatic, but loyal. Time to put them to work."
+  },
+  {
+   "k": "L|message.tutorial.stage4.hint0",
+   "e": "Subjects work gradually slower as their hunger increases."
+  },
+  {
+   "k": "L|message.tutorial.stage4.objective0",
+   "e": "Gain 20 rations of food. Either by adventuring or by discovering a renewable food source."
+  },
+  {
+   "k": "L|message.tutorial.stage4.text",
+   "e": "One of my loyal subjects dared to remind me that the pantry is slowly depleting.\nThis is an outrage!"
+  },
+  {
+   "k": "L|message.tutorial.stage5.hint0",
+   "e": "Your subjects do expect some wages. Underpaid subjects work slower but are motivated to forage better."
+  },
+  {
+   "k": "L|message.tutorial.stage5.objective0",
+   "e": "You have finished the tutorial. Hoard 20 albus to close this completely."
+  },
+  {
+   "k": "L|message.tutorial.stage5.optional0",
+   "e": "Dig deeper into the darkness."
+  },
+  {
+   "k": "L|message.tutorial.stage5.optional1",
+   "e": "Go on adventures and find out what happened during the great burn."
+  },
+  {
+   "k": "L|message.tutorial.stage5.optional2",
+   "e": "Find more subjects and construct an underground empire."
+  },
+  {
+   "k": "L|message.tutorial.stage5.text",
+   "e": "I think I'm getting the hang on this! Let's keep exploring and enlarging my new castle."
+  },
+  {
+   "k": "L|message.tutorial.thankfulServants.body",
+   "e": "Your subordinates are grateful for the food. They have put together their meagre savings for you.{rewards}"
+  },
+  {
+   "k": "L|message.tutorial.thankfulServants.heading",
+   "e": "Thankful servants"
+  },
+  {
+   "k": "L|message.tutorial.thankfulServants.reward",
+   "e": "Thankful servants"
+  },
+  {
+   "k": "L|message.adventure.long.body",
+   "e": "Greetings my most Gracious{salutation}! Should you give the order we could search every nook and cranny when adventuring. This takes a lot longer, but the reward might be bigger."
+  },
+  {
+   "k": "L|message.adventure.long.close",
+   "e": "I am a great {profession}."
+  },
+  {
+   "k": "L|message.adventure.money.albus.heading",
+   "e": "Treasury is starting to fill"
+  },
+  {
+   "k": "L|message.adventure.money.albus.reward",
+   "e": "Unlocked adventuring option: Albus funding"
+  },
+  {
+   "k": "L|message.adventure.money.body",
+   "e": "I am a wealthy {profession}. Perhaps I could help tip the scales by providing additional funding for adventure missions that are dear to me."
+  },
+  {
+   "k": "L|message.adventure.money.close",
+   "e": "Yes, yes."
+  },
+  {
+   "k": "L|message.adventure.money.florin.heading",
+   "e": "I am rich"
+  },
+  {
+   "k": "L|message.adventure.money.florin.reward",
+   "e": "Unlocked adventuring option: Florin funding"
+  },
+  {
+   "k": "L|message.adventure.rations.body",
+   "e": "Greeting my most Gracious{salutation}! With these new travel rations, we can go on adventures much faster. We will use them whenever you do not tell us otherwise."
+  },
+  {
+   "k": "L|message.adventure.rations.close",
+   "e": "Faster! Faster!"
+  },
+  {
+   "k": "L|message.alert.saveNotLoaded.body",
+   "e": "This save game could not be read, so it was not loaded. It has not been changed either, and saving is switched off to make sure it stays that way. Please report this in the discord."
+  },
+  {
+   "k": "L|message.alert.saveNotLoaded.title",
+   "e": "SAVE COULD NOT BE LOADED"
+  },
+  {
+   "k": "L|message.alert.savingFailed.body",
+   "e": "The game did NOT save successfully. Did you lose connection to the internet? Or a critical error occurred in the background. The browser tab will reload in 60 seconds to prevent accidental data loss if the connection is not restored. <br/><br/>This save game security feature can be disabled in the options, but I recommend to not touch it unless you know what you are doing."
+  },
+  {
+   "k": "L|message.alert.savingFailed.close",
+   "e": "This message self-destructs as soon as saving succeeds."
+  },
+  {
+   "k": "L|message.alert.savingFailed.title",
+   "e": "SAVING FAILED"
+  },
+  {
+   "k": "L|message.building.unlocked.arrival.body",
+   "e": "Greeting my most Gracious{salutation}! I just arrived at your splendid castle. I believe I have something of value for you."
+  },
+  {
+   "k": "L|message.building.unlocked.bowBeforeMe.body",
+   "e": "I am the {profession} of these lands! It is about time I make some accommodations for visitors."
+  },
+  {
+   "k": "L|message.building.unlocked.bowBeforeMe.heading",
+   "e": "Bow Before Me"
+  },
+  {
+   "k": "L|message.building.unlocked.heading",
+   "e": "Building unlocked"
+  },
+  {
+   "k": "L|message.building.unlocked.ironOre",
+   "e": "You discovered iron ore."
+  },
+  {
+   "k": "L|message.building.unlocked.mushrooms",
+   "e": "You discovered wild mushrooms."
+  },
+  {
+   "k": "L|message.building.unlocked.silverOre",
+   "e": "You discovered silver ore."
+  },
+  {
+   "k": "L|message.building.unlocked.sunCrystal",
+   "e": "You found a sun crystal of old."
+  },
+  {
+   "k": "L|message.building.unlocked.tools",
+   "e": "You found some tools."
+  },
+  {
+   "k": "L|message.castle.namer.body",
+   "e": "My most Gracious{address}! You now have a sizable following and we humbly suggest that you might want to choose a worthy name for this great castle, Your Majesty."
+  },
+  {
+   "k": "L|message.castle.namer.close",
+   "e": "I will choose a worthy name"
+  },
+  {
+   "k": "L|message.close.soBeIt",
+   "e": "So be it"
+  },
+  {
+   "k": "L|message.from",
+   "e": "Message from {name}"
+  },
+  {
+   "k": "L|message.innovation.compensation.body",
+   "e": "It seems that an innovation called <em>[{name}]</em> that was part of your account was removed from the game. These things are hard to archive and losing your progress is out of question. You are hereby granted a new random innovation for the one you lost:"
+  },
+  {
+   "k": "L|message.innovation.compensation.heading",
+   "e": "Compensation"
+  },
+  {
+   "k": "L|message.joined",
+   "e": "{name} has joined you as a subject."
+  },
+  {
+   "k": "L|message.pause.continueNow",
+   "e": "Continue now"
+  },
+  {
+   "k": "L|message.pause.lowFood",
+   "e": "The game was automatically paused, because it seems like you are not playing right now and you are low on food. You can disable this feature in the options."
+  },
+  {
+   "k": "L|message.pause.lowMoney",
+   "e": "The game was automatically paused, because it seems like you are not playing right now and you are low on money. You can disable this feature in the options."
+  },
+  {
+   "k": "L|message.pause.nobodyWorking",
+   "e": "The game was automatically paused, because it seems like you are not playing right now and nobody of your characters is doing anything (digging, construction, adventure, production). You can disable this feature in the options."
+  },
+  {
+   "k": "L|message.pause.title",
+   "e": "Paused"
+  },
+  {
+   "k": "L|message.person.imprisoned.body",
+   "e": "{portrait}<br/> <em>{name}</em> tried to leave your castle unnoticed ({reason}), but your guards caught them. They are now imprisoned."
+  },
+  {
+   "k": "L|message.person.imprisoned.heading",
+   "e": "{name} was imprisoned"
+  },
+  {
+   "k": "L|message.person.leaves.heading",
+   "e": "{name} left ({reason})"
+  },
+  {
+   "k": "L|message.person.leaves.hungry.1",
+   "e": "[NAME], driven by a hunger that gnawed deeper than any castle wall could contain, slipped away into the misty dawn, leaving behind nothing but empty platters and unfulfilled promises."
+  },
+  {
+   "k": "L|message.person.leaves.hungry.2",
+   "e": "When the castle’s kitchens offered nothing but hollow promises and scraps too meager to quiet [his] growling stomach, [NAME] chose the uncertain promise of the road over certain starvation."
+  }
+ ]
+}

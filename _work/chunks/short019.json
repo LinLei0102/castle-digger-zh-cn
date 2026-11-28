@@ -1,0 +1,510 @@
+{
+ "id": "short019",
+ "cat": "short",
+ "units": [
+  {
+   "k": "PrefabPersons|person-female.json|female-64|flavorText",
+   "e": "A skilled bowyer who carved longbows from seasoned yew wood. She crafts weapons for hunting the twisted things that wander above."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-65|name",
+   "e": "Sabina"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-65|profession",
+   "e": "Soapmaker"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-65|flavorText",
+   "e": "A practical soapmaker who rendered fats into cleansing bars with lye. Hygiene matters more when you’re trapped underground with others."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-66|name",
+   "e": "Emeline"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-66|profession",
+   "e": "Ropemaker"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-66|flavorText",
+   "e": "A strong ropemaker who twisted hemp fibers into sturdy cordage. Lately, she discovered an interest in creating small figurines out of robe."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-67|name",
+   "e": "Melisende"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-67|profession",
+   "e": "Basket Weaver"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-67|flavorText",
+   "e": "A clever basket weaver who wove containers from willow and reed. She weaves storage for the castle’s dwindling supplies and treasures."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-68|name",
+   "e": "Alys"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-68|profession",
+   "e": "Netmaker"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-68|flavorText",
+   "e": "A patient netmaker who knotted fishing nets with precise uniform knots. Her nets now trap the crawling horrors that seep through cracks. Or so she claims."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-69|name",
+   "e": "Diana"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-69|profession",
+   "e": "Huntress"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-69|flavorText",
+   "e": "A fierce huntress who tracked deer through ancient woodlands. Now the woodlands are all gone."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-70|name",
+   "e": "Edeline"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-70|profession",
+   "e": "Gardener"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-70|flavorText",
+   "e": "A devoted gardener who cultivated both beauty and sustenance in soil. She tends whatever grows in the ash and sand with stubborn hope."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-71|name",
+   "e": "Rowena"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-71|profession",
+   "e": "Leatherworker"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-71|flavorText",
+   "e": "A skilled leatherworker who tanned hides into supple boots and armor. She patches boots that must walk through endless gray wasteland."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-72|name",
+   "e": "Winifred"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-72|profession",
+   "e": "Cooper"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-72|flavorText",
+   "e": "A sturdy cooper who shaped wooden staves into watertight barrels. Her barrels store precious water that tastes of distant smoke."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-73|name",
+   "e": "Cecily"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-73|profession",
+   "e": "Miller"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-73|flavorText",
+   "e": "A powerful miller who ground grain between massive grinding stones. You found her during an adventure still grinding wheat (and ash crumps) as if nothing had happened."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-74|name",
+   "e": "Ermentrude"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-74|profession",
+   "e": "Minstrel"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-74|flavorText",
+   "e": "A melodious minstrel who sang ballads in taverns and noble halls. Her songs now mourn the world that was before the flames."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-75|name",
+   "e": "Mirabel"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-75|profession",
+   "e": "Fishmonger"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-75|flavorText",
+   "e": "Mirabel could sell a single sardine for the price of a feast through sheer force of personality. She once convinced a monk that fish was actually a vegetable."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-76|name",
+   "e": "Aethel"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-76|profession",
+   "e": "Horner"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-76|flavorText",
+   "e": "Aethel believed she could read the future in bone marrow patterns and horn grain. Villagers consulted her before major decisions, trusting bovine prophecy over human wisdom."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-77|name",
+   "e": "Hester"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-77|profession",
+   "e": "Basketmaker"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-77|flavorText",
+   "e": "Hester created specialized baskets for every conceivable purpose and labeled them in three languages. She once made a basket specifically for holding smaller baskets."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-78|name",
+   "e": "Frances"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-78|profession",
+   "e": "Housekeeper"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-78|flavorText",
+   "e": "Frances organized manor life with military precision, creating schedules so detailed they included bathroom breaks. Servants feared her clipboard more than their lords’ wrath."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-79|name",
+   "e": "Millicent"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-79|profession",
+   "e": "Beekeeper"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-79|flavorText",
+   "e": "Millicent could identify honey’s flower source by taste alone and refused to sell anything less than perfect. She treated her apiaries like wine vineyards."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-80|name",
+   "e": "Constance"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-80|profession",
+   "e": "Cheesemonger"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-80|flavorText",
+   "e": "Constance aged her cheeses like precious wines, maintaining detailed journals of temperature and humidity. She could predict a wheel’s peak flavor down to the hour"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-81|name",
+   "e": "Florence"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-81|profession",
+   "e": "Tailor"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-81|flavorText",
+   "e": "A skilled tailor who stitched elegant garments for wealthy clients. Her needle now mends the tattered rags of survivors."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-82|name",
+   "e": "Elvira"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-82|profession",
+   "e": "Glassblower"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-82|flavorText",
+   "e": "Elvira believed the furnace flames spoke to her, revealing the perfect shape for each piece. She performed elaborate rituals before lighting her forge."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-83|name",
+   "e": "Bertha"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-83|profession",
+   "e": "Weaver"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-83|flavorText",
+   "e": "A steady weaver who worked her loom from dawn until dusk. She weaves burial shrouds faster than coffins can be built."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-84|name",
+   "e": "Drusilla"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-84|profession",
+   "e": "Woodcarver"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-84|flavorText",
+   "e": "Drusilla carved wooden portraits of nobles’ ancestors, charging premium prices for capturing family resemblances. She memorized faces after single meetings."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-85|name",
+   "e": "Honoria"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-85|profession",
+   "e": "Linen Worker"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-85|flavorText",
+   "e": "A diligent linen worker who could spot a single broken thread in acres of linen and refused to sell anything less than perfect."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-86|name",
+   "e": "Odilia"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-86|profession",
+   "e": "Wool Spinner"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-86|flavorText",
+   "e": "Odilia spun while reciting mournful ballads about lost love and departed sheep. Customers bought her yarn as much for the emotional experience as the quality."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-87|name",
+   "e": "Ursula"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-87|profession",
+   "e": "Lacemaker"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-87|flavorText",
+   "e": "A meticulous lacemaker who crafted intricate patterns with delicate threads. She once spent a year on a single doily that told an entire epic poem."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-88|name",
+   "e": "Yolanda"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-88|profession",
+   "e": "Water Carrier"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-88|flavorText",
+   "e": "A strong water carrier who hauled buckets from wells to homes. It is considered a big secret how she came to be a fulminant warrior."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-89|name",
+   "e": "Amicia"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-89|profession",
+   "e": "Fruit Seller"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-89|flavorText",
+   "e": "A cheerful fruit seller who hawked apples in the marketplace. After the great burn she guarded the last orchards from desperate raiders."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-90|name",
+   "e": "Isabeau"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-90|profession",
+   "e": "Herb Seller"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-90|flavorText",
+   "e": "A knowledgeable herb seller who gathered healing plants from forest glades. Sometimes she tries to forage for remedies among the mists."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-91|name",
+   "e": "Lydia"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-91|profession",
+   "e": "Churner"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-91|flavorText",
+   "e": "A hardworking churner who turned cream into golden butter with rhythmic strokes. She often uses the phrase \"the churn is still half-full\"."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-92|name",
+   "e": "Maud"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-92|profession",
+   "e": "Poulterer"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-92|flavorText",
+   "e": "Maud swears she once heard a rooster speak prophecy. She listens closely to crows and other birds, just in case it happens again."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-93|name",
+   "e": "Zenobia"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-93|profession",
+   "e": "Fruiterer"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-93|flavorText",
+   "e": "A weary fruiterer who once arranged perfect pyramids of apples and pears. She still sorts things by color and size, though now it’s bones and rubble."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-94|name",
+   "e": "Eudocia"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-94|profession",
+   "e": "Ale Brewer"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-94|flavorText",
+   "e": "She laughs too loudly and drinks too deeply, claiming her brew keeps ghosts away. The ghosts haven’t disagreed."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-95|name",
+   "e": "Freda"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-95|profession",
+   "e": "Goatherd"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-95|flavorText",
+   "e": "Freda speaks fluent goat and bites back when irritated. She leaves if unfed, mumbling about \"greener shadows.\""
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-96|name",
+   "e": "Cunigund"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-96|profession",
+   "e": "Bell Founder"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-96|flavorText",
+   "e": "A skilled bell founder who cast bronze into resonant church bells. She can stand anything, but hunger."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-97|name",
+   "e": "Theophania"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-97|profession",
+   "e": "Salt Boiler"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-97|flavorText",
+   "e": "A melancholy salt boiler who extracted white crystals from seawater. The only thing keeping her spirits up is food."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-98|name",
+   "e": "Gwenllian"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-98|profession",
+   "e": "Plowwoman"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-98|flavorText",
+   "e": "A plowwoman that rarely stays at one place for long. Whenever faced with any difficulty, she tries to run - this has always been a successful strategy for her."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-99|name",
+   "e": "Jacquetta"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-99|profession",
+   "e": "Seamstress"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-99|flavorText",
+   "e": "A precise seamstress who stitched garments with perfect tiny stitches. She flees her needle when hunger calls louder than duty."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-100|name",
+   "e": "Soso"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-100|profession",
+   "e": "Historian"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-100|flavorText",
+   "e": "A cheerful woman who seems oddly aware of being watched. She waves at empty spaces and makes references to 'players' and 'audience members' that no one else can see."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-101|name",
+   "e": "Euphemia"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-101|profession",
+   "e": "Silkweaver"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-101|flavorText",
+   "e": "A skilled silkweaver who once crafted luxurious fabrics for nobles. Her loom now weaves shrouds for the endless dead."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-102|name",
+   "e": "Kateline"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-102|profession",
+   "e": "Bookbinder"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-102|flavorText",
+   "e": "A meticulous bookbinder who preserved written knowledge in leather covers. She hoards the last books like precious gold."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-103|name",
+   "e": "Nicola"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-103|profession",
+   "e": "Jeweler"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-103|flavorText",
+   "e": "A master jeweler who set precious stones for the wealthy. Now she melts down trinkets of the fallen aristocracy."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-104|name",
+   "e": "Nicola"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-104|profession",
+   "e": "Clockmaker"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-104|flavorText",
+   "e": "A precise clockmaker who built intricate timepieces with delicate gears. Time itself seems broken since the great burn."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-105|name",
+   "e": "Wilma"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-105|profession",
+   "e": "Glassworker"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-105|flavorText",
+   "e": "A melancholy glassworker who shaped molten sand into vessels. She now salvages shards from the realm’s shattered windows."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-106|name",
+   "e": "Tiffania"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-106|profession",
+   "e": "Fletcher"
+  }
+ ]
+}

@@ -1,0 +1,934 @@
+{
+ "id": "short015",
+ "cat": "short",
+ "units": [
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|500|item",
+   "e": "Alfheim"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|501|item",
+   "e": "Asgard"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|502|item",
+   "e": "Jotunheim"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|503|item",
+   "e": "Muspelheim"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|504|item",
+   "e": "Nilfheim"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|505|item",
+   "e": "Vanaheimr"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|506|item",
+   "e": "Agartha"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|507|item",
+   "e": "Naraka"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|508|item",
+   "e": "Samsara"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|509|item",
+   "e": "Gomorrah"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|510|item",
+   "e": "Midgard"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|511|item",
+   "e": "Pandæmonium"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|512|item",
+   "e": "Siniawis"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|513|item",
+   "e": "Celliwig"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|514|item",
+   "e": "Domdaniel"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|515|item",
+   "e": "El Dorado"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|516|item",
+   "e": "Irkalla"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|517|item",
+   "e": "Lintukoto"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|518|item",
+   "e": "Vyraj"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|519|item",
+   "e": "Azatlan"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|520|item",
+   "e": "The Warren"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|521|item",
+   "e": "The Root Cause"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|522|item",
+   "e": "The Niche"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|523|item",
+   "e": "The Cranny"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|524|item",
+   "e": "The Understate(d)"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|525|item",
+   "e": "Rock Bottom"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|526|item",
+   "e": "The Basement"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|527|item",
+   "e": "Happy Sunshine Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|528|item",
+   "e": "Underworld Proper"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|529|item",
+   "e": "The Sub-Underworld"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|530|item",
+   "e": "Deeper Than Deep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|531|item",
+   "e": "The Downcastle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|532|item",
+   "e": "Under-Throne"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|533|item",
+   "e": "The Overlook"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|534|item",
+   "e": "The (Rock) Observatory"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|535|item",
+   "e": "The Upside"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|536|item",
+   "e": "The High Ground"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|537|item",
+   "e": "Peak Level"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|538|item",
+   "e": "The Great Hall"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|539|item",
+   "e": "The Moat"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|540|item",
+   "e": "Steve"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|541|item",
+   "e": "Bob's"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|542|item",
+   "e": "The Thing"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|543|item",
+   "e": "The Shed"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|544|item",
+   "e": "Mom's House"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|545|item",
+   "e": "Where We Keep The Spoons"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|546|item",
+   "e": "The Big Maybe"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|547|item",
+   "e": "The Certainly Uncertain"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|548|item",
+   "e": "The Color Between Blue and Wednesday"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|549|item",
+   "e": "Inside-Out Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|550|item",
+   "e": "The Castle That Forgot Its Name"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|551|item",
+   "e": "Fortress of Maybe Later"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|552|item",
+   "e": "Mildly Wildly Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|553|item",
+   "e": "Fortress of Um..."
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|554|item",
+   "e": "Nobody's Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|555|item",
+   "e": "The Castle Without Name"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|556|item",
+   "e": "Alcove"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|557|item",
+   "e": "The Core"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|558|item",
+   "e": "The Heart"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|559|item",
+   "e": "Clio"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|560|item",
+   "e": "Calliope"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|561|item",
+   "e": "Melpomene"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|562|item",
+   "e": "Terpsichore"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|563|item",
+   "e": "Solitude"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|564|item",
+   "e": "The Castle of Otranto"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|565|item",
+   "e": "Torquilstone"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|566|item",
+   "e": "Corbenic"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|567|item",
+   "e": "Pen Rhionydd"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|568|item",
+   "e": "Castle Dore"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|569|item",
+   "e": "Afallach"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|570|item",
+   "e": "Gwalchmei"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|571|item",
+   "e": "Escavalon"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|572|item",
+   "e": "Andelkrag"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|573|item",
+   "e": "Udolpho"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|574|item",
+   "e": "Castle Aaaaaaarrrggh!"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|575|item",
+   "e": "Castellum Novum"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|576|item",
+   "e": "Tower of Babel"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|577|item",
+   "e": "Emerald City"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|578|item",
+   "e": "Αἰαία (Aeaea)"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|579|item",
+   "e": "𒌷𒀕 (Uruk)"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|580|item",
+   "e": "Dilbat"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|581|item",
+   "e": "Eridu"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|582|item",
+   "e": "Ziggurat"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|583|item",
+   "e": "Hammurabi"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|584|item",
+   "e": "Tenochtitlan"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|585|item",
+   "e": "Angkor"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|586|item",
+   "e": "Troy"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|587|item",
+   "e": "Persepolis"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|588|item",
+   "e": "Skara Brae"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|589|item",
+   "e": "Herculaneum"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|590|item",
+   "e": "Tikal"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|591|item",
+   "e": "Men-nefer"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|592|item",
+   "e": "Leptis Magna"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|593|item",
+   "e": "Aoudaghost"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|594|item",
+   "e": "Lost City of the Kalahari"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|595|item",
+   "e": "Abaskun"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|596|item",
+   "e": "Göbekli Tepe"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|597|item",
+   "e": "Samandar"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|598|item",
+   "e": "Rungholt"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|599|item",
+   "e": "Hóp"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|600|item",
+   "e": "Aztlán"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|601|item",
+   "e": "Dvārakā"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|602|item",
+   "e": "El Dorado"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|603|item",
+   "e": "Lemuria"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|604|item",
+   "e": "Otuken"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|605|item",
+   "e": "Paititi"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|606|item",
+   "e": "Agartha"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|607|item",
+   "e": "Buyan"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|608|item",
+   "e": "Cantre'r Gwaelod"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|609|item",
+   "e": "Jomsborg"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|610|item",
+   "e": "Vineta"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|611|item",
+   "e": "Kitezh"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|612|item",
+   "e": "Kumari Kandam"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|613|item",
+   "e": "Llys Helig"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|614|item",
+   "e": "Quivira"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|615|item",
+   "e": "Cibola"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|616|item",
+   "e": "Ys"
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|0|item",
+   "e": " would starve in an orchard."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|1|item",
+   "e": " mistakes poisonous berries for safe ones."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|2|item",
+   "e": " can find obvious fruits hanging at eye level."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|3|item",
+   "e": " occasionally spots edible nuts after walking into the tree."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|4|item",
+   "e": " knows basic edible plants from deadly ones."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|5|item",
+   "e": " reliably finds food and useful materials in the wild."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|6|item",
+   "e": " navigates nature's bounty with seasoned expertise."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|7|item",
+   "e": " discovers patches of rare mushrooms that others overlook."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|8|item",
+   "e": " discovers rare herbs that most foragers miss entirely."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|9|item",
+   "e": " tracks game through terrain that confounds others."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|10|item",
+   "e": " finds valuable resources in the most unlikely places."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|11|item",
+   "e": " uncovers forgotten campsites with supplies still intact."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|12|item",
+   "e": " locates ancient caches hidden by long-dead travelers."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|13|item",
+   "e": " uncovers medicinal plants that can cure exotic ailments."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|14|item",
+   "e": " finds precious metals glinting in stream beds."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|15|item",
+   "e": " discovers lost trade routes marked by subtle wilderness signs."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|16|item",
+   "e": " discovers forgotten ruins filled with useful artifacts."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|17|item",
+   "e": " locates legendary ingredients spoken of only in whispers."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|18|item",
+   "e": " finds resources so rare that merchants weep with joy."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|19|item",
+   "e": " discovers springs whose water is pure enough to heal curses."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|20|item",
+   "e": " uncovers hidden treasures that others walk right past."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|21|item",
+   "e": " reads the land like an open book."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|22|item",
+   "e": " finds abundance even in the most barren wastelands."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|23|item",
+   "e": " forages resources that appear on no map and in no bestiary."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|24|item",
+   "e": " communes with nature to reveal its deepest secrets."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|25|item",
+   "e": " smells ripe berries three villages away and arrives before the birds."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|26|item",
+   "e": " finds the one ripe berry in a hundred leagues of thorn bushes."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|27|item",
+   "e": " fills two baskets from one bush and apologizes for the leftovers."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|28|item",
+   "e": " leads a whole expedition to water without ever looking at a map."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|29|item",
+   "e": " finds a hidden spring by listening to the thirst of the ground."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|30|item",
+   "e": " forages the rarest herbs while blindfolded and humming a tune."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|31|item",
+   "e": " knows every edible root within a day's walk by its smell alone."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|32|item",
+   "e": " finds ripe apples in midwinter and wonders why everyone is so surprised."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|33|item",
+   "e": " finds a full pantry in a forest everyone else called empty."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|34|item",
+   "e": " gathers enough berries to fill a wagon, then finds a second wagon."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|35|item",
+   "e": " harvests a season's worth of food in a single afternoon."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|36|item",
+   "e": " finds a feast where others find only dirt and stones."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|37|item",
+   "e": " can coax a full meal out of solid rock."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|38|item",
+   "e": " knows which mushrooms are edible by asking them politely."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|39|item",
+   "e": " gathers enough to feed the whole castle and still has room for dessert."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|40|item",
+   "e": " feeds a starving army from a single forgotten meadow."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|41|item",
+   "e": " makes famine-stricken villages forget what hunger ever was."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|42|item",
+   "e": " fills the royal granaries with nothing but what grows along the roadside."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|43|item",
+   "e": " gathers so much that the squirrels file formal complaints."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|44|item",
+   "e": " is followed by bears who hope to learn their methods."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|45|item",
+   "e": " is welcomed by forests that rearrange their fruit to be easier to reach."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|46|item",
+   "e": " harvests so bountifully that forest spirits leave offerings in thanks."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|47|item",
+   "e": " is said to have fed a kingdom through three winters from one walk in the woods."
+  },
+  {
+   "k": "FORAGING_SKILL_LABELS|flavor-foraging-skill.json|48|item",
+   "e": " finds food in such legendary quantities that a kingdom could live off one afternoon of their work."
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillBuilder|0",
+   "e": "B"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillBuilder|1",
+   "e": "u"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillBuilder|2",
+   "e": "i"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillBuilder|3",
+   "e": "l"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillBuilder|4",
+   "e": "d"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillBuilder|5",
+   "e": "e"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillBuilder|6",
+   "e": "r"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillBuilder|8",
+   "e": "s"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillBuilder|9",
+   "e": "k"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillBuilder|10",
+   "e": "i"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillBuilder|11",
+   "e": "l"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillBuilder|12",
+   "e": "l"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillForager|0",
+   "e": "F"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillForager|1",
+   "e": "o"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillForager|2",
+   "e": "r"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillForager|3",
+   "e": "a"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillForager|4",
+   "e": "g"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillForager|5",
+   "e": "e"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillForager|6",
+   "e": "r"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillForager|8",
+   "e": "s"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillForager|9",
+   "e": "k"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillForager|10",
+   "e": "i"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillForager|11",
+   "e": "l"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillForager|12",
+   "e": "l"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillWorker|0",
+   "e": "W"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillWorker|1",
+   "e": "o"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillWorker|2",
+   "e": "r"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillWorker|3",
+   "e": "k"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillWorker|4",
+   "e": "e"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillWorker|5",
+   "e": "r"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillWorker|7",
+   "e": "s"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillWorker|8",
+   "e": "k"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillWorker|9",
+   "e": "i"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillWorker|10",
+   "e": "l"
+  },
+  {
+   "k": "SKILL_NAMES|flavor-skill-names.json|skillWorker|11",
+   "e": "l"
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|0|title",
+   "e": "Error"
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|0|text",
+   "e": "This message should never be visible. Please report this bug."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|1|title",
+   "e": "Here we go again."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|1|text",
+   "e": "Day 100. My kingdom was destroyed by the great burn. And now the wine is gone, too!\n\n ...wait. I have a strange feeling as if I had been here before."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|2|title",
+   "e": "Third time is the charm."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|2|text",
+   "e": "Day 100. Again? The great burn, the empty wine cellar... this feels oddly familiar.\nNo, that's impossible. But why do I remember this exact moment?"
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|3|title",
+   "e": "I'm losing my mind."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|3|text",
+   "e": "Day 100. This is the fourth time I've stood in this cursed wine cellar after the great burn!\nEither I'm going mad, or something supernatural is keeping me trapped in this nightmare."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|4|title",
+   "e": "This can't be right."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|4|text",
+   "e": "Day 100. Something is terribly wrong here. The great burn happened... again? But I swear I've lived through this before.\nThe wine cellar, the ash-covered kingdom... I know what happens next."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|5|title",
+   "e": "I'm losing my mind."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|5|text",
+   "e": "Day 100. Welcome back!\nI am not going mad. Are you going mad? I am not going mad. Are you going mad? I am not..."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|6|title",
+   "e": "Methodical approach."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|6|text",
+   "e": "Day 100. Loop #7. Taking notes this time. Great burn: check. Wine gone: check. Kingdom destroyed: check.\nThere has to be a pattern, a way out of this temporal prison."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|7|title",
+   "e": "The search begins."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|7|text",
+   "e": "Day 100. If I'm doomed to repeat this day, I might as well explore every corner of what's left.\nMaybe the answer lies in the ashes of my kingdom."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|8|title",
+   "e": "Is this a clue?"
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|8|text",
+   "e": "Day 100. Found something interesting. A strange symbol carved into the stone beneath a barrel.\nIt wasn't there before the great burn... or was it?"
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|9|title",
+   "e": "Testing theories."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|9|text",
+   "e": "Day 100. Loop #10. Tried preventing the great burn by strength of mind.\nDidn't work. Woke up here anyway. The loop seems... inevitable."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|10|title",
+   "e": "Darker thoughts."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|10|text",
+   "e": "Day 100. What if I caused this? What if the great burn was my fault somehow?\nThe guilt is eating at me more than the repetition."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|11|title",
+   "e": "Embracing chaos."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|11|text",
+   "e": "Day 100. Screw it all! If nothing matters, why not burn down what's left myself?\nAt least then I'd be in control of something in this nightmare."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|12|title",
+   "e": "Moment of clarity."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|12|text",
+   "e": "Day 100. Had a revelation today. Maybe I'm not supposed to prevent the great burn.\nMaybe I'm supposed to understand why it happened in the first place."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|13|title",
+   "e": "Deep investigation."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|13|text",
+   "e": "Day 100. Loop #14... or #15? Spent the entire day trying to remember."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|14|title",
+   "e": "Acceptance and wisdom."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|14|text",
+   "e": "Day 100. I've made peace with my situation. Each loop teaches me something new.\nPerhaps this is not a prison, but a classroom."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|15|title",
+   "e": "One more time."
+  }
+ ]
+}

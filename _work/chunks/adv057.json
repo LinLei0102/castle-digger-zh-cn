@@ -1,0 +1,102 @@
+{
+ "id": "adv057",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|first-step-old-church|regular.0",
+   "e": "The church of Saint Louis greeted me with hollow echoes and crumbling arches. I discovered a modest pile of coins nestled in a forgotten corner — a small mercy amidst desolation. As I collected them, a shadow flickered at the edge of vision. The hairs on my neck rose. I left promptly, coins secured but unable to shake the feeling of being watched. Some things are better left undisturbed in these cursed times."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|first-step-old-church|bad.0",
+   "e": "The church ruins loomed through the fog like accusing fingers pointed at the heavens. A few tarnished coins lay scattered among the debris — hardly worth the journey. As I reached for them, eyes burned into my back. I spun to find nothing but dancing shadows. The coins felt cold in my palm, a paltry prize that carried the weight of unseen judgment. Some treasures cost more than their worth."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|first-step-old-church|found_person.0",
+   "e": "Just as [we] [were] about to leave, a person approached [us]. [He] introduced [himself] as [NAME], a [PROFESSION] by trade, and asked if [he] could join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|first-step-old-church|found_person_multiple.0",
+   "e": "Just as [we] [were] about to leave, a small group of people approached [us]. After talking for a while, some of them asked if they could join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|first-step-old-mill|preview",
+   "e": "Have a visit at the old mill. I might find some food there."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|first-step-old-mill|names.0",
+   "e": "Visit the Old Mill"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|first-step-old-mill|good.0",
+   "e": "The old mill stood broken against the magical fog, a crooked tooth in the jaw of the ruined landscape. Fortune smiled upon my scavenging — usable timber, salvageable metal, and a sack of stale flour hidden beneath collapsed millstones. Not a feast, perhaps, but enough to kindle hope. The mill had stopped grinding grain, but hadn’t stopped providing. A small victory against the hungry void the Great Burn had left behind."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|first-step-old-mill|regular.0",
+   "e": "The magical fog clung to the mill's shattered frame like a shroud. I pried loose a few planks of wood and bent pieces of metal from the wreckage. A small pouch of stale flour — barely enough to call a meal — completed my meager haul. The groaning timbers seemed to mock my efforts. Not much, but in these desperate times, even scraps have value. At least the rats hadn’t claimed it all."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|first-step-old-mill|bad.0",
+   "e": "Magical fog turned the mill's skeleton into a specter, barely recognizable as the heart of industry it once was. The wood I salvaged splintered at a touch; the metal pieces were more rust than iron. A handful of flour, stale and damp, was all that remained of its purpose. The fog seemed to consume my hope as I gathered these pitiful scraps. Even the mill's ghosts had abandoned this place."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|first-step-old-mill|found_person.0",
+   "e": "Just as [we] [were] about to leave, a person approached [us]. [He] introduced [himself] as [NAME], a [PROFESSION] by trade, and asked if [he] could join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|first-step-old-mill|found_person_multiple.0",
+   "e": "Just as [we] [were] about to leave, a small group of people approached [us]. After talking for a while, some of them asked if they could join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-treasure-hunt-2|preview",
+   "e": "Follow the clues found on the memorial column to a crumbled district beyond the Forlorn Market. Ancient silver may still lie buried there — if the mists or worse haven’t claimed it first."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-treasure-hunt-2|names.0",
+   "e": "Retrieve the Treasure"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-treasure-hunt-2|good.0",
+   "e": "[We] reached the shattered vault beneath the ruins, where the mists parted just long enough to reveal marble chests and broken merchant statues. As [we] prepared to extract the treasure, a gaunt figure appeared — robed, half-mad, muttering about theft.</p><p> [We] managed to calm him. In return he examined our gear, pointed with his finger, nodded once, and vanished into the fog. Apparently he was only interested in the marble and the broken statues, but not the silver. Good for him. We left the marble behind."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-treasure-hunt-2|bad.0",
+   "e": "The ruins yielded nothing but ash, mist, and the accusing gaze of a madman. He screamed about 'his stones' and chased [us] from the site, hurling rocks and curses. [We] left with nothing but bruises and unsettling questions."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-treasure-hunt-2|bad.1",
+   "e": "The path was a trap. [We] glimpsed someone in the haze — cloaked, furious, and definitely not pleased to see us. [We] barely escaped with our lives, and empty hands."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-treasure-hunt-2|bad.2",
+   "e": "Everything went wrong. The mist disoriented [us] and buried any chance of locating the treasure. Worse, [we] encountered a half-mad architect who accused [us] of 'tampering with his alignment'. He drove [us] off with strange devices and loud shrieking. It was a disaster."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-treasure-hunt-2|bad.3",
+   "e": "The ruins were a maze of collapsing stone and thick fog. The only thing [we] found was an angry man yelling at [us] about 'ruined architecture'. [We] left with sore feet and no treasure."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-treasure-hunt-2|bad.4",
+   "e": "The mist led [us] in circles, and all [we] found was a cranky old man waving a rusty tool at [us]. No treasure, just bad vibes."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-treasure-hunt-2|bad.5",
+   "e": "[We] thought [we] were on the right path, but the fog played tricks. A madman appeared, shrieking about 'disturbing his magnum opus'. [We] ran before he could throw any more rocks."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-treasure-hunt-2|bad.6",
+   "e": "[We] found no treasure. What [we] did find was a very irate old man who apparently owned the ruins. He wasn’t interested in treasure, just in yelling at [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-treasure-hunt-2|possibleRewardsBase.0.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-superlative-tomb|preview",
+   "e": "A narrow crack has opened in the volcanic slopes, revealing a hidden tomb beneath the fiery fields. Reports claim it is beyond magnificent. Probably exaggerated. Probably."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-superlative-tomb|names.0",
+   "e": "The Most Magnificent Tomb Ever Constructed™"
+  }
+ ]
+}

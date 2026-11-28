@@ -1,0 +1,16 @@
+{
+ "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-coal|good.0": "在一处被闪烁异常照亮的塌陷洞窟里，[we]遇到一块像打磨过的黑曜石般闪光的煤。那气味难以形容……其中一块被拿起时微微搏动，裹着烟气和雾。当然，[we]把它带了回来，如今它已失了大半光泽，可摸上去仍是温的，怎么擦也不弄脏手指。军需官坚持说，没人在看的时候它会哼歌。",
+ "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-coal|bad.0": "雾气变浓时，血液在血管里冻结。[We]赶在呼出的气变成霜之前勉强逃出。",
+ "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-coal|possibleRewardsBase.0.content": "</em>也<em>受了伤",
+ "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-coal|possibleRewardsBase.4.content": "两人中有一个疯了。这会影响书面报告。",
+ "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-stone|preview": "派两人深入雾中，调查那些反常事件的报告。理智堪忧。",
+ "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-stone|names.0": "调查反常事件",
+ "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-stone|names.1": "研究诡异现象",
+ "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-stone|names.2": "考察神秘异常",
+ "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-stone|names.3": "探究未解现象",
+ "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-stone|names.4": "试探不可能之物",
+ "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-stone|names.5": "解开奇异谜团",
+ "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-stone|good.0": "异常把[us]引到一簇悬浮的石头上，它们带着微弱的共振低低嗡鸣。明知不该，[we]还是架不住好奇，敲下了一些较小的碎片。离开最浓的雾之后，它们就不再漂浮了，可似乎仍会对某些声音产生古怪的反应。",
+ "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-stone|bad.0": "月光照到尖叫石时，它们便哀号起来，每一声尖啸都钻进[our]脑子里，引来裂开般的头痛。在那异样的声音把[us]彻底逼疯之前，[We]撤退了。",
+ "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-stone|possibleRewardsBase.3.content": "两人中有一个疯了。这会影响书面报告。"
+}

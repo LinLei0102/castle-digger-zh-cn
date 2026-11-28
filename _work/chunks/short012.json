@@ -1,0 +1,462 @@
+{
+ "id": "short012",
+ "cat": "short",
+ "units": [
+  {
+   "k": "PrefabBuildings|buildings.json|building-artificial-sun-2x2|description",
+   "e": "Twice the price, two-thirds the size. A magnificent testament to Your (slightly smaller) grandiosity! Underground farms next to this room will be capable of growing plants.<br/><br/>In addition, the hot core also allows one daring worker to break down regular stone into trace elements of ores. This is a very slow process."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-workshop-lifter|name",
+   "e": "Workshop Hub"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-workshop-lifter|description",
+   "e": "Reduces production time of all neighbouring rooms by +10%. Also unlocks more efficient recipes for these rooms that use up tools. Twice a day, each person who is assigned here will collect all resources from one neighbouring room."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-toolsmithy|name",
+   "e": "Toolsmithy"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-toolsmithy|description",
+   "e": "Produces tools from wood and iron."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock-addon-hardrock-2x2|name",
+   "e": "Huge Rock Formation"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock-addon-hardrock-2x2|description",
+   "e": "This huge rock formation is a nuisance. It is time-consuming to remove."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-chapel|name",
+   "e": "Chapel"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-chapel|description",
+   "e": "Unique building. All of your subjects are motivated to work faster as if they had their skill increased by 0.5 levels."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-storage-lifter|name",
+   "e": "Storage Hub"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-storage-lifter|description",
+   "e": "Neighbouring rooms have their storage capacity increased by +300%. Each additional identical bonus to a building has a reduced effectiveness. Twice a day, each person who is assigned here will collect all resources from one neighbouring room."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|empty|name",
+   "e": "Empty Hall"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|empty|description",
+   "e": "Empty hall. You can construct buildings here."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|tunnel-2x2|name",
+   "e": "Tunnel"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|tunnel-2x2|description",
+   "e": "Empty tunnel. You can construct buildings here."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|entrance|name",
+   "e": "Entrance"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|entrance|description",
+   "e": "If you want to go on adventures, construct a camp in the overworld."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-visitors-hall|name",
+   "e": "Visitor's Hall"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-visitors-hall|description",
+   "e": " A welcoming hall for guests, including traders and travelers. Visitors will arrive randomly once this building is constructed."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-school-forage|name",
+   "e": "Foragers' School"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-school-forage|description",
+   "e": "Unique building. Assign a master and students to train the forage skill. Students can never surpass the master.<br/><br/>The larger the difference in skill, the faster teaching goes."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-school-work|name",
+   "e": "Workers' School"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-school-work|description",
+   "e": "Unique building. Assign a master and students to train the work skill. Students can never surpass the master.<br/><br/>The larger the difference in skill, the faster teaching goes."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-smelter|name",
+   "e": "Smelter"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-smelter|description",
+   "e": "Smelts ore into ingots. Can smelt iron, silver and gold. Requires coal. Also reduces the production time of nearby metallurgy buildings by 10%."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-mushroom-farm|name",
+   "e": "Mushroom Farm"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-mushroom-farm|description",
+   "e": "Produces edible mushrooms. Not exactly delicious, but nutritious."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-bedroom|name",
+   "e": "Bedroom"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-bedroom|description",
+   "e": "A place to call home. Prevents tiredness. The subject that lives here has 1 denar of rent deducted from their wages."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock-addon-ruins-1|name",
+   "e": "Ruins"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock-addon-ruins-1|description",
+   "e": "You discovered the Sunken Vault. Do you dare to enter?"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock-addon-ruins-3|name",
+   "e": "Ruins"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock-addon-ruins-3|description",
+   "e": "You discovered the Ruins of the Deep. Do you dare to enter?"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock-addon-ruins-2|name",
+   "e": "Ruins"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock-addon-ruins-2|description",
+   "e": "You discovered the Forgotten Hollow. Do you dare to enter?"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock-addon-ruins-5|name",
+   "e": "Ruins"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock-addon-ruins-5|description",
+   "e": "You discovered the Blackened Reliquary. Do you dare to enter?"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock-addon-ruins-4|name",
+   "e": "Ruins"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock-addon-ruins-4|description",
+   "e": "You discovered the Buried Bastion. Do you dare to enter?"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock-addon-mushroom|name",
+   "e": "Wild Mushrooms"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock-addon-mushroom|description",
+   "e": "Wild mushrooms. Probably edible. Dig them up."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock-addon-ruins-6|name",
+   "e": "Ruins"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock-addon-ruins-6|description",
+   "e": "You discovered the Echoing Crypts. Do you dare to enter?"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-debug5|name",
+   "e": "test 3x2"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-debug5|description",
+   "e": "Debug-Test"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-storage|name",
+   "e": "Storage Room"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-storage|description",
+   "e": "Neighbouring rooms have their storage capacity increased by +300%. Each additional identical bonus to a building has a reduced effectiveness."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-infinite-iron-ore|name",
+   "e": "Ironheart Orb"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-infinite-iron-ore|description",
+   "e": "An ancient and unending source of iron ore. Requires no workers, but must be placed next to an artificial sun. Bonus production if placed in great depths."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-debug1|name",
+   "e": "test 3x3"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-debug1|description",
+   "e": "Debug-Test"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-farmstead|name",
+   "e": "Farmstead"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-farmstead|description",
+   "e": "Produces food. Requires artificial sunlight."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-debug3|name",
+   "e": "test 1x3"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-debug3|description",
+   "e": "Debug-Test"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-debug2|name",
+   "e": "test 2x3"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-debug2|description",
+   "e": "Debug-Test"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock-addon-hardrock|name",
+   "e": "Huge Rock"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock-addon-hardrock|description",
+   "e": "This huge rock is a nuisance. It is time-consuming to remove."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-debug4|name",
+   "e": "test 2x2"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-debug4|description",
+   "e": "Debug-Test"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-infinite-gold-ore|name",
+   "e": "Goldflare Orb"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-infinite-gold-ore|description",
+   "e": "An ancient and unending source of gold ore. Requires no workers, but must be placed next to an artificial sun. Bonus production if placed in great depths."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|tunnel|name",
+   "e": "Tunnel"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|tunnel|description",
+   "e": "Empty tunnel. You can construct buildings here."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-collector-coal|name",
+   "e": "Coal Collector"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-collector-coal|description",
+   "e": "Workers leave your castle and collect coal from the overworld. Since my kingdom burned down, there is more than enough of it. Forage skill increases yield."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-school-build|name",
+   "e": "Builders' School"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-school-build|description",
+   "e": "Unique building. Assign a master and students to train the build skill. Students can never surpass the master.<br/><br/>The larger the difference in skill, the faster teaching goes."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-adventurers-guild|name",
+   "e": "Explorers' Guild"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-adventurers-guild|description",
+   "e": "Unique building. All of your subjects are outfitted to forage more efficiently as if they had their skill increased by 0.5 levels. Also increases the maximum supported concurrent adventures."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-lifter|name",
+   "e": "Lifter"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-lifter|description",
+   "e": "Twice a day, each person who is assigned here will collect all resources from one neighbouring room."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-workshop|name",
+   "e": "Workshop"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-workshop|description",
+   "e": "Reduces production time of all neighbouring rooms by +10%. Also unlocks more efficient recipes for these rooms that use up tools."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-sheepfold|name",
+   "e": "Sheepfold"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-sheepfold|description",
+   "e": "Produces textiles. Requires food and artificial sunlight."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock|name",
+   "e": "Rock"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock|description",
+   "e": "Dig here to expand your castle."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-tavern|name",
+   "e": "Tavern"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-tavern|description",
+   "e": "Unique building. All of your subjects are motivated to work faster as if they had their skill increased by 0.5 levels. Also comes with three rentable rooms for your subjects."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-artificial-sun|name",
+   "e": "Artificial Sun"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-artificial-sun|description",
+   "e": "A magnificent testament to Your grandiosity! Underground farms next to this room will be capable of growing plants.<br/><br/>In addition, the hot core also allows one daring worker to break down regular stone into trace elements of ores. This is a very slow process."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|empty-1x2|name",
+   "e": "Empty Hall"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|empty-1x3|name",
+   "e": "Empty Hall"
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|0|item",
+   "e": " should never be allowed near construction sites."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|1|item",
+   "e": " can stack stones without them immediately falling."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|2|item",
+   "e": " trips over their own blueprints but means well."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|3|item",
+   "e": " knows which end of a hammer to hold."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|4|item",
+   "e": " can construct basic walls that mostly stay upright."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|5|item",
+   "e": " builds solid structures that pass inspection."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|6|item",
+   "e": " creates sturdy homes that neighbors admire."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|7|item",
+   "e": " constructs reliable buildings with proper foundations."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|8|item",
+   "e": " designs clever layouts that maximize space efficiently."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|9|item",
+   "e": " builds structures that withstand fierce storms."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|10|item",
+   "e": " raises dwellings that become the envy of the district."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|11|item",
+   "e": " builds houses so fine that nobles ask for the architect's name."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|12|item",
+   "e": " raises buildings that become local landmarks."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|13|item",
+   "e": " constructs masterpieces that make other masons weep with pride."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|14|item",
+   "e": " builds monuments that define the city skyline."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|15|item",
+   "e": " builds with such skill that apprentices travel leagues just to watch."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|16|item",
+   "e": " creates architectural marvels that inspire songs and legends."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|17|item",
+   "e": " constructs impossibly intricate stonework with perfect precision."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|18|item",
+   "e": " raises edifices so beautiful that birds alter their migration to admire them."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|19|item",
+   "e": " shapes stone like clay and timber like silk."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|20|item",
+   "e": " builds structures so perfect that earthquakes politely go around them."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|21|item",
+   "e": " constructs wonders that make other architects question their career."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|22|item",
+   "e": " builds with such mastery that mountains lean in to watch."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|23|item",
+   "e": " builds cathedrals so grand that the faithful arrive early just to stand in the doorway."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|24|item",
+   "e": " constructs buildings that grow stronger with age and hum lullabies to residents."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|25|item",
+   "e": " builds towers that pierce the clouds and politely ask the gods to move aside."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|26|item",
+   "e": " builds bridges so graceful that rivers slow down to admire them."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|27|item",
+   "e": " constructs fortresses that enemy armies surrender to out of respect."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|28|item",
+   "e": " raises palaces so splendid that kings quietly resign themselves to living in huts."
+  }
+ ]
+}

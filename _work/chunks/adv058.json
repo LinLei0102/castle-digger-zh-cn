@@ -1,0 +1,102 @@
+{
+ "id": "adv058",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-superlative-tomb|good.0",
+   "e": "Following a narrow fissure beneath the fiery fields, [we] discovered what every inscription unanimously described as the <em>Most Supreme, Most Magnificent, Most Perfect, Most Absolutely Unparalleled Tomb Ever Constructed in the Entire History of Everything Forever</em>. It belonged to Queen <em>Zeta² Reticuli</em>, whose list of honorifics required several dedicated corridors and a helpful index. Every wall insisted it was the greatest wall ever built. Every column claimed to be the finest column ever carved. One plaque proudly proclaimed itself to be the greatest plaque in existence, while the next plaque confidently corrected it. According to the endless inscriptions, the queen had been entombed together with the 222 greatest, wisest, strongest, richest, fastest, smartest, kindest, bravest, most fashionable, most cultured, most decorated, and generally most superior people of her civilization, all sealed inside forever so they could continue being the best at serving the best. The treasury allegedly contained every coin, jewel, crown, masterpiece and precious object from an earlier age — enough wealth to purchase entire continents several times over and <em>at least 70KB</em>. Unfortunately, after countless centuries, all that remained were enormous mountains of rather ordinary-looking metal. Apparently, inflation eventually reaches even eternity. <em>The lone and level sands stretch far away</em>, another most self-referential plaque states. [We] wisely departed... Frankly, Your Majesty, [we] simply didn't have enough remaining lifespan to finish reading them."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-superlative-tomb|bad.0",
+   "e": "The inscriptions repeatedly directed [us] toward the <em>Most Supreme, Most Magnificent, Most Absolutely Obvious Entrance Ever Conceived</em>. Unfortunately, every doorway [we] found proudly declared itself to be exactly that. After inspecting 147 <em>Official Main Entrances</em>, 83 <em>Grand Supreme Main Entrances</em>, 29 <em>Even Grander Supreme Main Entrances</em>, and one <em>Temporary Permanent Main Entrance</em>, [we] reluctantly concluded that none of them actually led inside."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-superlative-tomb|bad.1",
+   "e": "Every monument in the fiery fields proudly announced that the tomb lay <em>'Just Beyond This Most Distinguished Marker.'</em> Every marker pointed toward another, even more distinguished marker. After several exhausting hours, [we] realized the entire mountain was covered in increasingly prestigious signposts leading exclusively to one another. The builders had apparently considered wayfinding beneath the dignity of the greatest Queen that ever existed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-superlative-tomb|bad.2",
+   "e": "The tomb's architects clearly believed that ordinary entrances were for ordinary Queens. [We] located the Greatest Staircase Ever Built, the Finest Vestibule Ever Designed, the Most Glorious Antechamber Ever Conceived, and the Most Prestigious Hallway Ever Hallwayed. None of them connected to the actual tomb. [We] returned home convinced that the builders had hidden the entrance simply so they could claim it was the world's most exclusive entrance."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-superlative-tomb|bad.3",
+   "e": "After days of searching beneath the fiery fields, [we] finally found a magnificent marble plaque proclaiming: <em>'Congratulations! You Have Reached the Most Spectacular Entrance in All of Creation.'</em> Beneath it stood another plaque explaining that the real entrance had been relocated to an even more spectacular entrance several centuries earlier. [We] never did find that one."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-superlative-tomb|found_person.0",
+   "e": "Within the tomb's absurdly prestigious Hall of Supreme Ceremonial Prestige, [we] encountered [NAME], a bewildered [PROFESSION] who had spent weeks trying to determine whether the inscriptions were satire or sincere. [He] admitted defeat and gladly joined [our] expedition before another corridor declared itself the greatest corridor ever corridored."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-superlative-tomb|found_person_multiple.0",
+   "e": "[We] found an entire expedition of scholars trapped in the Royal Archive of Hyperbolic Excellence. After reading thousands of increasingly self-important inscriptions, they concluded the builders had either possessed limitless confidence or limitless free time. Grateful to see daylight again, they eagerly joined [our] settlement."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|preview",
+   "e": "Search through abandoned workshops for valuable tools, wood scraps, and textiles."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|names.0",
+   "e": "Explore Abandoned Workshops"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|names.1",
+   "e": "Search the Deserted Workshops"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|names.2",
+   "e": "Visit the Old Carpenter`s Workshop"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|good.0",
+   "e": "Dust-draped workshops beckoned with forgotten potential. Behind a hidden panel, [we] discovered a cache of master craftsman tools preserved since the Burn. Bolts of untouched fabric and seasoned timber completed our prize. These perfectly maintained resources will transform our capabilities below ground."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|good.1",
+   "e": "The abandoned guild workshops stood silent — until [we] pried open sealed storerooms. Inside lay pristine toolsets and quality materials untouched by scavengers. The textile rolls and cured lumber will revolutionize our crafting abilities. Sometimes the greatest treasures hide in plain sight."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|good.2",
+   "e": "Beyond collapsed entryways, the workshops revealed their secrets. A sealed chamber protected by ancient locks contained exquisite tools and premium materials. The quality textiles and aged wood pieces will elevate our crafting endeavors immeasurably. The guilds' loss is our salvation."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|good.3",
+   "e": "The abandoned workshops were a goldmine! [We] uncovered pristine tools, neatly stacked timber, and textiles untouched by time. It’s like the guilds left in a hurry, leaving everything behind for us."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|good.4",
+   "e": "[We] stumbled upon a secret stash in the workshops, hidden behind dusty walls. Perfect tools, soft fabric rolls, and aged timber. [We] feel like treasure hunters, and this haul will certainly upgrade our work down below."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|good.5",
+   "e": "Beneath layers of dust, [we] found a hidden gem: well-preserved tools and premium materials. It’s a miracle the guilds left these behind! [We] return with resources that will make crafting feel like a luxury."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|good.6",
+   "e": "[We] struck gold! Perfect tools, pristine fabric, and timber — like they were waiting just for us."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|good.7",
+   "e": "A hidden cache in the workshop gave [us] everything [we] needed. Tools, textiles, and wood. The guilds were generous after all."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|good.8",
+   "e": "The workshop’s secrets didn’t disappoint. [We] found well-maintained tools and fabrics, a win for our efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|good.9",
+   "e": "Old guild stashes delivered! A trove of tools and fresh timber, enough to make any craftsman jealous."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|good.10",
+   "e": "[We] hit the jackpot! Fresh wood, quality textiles, and pristine tools. Someone must’ve forgotten this stash."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|good.11",
+   "e": "In the rubble, [we] found treasure: unused tools, premium textiles, and enough timber to build a castle."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|good.12",
+   "e": "The workshops gave up their secrets — tools and timber, untouched by time, ready to be used."
+  }
+ ]
+}

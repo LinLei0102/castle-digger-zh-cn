@@ -1,0 +1,110 @@
+{
+ "id": "adv093",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-2|good.0",
+   "e": "Beneath partially collapsed stones, [we] discovered an ancient crypt where several souls had sought shelter. Their ash-covered footwear told a silent tale of escape, yet their bodies showed no wounds — they simply fell asleep eternally. A tattered journal recovered nearby might explain these mysterious deaths, but as [we] examined it, the illustrations began to shimmer and dissolve into misty dust before [our] astonished eyes. Could this peculiar phenomenon connect to the abandoned village's strange occurrences? [We] must retrace these poor souls' final journey to uncover the truth."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-2|bad.0",
+   "e": "The crypt's oppressive atmosphere repelled [our] every attempt at exploration, Sire. A draining force sapped [our] strength the deeper [we] ventured, and the heavily obstructed entrance nearly claimed two of [our] party. [We] retreated empty-handed, the secrets of those who sought refuge after the Great Burn remaining locked in darkness."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-2|bad.1",
+   "e": "Ancient wards and cunning traps rendered the crypt impenetrable, Your Majesty. Each attempt to breach its defenses left [us] more battered and disheartened. [We] return empty-handed, haunted by whispers of untold stories forever lost to time."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-2|bad.2",
+   "e": "A bone-chilling presence pervaded the ancient burial chamber. As [we] ventured inward, [our] torches inexplicably died, plunging [us] into impenetrable darkness that forced [our] retreat. The crypt's defenses proved insurmountable, leaving [us] with nothing but bruised bodies and wounded pride."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-2|found_person.0",
+   "e": "While delving into the crypt, [we] came across a [PROFESSION] named [NAME], who had been studying this ancient resting place. [He] eagerly joined [our] efforts, bringing valuable insights to [our] investigation."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-2|found_person.1",
+   "e": "Exploring the crypt's depths, [we] encountered a [PROFESSION] named [NAME], who had been seeking the truth behind the deaths here. [He] willingly joined [our] expedition, contributing [his] knowledge and skills."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-2|found_person.2",
+   "e": "A solitary figure, a [PROFESSION] named [NAME], approached [us], drawn by the mysteries of this forgotten crypt. [He] agreed to lend [his] expertise to [our] quest, bolstering [our] team."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-2|found_person_multiple.0",
+   "e": "In the shadowed corners of the crypt, [we] discovered a small group of scholars, all intent on unraveling its secrets. After some negotiation, they consented to accompany [us], pooling their insights to aid [our] investigation."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-2|found_person_multiple.1",
+   "e": "Deep within the crypt's labyrinth, [we] came across several individuals who had been independently exploring this place. United by [our] common purpose, they joined [our] expedition, bringing their collective knowledge to bear."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-2|found_person_multiple.2",
+   "e": "A band of intrepid explorers, drawn to the crypt's mysteries, agreed to cast their lot with [our group]. Impressed by [our] determination, they pledged their support, adding their varied skills and experiences to [our] quest."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-2|possibleRewardsBase.0.content",
+   "e": "Have some scouts retrace the route these people took"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-3|preview",
+   "e": "Brave the twisted, ash-choked forest, where the very fabric of nature seems to have been warped by unseen forces."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-3|names.0",
+   "e": "Explore the Ashen Forest"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-3|good.0",
+   "e": "Towering, gnarled structures of ash have replaced what once were verdant trees in the haunted forest [we] explored. Thick, unnatural fog shrouded the horizon as [we] advanced, with flora and fauna becoming increasingly bizarre and unsettling. Surprisingly, a small swamp lay hidden at the forest's heart, concealing the remains of an ancient temple with architecture so warped it seemed reality itself had twisted. Whatever cataclysm struck here irrevocably disrupted the natural order. [We] found no traces of human life, only the eerie silence of a transformed world. The presence of water in this ashen wasteland remains a perplexing mystery."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-3|bad.0",
+   "e": "The ashen forest defied comprehension, Your Majesty. The deeper [we] ventured, the more the landscape shifted and warped around [us], until [we] became hopelessly disoriented. No signs of habitation or clues about the forest's transformation revealed themselves. This otherworldly place guards its secrets behind veils of confusion and misdirection."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-3|bad.1",
+   "e": "Twisted abominations stalked [us] through the fog-shrouded forest, Sire. These nightmare creatures forced [us] to abandon the mission and flee for [our] lives. The ashen woods jealously guard their secrets, and [we] return with nothing but terrifying tales of a landscape warped beyond recognition."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-3|bad.2",
+   "e": "An otherworldly silence engulfed [us] upon entering the forest. [Our] calls went unheard, and [we] soon found [ourselves] separated and bewildered in the ash-choked wilderness. The oppressive atmosphere addled [our] minds, making it impossible to discern truth from hallucination. [We] failed you, Majesty."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-3|found_person.0",
+   "e": "While navigating the twisted, ash-choked forest, [we] discovered a [PROFESSION] named [NAME], who had been studying these bizarre phenomena. [He] eagerly joined [our] efforts, bringing valuable insights to [our] investigation."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-3|found_person.1",
+   "e": "A [PROFESSION] named [NAME] approached [us], drawn by the mysteries of this warped woodland. [He] pledged to lend [his] expertise, determined to uncover the truth behind the forest's transformation."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-3|found_person.2",
+   "e": "Amidst the eerie fog, [we] encountered a solitary figure, a [PROFESSION] named [NAME], who had been tirelessly searching for answers. [He] agreed to join [our] expedition, adding [his] knowledge to [our] quest."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-3|found_person_multiple.0",
+   "e": "Sheltering from the strange forest, [we] stumbled upon a group of scholars, all seeking to understand what had befallen this once-verdant land. After some persuasion, they agreed to pool their findings with [ours], strengthening [our] expedition."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-3|found_person_multiple.1",
+   "e": "Deep within the distorted woodland, [we] discovered several individuals who had been separately exploring the ruins of an ancient temple. United by [our] shared goal, they joined [our] party, bringing their collective expertise to bear."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-3|found_person_multiple.2",
+   "e": "A small band of explorers, all drawn to unravel the secrets of this ashen forest, agreed to cast their lot with [ours]. Impressed by [our] determination, they pledged their support, adding their varied skills to [our] quest."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-3|possibleRewardsBase.0.content",
+   "e": "We will investigate this further"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-4|preview",
+   "e": "Investigate the submerged ruins of an ancient coastal city, uncovering evidence of a catastrophic flooding event."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-4|names.0",
+   "e": "Investigate the Sunken City"
+  }
+ ]
+}

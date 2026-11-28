@@ -1,0 +1,534 @@
+{
+ "id": "short021",
+ "cat": "short",
+ "units": [
+  {
+   "k": "PrefabPersons|person-male.json|male-26|flavorText",
+   "e": "A soft-spoken apiarist who tended beehives and harvested golden honey. You found him still tending to empty hives and listening for buzzing that never came."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-27|name",
+   "e": "Siegfried"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-27|profession",
+   "e": "Fisher"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-27|flavorText",
+   "e": "A skilled fisher who cast nets and lines into clear running waters. You have no use for a man of his trade, but he still expects fair payment."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-28|name",
+   "e": "Wolfgang"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-28|profession",
+   "e": "Saddler"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-28|flavorText",
+   "e": " A saddler who claims the leather speaks to him—usually in rhyme. His harnesses are exquisite, if you ignore the giggling."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-29|name",
+   "e": "Eberhard"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-29|profession",
+   "e": "Tanner"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-29|flavorText",
+   "e": "A grim tanner who measures his work in layers of silence. He insists some hides must never be named, nor stitched by moonlight."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-30|name",
+   "e": "Heinrich"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-30|profession",
+   "e": "Candlemaker"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-30|flavorText",
+   "e": "A steady candlemaker who molded wax into sources of gentle light. He expects fair payment for illuminating this world of endless shadow."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-31|name",
+   "e": "Otto"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-31|profession",
+   "e": "Armorer"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-31|flavorText",
+   "e": "A gruff armorer who sharpens tools in his sleep and mutters battle prayers to rivets. Pay him well, or his hammer grows forgetful."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-32|name",
+   "e": "Sebastian"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-32|profession",
+   "e": "Baker"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-32|flavorText",
+   "e": "A cheerful baker who dreams of bread kingdoms and buttered diplomacy. He deserts his oven the moment hunger dethrones his patience."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-33|name",
+   "e": "Tobias"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-33|profession",
+   "e": "Carpenter"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-33|flavorText",
+   "e": "A skilled carpenter who built everything from coffins to cradles with equal care."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-34|name",
+   "e": "Vincent"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-34|profession",
+   "e": "Clocksmith"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-34|flavorText",
+   "e": "A meticulous man who claims time is a beast best fed. He abandons his clocks only for breakfast, second breakfast, luncheon, tea, supper, dinner, and anything that crunches."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-35|name",
+   "e": "Roderick"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-35|profession",
+   "e": "Chancellor"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-35|flavorText",
+   "e": "A melancholy chancellor who once advised kings on matters of state and law. He is a man of morality and dignity."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-36|name",
+   "e": "Frederick"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-36|profession",
+   "e": "Cobbler"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-36|flavorText",
+   "e": "A patient cobbler who stitched leather boots that lasted through any weather. The only thing that can really get to him is hunger."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-37|name",
+   "e": "Hermann"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-37|profession",
+   "e": "Draper"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-37|flavorText",
+   "e": "A fastidious draper who sold fine cloth to merchants and nobles alike. Nowadays, food is the most important commodity to him."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-38|name",
+   "e": "Leonard"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-38|profession",
+   "e": "Glover"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-38|flavorText",
+   "e": "A nimble but well-fed glover who stitched fine leather gloves for delicate hands. After the great burn he quickly became a skilled fighter."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-39|name",
+   "e": "Richard"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-39|profession",
+   "e": "Herald"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-39|flavorText",
+   "e": "A loud herald who proclaimed royal decrees with booming voice and ceremony. He now announces the end times to audiences that no longer listen."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-40|name",
+   "e": "Isaak"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-40|profession",
+   "e": "Manservant"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-40|flavorText",
+   "e": "A melancholy manservant who tended to his master’s every need with quiet efficiency. You found him still polishing boots of long dead customers."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-41|name",
+   "e": "Emercho"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-41|profession",
+   "e": "Jeweler"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-41|flavorText",
+   "e": "A skilled jeweler who set precious stones in rings and necklaces for the wealthy. Now his craft is in very low demand."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-42|name",
+   "e": "Arthur"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-42|profession",
+   "e": "Locksmith"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-42|flavorText",
+   "e": "A clever locksmith who crafted keys and mechanisms to secure noble treasures. He abandons his picks when hunger unlocks his resolve to flee."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-43|name",
+   "e": "Louis"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-43|profession",
+   "e": "Mason"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-43|flavorText",
+   "e": "A strong mason who laid stones into walls that stood for generations. His appetite for food rivals his appetite for building lasting monuments."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-44|name",
+   "e": "Hans"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-44|profession",
+   "e": "Messenger"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-44|flavorText",
+   "e": "A swift messenger who carried letters and parcels across dangerous roads. He only abandons his route when his empty belly outweighs his sense of duty."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-45|name",
+   "e": "Victor"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-45|profession",
+   "e": "Potter"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-45|flavorText",
+   "e": "A patient potter who shaped clay into vessels both beautiful and practical. His growing hunger sometimes made him consider eating his own ceramic bowls."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-46|name",
+   "e": "Lucas"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-46|profession",
+   "e": "Cordmaker"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-46|flavorText",
+   "e": "A sturdy cordmaker who twisted hemp into rope strong enough for any task. When food got scarce he quickly developed fighting skills."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-47|name",
+   "e": "Joseph"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-47|profession",
+   "e": "Groom"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-47|flavorText",
+   "e": "A devoted groom who brushed coats until they gleamed and knew every horse’s temperament. You’ve heard people say that he now grooms rats hidden somewhere in the castle."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-48|name",
+   "e": "Geoffrey"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-48|profession",
+   "e": "Carter"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-48|flavorText",
+   "e": "A reliable carter who hauled goods in his wagon across muddy roads. He learned how to fights bandits a long time ago."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-49|name",
+   "e": "Hubert"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-49|profession",
+   "e": "Vintner"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-49|flavorText",
+   "e": "A cheerful vintner who tended grapevines and pressed them into fine wine. You wouldn’t want to get on his bad side, though."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-50|name",
+   "e": "Clement"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-50|profession",
+   "e": "Wheelwright"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-50|flavorText",
+   "e": "A skilled wheelwright who built cart wheels that rolled smooth and true. He promises to outfit your many adventures if given the right tools."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-51|name",
+   "e": "Alphonse"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-51|profession",
+   "e": "Apothecary"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-51|flavorText",
+   "e": "A learned apothecary who mixed healing potions with precise measurements. His knowledge of herbs and poisons makes him equally dangerous and valuable."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-52|name",
+   "e": "Schelm"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-52|profession",
+   "e": "Brewmaster"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-52|flavorText",
+   "e": "A boisterous brewmaster who crafted ales that could fell a giant. His barrels now ferment darker brews from questionable ingredients."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-53|name",
+   "e": "Rolfe"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-53|profession",
+   "e": "Drover"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-53|flavorText",
+   "e": "A weathered drover who learned by fighting wolves. He seems quite capable, but claims to be too far gone to learn anything new since ...\"the incident\"."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-54|name",
+   "e": "Theodore"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-54|profession",
+   "e": "Cartographer"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-54|flavorText",
+   "e": "A meticulous cartographer who mapped unknown territories with scholarly precision. His charts now document the geography of a ruined world."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-55|name",
+   "e": "Jerome"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-55|profession",
+   "e": "Cleric"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-55|flavorText",
+   "e": "A devout cleric who performed sacred rites and tended to souls. He refuses to abandon his principles even as heaven stays silent."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-56|name",
+   "e": "Quentin"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-56|profession",
+   "e": "Furrier"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-56|flavorText",
+   "e": "A skilled furrier who worked with the finest pelts and hides. Now he hunts whatever creatures still roam the wasteland."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-57|name",
+   "e": "Benedict"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-57|profession",
+   "e": "Glassblower"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-57|flavorText",
+   "e": "A patient glassblower who shaped delicate vessels from molten sand. His art brings fragile beauty to a shattered world."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-58|name",
+   "e": "Peter"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-58|profession",
+   "e": "Oil Miller"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-58|flavorText",
+   "e": "A steady oil miller who pressed seeds into precious cooking oils. Every drop of fat now means the difference between life and death."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-59|name",
+   "e": "Ambrose"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-59|profession",
+   "e": "Havener"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-59|flavorText",
+   "e": "A melancholy havener who managed harbor operations and ship repairs. How did he end up in your kingdom? You never had a haven..."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-60|name",
+   "e": "Detmud"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-60|profession",
+   "e": "Hayward"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-60|flavorText",
+   "e": "A diligent hayward who supervised common lands and livestock. For a long time he still tended fields where nothing grew but ash and bone."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-61|name",
+   "e": "Julian"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-61|profession",
+   "e": "Headsman"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-61|flavorText",
+   "e": "A grim headsman who carried out executions with professional detachment. His axe now serves more practical purposes."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-62|name",
+   "e": "Hinz"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-62|profession",
+   "e": "Bailiff"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-62|flavorText",
+   "e": "A pragmatic bailiff who enforced legal orders and collected debts. Justice means little when survival is the only law."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-63|name",
+   "e": "Cuno"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-63|profession",
+   "e": "Illuminator"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-63|flavorText",
+   "e": "A careful illuminator who decorated manuscripts with gold and colored inks. His artistic eye finds beauty in the strangest places."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-64|name",
+   "e": "Dietrich"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-64|profession",
+   "e": "Ironmonger"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-64|flavorText",
+   "e": "A sturdy ironmonger who traded in metal tools and hardware. Now he tries to salvage whatever he can find from scraps."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-65|name",
+   "e": "Maximilian"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-65|profession",
+   "e": "Judge"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-65|flavorText",
+   "e": "An educated judge who weighed evidence and pronounced verdicts. His wisdom helps navigate disputes in this broken world. Or so he claims."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-66|name",
+   "e": "Bruno"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-66|profession",
+   "e": "Lapidary"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-66|flavorText",
+   "e": "A precise lapidary who cut and polished precious stones. He often searches ruins for gems among the rubble."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-67|name",
+   "e": "Matthias"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-67|profession",
+   "e": "Leatherworker"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-67|flavorText",
+   "e": "A skilled leatherworker who specialised in crafting gloves. His real passion is his perpetual search for the perfect tea recipe, though."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-68|name",
+   "e": "Harold"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-68|profession",
+   "e": "Librarian"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-68|flavorText",
+   "e": "A learned librarian who catalogued knowledge in great halls of learning. He mourns every book lost to the flames."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-69|name",
+   "e": "Bernard"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-69|profession",
+   "e": "Mariner"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-69|flavorText",
+   "e": "Rumors say Bernard escaped a sea-witch’s curse by giving up his name. No one’s sure what that would even mean."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-70|name",
+   "e": "Stephen"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-70|profession",
+   "e": "Marshal"
+  }
+ ]
+}

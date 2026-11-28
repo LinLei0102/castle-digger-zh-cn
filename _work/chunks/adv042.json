@@ -1,0 +1,66 @@
+{
+ "id": "adv042",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-tarte|regular.0",
+   "e": "A pungent aroma wafted from the direction of the old cubbyhole, drawing [our] attention. Was it the smell of adventure, or just some forgotten cheese? Either way, [we] knew [we] had to investigate. [We] discovered Tarte in the cubbyhole, surrounded by strange gadgets. 'Oh, you're not the one I was expecting,' he said, looking disappointed. He halfheartedly pointed at the walls, mumbling directions, until he got to the fourth wall. His eyes lit up as he looked past [us], directly at... you? 'Ah, there you are! The one with the real control!' [We] emerged from the cubbyhole with Tarte, who kept making odd comments about 'game balance' and 'narrative pacing'. He joined [our] party, promising to 'keep an eye on the player'. [We] just hoped he wouldn't make a habit of talking to thin air."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-tarte|regular.1",
+   "e": "The castle staff had been complaining about a mysterious odor coming from the cubbyhole. As [we] approached, [we] couldn't help but wonder if [we] were walking into another 'fetch the air freshener' side quest. The cubbyhole contained a disheveled man named Tarte, who seemed to be in the middle of an existential crisis. 'Let me show you the boundaries of our reality,' he sighed, pointing listlessly at each wall. When he got to the fourth wall, he perked up, looking straight at... wait, is he looking at you, the player? 'Finally, someone who might understand!' Tarte accompanied [us] out of the cubbyhole, muttering about 'breaking genre conventions' and 'subverting player expectations'. He seemed disappointed that [we] couldn't see what he saw, but decided to join [us] anyway. 'Someone needs to be the bridge between worlds,' he sighed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-tarte|regular.2",
+   "e": "'I swear, if this is another goblin infestation...' [We] muttered, following [our] nose to the old cubbyhole. Little did [we] know, [we] were about to get a whiff of something far stranger than [we] could imagine. Tarte greeted [us] in the cubbyhole with a lukewarm welcome. 'Another NPC? Fine, let's get this over with,' he grumbled, half-heartedly pointing at the walls. 'North, East, South, and... oh?' His demeanor changed as he looked past [us], right at you, the player. 'Now that's interesting. Someone's pulling the strings!' As [we] left the cubbyhole, Tarte tagged along, continually glancing at something over [our] shoulder. 'I'll come with you,' he said. 'Someone needs to make sure the player doesn't sequence break or use cheat codes.' [We] nodded politely, wondering if all that cheese had gone to his head."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-tarte|bad.0",
+   "e": "A pungent aroma wafted from the direction of the old cubbyhole, drawing [our] attention. Was it the smell of adventure, or just some forgotten cheese? Either way, [we] knew [we] had to investigate. [We] found Tarte in the cubbyhole, but he seemed to be in a world of his own. He kept pointing at the walls and talking to them, completely ignoring [our] presence. When he got to the fourth wall, he stared intently at a spot just over [our] shoulder, but [we] couldn't see anything there. [We] decided it was best to leave Tarte in the cubbyhole. As [we] closed the door, [we] could have sworn [we] heard him shout, 'Fine! I'll start my own game! With blackjack! And hookers!' Some mysteries are best left unsolved."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-tarte|bad.1",
+   "e": "The castle staff had been complaining about a mysterious odor coming from the cubbyhole. As [we] approached, [we] couldn't help but wonder if [we] were walking into another 'fetch the air freshener' side quest. The cubbyhole was empty except for a man named Tarte, who was engaged in a heated argument with the walls. He pointed accusingly at each one, spouting nonsense about 'players' and 'fourth walls'. When he got to the last wall, he tried to grab something invisible, failing miserably. [We] began to worry about his mental state. Concluding that Tarte was a few cards short of a full deck, [we] made [our] excuses and left. As [we] walked away, [we] heard him yell, 'You can't just rage quit like this! I haven't even explained the crafting system yet!' [We] quickened [our] pace."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-tarte|bad.2",
+   "e": "'I swear, if this is another goblin infestation...' [We] muttered, following [our] nose to the old cubbyhole. Little did [we] know, [we] were about to get a whiff of something far stranger than [we] could imagine. Tarte was in the cubbyhole, but he was clearly having an off day. He mumbled something about a tour and halfheartedly waved at the walls. When he got to the fourth wall, he squinted hard and said, 'I know you're there!' But no matter how much [we] looked, [we] couldn't see anything unusual. [We] backed slowly out of the cubbyhole, leaving Tarte to his... unique perspectives. The last thing [we] heard as [we] closed the door was, 'Wait! Don't you want to know about the DLC?' Sometimes, ignorance truly is bliss."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-tarte|found_person.0",
+   "e": "Tarte grinned at [us], then winked at... something else. 'Looks like I'm joining the party!' he announced. 'I hope you've got room in your inventory for a slightly unhinged mentor figure with genre-savvy quips!'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-tarte|found_person.1",
+   "e": "'Well, well, well,' Tarte mused, looking directly at something over [our] shoulders. 'Guess I'm being promoted from NPC to party member. I bet the player didn't see that coming... or did you?' He waggled his eyebrows suggestively at thin air."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-tarte|found_person.2",
+   "e": "Tarte clapped his hands excitedly. 'Oh, this is going to be great!' he exclaimed. 'I've always wanted to be a playable character. Now, which button do I press to access my skill tree?' He started poking himself, looking for invisible buttons."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-tarte|possibleRewardsBase.1.content",
+   "e": "10 Foot Pole"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-tarte|possibleRewardsBase.2.content",
+   "e": "Bag of Holding Grudges"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-tarte|possibleRewardsBase.3.content",
+   "e": "Vicious Butter Knife"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-tarte|possibleRewardsBase.4.content",
+   "e": "Stone of Weather Detection"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-gala|preview",
+   "e": "Investigate strange noises and flashes of light coming from the abandoned cubbyhole."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-gala|names.0",
+   "e": "The Artist's Studio of Impossibilities"
+  }
+ ]
+}

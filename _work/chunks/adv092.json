@@ -1,0 +1,154 @@
+{
+ "id": "adv092",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|bad.4",
+   "e": "The merchant was not lucky in his choice of route — a route he admitted, when pressed, he'd never actually chosen so much as stumbled into out of the fog. A sudden sandstorm devastated his wares, and marauders ambushed us soon after. His reward was a mere handful of coins."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|bad.5",
+   "e": "The road was fraught with misfortune. A flash flood damaged the merchant's crates, and a pack of ravenous wolves scattered what little remained. He arrived with a heavy heart, lighter pockets, and still no real answer for how any of this had started."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|bad.6",
+   "e": "Mists rolled in, and with them came danger. A band of thieves overran our position, taking not only some of the merchant's precious goods but also our supplies. [We] managed to protect him, but by the end, his compensation felt more like an apology than a reward."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|bad.7",
+   "e": "The merchant's goods were damaged early in the trip, and things only got worse. A horde of scavengers attacked, stealing most of what remained intact. Though [we] safely escorted him, his paltry reward did little to make up for losses neither of us could fully account for."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|bad.8",
+   "e": "The merchant’s crates were lost to the winds, and his reward, sadly, was a token of regret."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|bad.9",
+   "e": "A storm stole the merchant’s goods, and [we] found ourselves rewarded with little more than empty thanks."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|bad.10",
+   "e": "The journey was rough, and the merchant’s wares paid the price. His reward was a fraction of what was promised."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|bad.11",
+   "e": "Shadow-creatures attacked. [We] fought well, but the merchant’s reward was as thin as his patience."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|bad.12",
+   "e": "Bandits took what was valuable, and the merchant was left with only his bitter words and a handful of copper."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|bad.13",
+   "e": "[We] kept the merchant safe, but his goods didn’t survive. His reward: a handful of coins and a long list of grievances."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|bad.14",
+   "e": "Rain ruined the merchant’s goods, and [we] were left with nothing but wet shoes and grumbles."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|bad.15",
+   "e": "[We] fought off bandits, only to find the merchant’s reward was a dusty pouch of regret."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|bad.16",
+   "e": "The merchant’s goods got ruined, and so did our morale. At least we’re all still alive. Barely."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|bad.17",
+   "e": "The merchant’s goods are toast. The only thing [we] saved was our pride, and even that’s questionable."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|bad.18",
+   "e": "[We] kept the merchant safe. The reward? A ‘well done’ and some questionable herbs that [we] ate on our way back to [the castle]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|found_person.0",
+   "e": "On the road, a traveler approached [us]. Fortunately, [he] meant [us] no harm and introduced [himself] as [NAME], a [PROFESSION] — though [he], too, couldn't say how [he] had wound up out here. [We] chatted, and after a while, [he] offered to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|found_person.1",
+   "e": "At [our] destination, a traveler named [NAME] approached [us]. After a conversation, [we] persuaded [him] to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|found_person.2",
+   "e": "A [PROFESSION] named [NAME] had been watching [us]. As [we] were about to leave, [he] approached and offered to join [our] cause."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|found_person_multiple.0",
+   "e": "Just as [we] [were] about to leave, a small group of people approached [us]. After talking for a while, some of them asked if they could join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|found_person_multiple.1",
+   "e": "As [we] were about to leave, a group of travelers approached [us], none quite able to explain how they'd found this place. After a discussion, some of them asked if they could join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|possibleRewardsBase.0.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-1|preview",
+   "e": "Explore the ruins of a once-thriving village, searching for clues about what happened after the Great Burn."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-1|names.0",
+   "e": "Search the Abandoned Village"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-1|good.0",
+   "e": "Charred ruins and crumbling structures are all that remain of the once-thriving medieval village [we] scouted. Curiously, valuable possessions lay untouched amid the debris, suggesting the villagers fled in great haste. Within the ruins, [we] recovered several old journals that may illuminate what transpired after the Great Burn. The entries speak of strange occurrences and mounting unease among the villagers, as if some unseen force drove them from their homes. [We] shall study these documents thoroughly to understand the settlement's mysterious fate."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-1|bad.0",
+   "e": "The village ruins yielded nothing but ashes and questions, Your Majesty. Despite thorough investigation, [we] found no records explaining the villagers' disappearance. They vanished without trace, leaving behind only abandoned possessions. This place remains an enigma, offering no insights about the Great Burn's aftermath."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-1|bad.1",
+   "e": "The ancient crypt proved impenetrable, Sire. Its entrance lay heavily obstructed, and an oppressive atmosphere sapped [our] strength with each step. [We] were forced to retreat, the secrets within remaining stubbornly hidden. This dark place offers no clues about those who sought refuge there after the Great Burn."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-1|bad.2",
+   "e": "An unnatural fog enveloped the ruins, Your Majesty, confounding [our] senses and obscuring all vision. [We] stumbled blindly through the mist, unable to discern any meaningful evidence about the village's fate. Despite [our] persistence, its history remains shrouded in mystery."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-1|bad.3",
+   "e": "An unexpected tempest with almost supernatural fury thwarted [our] exploration, forcing [us] to abandon the search and seek shelter. The violent storm that drove [us] from the village has left [us] with more questions than answers. The settlement's connection to the Great Burn continues to elude [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-1|found_person.0",
+   "e": "While exploring the ruins, [we] discovered a [PROFESSION] named [NAME], who had been searching for survivors. [He] agreed to join [our] efforts, bringing valuable insights about the village's history."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-1|found_person.1",
+   "e": "[We] encountered a [PROFESSION] named [NAME], who had been studying the abandoned settlement. [He] was eager to assist [our] investigation, and [we] welcomed [his] expertise."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-1|found_person.2",
+   "e": "A solitary figure, a [PROFESSION] named [NAME], approached [us], drawn by the mystery of this place. [He] pledged to combine [his] knowledge with [ours], strengthening [our] expedition."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-1|found_person_multiple.0",
+   "e": "Amidst the ruins, [we] stumbled upon a small group of curious scholars, all seeking answers about the village's fate. After some persuasion, they agreed to lend their skills to [our] cause, bolstering [our] efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-1|found_person_multiple.1",
+   "e": "Deep within the abandoned structures, [we] discovered several people who had been separately investigating this place. United by [our] shared mission, they joined [our] expedition, bringing a wealth of knowledge to bear."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-1|found_person_multiple.2",
+   "e": "A band of explorers, all drawn by the mysteries of this abandoned settlement, agreed to cast their lot with [ours]. Impressed by [our] determination, they pledged their support, adding their expertise to [our] quest."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-1|possibleRewardsBase.0.content",
+   "e": "The journals mention a forgotten crypt"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-2|preview",
+   "e": "Venture to the ancient crypt that was mentioned in the old journals you found."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-2|names.0",
+   "e": "Enter the Forgotten Crypt"
+  }
+ ]
+}

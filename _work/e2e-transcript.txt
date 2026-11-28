@@ -1,0 +1,17 @@
+zh loader testmodules ok; LOCALES before: en,de
+pack status: [{"t":"ModPack","n":12,"ok":true,"m":"Mod pack \"Castle Digger 简体中文\" by 汉化社区: 12 of 12 mod(s) loaded."}]
+LOCALES after: en,de,zh
+zh strings from loader: 1129
+setLocale -&gt; zh
+coverage 1129/1129 (100%) missing 0
+building: 铸币厂 | 铸造崭新的钱币。速度100%时，你的臣民每天产出1&nbsp;德纳尔。若提供银铸锭或金铸锭
+person: 卡里西玛 / 草药师 / 博学的草药师，从毒土里采出疗伤的药草。
+adventure: 一碰就嗡嗡作响的水晶 / good.0: undefined
+visitor: 爱德华 / trade0: 听一堂建筑课
+buff: 疲惫（无床位） | innovation: +1 额外矿石
+overworld: 歪杆上挂着一面破旗，标记着如今名副其实的王国中心。
+enrichment: 相邻房间
+t(tooltip): 进度：5/10 秒
+t(plural): 领取3份奖励
+placeholders zh: {"plural":"我们","singular":"我"} gendered: {"male":"他的","female":"她的"}
+locked? en still intact: Royal Handbook

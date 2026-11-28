@@ -1,0 +1,166 @@
+{
+ "id": "adv077",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|regular.2",
+   "e": "Escorting merchants is never simple work. [We] battled through ambushes and treacherous terrain that none of the caravan's own drivers recognized despite claiming to have crossed it before. The merchants arrived with tales of our mixed success. Our payment reflected the outcome — fair, but hardly generous."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|regular.3",
+   "e": "It wasn't smooth sailing. The caravan got through, but some goods were damaged in the chaos. The merchants paid a fair price, still unable to say how they'd ended up on this road in the first place."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|regular.4",
+   "e": "[We] fended off a few bandit raids, but the caravan took a hit. The merchants paid [us] for our efforts, though it didn't feel like enough for the losses — or for the unanswered question of their own origins."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|regular.5",
+   "e": "Not a perfect job, but [we] saw the merchants through. A few goods got wrecked in the scuffles, and the merchants weren't thrilled. [We] got paid, though neither side could account for how the caravan had wandered so far off any known trade route."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|regular.6",
+   "e": "A rough journey with a few skirmishes. [We] managed to save most of the cargo, but the merchants' rewards were smaller than [we] expected, given the hassle and the mystery of the road itself."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|regular.7",
+   "e": "[We] saw the caravan to safety, though it wasn't without losses. The merchants weren't overly pleased, but at least they paid us — barely, and with no better explanation of their journey than when [we] first met them."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|regular.8",
+   "e": "Some goods lost, but [we] delivered. The pay was fair."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|regular.9",
+   "e": "A few skirmishes, but the caravan arrived. The merchants weren’t thrilled, but paid."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|regular.10",
+   "e": "The journey had its troubles. [We] saved most of the goods, but the pay was modest."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|regular.11",
+   "e": "[We] fought off bandits, but the merchants still weren’t impressed. Pay was so-so."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|regular.12",
+   "e": "The caravan made it, but some cargo was lost. Payment was decent, though."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|bad.0",
+   "e": "The merchant caravan's protection mission was a disaster. Bandits swarmed [us] like locusts on a wheat field. Despite our best efforts, most goods were lost or damaged. The few surviving merchants paid [us] a pittance, still muttering that they didn't understand how their own caravan had ended up here."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|bad.1",
+   "e": "[Our] merchant escort duty turned into a catastrophe. Overwhelming numbers of raiders struck at night on a road the caravan's own guides swore they didn't recognize. Chaos ensued, goods scattered, and blood spilled. The furious merchants tossed [us] a few coins — more insult than payment."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|bad.2",
+   "e": "[We] failed the merchant caravan spectacularly. Multiple ambushes left [us] outnumbered and outmaneuvered along a route none of the merchants could actually place on their own charts. They paid [us] a token sum, perhaps out of pity."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|bad.3",
+   "e": "The journey was a nightmare. Raiders hit [us] hard, and most of the goods were lost. The merchants barely paid [us] enough for the trouble, and never did explain how they'd wandered into this fog to begin with."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|bad.4",
+   "e": "A disaster from start to finish. Raiders overwhelmed us, and most of the caravan's goods were gone. The merchants paid [us] a token amount. [We] all left bitter, and just as confused about the caravan's origins as when [we] started."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|bad.5",
+   "e": "[We] failed miserably. The caravan got wrecked by raiders, and the merchants barely acknowledged our efforts, tossing [us] some coins out of sheer guilt — guilt that seemed to run deeper than just the lost cargo."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|bad.6",
+   "e": "[We] tried, but bandits wiped out our defenses. The merchants were furious, and [we] ended up with a handful of coins for our trouble. At least [we] survived, no wiser about where any of it had truly begun."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|bad.7",
+   "e": "A complete failure. Raiders swarmed the caravan, and most of the goods vanished. The merchants were less than pleased, and [we] were lucky to get paid at all."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|bad.8",
+   "e": "Raided to pieces. [We] got paid barely enough to cover the bruises."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|bad.9",
+   "e": "The caravan was wiped out. Merchants tossed [us] coins, but [we] both lost."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|bad.10",
+   "e": "Bandits overwhelmed us. The merchants barely paid [us] for the mess."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|bad.11",
+   "e": "A disaster. The caravan’s goods were gone. [We] got a handful of coins."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|bad.12",
+   "e": "[We] failed. The merchants lost everything, and [we] barely got paid."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|found_person.0",
+   "e": "During the escort, [we] encountered a lone [PROFESSION] named [NAME], who had been seeking safe passage and couldn't say how [he] had ended up wandering this fog. [He] joined [us], bringing valuable skills and experience."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|found_person.1",
+   "e": "Along the journey, [we] found a [PROFESSION] named [NAME], stranded and in need of assistance. [He] gratefully joined [us], adding his expertise to [our] group."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|found_person.2",
+   "e": "In the midst of the escort, [we] came across a skilled [PROFESSION] named [NAME], who requested to join [us]. [He] brought valuable knowledge and strength to [our] team."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|found_person_multiple.0",
+   "e": "[We] encountered a group of survivors during the escort, seeking safety, none of them quite able to explain how they had found this place. They decided to join [us], adding their strength and skills to [our] cause."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|found_person_multiple.1",
+   "e": "On the journey, [we] found several people who had been struggling to survive. They joined [us], hopeful for better protection and opportunities."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|found_person_multiple.2",
+   "e": "[We] met a small group of people along the way, all eager to escape the dangers of the wild. They joined [us], bringing diverse skills and knowledge to [our] community."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|possibleRewardsBase.0.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-1|preview",
+   "e": "Hunt the last of the roaming wildlife for food."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-1|names.0",
+   "e": "Go on a Hunt"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-1|names.1",
+   "e": "Track Wildlife in the Ashes"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-1|good.0",
+   "e": "Fog-shrouded tracks led [us] through the ashen forest remnants. The air tasted of magic and desperation. After hours of patient stalking, [we] discovered a thriving pocket of wildlife — survivors like us. [Our] haul was bountiful; enough meat to feed many hungry mouths. The Great Burn hadn’t claimed everything after all."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-1|good.1",
+   "e": "[We] tracked faint pawprints across scorched earth. The silence was unnerving — broken only by occasional rustling. In a sheltered grove, [we] found our prize: a family of plump rabbits and pheasants, somehow thriving amidst desolation. Returning with bulging satchels, our success brought rare smiles to gaunt faces."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-1|good.2",
+   "e": "The charred forest whispered with fading magic. Following elusive signs of life, [we] persisted where others had surrendered. [Our] patience rewarded [us] with a cluster of robust game animals — their meat dark and rich. A feast awaits tonight; the first real meal many will have tasted since the flames claimed our world."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-1|good.3",
+   "e": "Among the remains of what was once a magnificent forest, [we] found a valley spared by fire. Game was plentiful, fattened on strange mosses."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-1|good.4",
+   "e": "Charred stumps gave way to scrubland teeming with life. A herd of lean deer grazed boldly — [we] struck before they vanished again."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-1|good.5",
+   "e": "The ashern planes held a surprise: a den full of well-fed hares. [Our] packs overflowed with meat by journey’s end."
+  }
+ ]
+}

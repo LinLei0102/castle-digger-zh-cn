@@ -1,0 +1,170 @@
+{
+ "id": "adv076",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|bad.1",
+   "e": "Toxic shadows filled the urban ruins as [we] searched for any sign of prey. [Our] efforts were largely futile — the few creatures [we] found were diseased, their meat unsafe to consume. [We] return exhausted and empty-handed, defeat etched into our weary faces."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|bad.2",
+   "e": "The broken cityscape proved as barren as our hopes. Despite thorough searching, [we] found only emaciated vermin hiding in the ruins. Their meager flesh will do little to quell our hunger. Even the rats struggle to survive in the Burn's merciless aftermath."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|bad.3",
+   "e": "A tangle of roots looked like a deer from the ridge. [We] cheered. Then [we] got closer and fell into a hole."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|bad.4",
+   "e": "The wind whispered promises of prey. [We] followed its lies into ankle-deep muck and lost a waterskin."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|bad.5",
+   "e": "[We] split up to cover more ground. [We] returned with the same: nothing but apologies and sore feet."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|bad.6",
+   "e": "[We] tracked something through ash dunes. When [we] caught it, it turned out to be a burned cloak flapping in the wind."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|bad.7",
+   "e": "A trail of cracked bones led [us] into the ruins. [We] followed them in. [We] did not follow them out."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|bad.8",
+   "e": "[We] spotted fresh dung and rejoiced. Then [we] remembered: [we] don’t keep livestock anymore."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|bad.9",
+   "e": "A dog joined [us] for the last mile {home}. It had more meat on its bones than our packs."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|bad.10",
+   "e": "[We] came back with empty hands — and one fewer knife than [we] left with."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|bad.11",
+   "e": "[We] found bones picked clean and a trail of something dragging itself deeper into the mist. [We] did not follow."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|bad.12",
+   "e": "A beast was spotted at dawn. By dusk, it had circled back and watched [us] leave — empty-handed and unnerved."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|bad.13",
+   "e": "[We] set snares. Something smarter reset them to catch [us] instead. One hunter limps now."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|bad.14",
+   "e": "The Burned plains whispered lies. Every sound a trick, every track a trap. [We] returned with nothing but suspicion."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|bad.15",
+   "e": "One of the hunters claimed to hear 'chewing' in the dark. [We] waited in silence. It was his own stomach."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|found_person.0",
+   "e": "While navigating through the ruins, [we] encountered a solitary [PROFESSION] named [NAME], who seemed to be searching for shelter. [We] offered some of [our] game, forging a potential alliance in this desolate world."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|found_person.1",
+   "e": "In the midst of the crumbling cityscape, [we] discovered [NAME], a lone traveler in need of assistance. [He] was grateful for a share of [our] catch, and [we] saw an opportunity to build a relationship."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|found_person.2",
+   "e": "Amidst the wreckage, [we] came across [NAME], a [PROFESSION] taking refuge in a half-collapsed building. [He] accepted some of [our] bounty with thanks, and [we] hoped to form a beneficial alliance."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|found_person_multiple.0",
+   "e": "During the hunt, [we] encountered a small group of survivors scavenging for resources in the ruins. They were in dire need, so [we] shared a portion of [our] game, hoping to establish mutual support."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|found_person_multiple.1",
+   "e": "In the depths of the desolate city, [we] found a band of people making a temporary camp. They appeared to be struggling, so [we] offered some of [our] bounty, hoping to build trust and cooperation."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-3|found_person_multiple.2",
+   "e": "While exploring the wreckage, [we] discovered a group of survivors huddled among the ruins. Seeing their plight, [we] shared part of [our] hunt with them, aiming for mutual benefit and solidarity."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|preview",
+   "e": "Escort a merchant caravan through dangerous lands, though none of you can say how it wandered into this fog-locked place."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|names.0",
+   "e": "Protect a Merchant Caravan"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|names.1",
+   "e": "Guard the Merchant Caravan"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|names.2",
+   "e": "Escort the Merchant Caravan"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|names.3",
+   "e": "Safeguard the Traveling Trader"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|good.0",
+   "e": "The merchant caravan needed our protection through bandit-infested lands whose borders, oddly, matched nothing on our own maps. Our blades flashed in the sunlight as [we] repelled three separate raiding parties. The merchants arrived with their wares intact, showering [us] with gold and exotic goods, still unable to say which road had brought them here in the first place."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|good.1",
+   "e": "Escorting the wealthy merchants proved dangerous but lucrative. Asked where their caravan had set out from, they only exchanged uneasy glances and admitted the details had 'gotten hazy somewhere along the way.' [We] stood vigilant as bandits and beasts alike tested our mettle. The grateful merchants rewarded [us] handsomely upon reaching their destination."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|good.2",
+   "e": "The merchant caravan trembled at the road ahead — a road its own drivers couldn't quite place on any chart they carried. [We] didn't. Every attack was repelled with calculated precision. The merchants' safe passage ensured trade flourished, and our pockets grew heavier with well-earned rewards."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|good.3",
+   "e": "Bandits tried to test us, but they were no match for our skills. The merchants made it through unscathed, and their thanks were as rich as their spices — though their account of where they'd come from stayed as thin as fog."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|good.4",
+   "e": "Our blades flashed, and the caravan rolled through danger untouched. The merchants showered [us] with gifts, leaving [us] richer and no closer to understanding how their wagons had ever found their way into this stretch of mist."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|good.5",
+   "e": "The journey was perilous, but [we] stood firm. With every attack thwarted, the merchants grew more grateful, and our pockets heavier. None of them could explain the road they'd traveled to get here — a perfect job all around regardless."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|good.6",
+   "e": "Raids came and went, but our guard never faltered. By the end, the merchants were all smiles, handing over riches and stories of our bravery — stories that conveniently skipped over how they'd wandered into our territory to begin with."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|good.7",
+   "e": "The road was tough, so were we. Bandits didn't stand a chance as [we] escorted the merchants to safety, earning enough gold to last [us] for weeks, and one more shrug when asked where the caravan's journey had truly started."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|good.8",
+   "e": "Bandits tried, but [we] protected the caravan. Rich rewards followed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|good.9",
+   "e": "A smooth journey. The merchants showered [us] with gold and gratitude."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|good.10",
+   "e": "Every ambush turned to dust. Merchants arrived safely, and [we] got paid well."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|good.11",
+   "e": "No harm, no foul. [We] guarded the caravan, and the merchants rewarded [us] handsomely."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|good.12",
+   "e": "Raiders didn’t stand a chance. The merchants paid [us] in fine goods."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|regular.0",
+   "e": "[We] took the merchant contract knowing the risks, though not knowing — nor did the merchants — quite how their caravan had found this fog-bound corner of the world. The journey brought several skirmishes with opportunistic bandits. The merchants paid [us] a modest sum despite the losses."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-5|regular.1",
+   "e": "The merchant caravan hired [us] for protection through the wasteland. [We] faced persistent attacks from desperate raiders. Though [we] fought valiantly, some cargo was lost to the chaos. The merchants were grateful enough to pay us, still vague on the details of their own route."
+  }
+ ]
+}

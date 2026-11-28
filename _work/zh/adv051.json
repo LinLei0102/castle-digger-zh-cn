@@ -1,0 +1,23 @@
+{
+ "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|bad.0": "一阵哀怨的鲁特琴声飘过城堡的走廊，把[our]好奇的耳朵引向那间旧壁橱。这不是城堡里常见的吟游诗人——这段旋律透着某种……田园气息。[We]在壁橱里找到了多梅乌斯，他正对着墙壁热情洋溢地高歌。「这里就是绵羊第一次剪毛的地方！」他放声唱道，完全没理会[our]进来。他不停用鲁特琴指着空中各处，坚称有个叫「玩家」的人能听见他，可[we]只看见积满灰尘的蛛网。[We]决定把多梅乌斯留在壁橱里，让他继续对着墙献唱。就在[we]关门离开时，[we]听见他喊道：「行吧！玩家和我会有自己的冒险！带着绵羊！还有鸡！」有些表演者，对主流的冒险来说实在太前卫了。",
+ "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|bad.1": "一阵古怪的歌声从旧壁橱方向传来，唱的是剪羊毛的乐趣。[We]交换了一个困惑的眼神，纳闷是谁在这座城堡被遗忘的角落里唱这种乡土小调。壁橱里正是多梅乌斯，他正对着空气自言自语。「你喜欢唱绵羊的歌，还是唱鸡的歌？」他问那片空处，像在等回答。「什么？都要？绝妙的选择，哦伟大的现实操控者！」[We]交换了一个担忧的眼神，怀疑这可怜的吟游诗人是不是吸了太多壁橱里的霉味。断定多梅乌斯独处太久之后，[we]得体地退了出去。在[us]身后，他的声音愤愤响起：「他们走了？你信吗，玩家？我明明准备了我的史诗摇滚歌谣『勇敢的小母鸡咯咯』，还有三段鲁特琴独奏！」[We]加快[our]脚步，沿走廊离去。",
+ "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|bad.2": "「天哪，是有人在唱鸡饲料的事吗？」[We]循着那段莫名动人的旋律走向旧壁橱，同时给[ourselves]打好了预防针。多梅乌斯几乎没注意到[us]进了壁橱，他忙着为看不见的观众表演。「下一首叫『咩咩黑绵羊：未经授权的传记』，」他向无人处宣布。他时不时停顿，像在等空角落里响起掌声。「玩家最爱我的农事歌，」当[we]想引起他注意时他坚持道。「你只是看不见他们在操控一切！」[We]慢慢从壁橱里退出来，把多梅乌斯留给他的想象观众。「等等！」他在[us]身后喊。「你不想听我关于可持续羊毛生产的代表作吗？」最后[we]听到的，是他安慰空气：「至少你欣赏农事音乐，对吧，玩家？」",
+ "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|found_person.0": "多梅乌斯向[us]深深鞠了一躬，然后又朝……别的什么东西鞠得更深。「配角加上观众，一天之内全齐了！」他感叹道。「我马上要谱写『这历史性招募的叙事歌谣』，会有三段关于羔羊喂养技巧的歌词！」",
+ "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|found_person.1": "「幸会，各位非玩家角色！」多梅乌斯宣布，把鲁特琴甩到肩上。「也幸会你，哦菜单操控者！」他补充道，朝[us]身后的空处眨了眨眼。「我预感前方有伟大的冒险——那种能激发出许许多多关于鸡舍通风的歌的冒险！」",
+ "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|found_person.2": "多梅乌斯摆出一个夸张的姿势。「就这么定了！我要加入你们的任务线！」他宣布。然后他神秘兮兮地朝你——玩家——凑过来，低声说：「这部分你该觉得自己非常走运。我的剪羊毛奏鸣曲可是有记录的，能让游戏体验至少提升17%！」",
+ "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|possibleRewardsBase.1.content": "品质可疑的鲁特琴",
+ "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|possibleRewardsBase.2.content": "节拍难测的节拍器",
+ "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|possibleRewardsBase.3.content": "音准完美的干草叉",
+ "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|possibleRewardsBase.4.content": "咯咯跟唱歌本",
+ "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|preview": "探索旧铁匠区，搜寻值钱的矿石、金属废料、工具，或许还有些被遗忘的珍宝。",
+ "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|names.0": "探索旧铁匠区",
+ "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|names.1": "搜刮铁匠区废墟",
+ "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|good.0": "铁匠区那些骨架般的锻炉矗立着，像失传手艺的纪念碑。在倒塌的墙后，[we]发现了一批未曾被动过的上等矿石、保存完好的工具和金属废料。连几座铁砧都完好无损！这些宝贝会给我们的重建工作注入新的生机。看来铁匠们早就为黑暗的日子做了准备。",
+ "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|good.1": "扭曲的金属框架从铁匠区废墟中直指天空。运气眷顾了[us]：在一张倒下的工作台下面，[we]挖出了一批藏起来的好铸锭和崭新的工具。工匠们的损失就是我们的收获——这些材料简直能锻出我们的未来。",
+ "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|good.2": "烧焦的铁匠区废墟在[we]仔细探查倒塌的作坊时露出了秘密。一个被遗忘的角落里，藏着做工精湛的工具和各式金属矿石，它们竟躲过了大焚毁的怒火。这些珍贵的发现将彻底提升我们的重建能力。有时候，毁灭反而保住了最重要的东西。",
+ "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|good.3": "在首席铁匠的库房深处，入口已被坍塌封死，[we]发现了一批完好无损的高碳钢铸锭和精密工具。大焚毁反倒让这些宝贝一直无人能及，等于替它们上了锁。[Our]聚居地的冶金水平一下子前进了一代。",
+ "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|good.4": "在一堆看似毫无价值的矿渣下面，[we]挖出了一名工匠的应急储备——上等合金、专用钳子，还有铸造精密机械部件的模具。这位铁匠多疑的准备成了[our]意外之财。大焚毁拿走什么，也会还回什么——偶尔还带利息。",
+ "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|good.5": "一名学徒的秘密工坊藏在过去废弃不用的下水道里，里面满是了不起的宝贝。实验性合金、技术卷轴，还有兼顾实用与美感的工具，塞满了这个隐秘空间。大师们的作品化为灰烬，年轻铁匠的叛逆手艺却活了下来。有时候，大焚毁偏爱不走寻常路的人。",
+ "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|good.6": "坍塌的公会大厅看似一文不值，直到[we]发现了通往真正宝库的暗门。下面的一切未被火焰或掠夺者碰过，静静躺着铁匠们的集体杰作——专用工具、稀有金属，还有从未投入生产的原型武器。[Our]聚居地的军备和制作潜力一下子翻了数倍。",
+ "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|good.7": "看似毫无价值的瓦砾堆里，藏着一名铁匠绝望时的最后举动——他把一生手艺的收藏埋了起来。配重完美的锤子、稀有的矿石样本、用来铸造精密齿轮的模具，全都裹在防油的油布里。有些绝望的临终之举，会成为日后的救赎。"
+}

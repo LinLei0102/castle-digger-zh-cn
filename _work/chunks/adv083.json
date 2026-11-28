@@ -1,0 +1,118 @@
+{
+ "id": "adv083",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|bad.4",
+   "e": "A sudden downpour transformed our expedition into a slogging nightmare. The rain revealed the true extent of devastation — the forest floor dissolving into toxic sludge that reeked of chemicals released by the Burn. [We] fled with nothing but stained clothes and burning rashes. Some areas remain too poisoned even for scavenging."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|bad.5",
+   "e": "What appeared to be surviving trees proved to be hollow shells, their cores consumed by strange fungi that spread after the Burn. The infected wood crumbled at [our] touch, releasing spores that left [us] coughing for hours. [Our] empty carts and burning lungs testify to yet another resource lost to the cataclysm's aftermath."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|bad.6",
+   "e": "The collapsed mine entrance had protected a cache of support beams — or so [we] thought until closer inspection revealed extensive termite damage. The voracious insects, apparently thriving in the post-Burn environment, had reduced potential treasures to dust. [Our] return empty-handed raises uncomfortable questions about alternatives to wooden structures."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|bad.7",
+   "e": "The ancient forest, once the pride of the region, had been reduced to a field of charcoal. Even the roots had burned in the intense heat, leaving nothing salvageable beneath the surface. [Our] futile digging yielded filthy hands and broken tools but no usable wood. Some losses, it seems, are truly complete."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|bad.8",
+   "e": "What the Burn hadn’t destroyed, desperate survivors had already scavenged. [We] found fresh-cut stumps and stripped branches throughout the area — evidence that others face the same shortages. Competition for remaining resources grows fierce. [Our] return with mere scraps raises alarm about how quickly the last accessible wood is vanishing."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|bad.9",
+   "e": "The promising grove marked on [our] map had become a looter's camp. Hostile survivors had claimed the area, wielding makeshift weapons fashioned from the very wood [we] sought. [Our] hasty retreat meant returning with nothing but warnings about territorial boundaries. The Burn continues to turn neighbor against neighbor in the struggle for dwindling resources."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|found_person.0",
+   "e": "Just as [we] [were] about to leave an area that was once a small forest, a person approached [us]. [He] introduced [himself] as [NAME], a [PROFESSION] by trade, and offered to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|found_person.1",
+   "e": "While searching a pile of refuse for unburned wood a person called [NAME] approached [us]. After talking to [him] for a while [we] persuaded [him] to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|found_person.2",
+   "e": "A major success of today was that a [PROFESSION] called [NAME] approached [us] and offered to join [us] at [our] [new castle]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|found_person_multiple.0",
+   "e": "Just as [we] [were] about to leave, a small group of people approached [us]. After talking for a while, some of them asked if they could join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|preview",
+   "e": "Set out to explore the ancient stone quarry that is shrouded in mystery and rumors. Given enough workers we will certainly find valuable ores there, perhaps even hidden treasures."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|names.0",
+   "e": "Investigate the Abandoned Quarry Again"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|names.1",
+   "e": "Return to the Old Quarry Site"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|names.2",
+   "e": "Send an Expedition to the Stone Quarry"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|names.3",
+   "e": "Probe the Old Stone Quarry Again"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|good.0",
+   "e": "Magical fog enveloped the abandoned quarry, carrying a strange sweetness that set our senses tingling. Beyond rusted equipment, [we] discovered a hidden chamber where ancient riches awaited. Veins of silver and gold gleamed alongside perfectly preserved stone. The fog preserved treasures that looters had never suspected — treasures now ours to claim."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|good.1",
+   "e": "The quarry entrance pulsed with ethereal mist, ancient magic still potent after the Burn. Following faint glimmers deeper than any had dared, [we] unearthed a trove of precious metals and perfectly cut stone. Artifacts from before the cataclysm completed our triumphant haul. The quarry's secrets were well worth the risk."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|good.2",
+   "e": "Sweet-scented magic danced through the forgotten quarry. Pushing past collapsed sections, [we] found preserved mining equipment leading to untouched deposits. Silver and gold glinted among quality stone, alongside relics of the ancient world. The mystical preservation had kept treasure safe for those bold enough to seek it — namely, us."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|good.3",
+   "e": "Through the thick fog, [we] uncovered a hidden chamber full of silver and untouched gems. The fog had preserved treasures as if the Earth itself was hiding them from the Burn. Our haul is far greater than [we] imagined."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|good.4",
+   "e": "The fog thickened as [we] entered the abandoned quarry, but within its depths, treasures sparkled in forgotten veins. Gold and relics long untouched by human hands were now ours, the quarry’s magic keeping them safe for [us] alone."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|good.5",
+   "e": "Guided by the fog, [we] ventured deeper into the quarry and found a hidden treasure trove. Old mining tools stood next to silver-rich veins, while strange relics of old whispered of a world before the Burn. The quarry’s magic had truly preserved a fortune."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|good.6",
+   "e": "The fog around the quarry was thick with ancient magic. Buried deep within, [we] unearthed veins of silver and gold. Relics of an older world glinted with untold value. What others abandoned, [we] claimed — a true fortune in a forgotten place."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|good.7",
+   "e": "The quarry, veiled in magical mist, hid its secrets well. [We] ventured through the fog and uncovered a rich cache of precious metals and forgotten relics, undisturbed since the ancient world. A perfect reward for a journey into the unknown."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|good.8",
+   "e": "Deep within the fog, [we] uncovered a wealth that had been safeguarded by magic. Veins of silver and gold shone beside relics of ages past. The quarry, long untouched, yielded treasures that seemed to have waited for [us] — or perhaps [we] were meant to find them."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|good.9",
+   "e": "In the eerie silence of the fog-drenched quarry, [we] found riches beyond imagination. Ancient vaults filled with precious metals, perfectly preserved stone, and forgotten relics — all untouched since the Burn. The quarry had preserved its bounty for [us] alone."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|good.10",
+   "e": "The air was thick with magic as [we] delved deeper into the quarry, where treasure awaited our careful hands. Veins of gold, untouched stone, and relics of a long-dead civilization were revealed to us. The fog had kept it safe for those brave enough to seek it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|good.11",
+   "e": "The mist parted like a veil as [we] ventured deeper, discovering ancient vaults lined with silver and gold. The magical fog had shielded the quarry’s treasures from time’s touch, leaving them in pristine condition for [us] to claim."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|good.12",
+   "e": "Surrounded by mist, [we] unearthed treasures hidden deep in the quarry's darkened depths. Gold, silver, and ancient relics all glistened in the faint light. The fog’s strange magic had preserved these riches, just waiting for [us] to discover them."
+  }
+ ]
+}

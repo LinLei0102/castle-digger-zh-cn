@@ -1,0 +1,146 @@
+{
+ "id": "adv081",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|regular.1",
+   "e": "Wind whistled through the library's shattered windows as [we] picked our way through tumbled shelves and scattered pages. Hours of careful searching yielded a modest collection of salvageable texts. Most were damaged, but their wisdom remains decipherable. [We] return with practical knowledge — techniques and insights that will improve our circumstances, though they won’t transform them overnight."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|regular.2",
+   "e": "The library's imposing skeleton loomed against the ash-gray sky. Inside, chaos reigned where order once prevailed. Methodical sifting through debris revealed occasional treasures — waterproofed containers and metal cases that protected their contents from the worst devastation. [Our] findings provide useful additions to our knowledge base. Not the wealth of wisdom hoped for, but every fragment helps rebuild what was lost."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|regular.3",
+   "e": "Much of the collection was lost, but [we] recovered enough to justify the trip. A few texts still had things to teach."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|regular.4",
+   "e": "Most shelves were ruined, but here and there [we] found pages worth bringing {home}. Not a breakthrough, but not nothing."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|regular.5",
+   "e": "Amid ash and mildew, a few stubborn documents remained legible. Their contents are practical, if uninspired."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|regular.6",
+   "e": "The best works were gone, but scraps and half-faded guides offered small insights. It adds up."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|regular.7",
+   "e": "Rot and ruin took most of the library, but some protected shelves endured. [We] salvaged what [we] could."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|bad.0",
+   "e": "The once-mighty library stood gutted — a hollow promise against the barren landscape. Hope diminished with each cautious step inside. Extensive searching revealed mostly ash and crumbled paper. What little remained intact was commonplace knowledge or irreparably damaged. [Our] satchels hang disappointingly light. Few texts survived, and those that did offer little beyond what [we] already know. The Burn consumed wisdom as hungrily as timber."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|bad.1",
+   "e": "Mold and decay greeted [us] within the library's broken walls. Books lay in sodden heaps, their knowledge bleeding into puddles of illegibility. Despite thorough exploration, valuable texts proved elusive. Those few spared by flame had fallen victim to water, rodents, and time. [We] return with scant reward for our efforts — fragmentary information, half-destroyed diagrams, and incomplete theories. Perhaps knowledge truly died with the old world."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|bad.2",
+   "e": "Scavengers had reached the library before us. Emptied shelves and scattered pages told a story of methodical pillaging. [Our] search revealed only overlooked scraps — damaged texts of limited value and dubious relevance to our current predicaments. The meager findings hardly justified the journey's risks. Whatever wisdom once resided here has scattered to the winds, carried off by those who came before."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|bad.3",
+   "e": "The library had little left to offer. What books survived the fire had surrendered to mold, mice, and time."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|bad.4",
+   "e": "Shelves stood empty or collapsed. [We] left with scraps and soot — knowledge already known or too damaged to use."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|bad.5",
+   "e": "Whatever had once been here was gone. What remained wasn’t worth the effort it took to find it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|bad.6",
+   "e": "The place had been picked over long ago. [We] gathered a few fragments more out of habit than hope."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|bad.7",
+   "e": "The ruins were silent and bare. A few warped pages clung to the past, but they said nothing new."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|bad.8",
+   "e": "The library's charred skeleton offered nothing but ash and regret. [Our] search yielded only brittle pages that crumbled at the slightest touch."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|bad.9",
+   "e": "Rain had claimed what fire spared. Black mold consumed the texts, leaving [us] with empty hands and wasted hours."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|bad.10",
+   "e": "Looters had been thorough. Empty shelves and scattered bindings told the whole story before [we] even began searching."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|bad.11",
+   "e": "Knowledge died here long ago. [We] found only echoes and dust where wisdom once resided."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|bad.12",
+   "e": "The collapsed library yielded only commonplace texts. [Our] journey proved as hollow as the rotting shelves."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|bad.13",
+   "e": "Hope vanished as [we] combed through waterlogged remains. The precious knowledge had dissolved into unreadable pulp."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|bad.14",
+   "e": "A vast emptiness greeted [us]. Whatever secrets once filled these halls had been claimed by time or desperate hands."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|bad.15",
+   "e": "The ancient library offered only disappointment. [Our] bags remain light, our questions unanswered."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|found_person.0",
+   "e": "Just as [we] [were] about to leave the library, a person approached [us]. [He] introduced [himself] as [NAME], a [PROFESSION] by trade, and offered to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|found_person_multiple.0",
+   "e": "Just as [we] [were] about to leave the library, a small group of people approached [us]. After talking for a while, some of them asked if they could join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|preview",
+   "e": "Wood has become a rare and valuable resource. Venture out to gather what you can find."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|names.0",
+   "e": "Collect Wood"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|names.1",
+   "e": "Collect Wood"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|names.2",
+   "e": "Collect Wood"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|names.3",
+   "e": "Collect Wood"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|good.0",
+   "e": "Skeletal trees greeted [us] where lush forest once stood. Wood — now as precious as gold. Fortune smiled upon us. Hidden among burned trunks, [we] discovered an untouched grove teeming with timber. [Our] axes sang. [We] return triumphant, laden with bounty that will warm hearths and build shelters for many moons."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|good.1",
+   "e": "Ash crunched beneath our boots as [we] ventured deeper into the barren forest. Each withered tree a reminder of what was lost. Hours of searching led [us] to a forgotten valley where fallen logs lay undisturbed. [Our] harvest was plentiful. [Our] carts groan under the weight of rare, valuable timber — a prize worth every blister and aching muscle."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|good.2",
+   "e": "The once-mighty woodland has become a graveyard of stumps and shadows. Finding usable wood grows harder with each expedition. Beyond a ridge of scorched earth, [we] stumbled upon a cluster of trees spared by the Burn's fury. An unexpected blessing. [We] return with enough timber to make the carpenters weep with joy. Perhaps nature hasn’t abandoned [us] entirely."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|good.3",
+   "e": "Following the dried riverbed, [we] discovered where floodwaters had deposited entire trees after the Burn. Protected by mud and silt, the wood remained pristine. [Our] harvest exceeded all expectations. [We] return with enough timber to begin that long-delayed watchtower. Some disasters, it seems, create unexpected bounties."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|good.4",
+   "e": "The remains of a pre-Burn logging camp offered unexpected rewards. Felled trees, abandoned during the cataclysm, had been partially protected by a collapsed shed. Though outer layers had charred, the cores remained sound. [We] return with premium lumber that would fetch a king's ransom in these scarce times."
+  }
+ ]
+}

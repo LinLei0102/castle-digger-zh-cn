@@ -1,0 +1,62 @@
+{
+ "id": "adv105",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-coal|good.0",
+   "e": "In a collapsed cave lit by flickering anomalies, [we] encountered a lump of coal that shimmered like polished obsidian. The smell is indescribable... One piece pulsed faintly when held and was covered in fumes and mist. Naturally, [we] brought it back — by now it lost most of its glow, but it's still warm to the touch and refuses to smudge fingers. The Quartermaster insists it hums when no one’s looking."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-coal|bad.0",
+   "e": "Blood froze mid-vein when mist thickened. [We] barely escaped before breath turned to frost."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-coal|possibleRewardsBase.0.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-coal|possibleRewardsBase.4.content",
+   "e": "One of the two has gone insane. This will affect written reports."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-stone|preview",
+   "e": "Send two people deep into the mists to investigate reports of unnatural occurrences. Sanity is at risk."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-stone|names.0",
+   "e": "Investigate Unnatural Events"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-stone|names.1",
+   "e": "Study Bizarre Occurrences"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-stone|names.2",
+   "e": "Examine Mystical Anomalies"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-stone|names.3",
+   "e": "Research Unexplained Phenomena"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-stone|names.4",
+   "e": "Probe the Impossible"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-stone|names.5",
+   "e": "Unravel Strange Mysteries"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-stone|good.0",
+   "e": "The anomaly led [us] to a cluster of levitating stones humming with faint resonance. Against better judgment — but driven by curiosity — [we] extracted some smaller shards. They stopped floating when we left the thickest of the mists, but they still seem oddly reactive to certain sounds."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-stone|bad.0",
+   "e": "Screaming stones wailed when touched by moonlight, each shriek burrowing into [our] minds with splitting headaches. [We] retreated before the alien sound could drive [us] completely insane."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-stone|possibleRewardsBase.3.content",
+   "e": "One of the two has gone insane. This will affect written reports."
+  }
+ ]
+}

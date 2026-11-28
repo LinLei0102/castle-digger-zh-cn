@@ -1,0 +1,102 @@
+{
+ "id": "adv046",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-2|good.1",
+   "e": "The wine cellar echoed with laughter as almost the entire castle gathered for an epic celebration of merriment and brotherhood. [We] had barely gotten settled when [we] realized there was an unfamiliar face among [us]. 'Perignon?' [we] asked uncertainly. The cellarer grinned and raised his tankard. 'Been here all along, friends! Who do you think's been keeping this room in such fine condition?' Had he really been there the whole time? [We] could swear [we] would have remembered his distinctive laugh and his habit of punctuating every sentence with wine-related puns. Yet somehow, he fit in perfectly, as if he'd always been part of [our] merry band. The celebration escalated magnificently from there - someone started a conga line that somehow involved the wine barrels, [we] discovered that three team members could harmonize beautifully when sufficiently lubricated, and Perignon revealed an impressive collection of drinking songs that [we] definitely hadn't heard before but somehow already knew the words to. 'Dear player behind the screen,' [we] announced in unison during a brief moment of clarity, '[we] hereby invoke the sacred code of discretion. This night never happened. [We] were all at home reading educational books about... about proper cellar maintenance. Yes. That's [our] story and [we're] sticking to it.'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-2|good.2",
+   "e": "What began as a simple festivity in the wine cellar quickly transformed into something that can only be described as 'aggressively wholesome chaos.' [We] had formed a perfect circle around the ancient table, sharing tales of [our] adventures, when [we] suddenly became aware of an additional presence. 'Perignon, old friend!' someone called out, though none of [us] could quite remember when he'd joined the circle. The unknown cellarer chuckled warmly. 'Wouldn't miss it for the world! I've been looking forward to this gathering for... well, apparently longer than any of you realized!' The strange thing was, he seemed to know everyone's favorite drinks, had inside knowledge of [our] previous adventures, and somehow had matching friendship tattoos that none of [us] remembered getting. The festivities that followed involved interpretive dancing, a surprisingly competitive cheese-tasting tournament, and the collective composition of an epic ballad about the therapeutic properties of aged wine. At some point, [we] formed a human pyramid that defied several laws of physics. 'Listen here, oh mighty manipulator of [our] digital destinies,' [we] declared while performing what could generously be called synchronized swimming on dry land, '[we] invoke the ancient right of party amnesia. This gathering is classified above your clearance level. If anyone asks, [we] spent the evening organizing the user interface. In alphabetical order. Very educational.'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-2|bad.0",
+   "e": "[We] gathered in the wine cellar for a simple team celebration. Everyone sat around the table, shared some wine, told a few stories, and had a perfectly normal evening of camaraderie. [We] all had a pleasant time, nothing unusual happened whatsoever. Just a regular gathering of people enjoying each other's company. 'Player,' [we] noted matter-of-factly, 'it was just a simple festivity. Nothing out of the ordinary occurred. [We] drank some wine and [we] all went to bed at a reasonable hour. Completely unremarkable evening.' The next morning, [we] woke up refreshed and continued with [our] regular duties."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-2|found_person.0",
+   "e": "The next morning, [we] found seventeen new songs written on the walls, three friendship bracelets none of [us] remembered making, and Perignon somehow officially added to [our] roster."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-2|found_person.1",
+   "e": "The morning brought mysterious new lyrics carved into the cellar door and the inexplicable addition of Perignon to [our] official headcount."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-2|found_person.2",
+   "e": "At dawn Perignon had mysteriously integrated into [our] group roster as if he'd always belonged there."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-2|possibleRewardsBase.0.content",
+   "e": "You vow never to enter the wine cellar again. It can now be demolished, seriously."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-2|possibleRewardsBase.2.content",
+   "e": "</em> tried to joust with a broom and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-2|possibleRewardsBase.3.content",
+   "e": "</em> was hit by falling barstool and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-2|possibleRewardsBase.4.content",
+   "e": "</em> failed to dance on an extremely tiny table and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-2|possibleRewardsBase.5.content",
+   "e": "</em> tried to kiss a goat and was <em>wounded</em>. Where did the goat come from? <em>Where is it now?"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-2|possibleRewardsBase.6.content",
+   "e": "</em> tried to catch an arrow with their hand and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-2|possibleRewardsBase.7.content",
+   "e": "</em> tried to swordfight a chair and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-2|possibleRewardsBase.8.content",
+   "e": "</em> wanted to become a human torch and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-2|possibleRewardsBase.9.content",
+   "e": "</em> tried to juggle knives and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-2|possibleRewardsBase.10.content",
+   "e": "</em> tried to headbutt the door and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-2|possibleRewardsBase.11.content",
+   "e": "</em> tried to wrestle a barrel and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-2|possibleRewardsBase.12.content",
+   "e": "</em> tried to leap over nine other persons and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-2|possibleRewardsBase.13.content",
+   "e": "</em> was hit by a falling barrel and thereby <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-2|possibleRewardsBase.14.content",
+   "e": "</em> was smacked by a broom and <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-2|possibleRewardsBase.15.content",
+   "e": "</em> somehow started eating every single candle in the room which left him <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-rania|preview",
+   "e": "Investigate the mysterious disappearance of coins from the castle."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-rania|names.0",
+   "e": "The Case of the Vanishing Coin Purse"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-rania|good.0",
+   "e": "The royal accountant approached [us] with a perplexing problem: coins were vanishing throughout the castle. All clues pointed to the old cubbyhole. [We] sighed, wondering if [we]'d accidentally stumbled into a low-level fetch quest again. Inside the cubbyhole, [we] found a woman surrounded by floating coins and hourglasses. 'Oh thank Gygax, you're here!' he exclaimed. 'I'm Rania, and before you ask — no, this isn't a Treasure Type H hoard. We're stuck in a time loop, and I've had this conversation with you 1d100 times already!' Mind thoroughly boggled, [we] left the cubbyhole with Rania in tow. She kept muttering about 'saving throws against temporal displacement' and 'rolling for initiative against the space-time continuum'. [We] couldn't shake the feeling that [our] entire existence was just some cosmic DM's failed NaNoWriMo project."
+  }
+ ]
+}

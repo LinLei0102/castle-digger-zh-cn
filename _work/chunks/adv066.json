@@ -1,0 +1,186 @@
+{
+ "id": "adv066",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|good.4",
+   "e": "Beneath shattered towers, we found a hidden chamber with symbols that explained the mist. A discovery that could change everything."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|good.5",
+   "e": "[We] found a forgotten lab with records on the magic mist. A breakthrough no one else has. This could turn the tide."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|good.6",
+   "e": "Found ancient tomes with info on the mist.<br/> Knowledge that could save us all."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|good.7",
+   "e": "[We] uncovered hidden symbols explaining the mist’s nature. A crucial discovery."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|good.8",
+   "e": "Found records on the mist. [We] now know more than anyone else."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|regular.0",
+   "e": "The castle ruins stood silent against the gray sky. Our search through fallen chambers yielded scattered clues about the magic mist — fragments of journals, broken artifacts. While incomplete, these pieces added to [our] understanding. Not the revelation [we] hoped for, but enough to justify the expedition and fuel further research."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|regular.1",
+   "e": "[Our] exploration of the looming castle produced mixed results. [We] recovered partial records and curious artifacts that hint at the magic mist's nature. The discoveries raise as many questions as answers. We'll need more expeditions to complete this puzzle, but we've made a promising start."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|regular.2",
+   "e": "The crumbling castle offered glimpses of knowledge, but guarded its greatest secrets. [We] gathered scraps of information about the magic mist from deteriorating scrolls and faded wall inscriptions. These fragments suggest possible countermeasures, though much remains unclear. Worth the risk, if barely."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|regular.3",
+   "e": "The castle gave us scattered clues — journal pages, broken artifacts. Not much, but it’s a start."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|regular.4",
+   "e": "[We] uncovered partial records and items hinting at the mist’s nature. More questions than answers, but progress."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|regular.5",
+   "e": "[We] found bits of information — faded scrolls and inscriptions. Still, nothing conclusive, but worth the risk."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|regular.6",
+   "e": "Found some clues — not much, but it helps."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|regular.7",
+   "e": "Scattered records give a hint about the mist. Still unclear."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|regular.8",
+   "e": "The castle gave us scraps of info. It's something, at least."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|bad.0",
+   "e": "The castle expedition proved fruitless. Collapsed passages blocked potential discoveries, and what little remained was indecipherable. [We] found mere whispers about the magic mist — too vague to be useful. [We] returned empty-handed and disheartened, the answers [we] sought still lost to time and ruin."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|bad.1",
+   "e": "The decayed castle offered nothing but danger and disappointment. Floors gave way beneath us, and ancient guardians still prowled the shadows. What few texts [we] salvaged about the magic mist were too damaged to read. A wasted journey, unless you count the new scars as souvenirs."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|bad.2",
+   "e": "The castle ruins mocked [our] efforts. Centuries of exposure had destroyed any useful information about the magic mist. [We] scoured every chamber, finding only dust and broken promises. Our return brings nothing but frustration and the bitter knowledge that some secrets may never be recovered."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|bad.3",
+   "e": "The ruins were a dead end. [We] found nothing but debris and vague whispers about the mist. A wasted journey."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|bad.4",
+   "e": "Collapsed floors and dark shadows were all we found. The few texts we retrieved were unreadable. Disappointing."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|bad.5",
+   "e": "Nothing useful remained in the castle. Every chamber was empty, every clue lost. The mist’s secrets remain hidden."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|bad.6",
+   "e": "Found nothing but ruins and whispers. A waste."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|bad.7",
+   "e": "The castle yielded no answers. Just broken texts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|bad.8",
+   "e": "[We] returned empty-handed.<br/> The mist’s secrets remain lost."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|bad.9",
+   "e": "The only thing [we] uncovered was [our] own regret."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|bad.10",
+   "e": "Ruins? More like ruins of [our] hope. Nothing found."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|bad.11",
+   "e": "[We] found rubble, roaches, and an unhealthy amount of frustration."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|found_person.0",
+   "e": "During [our] search, [we] encountered a solitary [PROFESSION] named [NAME], who had been living in the ruins. [He] offered to share his knowledge and joined [us], adding [his] expertise to [our] quest."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|found_person.1",
+   "e": "Amidst the ruins, [we] discovered a [PROFESSION] named [NAME], who had been researching the magic mist. [He] decided to join [us], bringing valuable insights and skills."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|found_person.2",
+   "e": "In the ruins of the old castle, [we] found a [PROFESSION] named [NAME], who had been seeking the same answers. [He] joined [us], eager to continue the quest for understanding the magic mist."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|found_person_multiple.0",
+   "e": "[We] stumbled upon a group of scholars hiding in the castle ruins. They were eager to join [us], offering their knowledge and skills in unraveling the mysteries of the magic mist."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|found_person_multiple.1",
+   "e": "In a secluded part of the castle, [we] found a small community of researchers. They had valuable information about the magic mist and decided to join [us] to further their studies."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|found_person_multiple.2",
+   "e": "During [our] search, [we] met a group of explorers who had been studying the ruins. They joined [us], bringing their expertise and determination to uncover the secrets of the magic mist."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|preview",
+   "e": "Have a visit at the old mill. We might find some food there."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|names.0",
+   "e": "Visit the Old Mill"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|names.1",
+   "e": "Search the Old Mill"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|good.0",
+   "e": "The abandoned mill creaked mournfully as [we] stepped through its fog-shrouded doorway. Fortune smiled upon [us] in the strangest place — behind collapsed machinery lay a hidden stash of preserved food! Jars of pickled vegetables and sacks of dried grain, somehow untouched by time. A welcome feast amid our constant hunger."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|good.1",
+   "e": "Silhouettes of broken wooden gears loomed through the mill's magical haze. After careful searching, [we] discovered a forgotten stockpile of provisions tucked beneath fallen beams. Whoever abandoned this place left in a hurry — their loss is our gain. These supplies will keep stomachs full for days to come."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|good.2",
+   "e": "The old mill stood silent in its misty shroud, water wheel long stilled. In a forgotten corner, [we] unearthed an unexpected bounty — preserved fruits and grains that survived both time and the Great Plague. Who would have thought this crumbling structure would feed [us] better than any hunt? Sometimes the best provisions hide in plain sight."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|good.3",
+   "e": "Jackpot! A secret compartment beneath the floorboards revealed untouched honeycomb and smoked meats."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|good.4",
+   "e": "The mill's dusty pantry yielded an unexpected treasure — clay jars of preserved fruits and vegetables, still perfectly sealed despite years of abandonment."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|good.5",
+   "e": "Magical mist parted to reveal nature's bounty — wild mushrooms and herbs growing abundantly in the mill's damp corners, perfect for a hearty pottage."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|good.6",
+   "e": "Ancient grinding stones concealed a miller's cache. Dried meats, wheels of cheese, and even some rare spices!"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|good.7",
+   "e": "Success! The miller's hidden chest contained sealed crocks of butter and honey."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|good.8",
+   "e": "The fog-shrouded mill surprised [us] with untouched barrels filled with perfectly preserved grains and dried fruits, enough to last weeks."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|good.9",
+   "e": "Behind a false wall, [we] discovered the mill owner's emergency supplies — salted meats and hardtack that would make even the king's cook envious."
+  }
+ ]
+}

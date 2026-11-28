@@ -1,0 +1,178 @@
+{
+ "id": "adv099",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-east|good.2",
+   "e": "The mountains rise like jagged teeth against the sky, their peaks capped with eternal ice. At their base, a frozen citadel clings to the mountainside, every surface encased in thick frost. Along the coast, shipwrecks litter the earth in lavender-choked earth, their hulls twisted and weathered. Silently, crows wheel above the wrecks like dark omens."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-east|regular.0",
+   "e": "The south-eastern expedition encountered the region's defining features. [We] could see an ice-encrusted citadel clinging to mountain slopes and a coastal plain with shipwrecks visible through the mist. [We] marked landmarks and confirmed the route is viable, though deeper exploration awaits."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-east|regular.1",
+   "e": "The mountains of the south-east rise steep and unforgiving, their peaks capped with ice that never melts. [We] could make out ruins encased in frost and glimpsed shipwrecks along the coast. [We] conducted surface-level observation and confirmed both features exist. The crows were very present and very watching."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-east|regular.2",
+   "e": "The expedition glimpsed both features of the south-east — an ice-encrusted ruin clinging to mountain slopes and shipwrecks scattered along the coast. [We] marked the landmarks and confirmed the area holds potential, though the frozen peaks and coastal terrain require careful approach."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-east|bad.0",
+   "e": "The fog blinded [us] completely. [We] stumbled blindly until retreat became [our] only choice. Neither citadel nor wreck revealed itself to [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-east|bad.1",
+   "e": "White mist consumed [our] expedition. [We] stumbled through an invisible maze for hours, returning with nothing but confusion."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-east|bad.2",
+   "e": "The fog won. [We] were lost within minutes, defeated by an enemy [we] could not see. [We] came back with cold hands and empty pockets."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-east|possibleRewardsBase.0.content",
+   "e": "Unlocked a new region"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-east|possibleRewardsBase.1.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-east|disallowedAdventureOptions.extra-long",
+   "e": "This is an expedition into the unknown! Not a loot quest. Saving you the trouble here, because there simply is no reward that could be multiplied. :-)"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north-east|preview",
+   "e": "Chart the uncharted lands to the north-east."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north-east|names.0",
+   "e": "Send Explorers to the North-East"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north-east|good.0",
+   "e": "[We] reached the north-eastern highlands, where twisted stone formations rise from an endless sea of ash beneath a permanent blue haze. Ancient stonework juts from the ground — remnants of a forgotten age. [We] collected several carved tablets and confirmed this region holds forgotten secrets worth unearthing."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north-east|good.1",
+   "e": "The expedition pushed through ash-choked terrain to discover weathered ruins of an ancient civilization. Twisted rock formations and broken archways dot the highlands, their architecture unlike anything seen before. [We] gathered several carved tablets that may tell their story."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north-east|good.2",
+   "e": "The highlands rewarded [us] richly — twisted spires of black stone rise from the ash like petrified trees, and ancient foundations lie exposed to the sky. [We] mapped several structures and recovered carved stonework that speaks of a long-vanished people. The silence here is profound, broken only by wind through empty archways."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north-east|regular.0",
+   "e": "[We] reached the north-eastern highlands but could only survey from the edges. Twisted stone formations and ancient stonework dot the ash-covered landscape, their origins unclear. [We] marked key landmarks and confirmed the area is navigable, though deeper exploration awaits."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north-east|regular.1",
+   "e": "The expedition reached the highlands but thick fog limited visibility. [We] could see fragments of ancient stonework among the twisted rock formations, but couldn't properly investigate. [We] confirmed the route is passable and marked the area for future expeditions."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north-east|regular.2",
+   "e": "[We] entered the highlands but the ash storms grew worse as [we] advanced. [We] could only glimpse twisted stone formations and weathered ruins before turning back. [We] confirmed the area exists and marked its boundaries, though visibility was too poor for thorough investigation."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north-east|bad.0",
+   "e": "The fog choked all visibility. [We] stumbled blindly before retreat became [our] only option. The expedition returned with empty hands and heavier hearts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north-east|bad.1",
+   "e": "[We] were swallowed by the fog, wandering lost for hours before escaping. Not a single discovery justified the ordeal."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north-east|bad.2",
+   "e": "The thick haze defeated [us] before [we] could begin. [We] returned empty-handed, [our] own frustration the only companion."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north-east|possibleRewardsBase.0.content",
+   "e": "Unlocked a new region"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north-east|possibleRewardsBase.1.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north-east|disallowedAdventureOptions.extra-long",
+   "e": "This is an expedition into the unknown! Not a loot quest. Saving you the trouble here, because there simply is no reward that could be multiplied. :-)"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-silver|preview",
+   "e": "Send two people deep into the mists to investigate reports of unnatural occurrences. Sanity is at risk."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-silver|names.0",
+   "e": "Investigate Unnatural Events"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-silver|names.1",
+   "e": "Study Bizarre Occurrences"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-silver|names.2",
+   "e": "Examine Mystical Anomalies"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-silver|names.3",
+   "e": "Research Unexplained Phenomena"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-silver|names.4",
+   "e": "Probe the Impossible"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-silver|names.5",
+   "e": "Unravel Strange Mysteries"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-silver|good.0",
+   "e": "In the heart of a warped cave, [we] found a glowing cube made of silver suspended in midair, gently rotating without visible support. It resisted all attempts to weigh it down, but followed [us] back like a curious pet rock. When we left the thickest of the mists, it slowly lost its glow and we had to start carrying it. Should [we] dare to smelt it?"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-silver|bad.0",
+   "e": "Our footsteps echoed ahead of us. Then behind us. Then beside us."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-silver|possibleRewardsBase.0.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-silver|possibleRewardsBase.4.content",
+   "e": "One of the two has gone insane. This will affect written reports."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-quarry|preview",
+   "e": "Send two people deep into the mists to investigate reports of unnatural occurrences. Sanity is at risk."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-quarry|names.0",
+   "e": "Investigate Unnatural Events"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-quarry|names.1",
+   "e": "Study Bizarre Occurrences"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-quarry|names.2",
+   "e": "Examine Mystical Anomalies"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-quarry|names.3",
+   "e": "Research Unexplained Phenomena"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-quarry|names.4",
+   "e": "Probe the Impossible"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-quarry|names.5",
+   "e": "Unravel Strange Mysteries"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-quarry|good.0",
+   "e": "A storm struck without warning, Your Majesty. Lightning split the sky as [we] took shelter beneath gnarled trees. Then she appeared - first as a corpse, pale and still in tattered orange silk, emerging from the mist like a fever dream. She gazed upon [us] with hollow eyes before dropping a weathered parchment and dissolving back into nothing. But the storm was not finished with its revelries. A second apparition materialized - the same woman, alive now but twisted, her face a blur of impossible angles that hurt to perceive. 'The line! Search for it!' she cried, her voice carried on thunder. 'Please, you must help!' Again and again she appeared with each lightning flash, always pleading, always fading. When dawn broke and the storm passed, only the parchment remained - covered in intricate diagrams of some curious construction."
+  }
+ ]
+}

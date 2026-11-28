@@ -1,0 +1,302 @@
+{
+ "id": "adv104",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|found_person.6",
+   "e": "[We] met [NAME] beneath a sky that blinked out of sync with reality. A [PROFESSION] by training, [he] had been waiting for others who understood the anomaly’s rhythm — like [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|found_person_multiple.0",
+   "e": "[We] discovered a scattered research group attempting to triangulate the epicenter. Reunited and grateful, they merged into [our] team and brought a wealth of raw data and hypotheses."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|found_person_multiple.1",
+   "e": "A team of weary explorers had been surviving on predictive anomaly patterns. Once [we] found them, they eagerly joined [us], trading hard-earned knowledge for stability and direction."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|found_person_multiple.2",
+   "e": "[We] encountered a caravan of rogue academics who had made a mobile base within the shifting zones. Their theories were wild, but useful — and they saw promise in [our] structure."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|found_person_multiple.3",
+   "e": "Among the twisted reflections, [we] found a group of dreamwalkers and scribes. They had been decoding the signals left in static echoes, and joined [us] once they saw [our] instruments."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|found_person_multiple.4",
+   "e": "A cluster of independent researchers had anchored themselves near a recurring loop. When [we] offered collaboration and safety, they merged with [our] operation, eager for a shared breakthrough."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|found_person_multiple.5",
+   "e": "[We] encountered a network of specialists who’d been following the anomaly from opposite directions. When paths converged, they joined [our] expedition, forming a more complete picture together."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.0.content",
+   "e": "</em> had the rare misfortune of touching a backwards shadow and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.1.content",
+   "e": "</em> had the rare misfortune of breathing crystallized time and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.2.content",
+   "e": "</em> had the rare misfortune of stepping through a phantom doorway and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.3.content",
+   "e": "</em> had the rare misfortune of hearing colors too loudly and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.4.content",
+   "e": "</em> had the rare misfortune of being kissed by frozen fire and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.5.content",
+   "e": "</em> had the rare misfortune of being bitten by invisible teeth and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.6.content",
+   "e": "</em> had the rare misfortune of drinking liquid starlight and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.7.content",
+   "e": "</em> had the rare misfortune of being caressed by thorned mist and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.8.content",
+   "e": "</em> had the rare misfortune of looking at impossible geometry and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.9.content",
+   "e": "</em> had the rare misfortune of being embraced by a weeping stone and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.10.content",
+   "e": "</em> had the rare misfortune of tasting the echo of screams and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.11.content",
+   "e": "</em> had the rare misfortune of being scratched by solid music and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.12.content",
+   "e": "</em> had the rare misfortune of walking through reversed gravity and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.13.content",
+   "e": "</em> had the rare misfortune of being licked by phantom flames and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.14.content",
+   "e": "</em> had the rare misfortune of shaking hands with empty air and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.15.content",
+   "e": "</em> had the rare misfortune of being stung by crystalline bees and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.16.content",
+   "e": "</em> had the rare misfortune of stepping on floating glass and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.17.content",
+   "e": "</em> had the rare misfortune of being hugged by burning ice and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.18.content",
+   "e": "</em> had the rare misfortune of being cut by folded light and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.19.content",
+   "e": "</em> had the rare misfortune of touching a singing wound and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.20.content",
+   "e": "</em> had the rare misfortune of being pierced by solid whispers and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.21.content",
+   "e": "</em> had the rare misfortune of dancing with spectral thorns and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.22.content",
+   "e": "</em> had the rare misfortune of being clawed by temporal scratches and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.23.content",
+   "e": "</em> had the rare misfortune of catching pneumonia from ghost breath and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.24.content",
+   "e": "</em> had the rare misfortune of being pricked by needle-sharp silence and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.25.content",
+   "e": "</em> had the rare misfortune of swallowing backwards rain and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.26.content",
+   "e": "</em> had the rare misfortune of being burned by cold lightning and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.27.content",
+   "e": "</em> had the rare misfortune of touching wet stone that bled and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.28.content",
+   "e": "</em> had the rare misfortune of being cut by paper-thin reality and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.29.content",
+   "e": "</em> had the rare misfortune of sitting on a chair of hardened screams and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.30.content",
+   "e": "</em> had the rare misfortune of being stabbed by triangular darkness and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.31.content",
+   "e": "</em> had the rare misfortune of inhaling powdered nightmares and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.32.content",
+   "e": "</em> had the rare misfortune of being grazed by meteoric dust and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.33.content",
+   "e": "</em> had the rare misfortune of touching a mirror that bit back and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.34.content",
+   "e": "</em> had the rare misfortune of being tickled by razor-edged giggles and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.35.content",
+   "e": "</em> had the rare misfortune of drinking from a cup of liquid regret and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.36.content",
+   "e": "</em> had the rare misfortune of being abraded by sandpaper fog and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.37.content",
+   "e": "</em> had the rare misfortune of being pinched by crab-handed shadows and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.38.content",
+   "e": "</em> had the rare misfortune of being nibbled by carnivorous cobwebs and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.39.content",
+   "e": "</em> had the rare misfortune of touching a flower that screamed and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.40.content",
+   "e": "</em> had the rare misfortune of being splashed by acidic moonbeams and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.41.content",
+   "e": "</em> had the rare misfortune of walking into a wall of solid laughter and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.42.content",
+   "e": "</em> had the rare misfortune of being slapped by an indignant ghost and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.43.content",
+   "e": "</em> had the rare misfortune of catching frostbite from summer snow and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.44.content",
+   "e": "</em> had the rare misfortune of being pecked by birds made of broken glass and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.45.content",
+   "e": "</em> had the rare misfortune of touching rust that spread like infection and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.46.content",
+   "e": "</em> had the rare misfortune of being stung by butterflies and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.47.content",
+   "e": "</em> had the rare misfortune of drinking tea brewed from liquid sadness and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|possibleRewardsBase.50.content",
+   "e": "One of the two has gone insane. This will affect written reports."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-gold|preview",
+   "e": "Send two people deep into the mists to investigate reports of unnatural occurrences. Sanity is at risk."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-gold|names.0",
+   "e": "Investigate Unnatural Events"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-gold|names.1",
+   "e": "Study Bizarre Occurrences"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-gold|names.2",
+   "e": "Examine Mystical Anomalies"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-gold|names.3",
+   "e": "Research Unexplained Phenomena"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-gold|names.4",
+   "e": "Probe the Impossible"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-gold|names.5",
+   "e": "Unravel Strange Mysteries"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-gold|good.0",
+   "e": "Amidst the swirling mists, [we] uncovered a small cube of gold that shimmered and shifted through hues like a living flame - or was it ice? I always confuse these two things... This mysterious artifact now rests in the royal collection, Your Majesty. Please don't smelt it. It's so very nice and shimmery."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-gold|bad.0",
+   "e": "Phantom children invited [us] to join games where losing meant forgetting [our] names. Their innocent laughter masked reality-violating rules. [We] declined and backed away slowly."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-gold|possibleRewardsBase.0.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-gold|possibleRewardsBase.4.content",
+   "e": "One of the two has gone insane. This will affect written reports."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-coal|preview",
+   "e": "Send two people deep into the mists to investigate reports of unnatural occurrences. Sanity is at risk."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-coal|names.0",
+   "e": "Investigate Unnatural Events"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-coal|names.1",
+   "e": "Study Bizarre Occurrences"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-coal|names.2",
+   "e": "Examine Mystical Anomalies"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-coal|names.3",
+   "e": "Research Unexplained Phenomena"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-coal|names.4",
+   "e": "Probe the Impossible"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena-coal|names.5",
+   "e": "Unravel Strange Mysteries"
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "id": "adv097",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-10|good.0",
+   "e": "The Great Burn is merely a comforting myth, Your Majesty — a simplified tale to mask unbearable truth. [We] have uncovered reality's terrible secret: the cataclysm was no single event but an ongoing dimensional collapse in which [we] remain trapped. Beneath the surface, [we] discovered the Eternal Nexus, an ancient device used by mages of old — including yourself — to manipulate reality's fabric. Your arrogance led to catastrophe, shattering our world and ensnaring [us] in this endless cycle of ruin. Now [we] face an impossible choice: destroy the Nexus, risking existence's complete unraveling, or find another path through these cursed mists. Will you break this cycle or doom [us] to repeat it? What remains of our world — or whatever this place truly is — rests in your <em>capable</em> hands, my lord."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-10|bad.0",
+   "e": "[We] discovered the Eternal Nexus artifact, key to understanding the cataclysm consuming [our] world. Yet its complexity defeated [our] comprehension, forcing retreat before unlocking its secrets. [We] now realize reality has been irrevocably damaged, trapping [us] in an endless cycle of ruin. Without knowledge to confront this ancient power, [we] may repeat these tragic events eternally."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-10|bad.1",
+   "e": "The Eternal Nexus defies understanding, Your Majesty. Its mystical complexity overwhelmed [our] efforts to control it. As [we] withdrew, a horrifying truth dawned: [our] world loops through destruction and rebirth, orchestrated by this artifact. Without means to break this cycle, [we] face eternal imprisonment in this dimension of shattered realities."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-10|bad.2",
+   "e": "The Eternal Nexus threatens our very existence, Sire, yet [we] lack knowledge to safely interact with it. Its power exceeds [our] grasp, and [we] dare not tamper further. The grim truth emerges: [our] world is but a fragment, trapped in endless collapse and renewal. Without mastering the Nexus, [we] remain cursed to repeat this cycle indefinitely."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-10|bad.3",
+   "e": "The Eternal Nexus appears to cause the dimensional instability plaguing [our] world, but its workings transcend [our] understanding. [We] retreated bearing terrible truth: [our] reality is merely a shadow endlessly cycling through destruction and rebirth. Without wisdom to control or destroy the Nexus, [we] remain trapped, doomed to relive this tragedy surrounded by shattered world-fragments."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-10|found_person.0",
+   "e": "[We] discovered a lone [PROFESSION] named [NAME], also seeking answers to the terrifying secrets of the Eternal Nexus. [He] joined [us], hoping to combine [our] efforts. But he did seem a little off, to be honest."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-10|found_person.1",
+   "e": "While navigating the shattered dimensions, [we] encountered a [PROFESSION] named [NAME], who had been studying this place for years. [He] eagerly joined [us], bringing valuable knowledge and skills to [our] quest."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-10|found_person.2",
+   "e": "[We] found a solitary figure named [NAME], a [PROFESSION] dedicated to uncovering the truth about this ancient power. [He] seemed a little strange at first but agreed to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-10|found_person_multiple.0",
+   "e": "[We] stumbled upon a group of scholars hiding from the dimensional distortions, all searching for clues about the cataclysm. They were cautious at first, but [our] shared goal of understanding the past convinced them to join [us], strengthening [our] expedition."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-10|found_person_multiple.1",
+   "e": "Deep within the Nexus, [we] discovered several people who had been independently seeking answers. After some heated discussion about cheese (of all things — seriously!), they agreed to accompany [us], bringing their collective knowledge and skills to [our] quest."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-10|found_person_multiple.2",
+   "e": "[We] found a small band of explorers, all driven by a thirst for the truth about the Great Burn. Impressed by [our] determination, they decided to join [us], adding their expertise to [our] efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-10|possibleRewardsBase.0.content",
+   "e": "This is it. I discovered the truth."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-10|possibleRewardsBase.1.content",
+   "e": "I must decide if I want to use the Nexus or not."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-west|preview",
+   "e": "Explore the western shore, where a drowned city lies half-buried beneath the waves."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-west|names.0",
+   "e": "Send an Expedition into the West"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-west|good.0",
+   "e": "[We] reached the western coastline to find an entire medieval city swallowed by the sea. Buildings and towers stand like tombstones beneath the water, their foundations carpeted with coral and seaweed. Scattered trees cling to life on small islands of dry land. [We] dove beneath the waves, recovering artifacts that shed light on this drowned settlement's fate."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-west|good.1",
+   "e": "The shoreline opened to reveal a submerged metropolis stretching beyond the horizon. [We] ventured out in small boats, rowing between drowned city blocks carpeted with coral. Scattered islands of dry land host trees that have taken root in the ruins. [We] recovered several artifacts from the sunken architecture and confirmed this was no ordinary disaster."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-west|good.2",
+   "e": "The drowned city sprawls beneath the waves like a necropolis of stone. [We] spent hours diving between what were once bustling market squares, now carpeted with coral and sea anemones. Scattered islands of dry land offer respite, their ancient trees growing defiantly from the ruins. [We] recovered pottery and jewelry that tell of lives lost to the tide."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-west|regular.0",
+   "e": "The western expedition reached the coast but couldn't fully explore the sunken ruins. [We] could see drowned buildings beneath the waves and scattered islands of dry land with standing trees. [We] gathered some floating debris and confirmed the region holds a submerged city, though full investigation awaits."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-west|regular.1",
+   "e": "From the shoreline, [we] glimpsed the outlines of a drowned city beneath the waves — towers and rooftops barely visible through the water. Scattered trees dot small patches of dry land. [We] collected floating debris and confirmed the region contains a sunken city, but deeper exploration was impossible from shore."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-west|regular.2",
+   "e": "[We] reached the western coast and could see the drowned ruins clearly in the shallows, but treacherous currents prevented closer approach. [We] collected floating debris and confirmed the presence of a submerged city. Scattered islands of dry land with trees were visible, but the deeper structures remained out of reach."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-west|bad.0",
+   "e": "The fog hid everything. [We] pushed forward blindly until retreat became [our] only hope. The drowned city stayed hidden beneath the waves."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-west|bad.1",
+   "e": "Mist engulfed [us] entirely. [We] stumbled through an invisible maze for hours, returning with nothing but confusion."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-west|bad.2",
+   "e": "The fog won. [We] were lost within minutes, defeated by an enemy [we] could not see. The coastline offered [us] nothing worth carrying home."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-west|possibleRewardsBase.0.content",
+   "e": "Unlocked a new region"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-west|possibleRewardsBase.1.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-west|disallowedAdventureOptions.extra-long",
+   "e": "This is an expedition into the unknown! Not a loot quest. Saving you the trouble here, because there simply is no reward that could be multiplied. :-)"
+  }
+ ]
+}

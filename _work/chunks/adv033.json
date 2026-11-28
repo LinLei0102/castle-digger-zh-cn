@@ -1,0 +1,154 @@
+{
+ "id": "adv033",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-1|bad.0",
+   "e": "Silence hung heavy over the monastery ruins. Despite hours searching through labyrinthine corridors, we found nothing but dust and rubble. Our quest ended in disappointment, leaving us exhausted and empty-handed. The weight of failure follows us home, though we'll press on regardless."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-1|bad.1",
+   "e": "The monastery's impressive façade belied its empty interior. Collapsed passages and blocked doorways thwarted our exploration at every turn. Despite our persistence, we discovered nothing of value. We trudge back empty-handed, hoping fortune favors us next time."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-1|bad.2",
+   "e": "Fog swirled through the abandoned monastery as we ventured inside. Eerie silence made our search both difficult and unnerving. The secrets remained hidden, mocking our efforts. We return with heavy hearts and empty satchels — another harsh reminder of this unforgiving world."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-1|bad.3",
+   "e": "The monastery yielded nothing but dust and ruin. Despite hours of searching, [we] left empty-handed, weary, and with no more answers than when [we] first entered."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-1|bad.4",
+   "e": "We scoured every hall, but the monastery offered only silence and decay. No treasures, no secrets — just more emptiness to add to the pile."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-1|bad.5",
+   "e": "Hours of searching turned the monastery into a place of despair. Nothing but rubble and forgotten memories greeted [us], and we returned with nothing but empty hands."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-1|bad.6",
+   "e": "The monastery's mysteries remained locked tight. Despite our efforts, all we found were dark, empty rooms and the weight of disappointment. We return with nothing but the chill of failure."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-1|bad.7",
+   "e": "What was once a place of reverence is now a mere ruin. We found no treasures — only the haunting silence of a forgotten time. Another failed expedition."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-1|bad.8",
+   "e": "Our search through the monastery's forsaken halls led nowhere. The only thing we found was silence and rubble. We leave with nothing to show for our efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-1|bad.9",
+   "e": "The monastery was a labyrinth of broken walls and empty chambers. Our search for treasure yielded only frustration. We return empty-handed and empty-hearted."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-1|bad.10",
+   "e": "The monastery mocked us with its emptiness. Despite our best efforts, the grand treasure remained elusive. Our bags are as empty as our spirits."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-1|bad.11",
+   "e": "Endless halls and collapsed walls greeted us, but no treasures. What could have been a place of glory is now just another ruin to add to the pile of disappointments."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-1|bad.12",
+   "e": "The monastery’s mysteries stayed locked away. After hours of searching, [we] returned with nothing — no treasures, no secrets — just the sting of failure."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-1|found_person.0",
+   "e": "In the depths of the monastery, [we] discovered a lone [PROFESSION] named [NAME], who had taken refuge there. [He] seemed relieved to see [us] and gratefully accepted [our] offer to join [us] on [our] journey."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-1|found_person.1",
+   "e": "While exploring the monastery, [we] encountered a [PROFESSION] named [NAME], who had been living among the ruins. [He] eagerly joined [us], bringing with [him] knowledge of the monastery's history."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-1|found_person.2",
+   "e": "Amidst the ruins, [we] found a solitary figure named [NAME], a [PROFESSION] who had been surviving in the monastery. [He] agreed to join [us], hoping for a safer future together."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-1|found_person_multiple.0",
+   "e": "[We] stumbled upon a group of survivors hiding in the monastery's old dormitory. They were wary at first, but [our] offer of food and safety convinced them to join [us], strengthening [our] ranks."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-1|found_person_multiple.1",
+   "e": "In the monastery's dining hall, [we] discovered several people who had taken refuge there. After some discussion, they agreed to accompany [us], grateful for the promise of protection and community."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-1|found_person_multiple.2",
+   "e": "[We] found a small band of survivors in the monastery's library, searching for knowledge and resources. Impressed by [our] resolve, they decided to join [us], adding to [our] growing group."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-1|possibleRewardsBase.0.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-3|preview",
+   "e": "Embark on a quest to discover another Sun Crystal, searching through ancient locations."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-3|names.0",
+   "e": "Seek Another Sun Crystal"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-3|names.1",
+   "e": "Search for a Hidden Sun Crystal"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-3|names.2",
+   "e": "Reclaim A Sun Crystal from the Old Times"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-3|good.0",
+   "e": "Ancient ruins concealed their secrets until we persevered. In the heart of a forgotten temple, we unearthed a brilliant Sun Crystal, its radiance filling us with awe. This extraordinary find will provide power when we need it most—a beacon of hope salvaged from the ashes of the old world."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-3|good.1",
+   "e": "Legends drove us to explore forgotten places where danger lurked in every shadow. Deep within a hidden crypt, we discovered a shimmering Sun Crystal in a chamber untouched for centuries. Its light pierced the darkness as we claimed our prize, a triumph worth every risk taken."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-3|good.2",
+   "e": "The ruins of a lost library yielded their greatest treasure. Upon an ornate pedestal sat a Sun Crystal, its glow defying time itself. The artifact's warm light guided our return journey. Sometimes the old stories are true—even in this broken world, wonders still exist."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-3|good.3",
+   "e": "The crumbling monastery revealed its most sacred secret—a Sun Crystal, glowing softly in the dark. This artifact’s power will bring hope to our people and light our path through the coming darkness."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-3|good.4",
+   "e": "Hidden beneath ancient stone, we found the Sun Crystal, a relic of an age long past. Its glow has not faded, and with its power, we return victorious, ready to face the trials ahead."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-3|good.5",
+   "e": "Amidst the ruin, the Sun Crystal shone like a beacon. This powerful relic, a gift from the old world, will guide our community into an era of prosperity and light."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-3|good.6",
+   "e": "In a forgotten chamber beneath the monastery, we discovered the Sun Crystal. Its warmth and light are a rare gift, and we now carry it as a symbol of hope for our people."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-3|good.7",
+   "e": "At the heart of the ruined monastery, the Sun Crystal lay undisturbed. Its brilliance will illuminate our future and lend strength to our efforts in rebuilding this fractured world."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-3|good.8",
+   "e": "Through darkened halls, we found the hidden Sun Crystal. This artifact, radiating with ancient energy, will protect us from the dangers of the wasteland and guide us in our darkest hours."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-3|good.9",
+   "e": "In the depths of the monastery, the Sun Crystal lay untouched, its light a beacon of hope. This ancient artifact will grant us the strength and wisdom to overcome the challenges that await."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-3|good.10",
+   "e": "The Sun Crystal awaited us in the monastery’s forgotten crypt. Its glow is like the first light of dawn, and its power will ensure our survival and the prosperity of our community."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-3|good.11",
+   "e": "After navigating the maze of ruined halls, we discovered the Sun Crystal, still glowing with otherworldly light. Its power will help us rebuild and restore order to this fractured world."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-3|good.12",
+   "e": "Deep within the monastery’s abandoned chambers, we found the Sun Crystal. Its radiant energy will be the key to unlocking our future, lighting the way forward for all who follow."
+  }
+ ]
+}

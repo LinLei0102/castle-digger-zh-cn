@@ -1,0 +1,666 @@
+{
+ "id": "short018",
+ "cat": "short",
+ "units": [
+  {
+   "k": "PrefabPersons|person-female.json|female-9|flavorText",
+   "e": "A steady midwife who brought life into the world, but never for free."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-10|name",
+   "e": "Eva"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-10|profession",
+   "e": "Baker"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-10|flavorText",
+   "e": "A reliable baker. She only abandons her ovens when her own stomach demands feeding."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-11|name",
+   "e": "Elisabeth"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-11|profession",
+   "e": "Dressmaker"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-11|flavorText",
+   "e": "A talented dressmaker who clothed ladies in silk and velvet. She values coin above all."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-12|name",
+   "e": "Theresa"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-12|profession",
+   "e": "Weaver"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-12|flavorText",
+   "e": "A patient weaver who worked her loom with rhythmic precision. Her cloth now cover against the endless ash."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-13|name",
+   "e": "Jutta"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-13|profession",
+   "e": "Warden"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-13|flavorText",
+   "e": "A warrior warden who guarded prisoners and protected the innocent."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-14|name",
+   "e": "Camilla"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-14|profession",
+   "e": "Apothecary"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-14|flavorText",
+   "e": "An old apothecary who mixed healing draughts and deadly poisons. After the great burn she learned how to fight and now values fair compensation of her services."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-15|name",
+   "e": "Mpho"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-15|profession",
+   "e": "Hermit"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-15|flavorText",
+   "e": "A warrior who sought solitude in a distant cave. She returned to investigate where that ubiquitous mist is coming from."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-16|name",
+   "e": "Eliza"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-16|profession",
+   "e": "Trader"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-16|flavorText",
+   "e": "A warrior trader who led caravans through bandit-infested roads. She expects honest payment for dangerous work."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-17|name",
+   "e": "Anele"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-17|profession",
+   "e": "Pilgrim"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-17|flavorText",
+   "e": "A warrior pilgrim who walked sacred paths seeking divine truth."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-18|name",
+   "e": "Matilda"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-18|profession",
+   "e": "Governess"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-18|flavorText",
+   "e": "A warrior governess who taught noble children proper behavior."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-19|name",
+   "e": "Clara"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-19|profession",
+   "e": "Innkeeper"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-19|flavorText",
+   "e": "A welcoming innkeeper who provided warm beds and hearty meals. Her hospitality persists though comfort is nearly extinct."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-20|name",
+   "e": "Sibille"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-20|profession",
+   "e": "Laundress"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-20|flavorText",
+   "e": "A thorough laundress who scrubbed stains from fine garments. When the great burn happened, she grabbed everything that is not nailed down and made a run for it."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-21|name",
+   "e": "Hilda"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-21|profession",
+   "e": "Shepherdess"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-21|flavorText",
+   "e": "A shepherdess who once tended flocks in green meadows."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-22|name",
+   "e": "Ava"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-22|profession",
+   "e": "Potter"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-22|flavorText",
+   "e": "A skilled potter who shaped clay into vessels both beautiful and useful."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-23|name",
+   "e": "Lillian"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-23|profession",
+   "e": "Cook"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-23|flavorText",
+   "e": "A hungry cook who prepared feasts for grateful families. She abandoned here own family when faced with starvation."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-24|name",
+   "e": "Hannah"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-24|profession",
+   "e": "Midwife"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-24|flavorText",
+   "e": "A principled midwife who brought babies into the world safely."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-25|name",
+   "e": "Sophia"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-25|profession",
+   "e": "Farmwoman"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-25|flavorText",
+   "e": "A hardworking farmwoman. That is all there is to say."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-26|name",
+   "e": "Evelyn"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-26|profession",
+   "e": "Dressmaker"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-26|flavorText",
+   "e": "A dressmaker who sewed gowns for dancing and celebration. Then she learned how to fight - but only for fair compensation."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-27|name",
+   "e": "Anna"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-27|profession",
+   "e": "Weaver"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-27|flavorText",
+   "e": "A weaver who worked cloth into patterns of beauty. Her fighting skills developed more recently, but she wouldn’t talk about it."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-28|name",
+   "e": "Victoria"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-28|profession",
+   "e": "Candle Maker"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-28|flavorText",
+   "e": "A candle maker who crafted light sources from tallow and wax. She still carries a single peace candle, as she calls it — it contains the piece of a skull."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-29|name",
+   "e": "Emma"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-29|profession",
+   "e": "Apothecary"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-29|flavorText",
+   "e": "An apothecary who dosed fear as neatly as fever. She fights like someone who knows the price of every bruise — and charges it."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-30|name",
+   "e": "Olivia"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-30|profession",
+   "e": "Ferrywoman"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-30|flavorText",
+   "e": " A young ferrywoman. When we found her, she still tried to demand a fare, even when the river was only ash."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-31|name",
+   "e": "Isabella"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-31|profession",
+   "e": "Herbalist"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-31|flavorText",
+   "e": " A herbalist who learned which weeds thrive in poisoned soil. She trusts roots over people."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-32|name",
+   "e": "Margaret"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-32|profession",
+   "e": "Baker"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-32|flavorText",
+   "e": "A baker who kept the ovens hot while the world went cold. She is loyal to a fault."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-33|name",
+   "e": "Alice"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-33|profession",
+   "e": "Midwife"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-33|flavorText",
+   "e": "A midwife but also a gossip-monger. She has delivered more secrets than children."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-34|name",
+   "e": "Beatrice"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-34|profession",
+   "e": "Spinner"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-34|flavorText",
+   "e": "Beatrice claimed she could read fortunes in thread patterns and charged villagers to have their futures spun. Her predictions were surprisingly accurate, or suspiciously vague."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-35|name",
+   "e": "Catherine"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-35|profession",
+   "e": "Innkeeper"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-35|flavorText",
+   "e": "An innkeeper who could sell straw pallets as feather beds. Her welcome lasts exactly as long as your coin does."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-36|name",
+   "e": "Eleanor"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-36|profession",
+   "e": "Seamstress"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-36|flavorText",
+   "e": "A seamstress who stitched banners for causes that burned away. Now she mends armor and never asks which side it was on."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-37|name",
+   "e": "Ida"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-37|profession",
+   "e": "Scribe"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-37|flavorText",
+   "e": "A scribe who catalogued truths before the libraries fell."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-38|name",
+   "e": "Edith"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-38|profession",
+   "e": "Cook"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-38|flavorText",
+   "e": "A cook who turned scraps into feasts. She refuses to taste her own broth, though — too many memories simmer there."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-39|name",
+   "e": "Petrissa"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-39|profession",
+   "e": "Merchant"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-39|flavorText",
+   "e": "A merchant who rode shattered roads with a caravan of debts. She haggles like a blade: quick, cold, and leaving a mark."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-40|name",
+   "e": "Agnes"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-40|profession",
+   "e": "Washerwoman"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-40|flavorText",
+   "e": "An honest washerwoman. That is all she is. She swears!"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-41|name",
+   "e": "Marian"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-41|profession",
+   "e": "Patrician"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-41|flavorText",
+   "e": "A patrician through and through. She mistakes courtesy for tribute and expects both."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-42|name",
+   "e": "Rosamund"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-42|profession",
+   "e": "Shepherdess"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-42|flavorText",
+   "e": "A shepherdess who learned to guard flocks with a spear. Wolves, men, now that strange fog — she counts them all the same."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-43|name",
+   "e": "Philippa"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-43|profession",
+   "e": "Laundress"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-43|flavorText",
+   "e": "A laundress who scrubbed until her knuckles bled and the stains still stayed. She believes some dirt belongs to the soul."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-44|name",
+   "e": "Hildegard"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-44|profession",
+   "e": "Noblewoman"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-44|flavorText",
+   "e": "A noblewoman who bargains as if titles are rations. She has never carried her own pack — and never intends to."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-45|name",
+   "e": "Gwendolyn"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-45|profession",
+   "e": "Potter"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-45|flavorText",
+   "e": "A potter by trade. Her cups chip easily; her resolve does not."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-46|name",
+   "e": "Aveline"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-46|profession",
+   "e": "Tanner"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-46|flavorText",
+   "e": "A tanner who made leather from cats and worse. The reek never leaves, and neither does she."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-47|name",
+   "e": "Helena"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-47|profession",
+   "e": "Brewer"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-47|flavorText",
+   "e": "A woman who condenses hope in barrels. Her ales are strong enough to make you forget — briefly."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-48|name",
+   "e": "Bridget"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-48|profession",
+   "e": "Milkmaid"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-48|flavorText",
+   "e": "A milkmaid who was chased away because she bartered cream for rumors. You are certainly glad that she’s here with you now, aren’t you?"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-49|name",
+   "e": "Adele"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-49|profession",
+   "e": "Carpenter"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-49|flavorText",
+   "e": "A carpenter who built shelters and coffins. She still carries a measuring cord for timber — and people."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-50|name",
+   "e": "Ysabel"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-50|profession",
+   "e": "Falconer"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-50|flavorText",
+   "e": "A falconer who taught birds to hunt. She still holds up hopes that they will return to her, eventually."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-51|name",
+   "e": "Elinor"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-51|profession",
+   "e": "Alewife"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-51|flavorText",
+   "e": "An alewife who poured courage for cowards and silence for talkers. She counts pints the way others count sins."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-52|name",
+   "e": "Guinevere"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-52|profession",
+   "e": "Seamstress"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-52|flavorText",
+   "e": "A seamstress who embroidered maps, tools and weapons into hems for those in desperate situations. She never stayed long enough to see if they worked."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-53|name",
+   "e": "Adelaide"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-53|profession",
+   "e": "Lacemaker"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-53|flavorText",
+   "e": "A lacemaker who knotted patterns precise as oaths. She speaks softly."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-54|name",
+   "e": "Grethe"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-54|profession",
+   "e": "Spice Merchant"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-54|flavorText",
+   "e": "A spice merchant. She seasons every deal with a lesson."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-55|name",
+   "e": "Juliana"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-55|profession",
+   "e": "Chandler"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-55|flavorText",
+   "e": "A soft-spoken chandler who fears the dark which is why most candles she ever made were already half burned."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-56|name",
+   "e": "Petronilla"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-56|profession",
+   "e": "Dyer"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-56|flavorText",
+   "e": "A dyer who coaxed color from dead plants. Her hands are stained in shades no water can lift."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-57|name",
+   "e": "Sybil"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-57|profession",
+   "e": "Glover"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-57|flavorText",
+   "e": "A glover who learned to fit hands that tremble. She keeps a pair with the fingers cut off — for knife work."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-58|name",
+   "e": "Clarice"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-58|profession",
+   "e": "Vintner"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-58|flavorText",
+   "e": "A vintner who pressed wine from sour grapes and grape marc mixed with water."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-59|name",
+   "e": "Beatrix"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-59|profession",
+   "e": "Cheesemaker"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-59|flavorText",
+   "e": "A cheesemaker who aged wheels in her own cellar. She still hoards salt like others hoard hope."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-60|name",
+   "e": "Amice"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-60|profession",
+   "e": "Fisherwoman"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-60|flavorText",
+   "e": "Has an unhealthy fascination with fires and insists on lighting every candle, torch, and hearth she encounters. Banned from several taverns."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-61|name",
+   "e": "Blanche"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-61|profession",
+   "e": "Herbalist"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-61|flavorText",
+   "e": "A wise herbalist who gathered healing plants from meadows and forests. She likes to cultivate fungi in the castle’s damp corners."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-62|name",
+   "e": "Lettice"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-62|profession",
+   "e": "Housekeeper"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-62|flavorText",
+   "e": "A meticulous housekeeper who maintained grand estates with spotless efficiency. She keeps the underground halls surprisingly clean despite everything."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-63|name",
+   "e": "Rosalind"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-63|profession",
+   "e": "Gardener"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-63|flavorText",
+   "e": "A patient gardener who tended flowers and vegetables in sunny plots. She coaxes life from seeds in the castle’s shadowed chambers."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-64|name",
+   "e": "Elena"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-64|profession",
+   "e": "Bowyer"
+  }
+ ]
+}

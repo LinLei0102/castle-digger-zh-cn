@@ -1,0 +1,362 @@
+{
+ "id": "ui003",
+ "cat": "ui",
+ "units": [
+  {
+   "k": "L|help.upkeep.flee",
+   "e": "Some subjects may try to flee your castle, if they are too unhappy. What triggers this depends on the individual convictions of those people and is visible in the character sheet. Most subjects will never try to flee your benevolent rule."
+  },
+  {
+   "k": "L|help.progress.title",
+   "e": "Progress, innovations and new game+"
+  },
+  {
+   "k": "L|help.innovations.intro",
+   "e": "Innovations are permanent upgrades. They can improve a building type, raise a global value or unlock a new feature. Innovations are found through underground dungeon <span class=\"no-enrichment\">ruins</span>, visitors and adventure rewards. They apply to buildings you already own and to ones you construct later."
+  },
+  {
+   "k": "L|help.overworld.title",
+   "e": "Overworld"
+  },
+  {
+   "k": "L|help.overworld.intro",
+   "e": "Structures such as the adventure camp, the progress archive and - most importantly - your castle flag can be constructed in the overworld. Upgrades to these structures unlock new features. Construction in the overworld cannot be sped up, but also does not need assigned workers."
+  },
+  {
+   "k": "L|help.newGame.title",
+   "e": "New Game+"
+  },
+  {
+   "k": "L|help.newGame.intro",
+   "e": "Starting a new game from the options resets all underground rooms and scatters your subjects in the mist again. You keep your unlocked innovations and overworld structures, which makes the next run faster. Some features only unlock in subsequent runs. Do not start a new game unless you are ready to lose the current castle."
+  },
+  {
+   "k": "L|help.newGame.prestige",
+   "e": "A fully fleshed-out prestige system is planned, but not implemented yet. Your achievements now will not go unnoticed, though."
+  },
+  {
+   "k": "L|help.visitors.title",
+   "e": "Visitors and trading"
+  },
+  {
+   "k": "L|help.visitors.intro",
+   "e": "Once you build a visitors' hall, travellers begin to arrive. A visitor waits for an audience until you open their message; their stay only counts down after you have spoken to them."
+  },
+  {
+   "k": "L|help.visitors.offers",
+   "e": "Visitors offer trades: resources, building blueprints, innovations, lessons that raise a subject's skills, or even people."
+  },
+  {
+   "k": "L|help.visitors.value",
+   "e": "Each offer has a monetary value and a limited stock. Compare the price with the value of the goods before accepting."
+  },
+  {
+   "k": "L|help.visitors.money",
+   "e": "Visitors do not carry unlimited money - most deals you make will be a mixture of selling, buying, trading."
+  },
+  {
+   "k": "L|help.visitors.decisions",
+   "e": "Some visitors offer unique decisions that cannot be undone. Read the whole offer before confirming."
+  },
+  {
+   "k": "L|help.visitors.turnAway",
+   "e": "Turning a visitor away ends the visit. They may return later, but their current offers are gone for now."
+  },
+  {
+   "k": "L|help.controls.title",
+   "e": "Controls and interface"
+  },
+  {
+   "k": "L|help.camera.title",
+   "e": "Camera"
+  },
+  {
+   "k": "L|help.camera.pan",
+   "e": "Drag the map with the mouse or a finger to pan."
+  },
+  {
+   "k": "L|help.camera.keys",
+   "e": "Use the arrow keys or <kbd>W</kbd>, <kbd>A</kbd>, <kbd>S</kbd>, <kbd>D</kbd> to pan with the keyboard."
+  },
+  {
+   "k": "L|help.camera.zoom",
+   "e": "Press <kbd>+</kbd> or <kbd>-</kbd> to zoom in and out. Hold {keys} and scroll to zoom at the pointer."
+  },
+  {
+   "k": "L|help.camera.resetZoom",
+   "e": "Press {keys} (zero) to reset the zoom."
+  },
+  {
+   "k": "L|help.camera.touch",
+   "e": "On touch devices, double-tap to switch between zoom levels."
+  },
+  {
+   "k": "L|help.shortcuts.title",
+   "e": "Keyboard shortcuts"
+  },
+  {
+   "k": "L|help.shortcuts.key",
+   "e": "Key"
+  },
+  {
+   "k": "L|help.shortcuts.action",
+   "e": "Action"
+  },
+  {
+   "k": "L|help.windows.title",
+   "e": "UI Windows"
+  },
+  {
+   "k": "L|help.windows.drag",
+   "e": "Drag a window by its title bar. Resize it from its edges. Some windows have tiny versions if resized very small."
+  },
+  {
+   "k": "L|help.windows.pin",
+   "e": "The pin button keeps a window open and in place, even after reloading the game. Pinned windows reopen automatically."
+  },
+  {
+   "k": "L|help.windows.minimize",
+   "e": "The minimize button does... well, it minimizes the window. Click it again to restore it."
+  },
+  {
+   "k": "L|help.windows.locate",
+   "e": "The locate button moves your camera to wherever a subject or tile currently is."
+  },
+  {
+   "k": "L|help.windows.tooltips",
+   "e": "Hover highlighted words to see tooltips with exact numbers and explanations. On touch devices, hold your finger on the highlighted words."
+  },
+  {
+   "k": "L|help.saving.title",
+   "e": "Saving and the Castle Key"
+  },
+  {
+   "k": "L|help.saving.intro",
+   "e": "The game saves automatically at regular intervals. Your castle key in the URL is the address of your save; bookmark it or keep it safe. The options menu lets you hide it from the URL for privacy."
+  },
+  {
+   "k": "L|help.exportImport.intro",
+   "e": "You can export and import your save from the options menu (cogwheel icon). The game is saved automatically on my server, but if you want to be extra safe, are using mods, or have any other reasons, there is a way to do so."
+  },
+  {
+   "k": "L|help.mods.intro",
+   "e": "You can add JSON and CSS mods to your game by saving their URL to a list in the options menu. JSON mods can add new content or change existing content, CSS mods change how the game looks."
+  },
+  {
+   "k": "L|help.troubleshooting.title",
+   "e": "Troubleshooting"
+  },
+  {
+   "k": "L|help.troubleshooting.symptom",
+   "e": "Symptom"
+  },
+  {
+   "k": "L|help.troubleshooting.check",
+   "e": "Check"
+  },
+  {
+   "k": "L|help.troubleshooting.see",
+   "e": "See"
+  },
+  {
+   "k": "L|help.troubleshooting.nothing.symptom",
+   "e": "Nothing is happening"
+  },
+  {
+   "k": "L|help.troubleshooting.nothing.check",
+   "e": "Is the game paused (pause symbol in the time display)? Are subjects assigned? Is production storage full?"
+  },
+  {
+   "k": "L|help.troubleshooting.nothing.shortcuts",
+   "e": "Shortcuts"
+  },
+  {
+   "k": "L|help.troubleshooting.nothing.assigning",
+   "e": "Assigning"
+  },
+  {
+   "k": "L|help.troubleshooting.slow.symptom",
+   "e": "Subjects are slow"
+  },
+  {
+   "k": "L|help.troubleshooting.slow.check",
+   "e": "Hover the buff icons in the subject profile for hunger, a missing bed or underpayment."
+  },
+  {
+   "k": "L|help.troubleshooting.money.symptom",
+   "e": "You are losing money"
+  },
+  {
+   "k": "L|help.troubleshooting.money.check",
+   "e": "Wages are paid daily for every subject, working or not."
+  },
+  {
+   "k": "L|help.troubleshooting.place.symptom",
+   "e": "You cannot place a building"
+  },
+  {
+   "k": "L|help.troubleshooting.place.check",
+   "e": "Tile occupied or too small, or a required neighbour or depth is missing."
+  },
+  {
+   "k": "L|help.troubleshooting.adventure.symptom",
+   "e": "An adventure is too hard"
+  },
+  {
+   "k": "L|help.troubleshooting.adventure.check",
+   "e": "Compare the party with the preview's requirements and estimated difficulty. Luck also helps, it's dice rolls after all... ;-)"
+  },
+  {
+   "k": "L|help.troubleshooting.adventure.see",
+   "e": "How the dice work"
+  },
+  {
+   "k": "L|help.troubleshooting.wrong.symptom",
+   "e": "The game looks wrong"
+  },
+  {
+   "k": "L|help.troubleshooting.wrong.check",
+   "e": "Reload the page. If that does not help, please contact me."
+  },
+  {
+   "k": "L|help.troubleshooting.wrong.see",
+   "e": "Contact"
+  },
+  {
+   "k": "L|help.troubleshooting.content.symptom",
+   "e": "Wanting more content"
+  },
+  {
+   "k": "L|help.troubleshooting.content.check",
+   "e": "Install mods. If there are not enough mods: Create mods."
+  },
+  {
+   "k": "L|help.troubleshooting.content.see",
+   "e": "Discord"
+  },
+  {
+   "k": "L|help.glossary.title",
+   "e": "Glossary"
+  },
+  {
+   "k": "L|help.glossary.assignment.term",
+   "e": "Assignment"
+  },
+  {
+   "k": "L|help.glossary.assignment.definition",
+   "e": "The building or adventure a subject currently belongs to; see <a href=\"#help-assigning\">Assigning people</a>"
+  },
+  {
+   "k": "L|help.glossary.party.term",
+   "e": "Party"
+  },
+  {
+   "k": "L|help.glossary.party.definition",
+   "e": "The subjects sent on one adventure; see <a href=\"#help-adventures\">Adventures</a>"
+  },
+  {
+   "k": "L|help.glossary.buff.term",
+   "e": "Buff / debuff"
+  },
+  {
+   "k": "L|help.glossary.buff.definition",
+   "e": "A modifier on a subject, such as a building bonus or a penalty from hunger; see <a href=\"#help-upkeep\">Upkeep</a>"
+  },
+  {
+   "k": "L|help.glossary.ruler.term",
+   "e": "Ruler"
+  },
+  {
+   "k": "L|help.glossary.ruler.definition",
+   "e": "This is you. A sovereign, queen, king, or whatever you may want to call yourself. You can change your name, title, and appearance from the options menu at any time. For ease of language when talking about things that your subjects can do, it is usually implied that you - as the greatest ruler of these lands, certainly - can do it, too (eating, working, adventuring, stuff like that)."
+  },
+  {
+   "k": "L|help.glossary.tarte.term",
+   "e": "Tarte"
+  },
+  {
+   "k": "L|help.glossary.tarte.definition",
+   "e": "This is me. The dev. Hello!"
+  },
+  {
+   "k": "L|help.glossary.blueprint.term",
+   "e": "Blueprint"
+  },
+  {
+   "k": "L|help.glossary.blueprint.definition",
+   "e": "Blueprints are obtained from adventures or by trading with visitors. They are added to your blueprint inventory at the bottom of your screen. You can drag blueprints from here to empty tiles to construct new buildings; see <a href=\"#help-building\">Building</a>"
+  },
+  {
+   "k": "L|help.footer",
+   "e": "Still unsure? Ask in the community Discord, or just ask me personally via mail - both are linked from the credits (coffee cup icon)."
+  },
+  {
+   "k": "L|help.glossary.traitSuffix",
+   "e": " (Trait)"
+  },
+  {
+   "k": "L|help.glossary.buffSuffix",
+   "e": " (Buff)"
+  },
+  {
+   "k": "L|help.search.matchOne",
+   "e": "1 matching section."
+  },
+  {
+   "k": "L|help.search.matchMany.one",
+   "e": "{count} matching section."
+  },
+  {
+   "k": "L|help.search.matchNone",
+   "e": "No matching section."
+  },
+  {
+   "k": "L|help.search.matchMany",
+   "e": "{count} matching sections."
+  },
+  {
+   "k": "L|message.claimAllRewards.one",
+   "e": "Claim {count} reward"
+  },
+  {
+   "k": "L|message.featureUnlock.letter.body",
+   "e": "<p>This little sparrow arrived. Tied to its leg is what the letter calls a <em>token of hindsight</em>: a small cross with arrows pointing in every direction.</p><p>Whoever sent it has been watching your progress with interest. The letter does not state why, and they did not sign their name.</p>{rewards}"
+  },
+  {
+   "k": "L|message.featureUnlock.letter.close",
+   "e": "Keep the token"
+  },
+  {
+   "k": "L|message.featureUnlock.letter.heading",
+   "e": "An Unsigned Letter"
+  },
+  {
+   "k": "L|message.featureUnlock.moveTool.reward",
+   "e": "Feature Unlock: Move Tool"
+  },
+  {
+   "k": "L|message.featureUnlock.sparrow.alt",
+   "e": "A small sparrow carrying a letter"
+  },
+  {
+   "k": "L|message.oldPlayers.map.body",
+   "e": "You finally remember you had a map with you all along. No more guessing where to go from the entrance room. Build a camp in the overworld and plan your next adventure properly."
+  },
+  {
+   "k": "L|message.oldPlayers.map.close",
+   "e": "Let's build a camp"
+  },
+  {
+   "k": "L|message.oldPlayers.map.heading",
+   "e": "I found this old map"
+  },
+  {
+   "k": "L|message.oldPlayers.pixelArt.body",
+   "e": "You blink — and the world looks… better. More deliberate. Less like a half-remembered dream. This must be how it always looked. Probably."
+  },
+  {
+   "k": "L|message.oldPlayers.pixelArt.close",
+   "e": "*squints thoughtfully*"
+  }
+ ]
+}

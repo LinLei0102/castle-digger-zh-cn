@@ -1,0 +1,158 @@
+{
+ "id": "adv053",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|bad.7",
+   "e": "[We] found the source of the magical fog — a ruptured experimental forge where alchemical components had combined catastrophically. Its lingering effects promised phantom riches while delivering nothing but hallucinations and nausea. [Our] fruitless search ended when two members began vomiting black fluid. Some areas remain toxic in ways beyond the physical."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|bad.8",
+   "e": "The promising exterior of the metallurgical academy concealed complete devastation within. What the Great Burn hadn’t destroyed, subsequent structural collapse had crushed beyond recognition. [We] spent dangerous hours shifting rubble only to uncover more rubble beneath. The magical fog served only to hide structural dangers until too late. Some knowledge has been permanently lost."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|bad.9",
+   "e": "Records suggested master smiths had created wonders in this district. Reality proved harsher — decades of industrial runoff had weakened foundations long before the Great Burn. [Our] expedition found nothing but collapsed buildings too dangerous to explore thoroughly and materials too contaminated for safe use. The fog merely added insult to injury, obscuring pitfalls until [we] were already falling."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|found_person.0",
+   "e": "Just as [we] [were] about to leave the smithy district again, a person approached [us]. [He] introduced [himself] as [NAME], a [PROFESSION] by trade, and asked if [he] could join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|found_person.1",
+   "e": "While searching a small toolshed, a person called [NAME] approached [us]. After talking to [him] for a while [we] persuaded [him] to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|found_person.2",
+   "e": "A major success of today was that a [PROFESSION] called [NAME] approached [us] and offered to join [us] at [our] [new castle]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|found_person_multiple.0",
+   "e": "Just as [we] [were] about to leave, a small group of people approached [us]. After talking for a while, some of them asked if they could join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-search|preview",
+   "e": "Once bustling with trade and voices, nobody knows what happened to the Free Cities of Liris. A long journey, but perhaps a rewarding one."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-search|names.0",
+   "e": "Search for the Forlorn Market"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-search|good.0",
+   "e": "After days of travel, [we] reached the silent ruins of Liris' grand market. Beneath fallen banners and shattered stone, [we] uncovered sealed chests of fine textiles, silver coins and ores. The legacy of trade endures — and enriches [us] now."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-search|regular.0",
+   "e": "The road was hard and the market picked over, but [we] managed to scrape together a fair assortment of trade remnants. Some silver and a few scrap textiles will still serve [us] underground."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-search|bad.0",
+   "e": "The journey was grueling, and the reward bitter. [We] returned weary and empty-handed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-search|bad.1",
+   "e": "Wind and rain prevented [us] from continuing any further. A long, hard trek for nothing but disappointment."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-search|bad.2",
+   "e": "[We] return empty handed. To be honest, [we] are surprised to find [ourselves] back in [the castle]. It seems like [we] went in circles..."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-search|bad.3",
+   "e": "[We] wandered for days, only to return with empty hands and a new appreciation for maps."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-search|bad.4",
+   "e": "The Free Cities? More like the Free Ghost Towns. [We] found nothing but dust and disappointment."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-search|bad.5",
+   "e": "[We] got lost. Again. The only thing [we] found was our way back to [the castle]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-search|bad.6",
+   "e": "Turns out, the Free Cities don’t exist. But [we] did find some nice rocks. Not that they help."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-search|bad.7",
+   "e": "The only thing [we] discovered was that Liris is really good at hiding. [We] couldn’t find it if [we] tried."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-search|bad.8",
+   "e": "Liris must’ve moved, because [we] sure didn’t find it. Our journey ended with a lot of walking and not much else."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-search|bad.9",
+   "e": "The Free Cities were a great idea... if you like endless wandering and no treasure."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-search|bad.10",
+   "e": "Every road led [us] in circles. Maybe the Free Cities are just a myth... or maybe we’re terrible at navigating."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-search|bad.11",
+   "e": "[We] searched high and low, but all [we] got was sore feet and the nagging feeling [we] missed something obvious."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-search|bad.12",
+   "e": "A few more steps, and [we] would’ve been back where [we] started. Which, ironically, is exactly where [we] ended up."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-search|possibleRewardsBase.1.content",
+   "e": "Uncovered a route to the Forlorn Market"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-treasure-hunt-1|preview",
+   "e": "Send a scholar to investigate the enigmatic memorial column standing in the Forlorn Market. Its ornate carvings and unusual placement survived the Great Burn, suggesting it holds secrets worth uncovering."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-treasure-hunt-1|names.0",
+   "e": "Study the Memorial Column in the Forlorn Market"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-treasure-hunt-1|good.0",
+   "e": "The memorial column stood untouched by the Great Burn, its surface almost pristine amidst charred surroundings. After many days of looking at cold stone I deciphered the old Liris language. The best part: It told of a nearby treasure hoard! ...I think? In any case, I know how to locate it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-treasure-hunt-1|bad.0",
+   "e": "The memorial column proved frustratingly enigmatic. Despite hours of careful study, [we] could decipher little beyond basic dedicatory text. The mist grew thicker around the column whenever [we] made progress, as if deliberately obscuring our efforts. The Great Burn seems to have activated some protective enchantment that resists scholarly inquiry."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-treasure-hunt-1|bad.1",
+   "e": "A complete failure. The column's inscriptions were far more damaged by the Great Burn than initial observations suggested. What appeared to be intact writing was merely shadow and staining patterns. The few fragments [we] could translate were mundane commemorations offering no insight into the market's history or the mist phenomena."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-treasure-hunt-1|bad.2",
+   "e": "The mists actively thwarted our research. Every time [we] began making progress on translating the column's text, the fog would thicken and swirl, causing disorientation and confusion. After several such cycles, [we] were forced to abandon the effort entirely. The column seems protected by whatever magic permeates this place."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-treasure-hunt-1|bad.3",
+   "e": "Disaster struck when [we] attempted to take rubbings of the column's inscriptions. The contact triggered a dormant enchantment, releasing noxious magical energy that sent [us] fleeing with eyes watering and lungs burning. The Great Burn has made the memorial column actively dangerous, transforming what was likely a protective ward into an unstable magical hazard."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-treasure-hunt-1|bad.4",
+   "e": "Hours wasted. The column appeared promising, but closer inspection revealed the 'ancient inscriptions' to be natural weathering patterns enhanced by fire damage from the Great Burn. What few actual carvings existed were merely mason's marks and mundane commemorations of now-meaningless civic occasions. Some mysteries are merely disappointments wearing elaborate disguises."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-treasure-hunt-1|bad.5",
+   "e": "Hours of study, and all [we] got was a headache and some seriously confused looks."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-treasure-hunt-1|bad.6",
+   "e": "Turns out, the only thing that survived the Great Burn here was disappointment."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-treasure-hunt-1|bad.7",
+   "e": "That column didn’t want secrets uncovered. It wanted to give [us] a headache."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-treasure-hunt-1|bad.8",
+   "e": "It was like trying to read fog. The more [we] tried, the thicker it got."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market-treasure-hunt-1|possibleRewardsBase.2.content",
+   "e": "You found the location of a treasure. Best send someone there, quickly!"
+  }
+ ]
+}

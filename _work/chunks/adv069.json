@@ -1,0 +1,94 @@
+{
+ "id": "adv069",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|bad.1",
+   "e": "Desperation brought a local survivor to our doors, his once-proud shoulders now bent beneath the weight of the Burn's destruction and hungry mouths. The assistance [we] provided crumbled against harsh realities. Tainted water, ash-choked soil, and the lingering death of pre-Burn ecosystems conspired against us. His return brought disappointment — a token payment of stunted vegetables and grain. Some wounds the Burn inflicted cannot be healed, even with knowledge and will."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|bad.2",
+   "e": "A soot-smeared survivor arrived at dusk, his gaunt frame testimony to the famine gripping settlements the Great Burn had nearly erased. [Our] agricultural wisdom proved insufficient against thoroughly poisoned fields. Most efforts yielded only wilted stems and empty husks where once-fertile valleys lay. The pittance he delivered barely justified the resources expended. Some lands, it seems, must be abandoned to the Great Burn's unbreakable curse."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|bad.3",
+   "e": "The survivor brought what he claimed were 'temporarily damaged' fields for inspection. 'Temporarily' apparently meaning 'until the heat death of the universe.' No crop would grow in that blasted hellscape. His eventual payment: three withered carrots and profuse apologies. Sometimes the Burn just wins."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|bad.4",
+   "e": "An overly optimistic woman described her settlement's land as 'challenging but promising.' Translation: radioactive glass desert. [Our] finest techniques produced plants that glowed faintly but remained stubbornly inedible. Her apologetic return brought a handful of mutated tubers even the rats refused. Some problems lack solutions — a lesson the Burn teaches repeatedly."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|bad.5",
+   "e": "The survivor arrived wearing a necklace of seeds — a touching but ultimately futile gesture of hope. [We] tried everything from soil amendments to ritual prayers. The land remained as dead as pre-Burn politics. His compensation? A single edible turnip and profound disappointment. The Burn didn’t just take lives; it took futures."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|bad.6",
+   "e": "A once-renowned soil scientist requested assistance with his 'promising experiments.' Those experiments? Plants growing in patterns suspiciously resembling funeral arrangements. [Our] additional efforts only hastened their demise. His payment consisted of apologies and theories — neither particularly nourishing. The Burn broke more than the land; it broke certainty itself."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|bad.7",
+   "e": "The survivor's request seemed simple: rebuild irrigation systems for fields that 'just need water.' [We] discovered too late that water activated chemical reactions in the Burn-altered soil, releasing toxic fumes. Evacuation followed. His sheepish return brought half a loaf of bread — purchased elsewhere. Some lessons cost more than they're worth."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|bad.8",
+   "e": "'The Great Burn barely touched our valley,' he claimed. Reality: it had transformed fertile land into something resembling the aftermath of drunken gods playing darts with lightning bolts. [Our] interventions failed spectacularly, occasionally explosively. His eventual compensation: a singed note reading 'I tried.' At least honesty survived the apocalypse."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|bad.9",
+   "e": "Four siblings arrived, each contradicting the others about proper reconstruction methods. [We] attempted to incorporate all approaches, creating a magnificent monument to failure. Not a single crop survived. Their payment arrived via the youngest — a handful of foraged nuts and undisguised resentment. Perhaps the Burn's greatest victory was turning neighbor against neighbor."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|found_person.0",
+   "e": "When [we] [were] leaving their half-rebuilt village, a survivor approached [us]. [He] introduced [himself] as [NAME], a [PROFESSION] who had preserved his craft through the Burn, and offered to join [us] at [the castle]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|found_person.1",
+   "e": "While heading back {home} a person called [NAME] came running and caught up with [us]. The Burn's scars visible on [his] arms, [he] spoke of skills that might prove useful in a world being reborn. After talking, [we] persuaded [him] to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|found_person.2",
+   "e": "While helping reconstruct a building from fire-blackened timbers, a [PROFESSION] called [NAME] approached [us]. After sharing tales of survival since the Great Burn, [he] offered to join [us] and head back to [the castle]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|found_person_multiple.0",
+   "e": "Just as [we] [were] about to leave the ash-ringed village, a small group of Burn survivors approached [us]. Their possessions few but their determination evident, some asked if they could join [us] at [the castle]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|preview",
+   "e": "A merchant's caravan seeks protection. No one, not even him, can explain how it found its way through the mist."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|names.0",
+   "e": "Secure the Caravan"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|names.1",
+   "e": "Defend the Trader"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|names.2",
+   "e": "Safeguard the Convoy"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|good.0",
+   "e": "The alchemist's wagon creaked under its load of rare potions. Asked which town he'd set out from, he only deflected: 'the roads out here loop back on themselves, you must have noticed.' [Our] route remained secure through territories where bandits typically preyed on merchants — territories that, by our own maps, shouldn't even connect. The alchemist praised our vigilance. Upon arrival, he rewarded [us] with several potions of remarkable potency."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|good.1",
+   "e": "Glass clinked gently as the potion merchant secured his precious cargo. Each vial represented weeks of careful distillation — from a workshop none of [us] could place, since the merchant himself no longer seemed sure where it was. When rogues attempted an ambush, our swift response sent them fleeing. The merchant's generous reward included his finest brews."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|good.2",
+   "e": "Vivid liquids in delicate containers — the merchant's entire livelihood packed into a single, vulnerable caravan. He sought guardians worthy of such responsibility, though he couldn't say where the caravan had actually set out from in the first place. [Our] efficient handling of potential threats left him marveling throughout the journey. His valuable cargo reached its destination without incident."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|good.3",
+   "e": "The cartographer's scrolls rustled softly as his wagon navigated the broken highway. Each map represented dangerous, hard-won knowledge — yet not one of them showed a route out of this mist, as he admitted with a shake of his head. [Our] route avoided known danger zones. The cartographer's payment doubled our agreed fee, his eyes bright with gratitude."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|good.4",
+   "e": "The seed merchant's collection clinked gently in reinforced glass containers — agricultural knowledge from before the Burn, perhaps the most valuable cargo in a world struggling to rebuild. [We] escorted her through contested territory whose borders even she couldn't describe. Three attempts to seize her precious inventory were thwarted before they fully developed."
+  }
+ ]
+}

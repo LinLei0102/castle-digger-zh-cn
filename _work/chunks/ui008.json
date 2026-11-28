@@ -1,0 +1,498 @@
+{
+ "id": "ui008",
+ "cat": "ui",
+ "units": [
+  {
+   "k": "L|message.tips.discord.body",
+   "e": "<figure class=\"person-ui-token\" data-tooltip-keys=\"@person\" data-prefab-id=\"male-100\">{portrait}</figure><br/><br/>Hey there! I am tarte, the creator of this world. <br/><br/>Hope you're enjoying the game! If you have any suggestions, found a bug, or just want to hang out, come join us on the Castle Digger Discord.<br/><br/>It's also where I share updates and we discuss what's coming next.<br/><a href=\"https://discord.gg/CxV8ftGfBZ\" target=\"_blank\" rel=\"noopener\" class=\"push-button\"><span>Join us on discord</span></a>"
+  },
+  {
+   "k": "L|message.tips.discord.close",
+   "e": "Never / Already there / Maybe later, thanks / Nice try, dev guy"
+  },
+  {
+   "k": "L|message.tips.harderAdventures.body",
+   "e": "Here’s a quick tip: Sending your loyal subjects to more difficult adventures has a higher risk of failure, but may also come with a greater reward."
+  },
+  {
+   "k": "L|message.tips.heading.didYouKnow",
+   "e": "Did you know?"
+  },
+  {
+   "k": "L|message.tips.heading.goodToKnow",
+   "e": "Good to know"
+  },
+  {
+   "k": "L|message.tips.heading.hardTime",
+   "e": "Having a hard time?"
+  },
+  {
+   "k": "L|message.tips.heading.hello",
+   "e": "Hello?"
+  },
+  {
+   "k": "L|message.tips.heading.managingSubjects",
+   "e": "Managing subjects"
+  },
+  {
+   "k": "L|message.tips.heading.offlineProgression",
+   "e": "Offline progression"
+  },
+  {
+   "k": "L|message.tips.heading.putThemToUse",
+   "e": "Put them to use"
+  },
+  {
+   "k": "L|message.tips.heading.quickTip",
+   "e": "Here’s a quick tip"
+  },
+  {
+   "k": "L|message.tips.heading.riskReward",
+   "e": "Risk and reward"
+  },
+  {
+   "k": "L|message.tips.idle.body",
+   "e": "Here’s a quick tip: If you have a lot of idle subjects, give them something to do by constructing more.<br/><br/>There are many buildings that do not require any resources but produce resources. Lifters are useful to automate production."
+  },
+  {
+   "k": "L|message.tips.innovation.body",
+   "e": "Congratulations on unlocking your first innovation! These powerful upgrades apply to all buildings of a specific type, both those already built and those you’ll construct in the future.<br/><br/><img style=\"height: 2rem; width: auto; margin: 0 auto;\" src=\"../images/icon-star-filled.svg\"><img style=\"height: 2rem; width: auto; margin: 0 auto;\" src=\"../images/icon-star-empty.svg\"><img style=\"height: 2rem; width: auto; margin: 0 auto;\" src=\"../images/icon-star-empty.svg\"><br/><br/>Innovations are tied to your castle and will carry over if you ever start a NEW GAME+."
+  },
+  {
+   "k": "L|message.tips.offline.body",
+   "e": "Don't worry! Your people won't go hungry during your absence. Better yet, they'll keep working to have resources ready for their magnificent ruler's return!<br/><br/>Please remember to bookmark this page or save your castle key (URL) so you can actually return."
+  },
+  {
+   "k": "L|message.tips.recipes.body",
+   "e": "Here’s a quick tip: You can often change a building’s recipe. For example, a smelter can process various types of ores. Simply click the top right icon on the smelter and change the production."
+  },
+  {
+   "k": "L|message.tips.sorting.body",
+   "e": "Here’s a quick tip: You can sort your unassigned characters using the small buttons in the top left corner.<br/><br/>If you hold {sortKeys} while pressing any of these buttons, you can sort by the sum of all skills."
+  },
+  {
+   "k": "L|message.tips.underpaid.body",
+   "e": "It looks as if your adventuring luck does currently not bring in enough money to pay for these pesky wages. Did you know that you can demand rent from your subjects if you build them single bedrooms? You can keep the quarters as backup. <br/><br/>As a Sovereign you are also entitled to create new coins by building a mint if you want. Very simple coins can be created without resource input.<br/><br/>If everything else fails, you can still send your underpaid subjects off to adventures and hope for the best. Their forage skill will increase while they are underpaid, so there is always a chance of recovery.<br/><br/>As a last resort, it might even be possible to banish some idle subjects. But that would be too cruel, would it not?"
+  },
+  {
+   "k": "L|message.claimAllRewards",
+   "e": "Claim {count} rewards"
+  },
+  {
+   "k": "L|message.visitor.arrived.body",
+   "e": "{image}<br/><em>{name}</em> arrived at your castle. They will stay here for {count} minutes after the first audience."
+  },
+  {
+   "k": "L|tooltip.reward.loot",
+   "e": "Loot"
+  },
+  {
+   "k": "L|tooltip.reward.resource.few",
+   "e": "Few {resource}"
+  },
+  {
+   "k": "L|tooltip.reward.resource.some",
+   "e": "Some {resource}"
+  },
+  {
+   "k": "L|tooltip.reward.resource.several",
+   "e": "Several {resource}"
+  },
+  {
+   "k": "L|tooltip.reward.resource.aLotOf",
+   "e": "A Lot of {resource}"
+  },
+  {
+   "k": "L|tooltip.reward.resource.heapsOf",
+   "e": "Heaps of {resource}"
+  },
+  {
+   "k": "L|tooltip.reward.resource.countless",
+   "e": "Countless {resource}"
+  },
+  {
+   "k": "L|tooltip.reward.skill",
+   "e": "Skill improvement possible"
+  },
+  {
+   "k": "L|tooltip.reward.trait",
+   "e": "New trait possible"
+  },
+  {
+   "k": "L|tooltip.reward.traitLoss",
+   "e": "Trait loss possible"
+  },
+  {
+   "k": "L|tooltip.reward.companion",
+   "e": "Chance of finding a companion"
+  },
+  {
+   "k": "L|tooltip.reward.blueprint",
+   "e": "Chance of a blueprint"
+  },
+  {
+   "k": "L|tooltip.reward.region",
+   "e": "New region discovered"
+  },
+  {
+   "k": "L|tooltip.reward.buff",
+   "e": "Status effect possible"
+  },
+  {
+   "k": "L|tooltip.reward.buffRemove",
+   "e": "Status effect removal possible"
+  },
+  {
+   "k": "L|tooltip.reward.visitor",
+   "e": "New visitor possible"
+  },
+  {
+   "k": "L|tooltip.reward.innovation",
+   "e": "New discovery possible"
+  },
+  {
+   "k": "L|tooltip.reward.text",
+   "e": "Story element"
+  },
+  {
+   "k": "L|tooltip.reward.reportStyle",
+   "e": "Report style changed"
+  },
+  {
+   "k": "L|tooltip.reward.portrait",
+   "e": "Portrait changed"
+  },
+  {
+   "k": "L|tooltip.reward.other",
+   "e": "Other reward"
+  },
+  {
+   "k": "L|tooltip.producer.notEnough",
+   "e": "There is not enough {resource} for this recipe."
+  },
+  {
+   "k": "L|tooltip.producer.missingBuilding",
+   "e": "A building this recipe needs is not nearby."
+  },
+  {
+   "k": "L|tooltip.producer.fullStorage",
+   "e": "The storage is full. Collect the produced resources."
+  },
+  {
+   "k": "L|tooltip.producer.noWorker",
+   "e": "No worker assigned. Production is paused."
+  },
+  {
+   "k": "L|tooltip.building.progress",
+   "e": "Progress: {progress}/{total} s"
+  },
+  {
+   "k": "L|tooltip.building.storage",
+   "e": "Storage: {current}/{max}"
+  },
+  {
+   "k": "L|tooltip.building.beds",
+   "e": "Beds: {beds}"
+  },
+  {
+   "k": "L|tooltip.building.rent",
+   "e": "Rent: {rent}"
+  },
+  {
+   "k": "L|tooltip.building.lifter",
+   "e": "Lifter: next collection in {seconds} s"
+  },
+  {
+   "k": "L|tooltip.building.activation",
+   "e": "Activation in: {seconds} s"
+  },
+  {
+   "k": "L|tooltip.building.demolish",
+   "e": "Demolish: {name}"
+  },
+  {
+   "k": "L|tooltip.personSearch.html",
+   "e": "You may search for names, buffs, traits, skills, profession, and the current assignment. You can use many operators. <br/>Here are some examples: <ul><li>Reginald</li><li>negotiator</li><li>build > 5</li><li>forage >= 5</li><li>work < 3.5</li><li>work = 5 AND educated</li><li>NOT 'Mist-Bound (Tier 5)'</li><li>(work > 5 OR build > 5 OR forage > 5) AND lifter</li><li>(work > 3 AND work <= 8) AND (undead OR sovereign) AND NOT wounded</li><li>There might also be some hidden command features. Make sure to remove focus from the search bar and then undock this tooltip to reveal.</li></ul>"
+  },
+  {
+   "k": "L|tooltip.currentTime.heading",
+   "e": "Day {day}, {time}"
+  },
+  {
+   "k": "L|tooltip.currentTime.presumably",
+   "e": "Presumably. There has only been mist since the great burn. Keeping count wasn't exactly the first priority.<br/><br/>Click here to pause time.<br/><br/>"
+  },
+  {
+   "k": "L|tooltip.currentTime.dayLength",
+   "e": "Each day lasts {seconds} seconds.<br>"
+  },
+  {
+   "k": "L|tooltip.currentTime.untilTomorrow",
+   "e": "Time until tomorrow: {seconds}s {paused}."
+  },
+  {
+   "k": "L|tooltip.currentTime.paused",
+   "e": "(paused)"
+  },
+  {
+   "k": "L|tooltip.adventure.lootKnowledge",
+   "e": "Loot Knowledge:"
+  },
+  {
+   "k": "L|tooltip.adventure.returned",
+   "e": "Your subjects returned with a report."
+  },
+  {
+   "k": "L|tooltip.healing.remaining",
+   "e": "Healing attempt in: {seconds}s"
+  },
+  {
+   "k": "L|ui.progress.title",
+   "e": "The Current Progress of This Castle"
+  },
+  {
+   "k": "L|ui.progress.heading",
+   "e": "Innovations Progress: {done}/{total}"
+  },
+  {
+   "k": "L|ui.progress.summary",
+   "e": "(Dungeon Ruins: {ruin}/{ruinTotal} | Drifter: {visitor}/{visitorTotal} | Overworld Structures: {overworld}/{overworldTotal} | Ultimate: {ultimate}/{ultimateTotal})"
+  },
+  {
+   "k": "L|ui.progress.stillLocked",
+   "e": "Still Locked"
+  },
+  {
+   "k": "L|ui.progress.condition.buildAny",
+   "e": "Build any building"
+  },
+  {
+   "k": "L|ui.progress.condition.build",
+   "e": "Build {name}"
+  },
+  {
+   "k": "L|ui.progress.condition.earnAny",
+   "e": "Earn any resource"
+  },
+  {
+   "k": "L|ui.progress.condition.earn",
+   "e": "Earn {name}"
+  },
+  {
+   "k": "L|ui.progress.condition.completeAnyAdventure",
+   "e": "Complete any adventure"
+  },
+  {
+   "k": "L|ui.progress.condition.completeAdventure",
+   "e": "Complete {name}"
+  },
+  {
+   "k": "L|ui.progress.condition.welcomeAny",
+   "e": "Welcome any subject"
+  },
+  {
+   "k": "L|ui.progress.condition.welcome",
+   "e": "Welcome {name}"
+  },
+  {
+   "k": "L|ui.progress.condition.teachLessons",
+   "e": "Teach lessons"
+  },
+  {
+   "k": "L|ui.progress.condition.bedsAtOnce",
+   "e": "Have beds at once"
+  },
+  {
+   "k": "L|ui.progress.condition.haveAtOnce",
+   "e": "Have {name} at once"
+  },
+  {
+   "k": "L|ui.progress.condition.lifters",
+   "e": "Collect resources with lifters"
+  },
+  {
+   "k": "L|ui.progress.condition.produce",
+   "e": "Produce {name}"
+  },
+  {
+   "k": "L|ui.progress.condition.smelt",
+   "e": "Smelt ores"
+  },
+  {
+   "k": "L|ui.progress.condition.storageAtOnce",
+   "e": "Have storage in production buildings at once"
+  },
+  {
+   "k": "L|ui.progress.condition.useInProduction",
+   "e": "Use {name} in production buildings"
+  },
+  {
+   "k": "L|ui.progress.condition.prefix",
+   "e": "Condition: {label} ({current}/{amount})"
+  },
+  {
+   "k": "L|ui.progress.reward",
+   "e": "Reward: {reward}"
+  },
+  {
+   "k": "L|ui.progress.innovationsNeeded",
+   "e": "Innovations: {unlocked}/{total} unlocked ({needed} still needed)"
+  },
+  {
+   "k": "L|ui.progress.innovations",
+   "e": "Innovations: {unlocked}/{total} unlocked"
+  },
+  {
+   "k": "L|ui.progress.cost",
+   "e": "Cost: {cost}"
+  },
+  {
+   "k": "L|ui.progress.unlock",
+   "e": "Unlock <span class=\"ultimate-word\">ULTIMATE</span> Knowledge"
+  },
+  {
+   "k": "L|ui.progress.unlocked",
+   "e": "Unlocked"
+  },
+  {
+   "k": "L|ui.progress.innovationsLabel",
+   "e": "Innovations:"
+  },
+  {
+   "k": "L|ui.progress.ultimateHeading",
+   "e": "Ultimate Innovations"
+  },
+  {
+   "k": "L|ui.progress.ultimateExplanation",
+   "e": "Unlocking all innovations for a building AND fulfilling the special condition allows unlocking <span class=\"ultimate-word\">ULTIMATE</span> knowledge."
+  },
+  {
+   "k": "L|ui.roster.title",
+   "e": "Roster of the Realm"
+  },
+  {
+   "k": "L|ui.roster.sortBuild",
+   "e": "Sort by build skill"
+  },
+  {
+   "k": "L|ui.roster.sortForage",
+   "e": "Sort by forage skill"
+  },
+  {
+   "k": "L|ui.roster.sortWork",
+   "e": "Sort by work skill"
+  },
+  {
+   "k": "L|ui.roster.searchPlaceholder",
+   "e": "Search names, buffs, traits..."
+  },
+  {
+   "k": "L|ui.roster.searchExamples",
+   "e": "Person Search Examples"
+  },
+  {
+   "k": "L|ui.roster.category.working",
+   "e": "Working"
+  },
+  {
+   "k": "L|ui.roster.category.adventuring",
+   "e": "Adventuring"
+  },
+  {
+   "k": "L|ui.roster.category.lost",
+   "e": "Lost"
+  },
+  {
+   "k": "L|ui.roster.category.other",
+   "e": "Other"
+  },
+  {
+   "k": "L|ui.roster.categoryCount",
+   "e": "{title} ({count})"
+  },
+  {
+   "k": "L|ui.person.changeColor",
+   "e": "Change the color"
+  },
+  {
+   "k": "L|ui.person.zombieFlavor",
+   "e": "Does not talk much. {name} is the sound it always makes. Let’s assume that is its name for now."
+  },
+  {
+   "k": "L|ui.person.beforeTheBurn",
+   "e": "Before the burn:"
+  },
+  {
+   "k": "L|ui.person.mentalState",
+   "e": "Mental state:"
+  },
+  {
+   "k": "L|ui.person.mentalStateTitle",
+   "e": "Mental state"
+  },
+  {
+   "k": "L|ui.person.mentalStateHelp",
+   "e": "The mental state reflects the text style of mission reports written by this character. There is very little you can actively do to change this."
+  },
+  {
+   "k": "L|ui.person.assignment",
+   "e": "Assignment:"
+  },
+  {
+   "k": "L|ui.person.skills",
+   "e": "Skills"
+  },
+  {
+   "k": "L|ui.person.traits",
+   "e": "Traits"
+  },
+  {
+   "k": "L|ui.person.wages",
+   "e": "Wages"
+  },
+  {
+   "k": "L|ui.person.affectedBy",
+   "e": "Affected by"
+  },
+  {
+   "k": "L|ui.person.build",
+   "e": "Build"
+  },
+  {
+   "k": "L|ui.person.forage",
+   "e": "Forage"
+  },
+  {
+   "k": "L|ui.person.work",
+   "e": "Work"
+  },
+  {
+   "k": "L|ui.person.food",
+   "e": "Food"
+  },
+  {
+   "k": "L|ui.person.baseLevel",
+   "e": "Base level"
+  },
+  {
+   "k": "L|ui.person.buildBuffs",
+   "e": "Build buffs"
+  },
+  {
+   "k": "L|ui.person.forageBuffs",
+   "e": "Forage buffs"
+  },
+  {
+   "k": "L|ui.person.workBuffs",
+   "e": "Work buffs"
+  },
+  {
+   "k": "L|ui.person.noBuffs",
+   "e": "No buffs affecting this skill"
+  },
+  {
+   "k": "L|ui.person.payoutDues",
+   "e": "Pay Dues"
+  }
+ ]
+}

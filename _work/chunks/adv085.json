@@ -1,0 +1,166 @@
+{
+ "id": "adv085",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|found_person_multiple.0",
+   "e": "As [we] ventured deeper into the quarry, a group of survivors emerged from hiding. They had been seeking refuge from the Great Burn. After getting up to speed, some of them offered to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|found_person_multiple.1",
+   "e": "As [we] explored the quarry, a small group of miners approached. After discussing the quarry’s potential, they expressed interest in joining [our] future mining ventures."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|found_person_multiple.2",
+   "e": "In the heart of the quarry, [we] encountered a group of individuals interested in mining. They were keen to join [us] in future expeditions after seeing the potential for hidden treasures."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|preview",
+   "e": "A wandering merchant seeks escort east. He can't explain how he got here — the mist swallowed that answer long ago."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|names.0",
+   "e": "Escort the Merchant"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|names.1",
+   "e": "Help the Merchant"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|names.2",
+   "e": "Protect the Merchant"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|good.0",
+   "e": "The merchant shifted nervously at our gates, wares packed and ready. Asked where he'd come from, he only muttered that the road had 'gotten lost somewhere in the fog.' [Our] journey proceeded flawlessly. The merchant regaled [us] with tales of distant outposts he himself didn't seem entirely sure he believed, while [we] maintained vigilant watch over his caravan. His generous reward matched his effusive praise. Word will spread of our prowess — and, strangely, of safe passage to and from wherever it is he actually came from."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|good.1",
+   "e": "Scars lined the merchant's face as he loaded his cart, each telling of past ambushes survived — though exactly where remained unclear even to him; the roads out here, he shrugged, 'sort of loop back on themselves.' When bandits emerged from the ruins, our swift response sent them fleeing without a fight. The merchant watched wide-eyed at our efficiency. [We] arrived without a single item lost. His lavish payment came with promises of regular trade routes through our territory, though neither of us could quite say where those routes were supposed to begin."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|good.2",
+   "e": "The merchant arrived pale, but his reward was rich. [We] delivered — he paid. Where he came from, or where he was headed next, remained his own mystery to solve; perhaps even he didn't know the answer."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|good.3",
+   "e": "Another day, another merchant, another safe journey, and another shrug when [we] asked where he'd started out. His payment? Surprisingly generous — generous enough to let the question drop."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|good.4",
+   "e": "The merchant's relief was palpable. He paid [us] well, probably to help us both forget how lost he seemed when asked about his own homeland."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|good.5",
+   "e": "A flawless journey, and the merchant rewarded [us] handsomely. He never did explain why his road ran straight into this fog-choked corner of nowhere — but if the pay is right, who's asking?"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|good.6",
+   "e": "Not a single hitch, and the merchant's gratitude came in the form of a very solid payment. 'I just need to keep heading east' was the only answer he gave to any question about his origins."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|good.7",
+   "e": "The merchant arrived pale, but his reward was rich. [We] delivered — he paid. It’s a simple formula."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|good.8",
+   "e": "Another day, another merchant, another safe journey. His payment? Surprisingly generous, considering the minimal effort."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|good.9",
+   "e": "The merchant’s relief was palpable. He paid [us] well, probably to forget how close he came to losing everything."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|good.10",
+   "e": "One smooth journey, one large payment. The merchant’s relief is our gain."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|good.11",
+   "e": "Not a single hitch, and the merchant’s gratitude came in the form of a very solid payment. No complaints here."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|good.12",
+   "e": "The merchant’s nerves were frazzled, but his payment was smooth. And, as it turns out, so was the road."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|good.13",
+   "e": "The merchant was shaking, but not from fear. He handed over a hefty reward with a sigh of relief."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|good.14",
+   "e": "A flawless journey, and the merchant rewarded [us] handsomely. Who knew safety was so profitable?"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|good.15",
+   "e": "The road was clear, the payment clear as well. The merchant’s relief translated into a very generous tip."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|good.16",
+   "e": "Everything went smoothly, and the merchant’s generous payment was the icing on the cake. Who says smooth roads don’t pay?"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|regular.0",
+   "e": "The merchant counted his inventory one final time, gaze lingering on the treacherous path that had swallowed many of his colleagues. Asked which direction he'd come from, he only gestured vaguely into the mist. The journey passed with minor incidents — suspicious figures that kept their distance after noting our numbers and readiness. His payment was fair if unremarkable. The road's hardships had apparently worn away at his memory as much as his nerves."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|regular.1",
+   "e": "Maps marked with known danger zones spread before [us] as the merchant explained his route — without ever quite explaining where that route started. [We] encountered the typical hazards of post-Burn travel. Nothing our preparation couldn't handle. The merchant's gratitude was sincere, his payment appropriate to a journey neither of us could fully account for."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|regular.2",
+   "e": "The merchant flinched at every noise as [we] prepared to depart, mumbling only that he had to keep 'going east, always east' — why, he couldn't say. [Our] vigilance ensured a relatively smooth passage. [We] completed our contract without notable triumph or disaster. The payment reflects this unremarkable outcome."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|regular.3",
+   "e": "Nothing exciting happened, but [we] got the merchant there and back. Asked where he'd go next, he just shrugged and murmured something about 'east.' The payment was, well, fine."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|regular.4",
+   "e": "A few nervous moments, but the merchant made it. Oddly, he couldn't recall the road that had brought him here in the first place. He paid [us] enough to consider it a fair trade."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|regular.5",
+   "e": "The journey was uneventful, which is probably the best [we] could hope for. Once again, no clear answer on where the merchant actually started from — only that he 'had' to keep moving."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|regular.6",
+   "e": "[We] got the merchant there without incident. The payment? About as expected for a job with more questions than answers."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|regular.7",
+   "e": "Nothing exciting happened, but [we] got the merchant there and back. His payment was, predictably, decent."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|regular.8",
+   "e": "A few nervous moments, but the merchant made it. He paid [us] enough to consider it a fair trade."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|regular.9",
+   "e": "The journey was uneventful, which is probably the best [we] could hope for. The payment was, well, fine."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|regular.10",
+   "e": "The merchant survived, and so did his goods. He paid well enough, though not enough to brag about."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|regular.11",
+   "e": "Some tension, no losses. The merchant’s payment was fair but hardly thrilling."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|regular.12",
+   "e": "[We] got the merchant there without incident. The payment? About as expected for the lack of drama."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|regular.13",
+   "e": "Not a disaster, not a triumph. The merchant’s payment reflected that balance."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|regular.14",
+   "e": "The journey was mostly quiet, and the merchant’s payment reflected the lack of excitement — decent, but not remarkable."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|regular.15",
+   "e": "[We] made it without any major issues. The merchant’s payment was just enough to call it even."
+  }
+ ]
+}

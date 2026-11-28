@@ -1,0 +1,146 @@
+{
+ "id": "adv035",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-2|bad.0",
+   "e": "Silence hung heavy over the monastery ruins. Despite hours searching through labyrinthine corridors, we found nothing but dust and rubble. Our quest ended in disappointment, leaving us exhausted and empty-handed. The weight of failure follows us home, though we'll press on regardless."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-2|bad.1",
+   "e": "The monastery's impressive façade belied its empty interior. Collapsed passages and blocked doorways thwarted our exploration at every turn. Despite our persistence, we discovered nothing of value. We trudge back empty-handed, hoping fortune favors us next time."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-2|bad.2",
+   "e": "Fog swirled through the abandoned monastery as we ventured inside. Eerie silence made our search both difficult and unnerving. The secrets remained hidden, mocking our efforts. We return with heavy hearts and empty satchels — another harsh reminder of this unforgiving world."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-2|bad.3",
+   "e": "The monastery yielded nothing but dust and ruin. Despite hours of searching, [we] left empty-handed, weary, and with no more answers than when [we] first entered."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-2|bad.4",
+   "e": "We scoured every hall, but the monastery offered only silence and decay. No treasures, no secrets — just more emptiness to add to the pile."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-2|bad.5",
+   "e": "Hours of searching turned the monastery into a place of despair. Nothing but rubble and forgotten memories greeted [us], and we returned with nothing but empty hands."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-2|bad.6",
+   "e": "The monastery's mysteries remained locked tight. Despite our efforts, all we found were dark, empty rooms and the weight of disappointment. We return with nothing but the chill of failure."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-2|bad.7",
+   "e": "What was once a place of reverence is now a mere ruin. We found no treasures — only the haunting silence of a forgotten time. Another failed expedition."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-2|bad.8",
+   "e": "Our search through the monastery's forsaken halls led nowhere. The only thing we found was silence and rubble. We leave with nothing to show for our efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-2|bad.9",
+   "e": "The monastery was a labyrinth of broken walls and empty chambers. Our search for treasure yielded only frustration. We return empty-handed and empty-hearted."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-2|bad.10",
+   "e": "The monastery mocked us with its emptiness. Despite our best efforts, the grand treasure remained elusive. Our bags are as empty as our spirits."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-2|bad.11",
+   "e": "Endless halls and collapsed walls greeted us, but no treasures. What could have been a place of glory is now just another ruin to add to the pile of disappointments."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-2|bad.12",
+   "e": "The monastery’s mysteries stayed locked away. After hours of searching, [we] returned with nothing — no treasures, no secrets — just the sting of failure."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-2|found_person.0",
+   "e": "In the depths of the monastery, [we] discovered a lone [PROFESSION] named [NAME], who had taken refuge there. [He] seemed relieved to see [us] and gratefully accepted [our] offer to join [us] on [our] journey."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-2|found_person.1",
+   "e": "While exploring the monastery, [we] encountered a [PROFESSION] named [NAME], who had been living among the ruins. [He] eagerly joined [us], bringing with [him] knowledge of the monastery's history."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-2|found_person.2",
+   "e": "Amidst the ruins, [we] found a solitary figure named [NAME], a [PROFESSION] who had been surviving in the monastery. [He] agreed to join [us], hoping for a safer future together."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-2|found_person_multiple.0",
+   "e": "[We] stumbled upon a group of survivors hiding in the monastery's old dormitory. They were wary at first, but [our] offer of food and safety convinced them to join [us], strengthening [our] ranks."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-2|found_person_multiple.1",
+   "e": "In the monastery's dining hall, [we] discovered several people who had taken refuge there. After some discussion, they agreed to accompany [us], grateful for the promise of protection and community."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-2|found_person_multiple.2",
+   "e": "[We] found a small band of survivors in the monastery's library, searching for knowledge and resources. Impressed by [our] resolve, they decided to join [us], adding to [our] growing group."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|search-for-sun-crystal-2|possibleRewardsBase.0.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|preview",
+   "e": "Rumors speak of a lavender-drowned ship graveyard nearby that was raised from the sea. They warn of crows."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|names.0",
+   "e": "Discover the Blooming Hulks"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|names.1",
+   "e": "Find the Ship Graveyard"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|names.2",
+   "e": "Track the Crow-Haunted Coast"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|good.0",
+   "e": "The rumors led [us] to a ridge overlooking a valley that shouldn't exist — dozens of ship hulls, keels up and half-sunk in purple bloom, crows wheeling above them in silent columns. No river, no coastline, nothing to explain how a fleet ended up here. [Our] scouting found a safe path down. The lavender's scent nearly masked the rot beneath it. [We] marked the site and returned with word of a find too strange to keep secret."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|good.1",
+   "e": "It took three days of following crow-song through the mist before the wrecks came into view. Masts jutted from the hillside like broken ribs, wrapped in vines of lavender that had no business growing this thick, this fast. [We] kept our distance from the largest rookeries and mapped a route in. Whatever raised these ships, it was a long time ago. [We] marked the site on our map."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|good.2",
+   "e": "The crows saw [us] long before [we] saw the ships. By the time the first hull emerged from the fog, hundreds of black shapes had already gathered on the rigging, watching. [Our] approach was cautious, but the birds never moved to attack — just watched, and waited. [We] found a stable vantage point and confirmed the field was real, not some trick of the mist. The castle will want to know what's out there."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|good.3",
+   "e": "Found it. A whole graveyard of ships, sitting in a bowl of dead earth turned violet with wildflower and lavender, as if the land itself grew something soft over something broken. Where once was the sea, there now is none. The crows didn't so much as flinch at [our] approach — like they'd been expecting company."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|good.4",
+   "e": "The scent of lavender reached [us] before the wrecks did. Then the crows started calling, one to the next, down the whole length of the valley, until it felt like the ships themselves were announcing [our] arrival. [We] mapped an entry point and left before dusk."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|good.5",
+   "e": "[We] found the hulks exactly where the old traveler's story said they'd be — which is to say, somewhere that makes no sense for a ship to be at all. The birds kept their distance. For now, that's good enough."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|good.6",
+   "e": "Found the wrecks. The crows didn't blink. Neither did [we]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|good.7",
+   "e": "Ships, lavender, crows — all real, all strange, all noted."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|good.8",
+   "e": "Quiet approach, quiet crows. Good sign, for once."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|good.9",
+   "e": "Marked the site and left before the birds got curious."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|regular.0",
+   "e": "[We] found the wreck field, though getting close proved harder than expected. The crows didn't attack, but their constant, watchful cawing set nerves on edge and slowed [our] approach to a crawl. [We] confirmed the site's location and little else — the wrecks themselves will have to wait for another trip."
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "adv052",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|good.8",
+   "e": "The forge district's abandoned testing chamber, designed to withstand catastrophic accidents, had fulfilled its purpose during the Great Burn. Inside, pristine equipment and experimental alloys remained exactly as left by fleeing artisans. [Our] metalworkers will study these treasures for years, reclaiming knowledge thought lost forever."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|good.9",
+   "e": "A master smith's personal collection, hidden behind a false wall that collapsed inward during the Burn, remained perfectly preserved. Exceptional tools bearing the maker's mark, ingots of metals [we] cannot even identify, and scrolls detailing forgotten techniques will revolutionize [our] crafting capabilities. Some secrets survive even cataclysm."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|regular.0",
+   "e": "The smithy district's ruins smelled of ash and forgotten craft. [We] collected an assortment of usable scraps, worn tools and modest ore deposits from various workshops. Nothing remarkable, but serviceable for basic repairs. The magical fog made everything look more valuable than it actually was — a cruel trick of the light."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|regular.1",
+   "e": "Broken anvils and shattered furnaces littered the once-proud smithy district. [Our] search yielded a moderate collection of rusted tools and mixed-quality metals. Some pieces might prove useful, others are beyond salvation. The fog-shrouded hunt wasn’t wasted, but hardly the motherlode we'd hoped for."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|regular.2",
+   "e": "The ghostly shells of smithy buildings held modest treasures — a few salvageable hammers, bent metal parts, and small ore chunks. Nothing to celebrate, but enough to justify the expedition. Some of it requires significant cleaning before use. The district whispered of greater glories now lost to time."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|regular.3",
+   "e": "Scattered throughout multiple workshops, [we] gathered a hodgepodge of semi-functional tools and partially melted metal stock. Most require substantial restoration before use. The magical fog seemed to amplify disappointing finds into illusory treasures that diminished when bagged. Half-victories seem the norm in these diminished times."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|regular.4",
+   "e": "A journeyman's toolkit, unearthed beneath scorched workbenches, contained adequate if uninspiring implements. Most show heat damage but remain functional. The few ore samples [we] recovered contain substantial impurities. Usable, certainly, but nothing to inspire ballads. The fog's shifting nature made thorough searching difficult at best."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|regular.5",
+   "e": "Several small caches of materials and tools, dispersed throughout the district, provided moderate value collectively. Individual finds disappointed, but the aggregate haul justifies the expedition's costs. The magical fog's disorienting effect meant [we] likely missed as much as [we] found. Tomorrow's expedition might yield better — or worse."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|regular.6",
+   "e": "An apprentice's half-finished projects offered unexpected value — not in their completed form but in their component materials. [We] salvaged modest quantities of workable metal and several specialized tools with minimal damage. The fog's constant shifting made systematic searching nearly impossible. [We] settled for what [we] could find rather than what might exist."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|regular.7",
+   "e": "The guild's common workshop yielded adequate if unexceptional findings. Partially damaged tools, middling quality metal stock, and some reusable forge components will supplement [our] existing supplies without transforming capabilities. The fog played tricks with distance and direction, possibly causing [us] to search the same areas repeatedly."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|regular.8",
+   "e": "A small smelting facility, partially collapsed but still recognizable, contained usable crucibles and modest ore samples of varying quality. The retrieval process proved challenging as the magical fog disoriented [our] sense of direction and obscured structural dangers. The materials gathered will meet immediate needs without solving longer-term shortages."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|regular.9",
+   "e": "The remains of an experimental forge contained materials of uncertain composition — neither exceptional nor worthless, but requiring testing before their true value becomes clear. Several tools show unusual design choices that might prove innovative or simply impractical. The fog's persistent interference made conclusive evaluation impossible on site."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|bad.0",
+   "e": "The smithy district proved a graveyard of broken dreams and shattered tools. Despite hours searching through fog-shrouded workshops, [we] found only worthless scraps and hopelessly rusted metal. Whatever wasn’t destroyed in the Great Burn was looted long ago. Some places promise more than they deliver."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|bad.1",
+   "e": "Twisted metal and collapsed forges made the smithy district a treacherous maze. [Our] exhaustive search revealed only damaged ore fragments and broken tools not worth carrying back. The magical fog concealed nothing of value — just disappointment and tetanus risks at every turn. Some ruins should remain forgotten."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|bad.2",
+   "e": "The smithy district mocked our hopes with each empty storage room [we] discovered. [We] found nothing but corroded tools and worthless metal fragments. Everything of value vanished long ago, leaving only ghosts and rust. The fog-filled ruins offered nothing but hazards and wasted time. Some quests are doomed from the start."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|bad.3",
+   "e": "The fog-drenched smithy quarter proved an elaborate trap of fallen beams and jagged metal. After narrowly escaping serious injury, [we] retreated with nothing but tetanus concerns and tattered clothing. The Great Burn had been exceptionally thorough here, leaving not even scrap worth salvaging. Some districts died more completely than others."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|bad.4",
+   "e": "What maps marked as the metallurgical treasury had been transformed into a slag heap of worthless, fused materials. The Great Burn's unusual intensity here had melted everything into unrecognizable, unusable masses. [We] wasted hours picking through cooling towers of garbage while the magical fog made each worthless lump momentarily appear valuable."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|bad.5",
+   "e": "The smiths' guild hall contained only painful reminders of knowledge lost. Tools shattered beyond repair, materials rendered worthless by extreme heat, and workshops reduced to hazardous rubble. [Our] return with empty packs raises uncomfortable questions about recovery priorities. The fog seemed to mock [our] efforts, creating illusory treasures that dissolved at touch."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|bad.6",
+   "e": "Specialized workshops, once home to master craftsmen, yielded nothing but disappointment. Every cabinet stood empty, every drawer looted, every forge stripped to worthless husks. The fog's disorienting effect caused [us] to waste hours searching areas already picked clean by earlier scavengers. Even ruins have hierarchies — [we] arrived far too late."
+  }
+ ]
+}

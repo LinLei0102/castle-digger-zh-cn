@@ -1,0 +1,114 @@
+{
+ "id": "adv096",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-8|good.0",
+   "e": "The isolated citadel [we] discovered defies comprehension — a perfect mirror reflecting the surrounding world in distorted, unsettling ways. Unlike any structure encountered before, this fortress appears constructed after the Great Burn. Inside its inner cabinet chamber, physical mirrors line every wall — some shifting shape while others lie shattered. These reflecting surfaces offer fleeting glimpses into otherworldly realms. Evidence mounts that the cataclysm wasn't merely physical but involved the rupture of reality's fabric. Could the actions of ancient mages, potentially under your leadership, Your Majesty, have unleashed such devastating consequences upon our world?"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-8|bad.0",
+   "e": "[We] returned from the mirrored citadel utterly confused, Sire. The structure warped reflections of the world in unsettling ways. Strange shifting portals within opened onto other realms — an experience that left [us] mentally shattered. [We] cannot provide coherent information about this enigmatic place or its connection to the Great Burn. My very thoughts feel fragmented."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-8|bad.1",
+   "e": "The Mirrored Citadel proved a maze of illusions, Your Majesty. Unable to distinguish reality from reflection, [we] wandered trapped for days before escaping. [We] return questioning reality itself, our minds fractured with conflicting memories and unable to provide any coherent account of what transpired within."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-8|bad.2",
+   "e": "As [we] ventured deeper into the citadel, [we] found [ourselves] separated in an endless landscape of repeating reflections. [We] barely managed to reunite and escape. The distortions have affected [our] perception permanently — [we] cannot trust [our] own senses or memories of this cursed mission."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-8|found_person.0",
+   "e": "[We] discovered a lone [PROFESSION] named [NAME], also seeking answers to the enigma of the Mirrored Citadel. [He] joined [us], hoping to combine [our] efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-8|found_person.1",
+   "e": "While navigating the distorted reflections, [we] encountered a [PROFESSION] named [NAME], who had been studying this place for years. [He] eagerly joined [us], bringing valuable knowledge and skills to [our] quest."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-8|found_person.2",
+   "e": "[We] found a solitary figure named [NAME], a [PROFESSION] dedicated to uncovering the secrets of the bizarre structure. [He] agreed to join [us], his expertise a valuable addition to [our] team."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-8|found_person_multiple.0",
+   "e": "[We] stumbled upon a group of scholars hiding from the unsettling visions, all searching for clues about the cataclysm. They were cautious at first, but [our] shared goal of understanding the past convinced them to join [us], strengthening [our] expedition."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-8|found_person_multiple.1",
+   "e": "Deep within the citadel, [we] discovered several people who had been independently seeking answers. After some discussion, they agreed to accompany [us], bringing their collective knowledge and skills to [our] quest."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-8|found_person_multiple.2",
+   "e": "[We] found a small band of explorers, all driven by a thirst for the truth about the Great Burn. Impressed by [our] determination, they decided to join [us], adding their expertise to [our] efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-8|possibleRewardsBase.0.content",
+   "e": "We will carefully investigate these portals and plan the next step."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-9|preview",
+   "e": "Your scouts tell of floating islands that seem uncannily untouched by time."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-9|names.0",
+   "e": "Enter the Timeless Oasis"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-9|good.0",
+   "e": "An untouched paradise amidst devastation — [we] discovered an island sanctuary seemingly spared from the Great Burn's ravages. Approaching its shores, all sound ceased abruptly, enveloping [us] in perfect silence. A strange familiarity permeated the air, as though [we] had visited before. Within this refuge, time flows differently, natural laws suspended. Plants and animals thrive, protected by a shimmering barrier from reality's distortions. But deeper investigation yielded horrifying truths: tattered records suggest it was <b>your</b> royal ambition and reckless magical experimentation that unleashed the Great Burn, unraveling our world. <b>Now [we all] know. Your Majesty, how could you have caused such devastation?</b>"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-9|bad.0",
+   "e": "[We] return from the untouched island shaken and disoriented, Your Majesty. Time flowed differently there, natural laws suspended. Though lush and pristine, [we] couldn't penetrate the shimmering barrier surrounding it. This unsettling experience has left [us] deeply disturbed. I implore you — do not send [us] back to that place."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-9|bad.1",
+   "e": "The island trapped [us] in temporal loops, Your Majesty. [We] relived the same moments repeatedly until [our] original purpose faded from memory. Despite [our] efforts, [we] return with no tangible evidence — only fragmented recollections and profound unease about what [we] witnessed in that timeless place."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-9|bad.2",
+   "e": "[We] encountered multiple versions of [ourselves] from different timelines on the island, Sire. The resulting confusion forced [our] retreat. [We] return transformed — some aged decades, others regressed to childhood. [We] have no answers, only deeper questions about [our] fractured reality."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-9|found_person.0",
+   "e": "[We] discovered a lone [PROFESSION] named [NAME], also seeking answers to the mysteries of the Timeless Oasis. [We] don't know yet how [he] found this place, but [we] are hoping to soon combine [our] efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-9|found_person.1",
+   "e": "While exploring the sheltered island, [we] encountered a [PROFESSION] named [NAME], who had been studying this place for years. [He] eagerly joined [us], bringing valuable knowledge and skills to [our] quest. A slide bit of a warning, though: He does talk like a madman would."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-9|found_person.2",
+   "e": "[We] found a solitary figure named [NAME], a [PROFESSION] dedicated to uncovering the secrets of this untouched refuge. [He] agreed to (re)join [us] without hesitation, mumbling something along the lines of having done this all before."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-9|found_person_multiple.0",
+   "e": "[We] stumbled upon a group of scholars hiding within the island, all searching for clues about the cataclysm. They were cautious at first, but [our] shared goal of understanding the past convinced them to join [us], strengthening [our] expedition."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-9|found_person_multiple.1",
+   "e": "Deep within the sheltered area, [we] discovered several people who had been independently seeking answers. After some discussion, they agreed to accompany [us], bringing their collective knowledge and skills to [our] quest."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-9|found_person_multiple.2",
+   "e": "[We] found a small band of explorers, all driven by a thirst for the truth about the Great Burn. Impressed by [our] determination, they decided to join [us], adding their expertise to [our] efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-9|possibleRewardsBase.0.content",
+   "e": "We will investigate this further. One last step."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-9|possibleRewardsBase.1.content",
+   "e": "Now everyone knows the truth and I remember it as well."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-10|preview",
+   "e": "Confront the ancient artifact at the heart of the dimensional collapse that destroyed the world."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-10|names.0",
+   "e": "Confront the Eternal Nexus"
+  }
+ ]
+}

@@ -1,0 +1,730 @@
+{
+ "id": "short011",
+ "cat": "short",
+ "units": [
+  {
+   "k": "Buffs|buffs.json|beds-deficiency|name",
+   "e": "Tired (no bed)"
+  },
+  {
+   "k": "Buffs|buffs.json|beds-deficiency|description",
+   "e": "All skills reduced by 50%"
+  },
+  {
+   "k": "Buffs|buffs.json|traveling-expertise-4|name",
+   "e": "Savvy Wayfarer (Tier 4)"
+  },
+  {
+   "k": "Buffs|buffs.json|traveling-expertise-4|description",
+   "e": "All skills increased by 1.5 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|traveling-expertise-5|name",
+   "e": "Wily Pathfinder (Tier 5)"
+  },
+  {
+   "k": "Buffs|buffs.json|traveling-expertise-5|description",
+   "e": "All skills increased by 2 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|party-champion-11|name",
+   "e": "Everlasting Hangover"
+  },
+  {
+   "k": "Buffs|buffs.json|party-champion-11|description",
+   "e": "All skills decreased by -5%"
+  },
+  {
+   "k": "Buffs|buffs.json|party-champion-10|name",
+   "e": "Chief Barrel-Emptier"
+  },
+  {
+   "k": "Buffs|buffs.json|party-champion-10|description",
+   "e": "All skills increased by +5%"
+  },
+  {
+   "k": "Buffs|buffs.json|traveling-expertise-1|name",
+   "e": "Wayward Wanderer (Tier 1)"
+  },
+  {
+   "k": "Buffs|buffs.json|traveling-expertise-1|description",
+   "e": "All skills increased by 0.1 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|building-buff-chapel|name",
+   "e": "Motivated (chapel)"
+  },
+  {
+   "k": "Buffs|buffs.json|building-buff-chapel|description",
+   "e": "Work skill increased by 0.5 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|traveling-expertise-3|name",
+   "e": "Shrewd Explorer (Tier 3)"
+  },
+  {
+   "k": "Buffs|buffs.json|traveling-expertise-3|description",
+   "e": "All skills increased by 1 level"
+  },
+  {
+   "k": "Buffs|buffs.json|great-builder|name",
+   "e": "Architect’s Insight"
+  },
+  {
+   "k": "Buffs|buffs.json|great-builder|description",
+   "e": "Build skill increased by 3 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|underpaid|name",
+   "e": "Underpaid"
+  },
+  {
+   "k": "Buffs|buffs.json|underpaid|description",
+   "e": "Build and Work skills reduced by 1 level. Forage skill increased by 1 level."
+  },
+  {
+   "k": "Buffs|buffs.json|building-buff-tavern|name",
+   "e": "Motivated (tavern)"
+  },
+  {
+   "k": "Buffs|buffs.json|building-buff-tavern|description",
+   "e": "Work skill increased by 0.5 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|food-deficiency-1|name",
+   "e": "Hunger (peckish)"
+  },
+  {
+   "k": "Buffs|buffs.json|food-deficiency-1|description",
+   "e": "All skills reduced by 0.1 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|food-deficiency-2|name",
+   "e": "Hunger (hungry)"
+  },
+  {
+   "k": "Buffs|buffs.json|food-deficiency-2|description",
+   "e": "All skills reduced by 0.2 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|food-deficiency-3|name",
+   "e": "Hunger (ravenous)"
+  },
+  {
+   "k": "Buffs|buffs.json|food-deficiency-3|description",
+   "e": "All skills reduced by 0.5 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|food-deficiency-4|name",
+   "e": "Hunger (starving)"
+  },
+  {
+   "k": "Buffs|buffs.json|food-deficiency-4|description",
+   "e": "All skills reduced by 2 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|food-deficiency-5|name",
+   "e": "Malnourished"
+  },
+  {
+   "k": "Buffs|buffs.json|food-deficiency-5|description",
+   "e": "All skills reduced by 10 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|shaman-buff-8|name",
+   "e": "Mystery Jerky"
+  },
+  {
+   "k": "Buffs|buffs.json|shaman-buff-8|description",
+   "e": "Hunger reduced by 50%"
+  },
+  {
+   "k": "Buffs|buffs.json|party-champion-6|name",
+   "e": "Champion of the Round Barstool"
+  },
+  {
+   "k": "Buffs|buffs.json|party-champion-6|description",
+   "e": "All skills increased by +5%"
+  },
+  {
+   "k": "Buffs|buffs.json|shaman-buff-6|name",
+   "e": "Finder’s Twig"
+  },
+  {
+   "k": "Buffs|buffs.json|shaman-buff-6|description",
+   "e": "Forage skill increased by 0.5 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|shaman-buff-7|name",
+   "e": "Half a Horseshoe"
+  },
+  {
+   "k": "Buffs|buffs.json|shaman-buff-7|description",
+   "e": "Work skill increased by 0.5 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|shaman-buff-4|name",
+   "e": "Tireless Talisman"
+  },
+  {
+   "k": "Buffs|buffs.json|shaman-buff-4|description",
+   "e": "Work skill increased by 0.3 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|shaman-buff-5|name",
+   "e": "Splinter of the First Scaffold"
+  },
+  {
+   "k": "Buffs|buffs.json|shaman-buff-5|description",
+   "e": "Build skill increased by 0.5 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|shaman-buff-2|name",
+   "e": "Sawdust Pouch"
+  },
+  {
+   "k": "Buffs|buffs.json|shaman-buff-2|description",
+   "e": "Build skill increased by 0.3 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|shaman-buff-3|name",
+   "e": "Mystic Pinecone"
+  },
+  {
+   "k": "Buffs|buffs.json|shaman-buff-3|description",
+   "e": "Forage skill increased by 0.3 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|shaman-buff-1|name",
+   "e": "Snake Oil"
+  },
+  {
+   "k": "Buffs|buffs.json|shaman-buff-1|description",
+   "e": "All skills increased by 0.1 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|faced-their-fears-1|name",
+   "e": "Fear Touched (Tier 1)"
+  },
+  {
+   "k": "Buffs|buffs.json|faced-their-fears-1|description",
+   "e": "All skills increased by 0.1 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|faced-their-fears-2|name",
+   "e": "Fear Seasoned (Tier 2)"
+  },
+  {
+   "k": "Buffs|buffs.json|faced-their-fears-2|description",
+   "e": "All skills increased by 0.5 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|faced-their-fears-3|name",
+   "e": "Fear Hardened (Tier 3)"
+  },
+  {
+   "k": "Buffs|buffs.json|faced-their-fears-3|description",
+   "e": "All skills increased by 1 level"
+  },
+  {
+   "k": "Buffs|buffs.json|faced-their-fears-4|name",
+   "e": "Fear Master (Tier 4)"
+  },
+  {
+   "k": "Buffs|buffs.json|faced-their-fears-4|description",
+   "e": "All skills increased by 1.5 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|faced-their-fears-5|name",
+   "e": "Beyond Fear (Tier 5)"
+  },
+  {
+   "k": "Buffs|buffs.json|faced-their-fears-5|description",
+   "e": "All skills increased by 2 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|party-champion-8|name",
+   "e": "Slayer of Sobriety"
+  },
+  {
+   "k": "Buffs|buffs.json|party-champion-8|description",
+   "e": "All skills increased by +5%"
+  },
+  {
+   "k": "Buffs|buffs.json|wounded-x|name",
+   "e": "Wounded"
+  },
+  {
+   "k": "Buffs|buffs.json|wounded-x|description",
+   "e": "Decreases skills depending on debuff stage. Needs rest or this could worsen."
+  },
+  {
+   "k": "Buffs|buffs.json|party-champion-2|name",
+   "e": "Champion of the Bottomless Tankard"
+  },
+  {
+   "k": "Buffs|buffs.json|party-champion-2|description",
+   "e": "All skills increased by +5%"
+  },
+  {
+   "k": "Buffs|buffs.json|great-forager|name",
+   "e": "Gatherer’s Fortune"
+  },
+  {
+   "k": "Buffs|buffs.json|great-forager|description",
+   "e": "Forage skill increased by 3 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|party-champion-1|name",
+   "e": "Champion of Misguided Merriment"
+  },
+  {
+   "k": "Buffs|buffs.json|party-champion-1|description",
+   "e": "All skills increased by +5%"
+  },
+  {
+   "k": "Buffs|buffs.json|ruin-champion-6|name",
+   "e": "Champion of the Echoing Crypts"
+  },
+  {
+   "k": "Buffs|buffs.json|ruin-champion-6|description",
+   "e": "All skills increased by +25%"
+  },
+  {
+   "k": "Buffs|buffs.json|ruin-champion-4|name",
+   "e": "Champion of the Buried Bastion"
+  },
+  {
+   "k": "Buffs|buffs.json|ruin-champion-4|description",
+   "e": "All skills increased by +25%"
+  },
+  {
+   "k": "Buffs|buffs.json|ruin-champion-5|name",
+   "e": "Champion of the Blackened Reliquary"
+  },
+  {
+   "k": "Buffs|buffs.json|ruin-champion-5|description",
+   "e": "All skills increased by +25%"
+  },
+  {
+   "k": "Buffs|buffs.json|ruin-champion-2|name",
+   "e": "Champion of the Forgotten Hollow"
+  },
+  {
+   "k": "Buffs|buffs.json|ruin-champion-2|description",
+   "e": "All skills increased by +25%"
+  },
+  {
+   "k": "Buffs|buffs.json|ruin-champion-3|name",
+   "e": "Champion of the Deep"
+  },
+  {
+   "k": "Buffs|buffs.json|ruin-champion-3|description",
+   "e": "All skills increased by +25%"
+  },
+  {
+   "k": "Buffs|buffs.json|great-worker|name",
+   "e": "Industrious Spirit"
+  },
+  {
+   "k": "Buffs|buffs.json|great-worker|description",
+   "e": "Work skill increased by 3 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|ruin-champion-1|name",
+   "e": "Champion of the Sunken Vault"
+  },
+  {
+   "k": "Buffs|buffs.json|ruin-champion-1|description",
+   "e": "All skills increased by +25%"
+  },
+  {
+   "k": "Buffs|buffs.json|mist-apprehension-1|name",
+   "e": "Mist-Touched (Tier 1)"
+  },
+  {
+   "k": "Buffs|buffs.json|mist-apprehension-1|description",
+   "e": "All skills increased by 0.1 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|mist-apprehension-2|name",
+   "e": "Mist-Wary (Tier 2)"
+  },
+  {
+   "k": "Buffs|buffs.json|mist-apprehension-2|description",
+   "e": "All skills increased by 0.5 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|mist-apprehension-3|name",
+   "e": "Mist-Tracker  (Tier 3)"
+  },
+  {
+   "k": "Buffs|buffs.json|mist-apprehension-3|description",
+   "e": "All skills increased by 1 level"
+  },
+  {
+   "k": "Buffs|buffs.json|mist-apprehension-4|name",
+   "e": "Mist-Seer (Tier 4)"
+  },
+  {
+   "k": "Buffs|buffs.json|mist-apprehension-4|description",
+   "e": "All skills increased by 1.5 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|mist-apprehension-5|name",
+   "e": "Mist-Bound (Tier 5)"
+  },
+  {
+   "k": "Buffs|buffs.json|mist-apprehension-5|description",
+   "e": "All skills increased by 2 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|traveling-expertise-x|name",
+   "e": "Traveling Expertise"
+  },
+  {
+   "k": "Buffs|buffs.json|traveling-expertise-x|description",
+   "e": "Increases skills depending on buff tier"
+  },
+  {
+   "k": "Buffs|buffs.json|building-buff-stonemasons-guild|name",
+   "e": "Supervised (guild)"
+  },
+  {
+   "k": "Buffs|buffs.json|building-buff-stonemasons-guild|description",
+   "e": "Build skill increased by 0.5 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|imprisoned|name",
+   "e": "Imprisoned"
+  },
+  {
+   "k": "Buffs|buffs.json|imprisoned|description",
+   "e": "All skills reduced by 10%. Is not paid any wages. Cannot flee."
+  },
+  {
+   "k": "Buffs|buffs.json|food-deficiency-x|name",
+   "e": "Hunger"
+  },
+  {
+   "k": "Buffs|buffs.json|food-deficiency-x|description",
+   "e": "Reduces skills depending on debuff tier"
+  },
+  {
+   "k": "Buffs|buffs.json|fiery-pits-buff-2|name",
+   "e": "Burnmark"
+  },
+  {
+   "k": "Buffs|buffs.json|fiery-pits-buff-2|description",
+   "e": "Not pretty to look at, but doesn't change anything."
+  },
+  {
+   "k": "Buffs|buffs.json|fiery-pits-buff-1|name",
+   "e": "Iron Lung"
+  },
+  {
+   "k": "Buffs|buffs.json|fiery-pits-buff-1|description",
+   "e": "All skills increased by 0.5 levels, but needs more food"
+  },
+  {
+   "k": "Buffs|buffs.json|party-champion-7|name",
+   "e": "The Bannerbearer of Booze"
+  },
+  {
+   "k": "Buffs|buffs.json|party-champion-7|description",
+   "e": "All skills increased by +5%"
+  },
+  {
+   "k": "Buffs|buffs.json|building-buff-adventurers-guild|name",
+   "e": "Outfitted (guild)"
+  },
+  {
+   "k": "Buffs|buffs.json|building-buff-adventurers-guild|description",
+   "e": "Forage skill increased by 0.5 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|party-champion-5|name",
+   "e": "The Inn-Crowned Hero of Naught"
+  },
+  {
+   "k": "Buffs|buffs.json|party-champion-5|description",
+   "e": "All skills increased by +5%"
+  },
+  {
+   "k": "Buffs|buffs.json|party-champion-4|name",
+   "e": "High Steward of Wine and Regret"
+  },
+  {
+   "k": "Buffs|buffs.json|party-champion-4|description",
+   "e": "All skills increased by +5%"
+  },
+  {
+   "k": "Buffs|buffs.json|party-champion-3|name",
+   "e": "The Lightweight Legend"
+  },
+  {
+   "k": "Buffs|buffs.json|party-champion-3|description",
+   "e": "All skills decreased by -5%"
+  },
+  {
+   "k": "Buffs|buffs.json|wounded-2|name",
+   "e": "Critically Wounded (Stage 2 of 3)"
+  },
+  {
+   "k": "Buffs|buffs.json|wounded-2|description",
+   "e": "All skills decreased by -50%. Needs rest."
+  },
+  {
+   "k": "Buffs|buffs.json|traveling-expertise-2|name",
+   "e": "Clever Drifter (Tier 2)"
+  },
+  {
+   "k": "Buffs|buffs.json|traveling-expertise-2|description",
+   "e": "All skills increased by 0.5 levels"
+  },
+  {
+   "k": "Buffs|buffs.json|faced-their-fears-x|name",
+   "e": "Faced their fears"
+  },
+  {
+   "k": "Buffs|buffs.json|faced-their-fears-x|description",
+   "e": "Increases skills depending on buff tier"
+  },
+  {
+   "k": "Buffs|buffs.json|party-champion-9|name",
+   "e": "Champion of Forgotten Duties"
+  },
+  {
+   "k": "Buffs|buffs.json|party-champion-9|description",
+   "e": "All skills increased by +5%"
+  },
+  {
+   "k": "Buffs|buffs.json|wounded-3|name",
+   "e": "Incapacitated (Stage 3 of 3)"
+  },
+  {
+   "k": "Buffs|buffs.json|wounded-3|description",
+   "e": "Cannot do anything. Needs rest."
+  },
+  {
+   "k": "Buffs|buffs.json|wounded-1|name",
+   "e": "Wounded (Stage 1 of 3)"
+  },
+  {
+   "k": "Buffs|buffs.json|wounded-1|description",
+   "e": "All skills decreased by 1 level. Needs rest."
+  },
+  {
+   "k": "Buffs|buffs.json|mist-apprehension-x|name",
+   "e": "Mist Apprehension"
+  },
+  {
+   "k": "Buffs|buffs.json|mist-apprehension-x|description",
+   "e": "Increases skills depending on buff tier"
+  },
+  {
+   "k": "Buffs|buffs.json|ascetic|name",
+   "e": "Ascetic"
+  },
+  {
+   "k": "Buffs|buffs.json|ascetic|description",
+   "e": "Does not require food"
+  },
+  {
+   "k": "Buffs|buffs.json|building-buff-chapel-blessed|name",
+   "e": "Blessed (chapel)"
+  },
+  {
+   "k": "Buffs|buffs.json|building-buff-chapel-blessed|description",
+   "e": "All skills increased by another 0.5 levels"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-rationers-workshop|name",
+   "e": "Rationer's Workshop"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-rationers-workshop|description",
+   "e": "Packages food into travel rations to speed up adventures. Requires textiles."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock-addon-iron-ore|name",
+   "e": "Iron Ore Vein"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock-addon-iron-ore|description",
+   "e": "This rock contains iron ore. Dig it up."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-quarry-a|name",
+   "e": "Timerift Quarry"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-quarry-a|description",
+   "e": "Tears through the fabric of reality itself, dragging raw stone from distant timelines."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock-addon-silver-ore|name",
+   "e": "Silver Ore Vein"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock-addon-silver-ore|description",
+   "e": "Finest silver ore. Dig it up."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-quarry-b|name",
+   "e": "Timerift Quarry"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-quarry-b|description",
+   "e": "Tears through the fabric of reality itself, dragging raw stone from distant timelines."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock-addon-gold-ore|name",
+   "e": "Gold Ore Vein"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock-addon-gold-ore|description",
+   "e": "Gold! Gold!"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-sunforge-smelter|name",
+   "e": "Sunforge Smelter"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-sunforge-smelter|description",
+   "e": "Smelts large quantities of ores into ingots with high efficiency, but must be built next to an artificial sun. Also reduces the production time of nearby metallurgy buildings by +20%."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-stonemasons-guild|name",
+   "e": "Masons' Guild"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-stonemasons-guild|description",
+   "e": "Unique building. All of your subjects are supervised to build more efficiently as if they had their skill increased by 0.5 levels."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-collector-food|name",
+   "e": "Hunting Cabin"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-collector-food|description",
+   "e": "Workers leave your castle to hunt the last game that roams the ashes of the overworld. Requires wood for traps and equipment. Forage skill increases yield."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-hospital|name",
+   "e": "Hospital"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-hospital|description",
+   "e": "Significantly speeds up wound recovery. Requires a steady supply of textiles for bandages when operating."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-bedroom-servants|name",
+   "e": "Quarters"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-bedroom-servants|description",
+   "e": "A place to sleep for four subjects. Prevents tiredness. Quite cuddlesome and no one pays you rent."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock-addon-coal|name",
+   "e": "Coal Deposit"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|rock-addon-coal|description",
+   "e": "This rock contains coal. Dig it up."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|empty-3x2|name",
+   "e": "Empty Hall"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|empty-3x3|name",
+   "e": "Empty Hall"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|empty-3x1|name",
+   "e": "Empty Hall"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-mint|name",
+   "e": "Mint"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-mint|description",
+   "e": "Mints fresh coins. At 100% speed, your subjects produce 1&nbsp;denar every day. Can also produce valuable albus or florin if provided with silver or gold ingots."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-debug6|name",
+   "e": "test 1x2"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-debug6|description",
+   "e": "Debug-Test"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|empty-2x3|name",
+   "e": "Empty Hall"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|empty-2x2|name",
+   "e": "Empty Hall"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|empty-2x1|name",
+   "e": "Empty Hall"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|clutter-ruins|name",
+   "e": "Cubbyhole"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|clutter-ruins|description",
+   "e": "An old cubbyhole filled with worthless rubbish. I should demolish it... Should I?"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-infinite-silver-ore|name",
+   "e": "Silvercrest Orb"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-infinite-silver-ore|description",
+   "e": "An ancient and unending source of silver ore. Requires no workers, but must be placed next to an artificial sun. Bonus production if placed in great depths."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|cave|name",
+   "e": "Cave"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|cave|description",
+   "e": "Empty cave. Free real estate."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-nexus|name",
+   "e": "The Nexus"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-nexus|description",
+   "e": "Unique artifact. This is what started all of this. And now it is here. It pulsates. Should we do it? Should we dare to activate it? <br/><br/> Increases the maximum supported concurrent adventures. <br/><br/> Activate it to find out what else it can do.<br/><br/><span style='color:yellowgreen; font-family: mono'> YOU WIN!\nThis is where a NEW GAME+ with many exciting new features I’ve planned would unlock—if it were fully implemented yet. (It’s not, unfortunately!)\nI’d love to hear your feedback! Did you enjoy the game so far? Let me know if you’d like me to keep working on it.<br/><br/><b>If you do activate it now, you will keep all innovations and can unlock more of them. You might also find new characters or rooms you have not uncovered yet. This could be fun.</b></span>"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|clutter-wine-cellar|name",
+   "e": "Wine Cellar"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|clutter-wine-cellar|description",
+   "e": "All the barrels are empty. I should demolish this."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-collector-wood|name",
+   "e": "Wood Scavenger"
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-collector-wood|description",
+   "e": "Workers leave your castle to search for pieces of wood between the ashes of the overworld. Trees are rare since the great burn happened. Forage skill increases yield."
+  },
+  {
+   "k": "PrefabBuildings|buildings.json|building-artificial-sun-2x2|name",
+   "e": "Compact Sun"
+  }
+ ]
+}

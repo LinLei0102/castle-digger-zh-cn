@@ -1,0 +1,138 @@
+{
+ "id": "adv080",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|found_person.1",
+   "e": "Among the graves, [we] met [NAME], an unusually articulate undead [PROFESSION]. [His] expertise about the cemetery's history proved invaluable, and [he] chose to accompany [our] group."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|found_person.2",
+   "e": "[We] discovered [NAME], a perfectly preserved [PROFESSION] from a bygone era, still maintaining [his] grave site. Fascinated by the scholar's research, [he] decided to join [our] expedition."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|found_person.3",
+   "e": "A peculiar encounter led [us] to [NAME], an undead [PROFESSION] who maintained [his] faculties. [His] intimate knowledge of the graveyard's layout made [him] a valuable addition to [our] party."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|found_person.4",
+   "e": "[We] found [NAME], a surprisingly cordial undead [PROFESSION], tending to the mysterious candles. [His] extensive knowledge of the cemetery's secrets prompted [him] to join [our] mission."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|found_person.5",
+   "e": "In a well-preserved tomb, [we] met [NAME], an eloquent undead [PROFESSION] who had been observing the graveyard's changes for centuries. [He] offered to join [us], sharing [his] unique insights."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|found_person_multiple.0",
+   "e": "In a grand mausoleum, [we] encountered a small gathering of well-mannered undead, engaged in what appeared to be a scholarly debate. Fascinated by [our] research, several decided to join [our] expedition."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|found_person_multiple.1",
+   "e": "[We] discovered an ancient funeral society still conducting their duties, despite having passed on centuries ago. Intrigued by the scholar's work, they offered their collective knowledge and assistance."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|found_person_multiple.2",
+   "e": "A group of ghostly figures emerged from the mist, revealing themselves as the cemetery's former caretakers. Still devoted to their duties, they agreed to aid [our] research with their unique insights."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|found_person_multiple.3",
+   "e": "Within a circular arrangement of mysteriously lit candles, [we] found a congregation of spirits holding what seemed to be a midnight vigil. Drawn to [our] scholarly pursuit, they chose to accompany [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|found_person_multiple.4",
+   "e": "[We] stumbled upon an assembly of undead scholars in an underground library beneath the graveyard. Their centuries of accumulated knowledge made them eager participants in [our] research."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|found_person_multiple.5",
+   "e": "A council of spectral figures materialized around an ancient grave marker, each from a different era of the cemetery's history. United by their interest in preserving knowledge, they joined [our] cause."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|possibleRewardsBase.0.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|possibleRewardsBase.1.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|possibleRewardsBase.2.content",
+   "e": "stills, their presence... altered"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|first-step-castle-ruins|preview",
+   "e": "Venture outside and search for survivors."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|first-step-castle-ruins|names.0",
+   "e": "Search the Castle for Survivors"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|first-step-castle-ruins|good.0",
+   "e": "Emerging from hiding, I squinted through the eerie blue fog blanketing my fallen kingdom. In a wooden shed among castle ruins, I found two loyal subjects — mad, but still recognizing their monarch. With gentle authority, I coaxed sanity back into their shattered minds. Their allegiance became my first victory since the Great Burn, proof that even in our darkest hour, loyalty endures. Perhaps madness wasn’t their affliction, but rather the only sane response to our new reality."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|first-step-castle-ruins|regular.0",
+   "e": "The ruins of my castle loomed through the blue fog, monuments to what we'd lost. In a dilapidated shed, I discovered two souls disturbed by the Great Burn. They recognized me with uncertain eyes — fear and hope mingled in equal measure. Their commitment to follow seemed fragile as the scorched wood sheltering them. They joined me with hesitant steps, their loyalty as murky as the ash-filled air [we] breathed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|first-step-castle-ruins|bad.0",
+   "e": "The thick, blue fog parted as I approached my kingdom's corpse. Inside a crumbling shed, two deranged figures muttered to the shadows. My royal commands fell on deaf ears; madness had claimed them utterly. Disappointed, I returned {home} alone — only to find them waiting in my entrance hall, silent as ghosts. Their vacant eyes followed my movements. They'd come after all, but whatever humanity they once possessed remained lost in the fog."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|first-step-castle-ruins|found_person.0",
+   "e": "However, just as [we] approached [the castle], I turned around and saw only a single silhouette. One of them had vanished again."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|first-step-castle-ruins|found_person_multiple.0",
+   "e": "Now that I have found some workers I can start to rebuild [the castle]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|preview",
+   "e": "Embark on a mission to explore the library's remnants in search of knowledge that could aid our rebuilding efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|names.0",
+   "e": "Library Exploration"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|names.1",
+   "e": "Knowledge Retrieval"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|good.0",
+   "e": "Rumors of a forgotten repository of knowledge drew [us] to the crumbling library. Wisdom from before the Burn might save [us] all. Deep within labyrinthine stacks, [we] discovered sealed chambers untouched by flame or looter. Ancient tomes lined pristine shelves. [We] return with revolutionary techniques, forgotten sciences, and blueprints that could transform our survival. The past may yet save our future."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|good.1",
+   "e": "Faded signs pointed toward the remnants of what was once a grand hall of learning. [We] entered with reverent hope. Behind a collapsed wall, [we] uncovered a hermetically sealed vault. Inside, perfectly preserved manuscripts contained knowledge thought lost forever. These salvaged texts reveal ingenious methods for purifying water, cultivating hardy crops, and harnessing remnant energies. [Our] prospects brighten considerably."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|good.2",
+   "e": "The library's broken spire guided our approach. Inside its skeletal remains lay the promise of reclaimed wisdom. Fortune favored our search. A hidden sub-basement yielded waterproof containers filled with technical manuals and scientific journals. We've recovered invaluable knowledge — architectural plans, medical treatises, and agricultural innovations that will revolutionize our struggling community."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|good.3",
+   "e": "Hidden deep beneath the ruins, [we] found sealed chambers untouched by time. The knowledge inside — clean, detailed, and surprisingly relevant — may change everything."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|good.4",
+   "e": "Behind a collapsed wall, [we] uncovered preserved manuscripts on crops, medicine, and energy. Even the dust seemed impressed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|good.5",
+   "e": "A forgotten sublevel held manuals, diagrams, and theories. Most were intact. [We] returned heavier, and not just from the books."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|good.6",
+   "e": "A few locked cabinets had survived the fire and scavengers. Inside: blueprints, instructions, and quiet optimism."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|good.7",
+   "e": "The library gave up its secrets — texts on old machines, stable food sources, and one oddly detailed essay on soap. All useful."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library|regular.0",
+   "e": "The library's charred facade stood defiant against the wasteland. [We] entered seeking enlightenment from the ashes. [Our] search proved moderately rewarding. Though many sections had succumbed to rot and flame, some knowledge remained intact in protected corners. The texts we've recovered offer useful insights — not revolutionary, but certainly beneficial. Worth the journey, if only barely."
+  }
+ ]
+}

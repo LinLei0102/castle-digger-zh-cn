@@ -1,0 +1,90 @@
+{
+ "id": "adv051",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|bad.0",
+   "e": "The haunting strains of a lute drifted through the castle corridors, leading [our] curious ears toward the old cubbyhole. It wasn't the usual castle minstrel — this melody had a certain... agricultural quality to it. [We] found Dormeus in the cubbyhole, singing enthusiastically to the wall. 'And this is where the sheep gets its first haircut!' he belted out, completely ignoring [our] entrance. He kept pointing his lute at various spots in the air, insisting someone called 'the player' could hear him, though [we] saw nothing there but dusty cobwebs. [We] decided to leave Dormeus in the cubbyhole, still serenading the wall. As [we] closed the door, [we] heard him shout, 'Fine! The player and I will have our own adventure! With sheep! And chickens!' Some performers are just too avant-garde for mainstream adventuring."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|bad.1",
+   "e": "A peculiar song about the joys of sheep shearing echoed from the direction of the old cubbyhole. [We] exchanged puzzled glances, wondering who could be performing such rustic ballads in this forgotten corner of the castle. The cubbyhole contained Dormeus, who was engaged in a one-sided conversation with thin air. 'Do you prefer songs about sheep or chickens?' he asked the empty space, waiting as if for an answer. 'What's that? Both? Excellent choice, oh mighty controller of this reality!' [We] exchanged concerned glances, wondering if the poor bard had inhaled too much musty cubbyhole air. Concluding that Dormeus had spent too much time in isolation, [we] made a tactful exit. Behind [us], his voice rose in indignation: 'They're leaving? Can you believe it, player? After I prepared my epic \"Clucky the Brave Hen\" rock ballad with three lute solos!' [We] quickened [our] pace down the corridor."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|bad.2",
+   "e": "'By the gods, is that someone singing about chicken feed?' [We] followed the oddly captivating melody to the old cubbyhole, bracing [ourselves] for whatever eccentric performer awaited within. Dormeus barely noticed [us] enter the cubbyhole, too busy performing for an invisible audience. 'This next one's called \"Baa Baa Black Sheep: The Unauthorized Biography,\"' he announced to nobody. He kept pausing as if waiting for applause from the empty corner. 'The player loves my farming songs,' he insisted when [we] tried to get his attention. 'You just can't see them controlling everything!' [We] backed slowly out of the cubbyhole, leaving Dormeus to his imaginary audience. 'Wait!' he called after [us]. 'Don't you want to hear my magnum opus about sustainable wool production?' The last thing [we] heard was him consoling thin air: 'At least YOU appreciate agricultural music, don't you, player?'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|found_person.0",
+   "e": "Dormeus bowed deeply to [us], then more deeply toward... something else? 'The supporting cast AND the audience, all in one day!' he exclaimed. 'I shall compose \"The Ballad of This Momentous Recruitment\" immediately. It will feature three verses about lamb feeding techniques!'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|found_person.1",
+   "e": "'Well met, fellow NPCs!' Dormeus declared, slinging his lute over his shoulder. 'And well met to you too, O Manipulator of Menus!' he added, winking at the empty space behind [us]. 'I sense great adventures ahead—adventures that will inspire many, many songs about proper chicken coop ventilation!'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|found_person.2",
+   "e": "Dormeus struck a dramatic pose. 'It is decided! I shall join your questline!' he announced. Then, leaning conspiratorially toward you, the player, he whispered, 'This is the part where you should feel very fortunate. My sheep-shearing sonatas have been known to increase gameplay experience by at least 17%!'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|possibleRewardsBase.1.content",
+   "e": "Lute of Questionable Quality"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|possibleRewardsBase.2.content",
+   "e": "Metronome of Unpredictable Tempos"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|possibleRewardsBase.3.content",
+   "e": "Pitch-Perfect Pitchfork"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-dormeus|possibleRewardsBase.4.content",
+   "e": "Cluck-Along Songbook"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|preview",
+   "e": "Explore the old smithy district, searching for valuable ore, metal scraps, tools, and perhaps some forgotten treasures."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|names.0",
+   "e": "Explore the Old Smithy District"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|names.1",
+   "e": "Scavenge the Smithy Ruins"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|good.0",
+   "e": "The smithy district's skeletal forges stood like monuments to lost craft. Behind collapsed walls, [we] discovered an untouched cache of premium ore, well-preserved tools and metal scraps. Even some anvils remained intact! These treasures will breathe new life into our rebuilding efforts. Seems the smiths prepared for darker days."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|good.1",
+   "e": "Twisted metal frameworks reached skyward from the ruins of the smithy district. Lady Luck smiled upon [us] as [we] unearthed a hidden stash of quality ingots and pristine tools beneath a fallen workbench. The craftsmen's loss is our gain — these materials will forge our future quite literally."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|good.2",
+   "e": "Charred smithy ruins revealed their secrets as [we] carefully explored collapsed workshops. A forgotten corner yielded expertly crafted tools and diverse metal ores that somehow escaped the Great Burn's wrath. These precious finds will transform our rebuilding capabilities. Sometimes destruction preserves what matters most."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|good.3",
+   "e": "Deep within the master blacksmith's vault, sealed by a collapsed entrance, [we] discovered an untouched collection of high-carbon steel ingots and precision tools. The Great Burn had inadvertently protected these treasures by making them inaccessible until now. [Our] settlement's metallurgical capabilities just leaped forward a generation."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|good.4",
+   "e": "Beneath a pile of seemingly worthless slag, [we] uncovered a craftsman's emergency stash — premium alloys, specialized tongs, and molds for creating intricate mechanical components. The smith's paranoid preparations have become [our] windfall. The Burn giveth what the Burn taketh away — occasionally with interest."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|good.5",
+   "e": "An apprentice's hidden workshop, concealed in what once was an unused sewage tunnel, yielded remarkable treasures. Experimental alloys, technical scrolls, and tools that combine function with artistry filled the secret space. The young smith's insurgent craft survived while masters' works perished. Sometimes the Great Burn rewards the unconventional."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|good.6",
+   "e": "The collapsed guild hall appeared worthless until [we] discovered the trap door leading to the true treasury. Below, untouched by flame or looter, rested the smiths' collective masterworks — specialized tools, rare metals, and prototype weapons that never reached production. [Our] settlement's arsenal and crafting potential just multiplied exponentially."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-smithy-district|good.7",
+   "e": "What appeared to be worthless rubble concealed a smith's desperate final act — the burial of a collection representing a lifetime of craft. Perfectly balanced hammers, rare ore samples, and molds for creating precision gears lay wrapped in protective oilcloth. Some final acts of desperation become future salvation."
+  }
+ ]
+}

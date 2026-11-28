@@ -1,0 +1,1010 @@
+{
+ "id": "short016",
+ "cat": "short",
+ "units": [
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|15|text",
+   "e": "Day 100. Ahh. Hello wine cellar, my old friend. I can always trust you. Hello, cursed kingdom. Hello, whatever comes next."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|16|title",
+   "e": "Growing numb."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|16|text",
+   "e": "Day 100. Loop... who cares anymore? The great burn, the wine, the ruins.\nI've stopped counting. Numbers lose meaning when eternity stretches before you."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|17|title",
+   "e": "Conversations."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|17|text",
+   "e": "Day 100. Had a long talk with one of the wine bottles today.\nShe's a good listener. Never interrupts. Never judges my increasingly questionable decisions."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|18|title",
+   "e": "Tutorial 1/6"
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|18|text",
+   "e": "Day 100. My kingdom was destroyed by the great burn. And now the wine is gone, too! ... I jest. I remember everything. But those were the best times, were they not?"
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|19|title",
+   "e": "Breaking things."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|19|text",
+   "e": "Day 100. Smashed every piece of furniture in the ruins of the castle today. Felt good.\nIt'll all be back."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|20|title",
+   "e": "Understanding the cycle."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|20|text",
+   "e": "Day 100. It's not about breaking the loop. It's about understanding my place in it.\nI am both the prisoner and the key. Both the victim and the perpetrator."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|21|title",
+   "e": "Embracing the role."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|21|text",
+   "e": "Day 100. I built this kingdom. I led it to prosperity. I caused the great burn.\nAnd I will do it again, and again, because that is what I am meant to do."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|22|title",
+   "e": "Becoming the monster."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|22|text",
+   "e": "Day 100. I am no longer the victim of this cycle. I am its willing participant.\nThe great burn happens because I make it happen. And I make it happen because I must."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|23|title",
+   "e": "Perfect resignation."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|23|text",
+   "e": "Day 100. Hello, wine cellar. Hello, great burn. Hello, repetition.\nWe are old friends now, you and I. Let us dance our familiar dance once more."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|24|title",
+   "e": "Beyond counting."
+  },
+  {
+   "k": "TUTORIAL_GREETINGS|flavor-tutorial-greeting.json|24|text",
+   "e": "Day 100. I have transcended the need for numbers. Loop infinity plus one?\nThe concept of \"loop\" itself has become meaningless. There is only the eternal now."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|0|item",
+   "e": " breaks more tools than they use properly."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|1|item",
+   "e": " works slower than a lame ox."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|2|item",
+   "e": " accomplishes tasks eventually, with much supervision."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|3|item",
+   "e": " finishes jobs with only minor injuries to themselves and others."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|4|item",
+   "e": " gets the job done without constant oversight."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|5|item",
+   "e": " maintains consistent quality."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|6|item",
+   "e": " works with steady competence and reliability."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|7|item",
+   "e": " completes tasks with impressive efficiency."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|8|item",
+   "e": " works with the focus of a dedicated apprentice."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|9|item",
+   "e": " maintains quality output even under pressure."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|10|item",
+   "e": " organizes workflows that inspire others to excel."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|11|item",
+   "e": " produces work so reliable that contracts are written around their schedule."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|12|item",
+   "e": " produces goods that fetch premium prices at market."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|13|item",
+   "e": " works with such rhythm that others sync to their pace."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|14|item",
+   "e": " crafts items so fine that guilds offer membership."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|15|item",
+   "e": " works with efficiency that makes competitors weep and change careers."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|16|item",
+   "e": " works with the fluid grace of a master artisan."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|17|item",
+   "e": " transforms raw effort into remarkable productivity."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|18|item",
+   "e": " achieves more in a day than others do in a week."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|19|item",
+   "e": " turns mundane labor into an art form."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|20|item",
+   "e": " works so steadily that the village sets its clocks by them."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|21|item",
+   "e": " finishes jobs so fast that the foreman has to invent new ones."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|22|item",
+   "e": " creates work so exceptional it becomes the standard others measure against."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|23|item",
+   "e": " works with such skill that rival guilds secretly copy their methods."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|24|item",
+   "e": " produces so much that the warehouse has to be extended twice a season."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|25|item",
+   "e": " works so masterfully that their mere presence makes everyone else work harder."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|26|item",
+   "e": " produces work so magnificent that even lazy apprentices queue up to help."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|27|item",
+   "e": " produces goods so exquisite that royalty abandons their current suppliers."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|28|item",
+   "e": " creates goods so perfect that lesser items crumble in shame."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|29|item",
+   "e": " labors so diligently that the local idlers leave town out of embarrassment."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|30|item",
+   "e": " works with such intensity that the forge barely needs a fire."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|31|item",
+   "e": " crafts masterpieces that are passed down as heirlooms for generations."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|32|item",
+   "e": " works with such divine skill that lesser craftsmen spontaneously improve."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|33|item",
+   "e": " achieves productivity so legendary that court wizards invent new spells to measure it."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|34|item",
+   "e": " produces work so impressive that tax collectors refuse to believe the numbers."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|35|item",
+   "e": " works so brilliantly that bards compose ballads about their handiwork."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|36|item",
+   "e": " produces craft so magnificent that monarchs send envoys to beg for commissions."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|37|item",
+   "e": " produces craft so magnificent that monarchs abandon thrones to apprentice under them."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|38|item",
+   "e": " works with such precision that master clockmakers quietly retire."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|39|item",
+   "e": " works so fast that rumors spread of a second, hidden workshop."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|40|item",
+   "e": " creates works so perfect that kingdoms go to war over them."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|41|item",
+   "e": " is spoken of in taverns across the realm as the finest worker who ever lived."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|42|item",
+   "e": " labors with such divine skill that angels descend to study their methods."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|43|item",
+   "e": " is blessed by the gods of craft, who personally check in on their progress."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|44|item",
+   "e": " creates works so perfect that dragons hoard them instead of gold."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|45|item",
+   "e": " produces work so fine that sages debate whether mortals can truly have made it."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|46|item",
+   "e": " works so tirelessly that the sun is said to rise early out of respect."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|47|item",
+   "e": " is remembered in the chronicles as the worker by whom all others are judged."
+  },
+  {
+   "k": "WORKING_SKILL_LABELS|flavor-working-skill.json|48|item",
+   "e": " works with such mastery that the gods commission them to repair the heavens."
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.0",
+   "e": "Braaa"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.1",
+   "e": "Graa"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.2",
+   "e": "Zom"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.3",
+   "e": "Urgh"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.4",
+   "e": "Mooan"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.5",
+   "e": "Gnaw"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.6",
+   "e": "Groan"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.7",
+   "e": "Glorrp"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.8",
+   "e": "Muuur"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.9",
+   "e": "Sluuur"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.10",
+   "e": "Gharr"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.11",
+   "e": "Drraagh"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.12",
+   "e": "Raaah"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.13",
+   "e": "Mrragh"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.14",
+   "e": "Blllargh"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.15",
+   "e": "Waaagh"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.16",
+   "e": "Slob"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.17",
+   "e": "Braaains"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.18",
+   "e": "Zuuugh"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.19",
+   "e": "Ghrrraa"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.20",
+   "e": "Blarrgh"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.21",
+   "e": "Ruuuuuh"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.22",
+   "e": "Thraag"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.23",
+   "e": "Bleeegh"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.24",
+   "e": "Ghooor"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.25",
+   "e": "Flaaaagh"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.26",
+   "e": "Snaaarl"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.27",
+   "e": "Hruuugh"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.28",
+   "e": "Zrrraa"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.29",
+   "e": "Claaack"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.30",
+   "e": "Skreeee"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.31",
+   "e": "Draaain"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.32",
+   "e": "Shlllurrrp"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.33",
+   "e": "Gllluuu"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.34",
+   "e": "Chokkk"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.35",
+   "e": "Urrrgle"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.36",
+   "e": "Snargle"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.37",
+   "e": "Flrrrgh"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.38",
+   "e": "Drulll"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.39",
+   "e": "Graaaarrr"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.40",
+   "e": "Eeeerggh"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.41",
+   "e": "Zommmmm"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.42",
+   "e": "Wrrruuh"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.43",
+   "e": "Blluurgh"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.44",
+   "e": "Rrrraagh"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.45",
+   "e": "Skrreech"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.46",
+   "e": "Fnnnaaar"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.47",
+   "e": "Wharrr"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.48",
+   "e": "Slorrrg"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.49",
+   "e": "Rrrooowww"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.50",
+   "e": "Kraaaagh"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.51",
+   "e": "Snrgh"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.52",
+   "e": "Blugggh"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.53",
+   "e": "Trraaawl"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.54",
+   "e": "Phraaagh"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.55",
+   "e": "Glarggh"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.56",
+   "e": "Throooan"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.57",
+   "e": "Mmrgggh"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|sounds|item.58",
+   "e": "Gluuurp"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.0",
+   "e": "-ghoul"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.1",
+   "e": "-brains"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.2",
+   "e": "-zomb"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.3",
+   "e": "-walker"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.4",
+   "e": "-munch"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.5",
+   "e": "-crawler"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.6",
+   "e": "-rott"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.7",
+   "e": "-the-undying"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.8",
+   "e": "-devourer"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.9",
+   "e": "-wither"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.10",
+   "e": "-sludge"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.11",
+   "e": "-wail"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.12",
+   "e": "-gristle"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.13",
+   "e": "-gurgle"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.14",
+   "e": "-groan"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.15",
+   "e": "-shamble"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.16",
+   "e": "-the-hungry"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.17",
+   "e": "-the-decayed"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.18",
+   "e": "-pus"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.19",
+   "e": "-the-rotten"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.20",
+   "e": "-moaner"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.21",
+   "e": "-ooze"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.22",
+   "e": "-fester"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.23",
+   "e": "-the-lost"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.24",
+   "e": "-dragger"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.25",
+   "e": "-drool"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.26",
+   "e": "-gasp"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.27",
+   "e": "-retch"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.28",
+   "e": "-chewer"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.29",
+   "e": "-gulp"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.30",
+   "e": "-the-famished"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.31",
+   "e": "-twitch"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.32",
+   "e": "-the-buried"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.33",
+   "e": "-no-eyes"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.34",
+   "e": "-biter"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.35",
+   "e": "-dribbler"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.36",
+   "e": "-the-hollow"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.37",
+   "e": "-oozeling"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.38",
+   "e": "-the-filthy"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.39",
+   "e": "-lurker"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.40",
+   "e": "-creep"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.41",
+   "e": "-snarler"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.42",
+   "e": "-gibber"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.43",
+   "e": "-the-staggering"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.44",
+   "e": "-gutrot"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.45",
+   "e": "-the-mouldy"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.46",
+   "e": "-maggotkin"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.47",
+   "e": "-pusface"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.48",
+   "e": "-gnasher"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.49",
+   "e": "-moanling"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.50",
+   "e": "-bleeder"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.51",
+   "e": "-the-unquiet"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.52",
+   "e": "-mireborn"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.53",
+   "e": "-groaner"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.54",
+   "e": "-shorn"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.55",
+   "e": "-of-name"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.56",
+   "e": "-the-buried-one"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.57",
+   "e": "-the-drowned"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.58",
+   "e": "-of-old"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.59",
+   "e": "-the-fallen"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.60",
+   "e": "-remnant"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.61",
+   "e": "-the-forgot"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.62",
+   "e": "-limper"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.63",
+   "e": "-dustmouth"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.64",
+   "e": "-the-unknowing"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.65",
+   "e": "-the-mute"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.66",
+   "e": "-scrape"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.67",
+   "e": "-of-fog"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.68",
+   "e": "-of-murk"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.69",
+   "e": "-halfface"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.70",
+   "e": "-gurgler"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.71",
+   "e": "-lost-one"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.72",
+   "e": "-hollowed"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.73",
+   "e": "-of-before"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.74",
+   "e": "-dragfoot"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.75",
+   "e": "-the-last"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.76",
+   "e": "-mossback"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.77",
+   "e": "-ragsoul"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.78",
+   "e": "-of-winter"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.79",
+   "e": "-mudjaw"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.80",
+   "e": "-no-throat"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.81",
+   "e": "-the-gone"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.82",
+   "e": "-torn"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.83",
+   "e": "-shiver"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.84",
+   "e": "-mournskin"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.85",
+   "e": "-nameless"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.86",
+   "e": "-the-shed"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.87",
+   "e": "-gravelmouth"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.88",
+   "e": "-of-mire"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.89",
+   "e": "-of-ashes"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.90",
+   "e": "-no-light"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.91",
+   "e": "-the-hobbled"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.92",
+   "e": "-the-deepest"
+  },
+  {
+   "k": "ZOMBIE_NAME_PARTS|flavor-zombie-names.json|suffixes|item.93",
+   "e": "-scrabbler"
+  },
+  {
+   "k": "Innovations|innovations-building.json|recipe-value-building-artificial-sun|name",
+   "e": "+1 Additional Ores"
+  },
+  {
+   "k": "Innovations|innovations-building.json|double-storage-building-sheepfold|name",
+   "e": "Double Storage Capacity"
+  },
+  {
+   "k": "Innovations|innovations-building.json|extra-slot-building-smelter|name",
+   "e": "+1 Worker Slot"
+  },
+  {
+   "k": "Innovations|innovations-building.json|extra-slot-building-school-forage|name",
+   "e": "+1 Student Slot"
+  },
+  {
+   "k": "Innovations|innovations-building.json|extra-slot-building-collector-wood|name",
+   "e": "+1 Worker Slot"
+  },
+  {
+   "k": "Innovations|innovations-building.json|recipe-time-building-mint|name",
+   "e": "-25% Recipe Time"
+  },
+  {
+   "k": "Innovations|innovations-building.json|extra-slot-building-lifter|name",
+   "e": "+1 Worker Slot"
+  },
+  {
+   "k": "Innovations|innovations-building.json|extra-slot-building-collector-food|name",
+   "e": "+1 Worker Slot"
+  },
+  {
+   "k": "Innovations|innovations-building.json|double-storage-building-smelter|name",
+   "e": "Double Storage Capacity"
+  },
+  {
+   "k": "Innovations|innovations-building.json|extra-rent-building-bedroom-servants|name",
+   "e": "+1 Rent"
+  },
+  {
+   "k": "Innovations|innovations-building.json|recipe-value-building-toolsmithy|name",
+   "e": "+2 Additional Tools"
+  },
+  {
+   "k": "Innovations|innovations-building.json|recipe-time-building-sheepfold|name",
+   "e": "-25% Recipe Time"
+  },
+  {
+   "k": "Innovations|innovations-building.json|recipe-time-building-farmstead|name",
+   "e": "-25% Recipe Time"
+  },
+  {
+   "k": "Innovations|innovations-building.json|double-storage-building-farmstead|name",
+   "e": "Double Storage Capacity"
+  },
+  {
+   "k": "Innovations|innovations-building.json|slot-aura-building-workshop|name",
+   "e": "+1 Worker Slot for All Neighbouring Rooms (max. +2)"
+  },
+  {
+   "k": "Innovations|innovations-building.json|bonus-rent-in-upper-floors-building-bedroom-servants|name",
+   "e": "Bonus Rent in Upper Floors"
+  },
+  {
+   "k": "Innovations|innovations-building.json|bonus-rent-next-to-nonbedrooms-building-bedroom|name",
+   "e": "+1 Rent next to Non-Bedrooms"
+  },
+  {
+   "k": "Innovations|innovations-building.json|recipe-time-building-rationers-workshop|name",
+   "e": "-25% Recipe Time"
+  },
+  {
+   "k": "Innovations|innovations-building.json|double-storage-building-collector-coal|name",
+   "e": "Double Storage Capacity"
+  },
+  {
+   "k": "Innovations|innovations-building.json|recipe-time-building-artificial-sun|name",
+   "e": "-25% Recipe Time"
+  },
+  {
+   "k": "Innovations|innovations-building.json|recipe-time-building-collector-coal|name",
+   "e": "-25% Recipe Time"
+  },
+  {
+   "k": "Innovations|innovations-building.json|extra-slot-building-toolsmithy|name",
+   "e": "+1 Worker Slot"
+  },
+  {
+   "k": "Innovations|innovations-building.json|recipe-time-building-smelter|name",
+   "e": "-25% Recipe Time"
+  },
+  {
+   "k": "Innovations|innovations-building.json|double-storage-building-toolsmithy|name",
+   "e": "Double Storage Capacity"
+  },
+  {
+   "k": "Innovations|innovations-building.json|recipe-time-building-toolsmithy|name",
+   "e": "-25% Recipe Time"
+  },
+  {
+   "k": "Innovations|innovations-building.json|extra-slot-building-artificial-sun|name",
+   "e": "+1 Worker Slot"
+  },
+  {
+   "k": "Innovations|innovations-building.json|extra-slot-building-collector-coal|name",
+   "e": "+1 Worker Slot"
+  },
+  {
+   "k": "Innovations|innovations-building.json|double-storage-building-mint|name",
+   "e": "Double Storage Capacity"
+  },
+  {
+   "k": "Innovations|innovations-building.json|double-storage-building-collector-food|name",
+   "e": "Double Storage Capacity"
+  },
+  {
+   "k": "Innovations|innovations-building.json|recipe-time-building-collector-food|name",
+   "e": "-25% Recipe Time"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "adv039",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|good.3",
+   "e": "Rumors had been circulating about a peculiar ranger who seemed more comfortable with dirt and tunnels than sunlight. [We] knew this was going to be an... interesting investigation. [We] found a hooded person mid-conversation with a rock. '...and that's how we'll retake Jerusalem,' he whispered, before turning to [us] with a completely straight face. 'Ah, adventurers! I'm Seiryuu. Shall [we] discuss earthworm migration patterns?' Seiryuu joined [our] party, muttering about 'finally having surface allies who appreciate underground complexity'. His excitement was palpable — or at least, as palpable as a highly specialized ranger could manage."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|good.4",
+   "e": "[We] had heard whispers of a ranger so specialized in underground tracking that he was practically useless anywhere else. Challenge accepted. Deep in the tunnels, a man named Seiryuu was arranging soil samples into what appeared to be a medieval battle formation. 'The Franks would approve,' he muttered, then loudly announced, 'Welcome to my underground kingdom!' 'Consider me your subterranean specialist,' Seiryuu announced. 'Just don't ask me to navigate using stars. Or roads. Or anything above ground, really.'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|good.5",
+   "e": "The castle staff spoke in hushed tones about a ranger who could track a mole through solid rock but would get lost on a straight road. [We] were intrigued. A strange man greeted [us] from the shadows. He carried a complex geological chart that seemed to double as a star map. 'Earthly coordinates or galactic positioning?' he mused. 'Sometimes I forget which reality I'm in. You may call me Seiryuu.' With Seiryuu now part of [our] team, [we] gained not just a tracker, but a walking encyclopedia of underground ecosystems. His joy was evident, though expressed through a detailed geological lecture."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|regular.0",
+   "e": "Rumors had been circulating about a peculiar ranger who seemed more comfortable with dirt and tunnels than sunlight. [We] knew this was going to be an... interesting investigation. [We] encountered a hooded man looking slightly disappointed. 'Oh, surface dwellers,' he sighed. 'I was hoping for a mole delegation. They're much more punctual. You can call me Seiryuu. If you want to.' Seiryuu reluctantly joined [our] party, clearly more excited about potential underground territories than actual adventuring."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|regular.1",
+   "e": "[We] had heard whispers of a ranger so specialized in underground tracking that he was practically useless anywhere else. Challenge accepted. The strange man seemed more interested in a rare fungal growth than [our] arrival. 'Another adventuring party? Great. I suppose you want the standard underground tour. Try not to disturb the ecosystem. I'm Seiryuu.' 'I suppose someone needs to keep you surface dwellers from destroying delicate underground ecosystems,' Seiryuu sighed, adding himself to [our] group."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|regular.2",
+   "e": "The castle staff spoke in hushed tones about a ranger who could track a mole through solid rock but would get lost on a straight road. [We] were intrigued. 'I can track anything that moves underground,' the man named Seiryuu declared proudly. Then he paused. 'Anything except my own sense of direction in daylight, that is.' With a mix of academic curiosity and mild resignation, Seiryuu agreed to accompany [our] adventure. His true excitement remained reserved for potential soil samples."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|regular.3",
+   "e": "Rumors had been circulating about a peculiar ranger who seemed more comfortable with dirt and tunnels than sunlight. [We] knew this was going to be an... interesting investigation. [We] encountered a person that called themself Seiryuu muttering to himself, '...and then the Franks would have positioned the siege engines just so...' He caught [our] eye. 'Oh, surface dwellers. I was hoping for a crusader delegation.' Seiryuu reluctantly joined [our] party, clearly more excited about potential underground territories than actual adventuring."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|regular.4",
+   "e": "[We] had heard whispers of a ranger so specialized in underground tracking that he was practically useless anywhere else. Challenge accepted. A man named Seiryuu seemed lost in thought, whispering, 'My extraterrestrial mapping protocols are far superior to human navigation...' When he noticed [us], he quickly composed himself. 'I suppose someone needs to keep you surface dwellers from destroying delicate underground ecosystems,' Seiryuu sighed, adding himself to [our] group."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|regular.5",
+   "e": "The castle staff spoke in hushed tones about a ranger who could track a mole through solid rock but would get lost on a straight road. [We] were intrigued. 'In another life, I was a king,' a man dressed like a ranger declared cryptically. 'Now, I'm just a ranger who can track moles better than human conversation. You may call me Seiryuu.' With a mix of academic curiosity and mild resignation, Seiryuu agreed to accompany [our] adventure. His true excitement remained reserved for potential soil samples."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|bad.0",
+   "e": "Rumors had been circulating about a peculiar ranger who seemed more comfortable with dirt and tunnels than sunlight. [We] knew this was going to be an... interesting investigation. [We] searched the tunnels, but the mysterious man seemed to have vanished — leaving behind only a meticulously organized collection of rock samples and a note that read: 'Gone tracking. Back in a geological epoch.' [We] lost track almost immediately after their initial encounter. Somewhere, a mole probably knew exactly where he was."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|bad.1",
+   "e": "[We] had heard whispers of a ranger so specialized in underground tracking that he was practically useless anywhere else. Challenge accepted. The underground passages revealed no trace of the person. Just a complex map with cryptic annotations about underground creature migration patterns. His farewell was a complicated geological chart that [we] couldn't quite decipher. Par for the course."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|bad.2",
+   "e": "The castle staff spoke in hushed tones about a ranger who could track a mole through solid rock but would get lost on a straight road. [We] were intrigued. All [we] found was evidence of someones passage: perfectly measured tunnel markings and a half-completed geological survey. The ranger himself was conspicuously absent. As quickly as he appeared, he seemed to sink back into the underground, leaving behind only a meticulously labeled rock sample."
+  }
+ ]
+}

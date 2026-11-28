@@ -1,0 +1,226 @@
+{
+ "id": "adv037",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|regular.5",
+   "e": "Slow, careful work. The crows kept their distance mostly, and [we] came back with enough to call the trip worthwhile, if unremarkable."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|regular.6",
+   "e": "Modest haul. The crows made sure of that."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|regular.7",
+   "e": "Some salvage, some scratches, fair trade."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|regular.8",
+   "e": "Slow work, decent pay-off."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|regular.9",
+   "e": "Nothing special, but nothing wasted either."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|bad.0",
+   "e": "The crows turned aggressive the moment [we] got near the larger rookery, diving in numbers and driving [us] back before [we]'d salvaged much of anything. [We] retreated with a few nasty scratches and little to show for the trip."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|bad.1",
+   "e": "A section of rotten deck gave way underfoot mid-search, spilling salvage and scavengers alike into the hold below. [We] climbed out with less than [we] went in with, and the crows made sure to voice their opinion on the whole affair."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|bad.2",
+   "e": "The birds mobbed [us] in earnest today, dive-bombing anyone carrying something that caught the light. [We] lost more salvage to the air than [we] managed to keep on the ground."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|bad.3",
+   "e": "Whatever's holding these wrecks together is failing faster than expected — a hull [we] were searching partially collapsed, and [we] barely got clear in time. No salvage worth the risk."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|bad.4",
+   "e": "The crows seemed to be working together today, herding [us] away from the richer wrecks toward the picked-over ones. [We] came back with next to nothing, and a healthy new respect for how smart those birds are."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|bad.5",
+   "e": "A bad day all around. Between the collapsing planks and the birds' foul mood, [we] spent more effort surviving the search than actually searching."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|bad.6",
+   "e": "Crows won this round. We barely got out."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|bad.7",
+   "e": "Rotten planks, angry birds, empty hands."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|bad.8",
+   "e": "Lost more to the crows than we kept."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|bad.9",
+   "e": "Bad haul, worse mood, home early."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|found_person.0",
+   "e": "Half-buried in driftwood, [we] found a [PROFESSION] named [NAME], who claimed to have been living among the wrecks for longer than [he] could count. [He] offered to join [us] in exchange for somewhere less crow-infested to sleep."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|found_person.1",
+   "e": "A [PROFESSION] named [NAME] surprised [us] from inside a gutted hull, having apparently made a home there. After some talking, [he] agreed to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|found_person_multiple.0",
+   "e": "A handful of scavengers were already picking through the same wreck [we] approached. Rather than fight over scraps, some of them asked to join [us] instead."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|possibleRewardsBase.0.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|preview",
+   "e": "The oldest hulk lies furthest out, its timbers black with rot and crows, holding secrets, probably."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|names.0",
+   "e": "Descend into the Oldest Hulk"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|names.1",
+   "e": "Search the Rotted Flagship"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|names.2",
+   "e": "Brave the Crow King's Wreck"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|good.0",
+   "e": "This hulk sat furthest from the others, its timbers black with age and so thoroughly claimed by lavender that it looked more like a hill than a ship. The crow colony here dwarfed every other rookery in the field — thousands of them, silent until [we] were well inside. [We] found the hold mostly undisturbed and hauled out a small fortune before the birds so much as stirred."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|good.1",
+   "e": "The deeper [we] went, the older everything felt — timbers no living shipwright would recognize, fittings from no craft [we]'d ever seen. Whatever this ship was, it predates every story anyone's told about how these wrecks got here. [We] found its strongroom intact and left with more than [we] dared hope for."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|good.2",
+   "e": "The birds here didn't scatter or scream like the others — they watched, rows of them lining every beam, utterly still. Unnerving, but harmless, so long as [we] kept moving. [We] cleared the accessible holds of everything worth carrying and made it out before whatever patience the crows had ran thin."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|good.3",
+   "e": "Found a chamber below where the waterline once sat, sealed behind a door none of [us] could explain the make of. [We] broke it open and found the richest haul yet, along with a lot of questions no one back home is likely to answer."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|good.4",
+   "e": "Oldest wreck, richest haul, watchful crows."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|good.5",
+   "e": "Strongroom cracked open. Worth the nerves."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|good.6",
+   "e": "Quiet birds, quiet steps, loud reward."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|good.7",
+   "e": "Found more gold than questions. Barely."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|regular.0",
+   "e": "The wreck's scale worked against [us] — so much ground to cover, so many nesting crows to work around, that [we] only managed to clear a fraction of the holds before turning back. Decent haul for the effort, nothing more."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|regular.1",
+   "e": "Half the interior had flooded with something that wasn't seawater and wasn't quite anything else either. [We] salvaged what [we] could from the dry sections and left the rest for another trip."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|regular.2",
+   "e": "The sheer number of birds nesting throughout this hulk made careful, quiet work the only option. [We] came away with a fair haul, slowed considerably by all the tiptoeing."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|regular.3",
+   "e": "Some of the passages had collapsed long before [we] arrived, cutting off entire sections of the ship. [We] made do with what remained accessible — solid, if unspectacular."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|regular.4",
+   "e": "Vast wreck, small haul, long walk back."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|regular.5",
+   "e": "Careful steps, modest reward, no losses."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|regular.6",
+   "e": "Half explored, fully exhausted."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|regular.7",
+   "e": "Some gold, more caution, fair trade."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|bad.0",
+   "e": "The crow colony here reacted to [us] all at once, an entire wreck's worth of birds taking to the air the moment someone lost their footing on the rotted deck. [We] barely made it out with the salvage [we]'d already gathered."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|bad.1",
+   "e": "Whatever's holding this ancient hull together is failing badly — a section of the lower deck gave way entirely while [we] searched it, taking most of [our] gathered salvage down with it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|bad.2",
+   "e": "The deeper holds proved far more dangerous than expected, riddled with rot and worse. [We] retreated early, having found little worth the risk, with more injuries than [we]'d like to admit."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|bad.3",
+   "e": "A bad trip from the start — the birds agitated, the timbers unstable, and barely a coin's worth of salvage to justify the danger."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|bad.4",
+   "e": "The whole rookery rose at once. We ran."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|bad.5",
+   "e": "Deck collapsed, haul lost, nerves shot."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|bad.6",
+   "e": "Barely made it out. Barely anything to show."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|bad.7",
+   "e": "Rot and ruin. Little else."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|found_person.0",
+   "e": "In the ship's oldest chamber, [we] found a [PROFESSION] named [NAME], who seemed as puzzled by the wreck's age as [we] were. [He] asked to join [us] rather than stay any longer."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|found_person.1",
+   "e": "A [PROFESSION] named [NAME] had apparently been living among the rot and crows for years, and welcomed the chance to leave. [He] agreed to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|found_person_multiple.0",
+   "e": "A small band of long-term survivors had made their home in the driest part of the hulk. After [we] talked, some of them asked to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-2|possibleRewardsBase.1.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|preview",
+   "e": "Deeper in the Blooming Hulks sits a larger wreck, half-swallowed by lavender and crowded with nests. Its holds may still hold something worth the risk."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|names.0",
+   "e": "Explore the Broken Galleon"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|names.1",
+   "e": "Search the Larger Wreck"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|names.2",
+   "e": "The Lavender Hulk"
+  }
+ ]
+}

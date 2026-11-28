@@ -1,0 +1,70 @@
+{
+ "id": "adv041",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-soso|regular.2",
+   "e": "A peculiar energy radiated from the cubbyhole room, drawing [us] in like moths to a flame. The voices [we] heard seemed to be discussing... [us]? Curiosity overcame caution as [we] stepped inside, about to embark on a quest that would challenge [our] very perception of reality. Reality hiccupped, and [we] found [ourselves] in a flattened castle. A woman named Soso appeared, looking slightly confused. 'Huh, the RNG must be acting up again,' she mused, eyeing [us] critically. 'Well, since you're here, want to see how your world looks from the outside?' Soso showed [us] around the 2D world, explaining how [our] actions affected the 'game'. When it was time to go, she surprised [us] by tagging along. 'Your gameplay could use some work,' she said dryly. 'Consider me your new strategy guide.'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-soso|bad.0",
+   "e": "As [we] approached the old cubbyhole room, strange voices echoed from within. [We] exchanged puzzled glances, wondering if [we] were all hearing the same thing. With a deep breath, [we] pushed open the door, ready to face whatever lay beyond. [We] reached for the door handle, but it refused to budge. The voices from within grew louder, then suddenly cut off. An eerie silence fell over the cubbyhole room, leaving [us] with an unsettling feeling that [we]'d just missed something extraordinary. [We] left the cubbyhole room feeling strangely deflated. For a moment, [we]'d thought [we] were on the verge of something amazing. As [we] walked away, [we] could have sworn [we] heard a faint voice say, 'Aw, they missed it. Maybe in the next playthrough.'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-soso|bad.1",
+   "e": "The cubbyhole room had always been a bit odd, but today it was downright bizarre. Whispers and giggles seemed to emanate from the very walls. [We] steeled [ourselves] and entered, unprepared for the mind-bending journey that awaited. As [we] entered the cubbyhole room, the voices abruptly ceased. The air shimmered for a moment, as if something was about to happen, then... nothing. [We] were left with the distinct impression that [we]'d arrived a moment too late for a once-in-a-lifetime experience. Disappointed, [we] exited the cubbyhole room. The voices were gone, and with them, any chance of an extraordinary adventure. As [we] turned to leave, a fleeting image of a woman's face — looking equally disappointed — flashed in the corner of [our] vision, then vanished."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-soso|bad.2",
+   "e": "A peculiar energy radiated from the cubbyhole room, drawing [us] in like moths to a flame. The voices [we] heard seemed to be discussing... [us]? Curiosity overcame caution as [we] stepped inside, about to embark on a quest that would challenge [our] very perception of reality. The door to the cubbyhole room swung open easily, revealing... an ordinary storage space. The voices [we]'d heard were gone, and no amount of searching revealed anything unusual. [We] couldn't shake the feeling that [we]'d somehow failed a test [we] didn't know [we] were taking. [We] searched the cubbyhole room thoroughly but found nothing out of the ordinary. As [we] left, a sense of missed opportunity weighed heavily on [us]. Somewhere, beyond an invisible wall [we] couldn't perceive, it felt like someone had just sighed and hit the 'reset' button."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-soso|found_person.0",
+   "e": "Soso beamed at [us], then at the invisible direction she called 'camera'. 'Looks like I'm joining the party!' she announced. 'I hope you don't mind if we never talk about this again!'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-soso|found_person.1",
+   "e": "'Well, this is new,' Soso mused, looking directly at something over [our] shoulders. 'Usually, I just watch the hero fumble through the tutorial. But I suppose joining your ragtag band could be fun.'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-soso|found_person.2",
+   "e": "Soso clapped her hands excitedly. 'Oh, this is going to be great!' she exclaimed. 'I've always wanted to be a playable character. Hope that's not a problem!'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-soso|possibleRewardsBase.1.content",
+   "e": "9 Inch Ladder"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-soso|possibleRewardsBase.2.content",
+   "e": "Ring of Grammatical Pedantry"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-soso|possibleRewardsBase.3.content",
+   "e": "Potion of Wall Detection"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-soso|possibleRewardsBase.4.content",
+   "e": "Horn of Silent Alarm"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-tarte|preview",
+   "e": "Investigate a peculiar odor emanating from the old cubbyhole."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-tarte|names.0",
+   "e": "Something's Rotten in the Cubbyhole"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-tarte|good.0",
+   "e": "A pungent aroma wafted from the direction of the old cubbyhole, drawing [our] attention. Was it the smell of adventure, or just some forgotten cheese? Either way, [we] knew [we] had to investigate. As [we] entered the cubbyhole, [we] were greeted by a peculiar fellow named Tarte. 'Ah, the protagonist arrives!' he exclaimed. He then proceeded to give [us] a tour, pointing at each wall in turn. 'North, East, South, and... you there! Yes, you, the one holding the controller!' Tarte was looking directly at... the player? Mind thoroughly blown, [we] left the cubbyhole with Tarte in tow. He kept winking at the 'camera' and making references to 'side quests' and 'character development'. [We] couldn't shake the feeling that [our] entire existence was just some cosmic game of The Sims."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-tarte|good.1",
+   "e": "The castle staff had been complaining about a mysterious odor coming from the cubbyhole. As [we] approached, [we] couldn't help but wonder if [we] were walking into another 'fetch the air freshener' side quest. [We] found a man named Tarte in the cubbyhole, surrounded by an assortment of cheeses. 'Welcome to my secret cheese aging room... I mean, the tutorial level!' he said with a wink. He then pointed at each wall, naming them, until he got to the fourth wall and pointed straight at... you, dear player. 'And that's where the real puppet master resides!' As [we] exited the cubbyhole, Tarte shouted, 'Don't forget to save your game!' He joined [our] party, promising to be the 'comic relief NPC with surprising depth'. [We] just nodded, still trying to process the fact that apparently, someone out there was controlling [our] every move."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-tarte|good.2",
+   "e": "'I swear, if this is another goblin infestation...' [We] muttered, following [our] nose to the old cubbyhole. Little did [we] know, [we] were about to get a whiff of something far stranger than [we] could imagine. The cubbyhole door creaked open, revealing a bizarre scene. A man introduced himself as Tarte and began a strange monologue. 'Let me give you the grand tour!' he said, pointing around the room. 'Here's where the rendering ends, here's where the texture's glitched, and right there... that's where your puppeteer sits!' He was looking directly at you, the person controlling this whole adventure! Tarte decided to join [our] adventure, citing a need to 'improve player engagement metrics'. As [we] left the cubbyhole, he whispered, 'Between you and me, I think the player's doing a pretty good job so far.' [We] weren't sure whether to feel flattered or existentially terrified."
+  }
+ ]
+}

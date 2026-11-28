@@ -1,0 +1,542 @@
+{
+ "id": "ui010",
+ "cat": "ui",
+ "units": [
+  {
+   "k": "L|ui.alert.connectionFailedMessage",
+   "e": "Unable to connect to the server. Please check your internet connection and try again."
+  },
+  {
+   "k": "L|ui.alert.duplicateTab",
+   "e": "This same castle is already opened in another browser window. I am not stopping you. However, it would be wise to close this tab or the saves will overwrite each other."
+  },
+  {
+   "k": "L|ui.alert.importInvalidJson",
+   "e": "Please select a valid JSON file"
+  },
+  {
+   "k": "L|ui.alert.importFailed",
+   "e": "Failed to import: the file is not a save game that this version of the game can read. Nothing was changed. The page will reload."
+  },
+  {
+   "k": "L|ui.alert.importSuccess",
+   "e": "Save imported successfully! Uploading to cloud..."
+  },
+  {
+   "k": "L|ui.alert.uploadComplete",
+   "e": "Upload complete! Reloading..."
+  },
+  {
+   "k": "L|ui.alert.importError",
+   "e": "Failed to import: {message}"
+  },
+  {
+   "k": "L|ui.alert.fileReadFailed",
+   "e": "Failed to read file"
+  },
+  {
+   "k": "L|ui.confirm.reset",
+   "e": "Are you sure? NEW GAME+ is not fully implemented yet. This will start a mostly regular new game. Your current castle will be destroyed. You will keep all innovations."
+  },
+  {
+   "k": "L|ui.login.error",
+   "e": "<strong>Error:</strong> {message}"
+  },
+  {
+   "k": "L|ui.login.errorUnknown",
+   "e": "An error occurred. Please contact the developer if you are unsure what happened: <em>{message}</em>"
+  },
+  {
+   "k": "L|ui.login.unknownError",
+   "e": "An unknown error occurred"
+  },
+  {
+   "k": "L|ui.login.databaseUnreachable",
+   "e": "Database is currently unreachable. Please try again in a few moments."
+  },
+  {
+   "k": "L|ui.login.castleKeyNotFound",
+   "e": "Castle key not found. Please check your key and try again."
+  },
+  {
+   "k": "L|ui.login.invalidCastleKey",
+   "e": "Invalid castle key. Please enter a valid key."
+  },
+  {
+   "k": "L|ui.login.cannotConnect",
+   "e": "Cannot connect to database. Please refresh the page and try again."
+  },
+  {
+   "k": "L|ui.login.keyGenerationFailed",
+   "e": "Failed to generate a new castle key. Please refresh the page and try again."
+  },
+  {
+   "k": "L|ui.options.language",
+   "e": "Language:"
+  },
+  {
+   "k": "L|ui.options.languageCoverage",
+   "e": "Coverage: {translated} of {total}"
+  },
+  {
+   "k": "L|ui.credits.title",
+   "e": "Credits"
+  },
+  {
+   "k": "L|ui.credits.heroAlt",
+   "e": "hero graphic for the credits section showing pixel art of a medieval tavern"
+  },
+  {
+   "k": "L|ui.credits.development.title",
+   "e": "Development"
+  },
+  {
+   "k": "L|ui.credits.development.body",
+   "e": "These halls were dug, stacked, and occasionally repaired by Tarte, working alone. Should you spot cracks in the walls or have ideas for better tunnels, word may be sent <a href=\"https://discord.gg/CxV8ftGfBZ\" target=\"_blank\" rel=\"noopener\">via Discord</a> — or by raven at <a href=\"mailto:guthier.online@gmail.com\">guthier.online@gmail.com</a>"
+  },
+  {
+   "k": "L|ui.credits.coffee.tooltip",
+   "e": "Buy me a coffee? These pixels run on caffeine."
+  },
+  {
+   "k": "L|ui.credits.pixelArt.title",
+   "e": "Pixel Art"
+  },
+  {
+   "k": "L|ui.credits.pixelArt.body",
+   "e": "The beautiful castle pixel art that you look at for most of the game was created by these incredibly talented artists. Click the names to open their store pages. I've adjusted all assets to fit the game's style and painted additional pieces myself."
+  },
+  {
+   "k": "L|ui.credits.ai.title",
+   "e": "AI-Generated Content"
+  },
+  {
+   "k": "L|ui.credits.ai.body",
+   "e": "Castle Digger features a lot of content. Some of it combines AI-generated imagery with hand-painting and editing, to the best of my abilities."
+  },
+  {
+   "k": "L|ui.credits.testers.title",
+   "e": "Alpha Testers & Power Players"
+  },
+  {
+   "k": "L|ui.credits.testers.body",
+   "e": "A special thanks to the dedicated alpha testers and power players who've helped shape this game. You know who you are, and you've been immortalized as game assets — the ultimate honor!"
+  },
+  {
+   "k": "L|ui.credits.feedback.title",
+   "e": "Feedback"
+  },
+  {
+   "k": "L|ui.credits.feedback.body",
+   "e": "Feedback is always appreciated. Please refer to my contact infos above."
+  },
+  {
+   "k": "L|ui.options.global",
+   "e": "Global"
+  },
+  {
+   "k": "L|ui.options.tooltipDelay.tooltip",
+   "e": "Default is 300ms"
+  },
+  {
+   "k": "L|ui.options.tooltipDelay.label",
+   "e": "Tooltip delay:"
+  },
+  {
+   "k": "L|ui.options.tileSize.tooltip",
+   "e": "Default is 256px"
+  },
+  {
+   "k": "L|ui.options.tileSize.label",
+   "e": "Tile Size:"
+  },
+  {
+   "k": "L|ui.options.autoPause.title",
+   "e": "Auto Pause"
+  },
+  {
+   "k": "L|ui.options.autoPause.idleNeed.tooltip",
+   "e": "Idle means no input from the player for 60s. Low on resources means not enough for 5 days."
+  },
+  {
+   "k": "L|ui.options.autoPause.idleNothing.tooltip",
+   "e": "Idle means no input from the player for 60s. Not doing anything considers digging, construction, adventure, and production."
+  },
+  {
+   "k": "L|ui.options.autoPause.idleNeed.label",
+   "e": "If idle and low on resources"
+  },
+  {
+   "k": "L|ui.options.autoPause.idleNothing.label",
+   "e": "If idle and nothing happens"
+  },
+  {
+   "k": "L|ui.options.technical.title",
+   "e": "Technical"
+  },
+  {
+   "k": "L|ui.options.technical.castleKey.tooltip",
+   "e": "This is useful for privacy when playing in public."
+  },
+  {
+   "k": "L|ui.options.technical.saveSecurity.tooltip",
+   "e": "I recommend to not touch this setting unless you know what you are doing. Prevents forced reload after two failed saves (I do not want players to play for hours while the save feature is broken for any reason, e.g. no internet). Does not prevent reload when returning without any prior save (e.g. returning to a suspended mobile browser tab)."
+  },
+  {
+   "k": "L|ui.options.technical.crashReports.tooltip",
+   "e": "Crash reports include the error message, a unique identifier (anonymized), and the user agent (browser name and version). The report is for my eyes only and will be deleted as soon as possible."
+  },
+  {
+   "k": "L|ui.options.technical.discord.tooltip",
+   "e": "Discord integration. This will share your ruler and castle name with the discord community whenever you achieve something notable."
+  },
+  {
+   "k": "L|ui.options.technical.castleKey.label",
+   "e": "Castle key in URL"
+  },
+  {
+   "k": "L|ui.options.technical.saveSecurity.label",
+   "e": "Save game security"
+  },
+  {
+   "k": "L|ui.options.technical.crashReports.label",
+   "e": "Crash reports"
+  },
+  {
+   "k": "L|ui.options.technical.discord.label",
+   "e": "Discord integration"
+  },
+  {
+   "k": "L|ui.options.changeRuler",
+   "e": "Change Ruler"
+  },
+  {
+   "k": "L|ui.options.exportImport",
+   "e": "Export/Import"
+  },
+  {
+   "k": "L|ui.options.mods.tooltip",
+   "e": "Add custom mods to the game."
+  },
+  {
+   "k": "L|ui.options.castleKey.title",
+   "e": "This is the key to your castle"
+  },
+  {
+   "k": "L|ui.options.discordLink",
+   "e": "Join us on discord."
+  },
+  {
+   "k": "L|ui.options.showFps",
+   "e": "Show FPS"
+  },
+  {
+   "k": "L|ui.options.footer",
+   "e": "Feel free to tell me if you want more options."
+  },
+  {
+   "k": "L|ui.options.title",
+   "e": "Game Options"
+  },
+  {
+   "k": "L|ui.options.castleKey.show",
+   "e": "Click to show"
+  },
+  {
+   "k": "L|ui.options.customize.title",
+   "e": "Customize Your Rule"
+  },
+  {
+   "k": "L|ui.options.customize.nameNotice",
+   "e": "This name is visible to the community by default (configurable in options), so please keep it civil."
+  },
+  {
+   "k": "L|ui.options.customize.continue",
+   "e": "Continue"
+  },
+  {
+   "k": "L|ui.options.customize.selectImage",
+   "e": "Please select a ruler image."
+  },
+  {
+   "k": "L|ui.options.customize.selectTitle",
+   "e": "Please select a ruler title."
+  },
+  {
+   "k": "L|ui.options.export.legend",
+   "e": "Export Save"
+  },
+  {
+   "k": "L|ui.options.export.body",
+   "e": "Download your current game state as a JSON file."
+  },
+  {
+   "k": "L|ui.options.export.button",
+   "e": "Export Game"
+  },
+  {
+   "k": "L|ui.options.import.legend",
+   "e": "Import Save"
+  },
+  {
+   "k": "L|ui.options.import.body",
+   "e": "Load a previously exported save file."
+  },
+  {
+   "k": "L|ui.options.import.warning",
+   "e": "Warning: This will overwrite your current game!"
+  },
+  {
+   "k": "L|ui.options.import.backup",
+   "e": "It might be a good idea to backup (export) your existing castle beforehand or to use a newly created castle."
+  },
+  {
+   "k": "L|ui.options.import.buttonTooltip",
+   "e": "Importing a new save will overwrite this current save."
+  },
+  {
+   "k": "L|ui.options.import.button",
+   "e": "Choose File to Import<small>...and destroy the current game.</small>"
+  },
+  {
+   "k": "L|ui.options.import.sealTooltip",
+   "e": "Break this seal to show the import button. Importing a new save will overwrite this current save."
+  },
+  {
+   "k": "L|ui.options.import.seal",
+   "e": "Break Seal"
+  },
+  {
+   "k": "L|ui.options.mods.legend",
+   "e": "Custom Mods"
+  },
+  {
+   "k": "L|ui.options.mods.intro",
+   "e": "Mods are JSON files that add new content to the game or replace what is already there, or CSS files that change how the game looks. They are loaded from the internet every time the game starts."
+  },
+  {
+   "k": "L|ui.options.mods.placeholder",
+   "e": "https://example.com/my-mod.json or .css"
+  },
+  {
+   "k": "L|ui.options.mods.addTooltip",
+   "e": "Mods are loaded when the game is reloaded."
+  },
+  {
+   "k": "L|ui.options.mods.add",
+   "e": "Add Mod"
+  },
+  {
+   "k": "L|ui.options.mods.size",
+   "e": "Used URL space: {used} of {total}."
+  },
+  {
+   "k": "L|ui.options.mods.warning",
+   "e": "Mods can change the game beyond repair if they are broken or hostile. Exporting your save before adding mods is a good idea. Reload the game to apply any change made here."
+  },
+  {
+   "k": "L|ui.options.mods.empty",
+   "e": "No mods are installed."
+  },
+  {
+   "k": "L|ui.options.mods.moveUp",
+   "e": "Move this mod up"
+  },
+  {
+   "k": "L|ui.options.mods.moveDown",
+   "e": "Move this mod down"
+  },
+  {
+   "k": "L|ui.options.mods.remove",
+   "e": "Remove this mod"
+  },
+  {
+   "k": "L|ui.options.mods.reloadHint",
+   "e": "This mod is loaded when the game is reloaded."
+  },
+  {
+   "k": "L|ui.options.mods.added",
+   "e": "The mod was added. Reload the game to load it."
+  },
+  {
+   "k": "L|ui.options.mods.changed",
+   "e": "The mod was changed. Reload the game to load it."
+  },
+  {
+   "k": "L|ui.options.mods.reordered",
+   "e": "The order of the mods was changed. Later mods override earlier ones."
+  },
+  {
+   "k": "L|ui.options.mods.removed",
+   "e": "Removed {url}. Reload the game to apply the change."
+  },
+  {
+   "k": "L|ui.overworld.structure.title",
+   "e": "Overworld Structure"
+  },
+  {
+   "k": "L|ui.bottomscreen.options",
+   "e": "Options"
+  },
+  {
+   "k": "L|ui.bottomscreen.inventory",
+   "e": "Open/Close Inventory"
+  },
+  {
+   "k": "L|ui.bottomscreen.help",
+   "e": "Help"
+  },
+  {
+   "k": "L|ui.buildTool.demolish",
+   "e": "Demolish a building or rock."
+  },
+  {
+   "k": "L|ui.general.unknown",
+   "e": "Unknown"
+  },
+  {
+   "k": "L|ui.general.claim",
+   "e": "Claim"
+  },
+  {
+   "k": "L|ui.general.close",
+   "e": "Close"
+  },
+  {
+   "k": "L|ui.general.understood",
+   "e": "Understood"
+  },
+  {
+   "k": "L|ui.general.mods",
+   "e": "Mods"
+  },
+  {
+   "k": "L|ui.general.noWorker",
+   "e": "No worker"
+  },
+  {
+   "k": "L|ui.general.idle",
+   "e": "Idle"
+  },
+  {
+   "k": "L|ui.general.queen",
+   "e": "Queen"
+  },
+  {
+   "k": "L|ui.general.upkeep",
+   "e": "Upkeep"
+  },
+  {
+   "k": "L|ui.general.building",
+   "e": "Building"
+  },
+  {
+   "k": "L|ui.general.storage",
+   "e": "Storage"
+  },
+  {
+   "k": "L|ui.general.innovations",
+   "e": "Innovations"
+  },
+  {
+   "k": "L|ui.general.exportImport",
+   "e": "Export / Import"
+  },
+  {
+   "k": "L|ui.general.requires",
+   "e": "Requires {name}"
+  },
+  {
+   "k": "L|ui.general.difficulty",
+   "e": "Difficulty: {difficulty}"
+  },
+  {
+   "k": "L|ui.difficulty.easy",
+   "e": "Easy"
+  },
+  {
+   "k": "L|ui.difficulty.regular",
+   "e": "Regular"
+  },
+  {
+   "k": "L|ui.difficulty.moderate",
+   "e": "Moderate"
+  },
+  {
+   "k": "L|ui.difficulty.challenging",
+   "e": "Challenging"
+  },
+  {
+   "k": "L|ui.difficulty.relentless",
+   "e": "Relentless"
+  },
+  {
+   "k": "L|ui.difficulty.heroic",
+   "e": "Heroic"
+  },
+  {
+   "k": "L|ui.difficulty.insane",
+   "e": "Insane"
+  },
+  {
+   "k": "L|ui.difficulty.impossible",
+   "e": "Impossible"
+  },
+  {
+   "k": "L|ui.general.timeRemaining",
+   "e": "Time remaining: {time}"
+  },
+  {
+   "k": "L|ui.general.structureGone",
+   "e": "This structure no longer exists."
+  },
+  {
+   "k": "L|ui.general.canChangeAnytime",
+   "e": "You can change this at any time."
+  },
+  {
+   "k": "L|ui.general.minutes.one",
+   "e": "{count} minute"
+  },
+  {
+   "k": "L|ui.general.seconds.one",
+   "e": "{count} second"
+  },
+  {
+   "k": "L|ui.general.timeRemainingSeconds.one",
+   "e": "Time remaining: {seconds} second"
+  },
+  {
+   "k": "L|ui.adventure.assignMore",
+   "e": "Assign {count} more subjects"
+  },
+  {
+   "k": "L|ui.general.minutes",
+   "e": "{count} minutes"
+  },
+  {
+   "k": "L|ui.general.seconds",
+   "e": "{count} seconds"
+  },
+  {
+   "k": "L|ui.general.timeRemainingSeconds",
+   "e": "Time remaining: {seconds} seconds"
+  },
+  {
+   "k": "L|ui.general.king",
+   "e": "King"
+  },
+  {
+   "k": "L|ui.general.sovereign",
+   "e": "Sovereign"
+  },
+  {
+   "k": "L|ui.general.lord",
+   "e": "Lord"
+  },
+  {
+   "k": "L|ui.options.languageWithCoverage",
+   "e": "{language} ({percent}%)"
+  }
+ ]
+}

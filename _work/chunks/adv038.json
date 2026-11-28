@@ -1,0 +1,150 @@
+{
+ "id": "adv038",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|good.0",
+   "e": "The galleon's hull had cracked clean in two, its lower decks packed floor to ceiling with lavender roots thick as rope. Whatever cargo it once carried, most of it had fused with the growth over the years — but [we] pried loose a locked chest that had somehow stayed intact. The rookery in the rigging above screamed the whole time [we] worked, but never came down. [We] left with the chest and most of our nerves."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|good.1",
+   "e": "Getting inside meant crawling through a gap in the ruined hull barely wide enough for a person, straight past a nest of crows that eyed [us] the entire way. [We] found the captain's quarters undisturbed — untouched cargo, a strongbox, and a logbook too water-damaged to read. The birds let [us] leave in peace, for reasons [we] don't fully understand and aren't eager to test twice."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|good.2",
+   "e": "The deeper decks were dark, damp with old sea-rot, and utterly silent except for the crows scratching at the timbers above. [We] worked fast and quiet, hauling out crates of preserved goods before the birds worked up the nerve to investigate the noise. Good haul, minimal trouble."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|good.3",
+   "e": "This wreck's held together better than most, which meant more to search and more crows guarding it. A few well-placed distractions kept the rookery occupied while [we] cleared the hold. Came back with a solid haul and a healthy respect for whoever built this ship."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|good.4",
+   "e": "[We] found an intact strongbox wedged beneath a collapsed bulkhead, its lock long since rusted through. The crows fussed but didn't press the matter. Sometimes that's all you can ask for out here."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|good.5",
+   "e": "Chest secured, crows quiet. Good day's work."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|good.6",
+   "e": "In and out before the rookery noticed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|good.7",
+   "e": "Solid haul, minimal noise, no trouble."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|good.8",
+   "e": "Found the strongbox. Left the birds be."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|regular.0",
+   "e": "Half the wreck's interior had already caved in, cutting off whatever might've been in the deeper holds. [We] salvaged what was reachable — a modest haul, slowed considerably by the rookery's constant noise overhead."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|regular.1",
+   "e": "The lavender had grown straight through the deck boards in places, making footing treacherous and searching slow. [We] came away with a fair haul, though the birds made every step of it feel harder than it should have been."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|regular.2",
+   "e": "Getting past the nesting crows took more time than the actual searching did. By the time [we] reached the lower holds, most of the easy salvage was long gone — [we] settled for what remained."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|regular.3",
+   "e": "A partial collapse blocked the route to what looked like the richest part of the hold. [We] made do with the outer decks instead — decent salvage, nothing spectacular."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|regular.4",
+   "e": "The wreck gave up a fair amount, though nothing to write home about. The crows kept their distance more than [we] expected, which honestly made the whole trip feel almost too easy."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|regular.5",
+   "e": "Half the hold, half the haul, fair enough."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|regular.6",
+   "e": "Slow search, modest reward."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|regular.7",
+   "e": "Cleared what we could reach. Called it done."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|regular.8",
+   "e": "Fair haul, tired arms, no real trouble."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|bad.0",
+   "e": "The rookery came down on [us] the moment [we] disturbed what turned out to be their main nesting deck. [We] fled with barely any salvage and more than a few scratches to show for the encounter."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|bad.1",
+   "e": "A section of rotted flooring gave way underfoot, dropping part of the group into a flooded lower hold. [We] climbed out empty-handed and thoroughly soaked in something that smelled far too much like the lavender outside."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|bad.2",
+   "e": "Whatever held this wreck together finally gave up while [we] were still inside — a support beam cracked, bringing down a section of ceiling and most of [our] enthusiasm for finishing the search."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|bad.3",
+   "e": "The crows mobbed [us] in earnest this time, driving [us] back through the gap [we]'d come in through before [we]'d found much of anything worth taking."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|bad.4",
+   "e": "A bad search from start to finish — collapsed passages, aggressive nesting birds, and barely a handful of scrap to show for the trouble."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|bad.5",
+   "e": "Deck gave way, haul lost, birds furious."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|bad.6",
+   "e": "Barely escaped the rookery's wrath."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|bad.7",
+   "e": "Bad footing, worse luck, little to show."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|bad.8",
+   "e": "Collapsed passage, empty hands, quick retreat."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|found_person.0",
+   "e": "Deep in the wreck's hold, [we] found a [PROFESSION] named [NAME], who'd apparently been sheltering there for some time, living off whatever the crows didn't claim first. [He] asked to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|found_person.1",
+   "e": "A [PROFESSION] named [NAME] had rigged a hidden camp inside the wreck's upper deck. After a wary conversation, [he] agreed to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|found_person_multiple.0",
+   "e": "A small group had made a rough camp inside the wreck's driest compartment. After [we] explained ourselves, some of them asked to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-shipwreck-1|possibleRewardsBase.1.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|preview",
+   "e": "Track down the mysterious person that's lurking in the dark tunnels."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|names.0",
+   "e": "The Subterranean Specialist"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|good.0",
+   "e": "Rumors had been circulating about a peculiar ranger who seemed more comfortable with dirt and tunnels than sunlight. [We] knew this was going to be an... interesting investigation. [We] found a ranger that called himself Seiryuu in a narrow tunnel, surrounded by meticulously labeled soil samples and underground ecosystem diagrams. 'Ah, adventurers!' he exclaimed. 'I've been expecting you... or at least, a group of adventurers. The last three parties got lost before reaching this point.' Seiryuu joined [our] party, muttering about 'finally having surface allies who appreciate underground complexity'. His excitement was palpable — or at least, as palpable as a highly specialized ranger could manage."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|good.1",
+   "e": "[We] had heard whispers of a ranger so specialized in underground tracking that he was practically useless anywhere else. Challenge accepted. Deep in the castle's underground passages, [we] discovered Seiryuu, dressed like a ranger, mapping out an intricate network of earthworm migration routes. He looked up, completely unsurprised. 'Finally! Someone who might appreciate the complex social structures of subterranean ecosystems!' 'Consider me your subterranean specialist,' Seiryuu announced. 'Just don't ask me to navigate using stars. Or roads. Or anything above ground, really.'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|good.2",
+   "e": "The castle staff spoke in hushed tones about a ranger who could track a mole through solid rock but would get lost on a straight road. [We] were intrigued. A hooded ranger called by the strange name Seiryuu greeted [us] with a precise geological chart of the castle's foundations. 'Welcome!' he said. 'I bet you thought tracking underground was easy. Spoiler alert: it's basically quantum mechanics with more dirt.' With Seiryuu now part of [our] team, [we] gained not just a tracker, but a walking encyclopedia of underground ecosystems. His joy was evident, though expressed through a detailed geological lecture."
+  }
+ ]
+}

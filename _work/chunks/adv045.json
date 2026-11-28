@@ -1,0 +1,50 @@
+{
+ "id": "adv045",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-1|good.2",
+   "e": "A mysterious and decidedly grape-like fragrance interrupted [our] departure, leading [us] straight to the wine cellar. 'One cannot ignore potential threats to castle security,' [we] reasoned responsibly. The cellar revealed an impressive collection of wines that absolutely required immediate testing for... structural integrity. Many structural integrity tests later, [our] enhanced creative faculties produced the blueprint for 'The Chamber of Infinite Relaxation' - a room designed with hammocks suspended over small pools of warm water, walls that changed color based on occupant mood, and a ceiling that projected calming images of sheep (normal sheep, not the suspicious kind). The wine-blessed blueprint included detailed notes about 'maximum chill zones' and 'strategic nap alcoves.' 'Oh mighty clicker of mouse buttons!' [we] declared while adding purple flourishes to the design, 'this room will reduce stress levels by 300%! Plus, look at this adorable doodle of a cat [we] drew in the margin! Wait, that might be a horse. The wine has made [us] remarkably artistic but slightly... interpretive.'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-1|regular.0",
+   "e": "[We] were heading out as ordered when a wine-like smell caught [our] attention from the cellar. Investigation seemed prudent. The cellar contained old wine that [we] felt obligated to test for spoilage. After thorough testing, [we] had what felt like a decent idea for a new room design. The resulting blueprint (slightly wine-stained) depicted a basic 'Improved Storage Chamber' with better ventilation and organized shelving. 'Player, if you're paying attention,' [we] noted while sketching, '[we] think this room might be moderately useful. The wine may have influenced the exact measurements, though. Also, [we] forgot what [our] original mission was. Was it important?'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-1|regular.1",
+   "e": "As [we] prepared to leave, suspicious aromas from the wine cellar demanded investigation. The cellar held wine that required immediate evaluation for safety purposes. Several evaluations later, [we] conceived a room design of questionable brilliance. The wine-influenced blueprint showed a 'Multi-Purpose Activity Space' with furniture that could serve multiple functions. 'Dear controller of [our] fates,' [we] mumbled while drawing, 'this room will probably increase efficiency by some percentage. [We] can't remember exactly what percentage because the wine was surprisingly effective at enhancing [our] mathematical abilities. In a creative way.'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-1|regular.2",
+   "e": "A grape-scented distraction from the wine cellar interrupted [our] departure. Professional duty required [us] to investigate potential fermentation hazards. The hazards turned out to be quite pleasant and required extensive sampling. Through wine-enhanced thinking, [we] developed plans for a 'Reasonably Adequate Gathering Room' with standard furniture and adequate lighting. 'Player person watching [us],' [we] observed while sketching, '[we] believe this room will serve its intended purpose acceptably. Also, [we] may have drawn what appears to be either a very geometric tree or a very organic chandelier. The wine has made [our] artistic vision... flexible.'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-1|bad.0",
+   "e": "[We] were departing when wine cellar odors demanded investigation. The investigation involved significant wine sampling that led to [us] drawing incomprehensible squiggles on parchment while insisting they represented 'The Ultimate Everything Room.' The 'blueprint' looked more like abstract art created by intoxicated chickens. '[We] are architectural geniuses!' [we] declared to the bemused cellar rats. Upon sobering up, [we] realized [our] 'masterpiece' was completely illegible and [our] original mission remained forgotten. The wine cellar claimed another victim of ambitious planning."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-1|bad.1",
+   "e": "Wine cellar investigation seemed necessary during [our] departure. The investigation concluded with [us] sprawled on the floor, enthusiastically explaining to wine barrels how [we] would design 'The Room of All Rooms That Room.' [Our] 'blueprint' resembled a child's finger painting mixed with spilled wine and featured what might have been either architectural elements or abstract interpretations of farm animals. 'Player!' [we] shouted at the ceiling, '[we] have unlocked the secrets of... of... what were [we] talking about?' The next morning, [we] found [ourselves] in the cellar with a headache and a parchment that looked like it had been used as a napkin."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-1|bad.2",
+   "e": "Suspicious wine cellar smells interrupted [our] mission departure. Hours later, [we] were found singing sea shanties to empty wine bottles while attempting to draw building plans with [our] fingers dipped in wine. The resulting 'architectural marvel' looked like a toddler had tried to draw a house during an earthquake. '[We] are revolutionizing construction!' [we] announced to a confused spider. 'Player, you should build this immediately! It will... it will do... room things!' The morning revealed [our] 'revolutionary design' was completely unusable and [we] had no memory of [our] original assignment."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-1|possibleRewardsBase.1.content",
+   "e": "Well, that was not the mission..."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-2|preview",
+   "e": "We discovered that there is still wine left in one of the barrels."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-2|names.0",
+   "e": "The Round Table"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-wine-cellar-2|good.0",
+   "e": "[We] ascended into the wine cellar, ready to celebrate the realm with a proper toast. The atmosphere was jovial as [we] arranged [ourselves] around the old wooden table, sharing stories and passing around the finest vintages. Then, somewhere between the third toast and the fourth bottle, [we] noticed something peculiar: there was an extra person at [our] table. 'Has Perignon always been here?' someone wondered aloud. The grizzled cellarer raised his mug cheerfully. 'Aye, been sitting right here the whole time! Pass the cheese!' [We] all exchanged confused glances. How had [we] not noticed him before? He'd apparently been contributing to [our] conversations, knew all [our] inside jokes, and had somehow already become part of [our] group photo from last week. What followed can only be described as legendary debauchery involving singing contests, impromptu wrestling matches, and someone teaching a rat to dance. 'Player,' [we] collectively declared while swaying slightly, 'what happens in the wine cellar STAYS in the wine cellar. [We] swear a solemn oath never to speak of this night again. Hopefully, we did not damage your browser window.' Strange thoughts. Strange words."
+  }
+ ]
+}

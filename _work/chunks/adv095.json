@@ -1,0 +1,118 @@
+{
+ "id": "adv095",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-6|good.0",
+   "e": "The expedition to the ancient ruined archives has yielded disturbing revelations. Buried deep underground, these preserved documents chronicle the final days before the Great Burn. According to these accounts, the cataclysm wasn't a single event but the culmination of increasingly severe magical catastrophes — the result of reckless experimentation by power-hungry mages. The very foundations of our world were shaken by their hubris. Most troubling, Your Majesty, is an entry describing a group of mages led by a figure matching <b>your own description</b>. Could your ambition have contributed to our world's unraveling? [We] must continue studying these archives to fully comprehend what transpired."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-6|bad.0",
+   "e": "[We] failed to breach the underground vaults of the ancient archives, Your Majesty. Despite thorough searching, the deep chambers remained sealed, their secrets hidden from [us]. [We] return with no insights about the cataclysmic events that reshaped [our] world, this invaluable historical resource remaining tantalizingly beyond reach."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-6|bad.1",
+   "e": "The archives' ancient security measures proved insurmountable, Sire. [We] could not access the underground chambers where critical records are stored. This setback leaves [us] no closer to understanding the Great Burn's true nature. [We] must consider alternative approaches to uncovering the truth of [our] past."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-6|bad.2",
+   "e": "Treacherous passages, collapsed tunnels, and indecipherable locks barred [our] way at every turn. [We] return empty-handed, the knowledge [we] sought still beyond reach. Without these historical records, [we] can only speculate about the Great Burn and the events preceding it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-6|bad.3",
+   "e": "The underground complex was a labyrinth of dead ends and false leads, frustrating [our] every attempt to recover crucial information. This failure leaves a gaping hole in [our] understanding of [our] own history. [We] remain ignorant of the cataclysm's full scope and must now seek knowledge elsewhere."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-6|found_person.0",
+   "e": "[We] discovered a lone [PROFESSION] named [NAME], also seeking answers to the mysteries of the ancient archives. [He] joined [us], hoping to combine [our] efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-6|found_person.1",
+   "e": "While exploring the ruins, [we] encountered a [PROFESSION] named [NAME], who had been studying this place for years. [He] eagerly joined [us], bringing valuable knowledge and skills to [our] quest."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-6|found_person.2",
+   "e": "[We] found a solitary figure named [NAME], a [PROFESSION] dedicated to uncovering the secrets of the buried archives. [He] seems a little lunatic, but his expertise might be a valuable addition to [our] team."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-6|found_person_multiple.0",
+   "e": "[We] stumbled upon a group of scholars hiding in the catacombs, all searching for clues about the cataclysm. They were cautious at first, but [our] shared goal of understanding the past convinced them to join [us], strengthening [our] expedition."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-6|found_person_multiple.1",
+   "e": "Deep within the archives, [we] discovered several people who had been independently seeking answers. After some discussion, they agreed to accompany [us], bringing their collective knowledge and skills to [our] quest."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-6|found_person_multiple.2",
+   "e": "[We] found a small band of explorers, all driven by a thirst for the truth about the Great Burn. Impressed by [our] determination, they decided to join [us], adding their expertise to [our] efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-6|possibleRewardsBase.0.content",
+   "e": "We will investigate this further"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-6|possibleRewardsBase.1.content",
+   "e": "What have I done?"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-7|preview",
+   "e": "Penetrate the disorienting, ever-shifting ruins of an ancient magical temple complex."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-7|names.0",
+   "e": "Send Scouts to the Shattered Sanctum"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-7|good.0",
+   "e": "The Shattered Sanctum defied all natural laws as [we] ventured through its ancient temple complex. Once a center of magical learning before the Great Burn, its very architecture seems alive — walls and floors in constant, subtle motion as though reality itself fluctuates. Within its shifting chambers, [we] discovered arcane artifacts and tattered scrolls hinting at dimensional manipulation experiments. It appears these mages tampered with forces beyond comprehension, triggering catastrophic consequences. Could this connect to the hubris [we] uncovered in the buried archives? The parallels are disturbing to contemplate. What terrible forces have you unleashed, Your Majesty?"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-7|bad.0",
+   "e": "[We] fled the Shattered Sanctum disoriented and bewildered, Your Majesty. The temple's structure existed in constant, unsettling flux, defying natural law. [We] were forced to retreat without recovering artifacts or information, the sanctum's secrets remaining hidden. [We] return with more questions than answers about the cataclysm that unmade [our] world."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-7|bad.1",
+   "e": "The Sanctum defied mapping or navigation, Sire. The ground beneath [our] feet shifted constantly, disorienting [us] completely. [Our] minds failed to comprehend what [we] witnessed, leaving [us] with fragmented memories but no tangible evidence. [We] question whether what [we] experienced was even real."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-7|bad.2",
+   "e": "Maddening whispers invaded [our] minds upon entering the sanctum. Many of [our] party succumbed to this psychological assault, forcing retreat before uncovering useful information. [We] return diminished and demoralized, bearing mental scars but nothing of value from [our] harrowing ordeal."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-7|found_person.0",
+   "e": "[We] discovered a lone [PROFESSION] named [NAME], also seeking answers to the unsettling mysteries of the Shattered Sanctum. [He] says that he remembers you from <em>the time before</em> and started following [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-7|found_person.1",
+   "e": "While navigating the disorienting ruins, [we] encountered a [PROFESSION] named [NAME], who had been studying this place for years. [He] eagerly joined [us], bringing valuable knowledge and skills to [our] quest."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-7|found_person.2",
+   "e": "[We] found a solitary figure named [NAME], a [PROFESSION] dedicated to uncovering the secrets of the ancient temple complex. [He] agreed to join [us], his expertise a valuable addition to [our] team."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-7|found_person_multiple.0",
+   "e": "[We] stumbled upon a group of scholars hiding in the ever-shifting structures, all searching for clues about the cataclysm. They were cautious at first, but [our] shared goal of understanding the past convinced them to join [us], strengthening [our] expedition."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-7|found_person_multiple.1",
+   "e": "Deep within the sanctum, [we] discovered several people who had been independently seeking answers. After some discussion, they agreed to accompany [us], bringing their collective knowledge and skills to [our] quest."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-7|found_person_multiple.2",
+   "e": "[We] found a small band of explorers, all driven by a thirst for the truth about the Great Burn. Impressed by [our] determination, they decided to join [us], adding their expertise to [our] efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-7|possibleRewardsBase.0.content",
+   "e": "We will investigate this further"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-8|preview",
+   "e": "Investigate the enigmatic mirrored citadel, whose distorted reflections hint at ruptures in the fabric of reality."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-8|names.0",
+   "e": "Face the Mirrored Citadel"
+  }
+ ]
+}

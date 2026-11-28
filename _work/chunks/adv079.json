@@ -1,0 +1,186 @@
+{
+ "id": "adv079",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|names.1",
+   "e": "Scholarly Pursuit Among Tombstones"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|names.2",
+   "e": "The Graveyard's Secrets"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|names.3",
+   "e": "Whispers of the Dead"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|names.4",
+   "e": "Ancient Graves Study"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|names.5",
+   "e": "The Veiled Cemetery"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|good.0",
+   "e": "A mysterious scholar requested our escort to the old graveyard. Despite the oppressive atmosphere, [we] maintained our composure while he worked. His methodical study uncovered a wealth of historical and magical knowledge that has strengthened our mystical defenses considerably. Sometimes the dead have the most to teach the living."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|good.1",
+   "e": "An unsettling academic sought our protection among the fog-bound graves. As candles of unknown origin illuminated our path, [we] discovered an intricate network of magical wards containing ancient secrets. These findings have granted [us] access to powerful forgotten knowledge that will prove invaluable in the trials ahead."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|good.2",
+   "e": "A peculiar researcher hired [us] for a cemetery expedition. In the absolute stillness, shadowy figures observed from afar but never approached. Our vigilance allowed him to uncover forgotten magical techniques and artifacts hidden beneath elaborate grave markers. The dead's treasures now serve the living."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|good.3",
+   "e": "[We] uncovered glowing symbols and hidden relics in the graveyard. Ancient texts and magical artifacts will help [us] face the dangers ahead."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|good.4",
+   "e": "The graveyard whispered its secrets to [us], and [we] discovered powerful relics that could change the course of the struggle. Death’s knowledge is often the most valuable."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|good.5",
+   "e": "In the mist, [we] found ancient burial chambers filled with forgotten magic. The scholar’s notes proved invaluable, and the journey will prove worth the effort."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|good.6",
+   "e": "[We] protected the scholar long enough to uncover lost spells and relics. These discoveries will arm [us] against the encroaching darkness."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|good.7",
+   "e": "Guarding the scholar proved fruitful. [We] found ancient texts that may hold the key to defeating the mist. Knowledge from beyond the grave is never wasted."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|good.8",
+   "e": "[We] found magic where death once lingered.<br/> The graveyard gave up its secrets."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|good.9",
+   "e": "[We] uncovered lost spells that could turn the tide in [our] favor."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|good.10",
+   "e": "Ancient knowledge from the graveyard is now in [our] hands.<br/> [We] are stronger for it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|good.11",
+   "e": "[We] uncovered relics of old, and even found use for some of them."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|good.12",
+   "e": "The graveyard whispered its secrets to [us], and [we] left with powerful knowledge."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|regular.0",
+   "e": "A pale scholar hired [us] for protection in the graveyard. His research seemed promising until a formless shadow surged from the graves. [We] held our ground as the creature faded into the mist, but the encounter left [us] shaken. The partial findings offer some insights, though many questions remain unanswered."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|regular.1",
+   "e": "An eerie researcher brought [us] to the cemetery, where unexplained sounds echoed through the still air. His progress was interrupted when a hollow-eyed figure emerged from the tombs. [We] drove it back, but the encounter left [us] wondering what else might lurk among the forgotten dead."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|regular.2",
+   "e": "A gaunt academic requested our aid in the neglected graveyard. His investigation revealed fragments of useful information before a twisted, skeletal form crawled forth, hissing in an unknown tongue. [We] prevailed, but the scholar's hands trembled as he gathered his incomplete notes."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|regular.3",
+   "e": "The graveyard held some answers, but not all. [We] uncovered valuable fragments, but the shadows didn’t let [us] finish. It’s a start, at least."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|regular.4",
+   "e": "The scholar made progress, but [we] were interrupted by spectral figures. The findings were incomplete, but they offer something to build on for later."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|regular.5",
+   "e": "[We] uncovered some clues but not enough to change the course of things. The graveyard hid its best secrets, and [we]’ll need more time to uncover them."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|regular.6",
+   "e": "The scholar’s research was interrupted by shadows, and [we] didn’t get everything, but the fragments found will help with the ongoing search."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|regular.7",
+   "e": "Not all was lost, but [we] didn’t leave the graveyard with glory. [We] found some useful notes, but the most important pieces remain hidden."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|regular.8",
+   "e": "[We] found some answers, but the shadows kept most hidden."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|regular.9",
+   "e": "[We] left with more questions than answers, but at least [we] found something."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|regular.10",
+   "e": "Some clues were uncovered, but much was still lost to the dark."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|regular.11",
+   "e": "[We] gathered fragments of knowledge but were forced to leave before the full truth was found."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|regular.12",
+   "e": "The graveyard was a mystery, with only a few answers to show for [our] effort."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|bad.0",
+   "e": "A pale scholar's graveyard research ended in terror. The thick, magical mist concealed dangers beyond imagining. When writhing shadows emerged from beneath the tombstones, [we] barely escaped with our lives. The scholar's notes were lost in our desperate flight, leaving [us] with nothing but nightmares."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|bad.1",
+   "e": "An eerily composed researcher led [us] into the mist-covered cemetery. Unsettling sounds and movement soon gave way to full horror as spectral figures attacked from the fog. The scholar fled, abandoning his work as [we] fought a desperate retreat. Some knowledge is better left buried."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|bad.2",
+   "e": "A mysterious academic's graveyard expedition awoke ancient horrors. The cemetery rejected our presence as the ground split open, disgorging twisted, half-formed creatures that pursued [us] through the fog. [We] escaped at great cost, empty-handed and forever marked by what [we] witnessed among the graves."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|bad.3",
+   "e": "The graveyard held no answers. [We] fled with nothing but terror as shadows and nightmare creatures tore through the scholar’s research. Nothing useful left behind."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|bad.4",
+   "e": "The cemetery wasn’t just abandoned; it was cursed. [We] barely escaped with our lives as spectral forces tore apart the scholar’s notes. A wasted trip."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|bad.5",
+   "e": "What was meant to be a simple task turned into a nightmare. The graveyard fought back, and [we] returned empty-handed, the scholar’s notes scattered in the wind."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|bad.6",
+   "e": "[We] ventured into the graveyard and left with more fear than findings. Shadows destroyed the scholar’s work, and [we] barely escaped with our lives."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|bad.7",
+   "e": "The graveyard expedition was a disaster. [We] failed to protect the scholar’s work, and the cemetery’s curse nearly claimed [us]. The journey proved more dangerous than expected."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|bad.8",
+   "e": "The graveyard gave nothing but terror.<br/> [We] barely escaped."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|bad.9",
+   "e": "Shadows stole the scholar’s work.<br/> [We] returned empty-handed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|bad.10",
+   "e": "The graveyard’s curse turned [our] trip into a nightmare."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|bad.11",
+   "e": "Nothing was left but fear.<br/> [We] failed to uncover anything of worth."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|bad.12",
+   "e": "The graveyard took more than it gave.<br/> [We] returned with nothing."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-scholar-to-graveyard|found_person.0",
+   "e": "In an ancient crypt, [we] encountered [NAME], a long-dead [PROFESSION] who retained both consciousness and courtesy. Intrigued by [our] quest, [he] offered to join [us], bringing centuries of accumulated knowledge."
+  }
+ ]
+}

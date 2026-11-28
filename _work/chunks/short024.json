@@ -1,0 +1,418 @@
+{
+ "id": "short024",
+ "cat": "short",
+ "units": [
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|reducedEffectiveness|description",
+   "e": "The bonus amount is divided by the count of said bonus that is affecting a room."
+  },
+  {
+   "k": "Traits|traits.json|stubborn|name",
+   "e": "Stubborn"
+  },
+  {
+   "k": "Traits|traits.json|stubborn|description",
+   "e": "Very situational. Helpful in just a few adventures."
+  },
+  {
+   "k": "Traits|traits.json|quantum-uncertainty|name",
+   "e": "Quantum Uncertainty"
+  },
+  {
+   "k": "Traits|traits.json|quantum-uncertainty|description",
+   "e": "This is not a helpful survival trait."
+  },
+  {
+   "k": "Traits|traits.json|undead|name",
+   "e": "Undead"
+  },
+  {
+   "k": "Traits|traits.json|undead|description",
+   "e": "Very situational. Helpful in just a few adventures. Immune to many buffs and debuffs. Never tires, never starves and is never wounded. May be healed by a mighty spell-caster."
+  },
+  {
+   "k": "Traits|traits.json|trope-awareness|name",
+   "e": "Trope Awareness"
+  },
+  {
+   "k": "Traits|traits.json|trope-awareness|description",
+   "e": "Not a helpful trait if you are part of the simulation."
+  },
+  {
+   "k": "Traits|traits.json|negotiator|name",
+   "e": "Negotiator"
+  },
+  {
+   "k": "Traits|traits.json|negotiator|description",
+   "e": "Helpful in a variety of adventures."
+  },
+  {
+   "k": "Traits|traits.json|tasty|name",
+   "e": "Tasty"
+  },
+  {
+   "k": "Traits|traits.json|tasty|description",
+   "e": "Being tasty to others is not a helpful survival trait."
+  },
+  {
+   "k": "Traits|traits.json|scavenger|name",
+   "e": "Scavenger"
+  },
+  {
+   "k": "Traits|traits.json|scavenger|description",
+   "e": "Helpful in a variety of adventures."
+  },
+  {
+   "k": "Traits|traits.json|musician|name",
+   "e": "Musician"
+  },
+  {
+   "k": "Traits|traits.json|musician|description",
+   "e": "Very situational. Helpful in just a few adventures."
+  },
+  {
+   "k": "Traits|traits.json|storyteller|name",
+   "e": "Storyteller"
+  },
+  {
+   "k": "Traits|traits.json|storyteller|description",
+   "e": "Narrates the adventures of heroes. Rarely survives their own."
+  },
+  {
+   "k": "Traits|traits.json|thrall|name",
+   "e": "Thrall"
+  },
+  {
+   "k": "Traits|traits.json|thrall|description",
+   "e": "Very situational. Helpful in just a few adventures. This is an unfree character."
+  },
+  {
+   "k": "Traits|traits.json|creative|name",
+   "e": "Creative"
+  },
+  {
+   "k": "Traits|traits.json|creative|description",
+   "e": "Very situational. Helpful in just a few adventures."
+  },
+  {
+   "k": "Traits|traits.json|animal|name",
+   "e": "Animal"
+  },
+  {
+   "k": "Traits|traits.json|animal|description",
+   "e": "Very situational. Helpful in just a few adventures. Cannot receive a few human buffs."
+  },
+  {
+   "k": "Traits|traits.json|drunkard|name",
+   "e": "Drunkard"
+  },
+  {
+   "k": "Traits|traits.json|drunkard|description",
+   "e": "Very situational. Helpful in just a few adventures. Addicted to alcohol."
+  },
+  {
+   "k": "Traits|traits.json|gardener|name",
+   "e": "Gardener"
+  },
+  {
+   "k": "Traits|traits.json|gardener|description",
+   "e": "Very situational. Helpful in just a few adventures."
+  },
+  {
+   "k": "Traits|traits.json|warrior|name",
+   "e": "Warrior"
+  },
+  {
+   "k": "Traits|traits.json|warrior|description",
+   "e": "Helpful in a variety of adventures."
+  },
+  {
+   "k": "Traits|traits.json|educated|name",
+   "e": "Educated"
+  },
+  {
+   "k": "Traits|traits.json|educated|description",
+   "e": "Helpful in a variety of adventures."
+  },
+  {
+   "k": "Traits|traits.json|survivalist|name",
+   "e": "Survivalist"
+  },
+  {
+   "k": "Traits|traits.json|survivalist|description",
+   "e": "Helpful in a variety of adventures. Cannot be burned."
+  },
+  {
+   "k": "Traits|traits.json|undergrounder|name",
+   "e": "Undergrounder"
+  },
+  {
+   "k": "Traits|traits.json|undergrounder|description",
+   "e": "Very situational. Helpful in just a few adventures."
+  },
+  {
+   "k": "Traits|traits.json|caravaner|name",
+   "e": "Caravaner"
+  },
+  {
+   "k": "Traits|traits.json|caravaner|description",
+   "e": "Helpful in a variety of adventures."
+  },
+  {
+   "k": "Traits|traits.json|underground-navigation|name",
+   "e": "Underground Navigation"
+  },
+  {
+   "k": "Traits|traits.json|underground-navigation|description",
+   "e": "This is not a helpful survival trait."
+  },
+  {
+   "k": "Traits|traits.json|cheese-connoisseur|name",
+   "e": "Cheese Connoisseur"
+  },
+  {
+   "k": "Traits|traits.json|cheese-connoisseur|description",
+   "e": "This is not a helpful survival trait."
+  },
+  {
+   "k": "Traits|traits.json|popular|name",
+   "e": "Popular"
+  },
+  {
+   "k": "Traits|traits.json|popular|description",
+   "e": "Liked by almost everyone in your castle. Is this helpful?"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-builder-1|name",
+   "e": "Edouard"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-builder-1|profession",
+   "e": "Architect?"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-builder-1|introFirst",
+   "e": "Your Highness, the madness is spreading among the remaining people. An old man named Edouard — who now styles himself <em>The Architect</em> — is awaiting your audience. In his delusion, he has begun constructing a castle for himself — yes, you heard that correctly — and he expects us to supply the materials."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-builder-1|introRepeat.0",
+   "e": "Your Highness, the deranged architect Edouard has returned, seeking more building materials."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-builder-1|introRepeat.1",
+   "e": "The mad builder awaits your audience, ranting about his imaginary castle and demanding supplies."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-builder-1|introRepeat.2",
+   "e": "Edouard the Architect has arrived at our gates again, Your Highness, his plans ever more grandiose."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-builder-1|introRepeat.3",
+   "e": "Your Highness, that obsessed old man Edouard has returned, still fixated on his impossible construction."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-builder-1|introRepeat.4",
+   "e": "The self-proclaimed Architect stands before your castle once more, eager to share his building expertise."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-builder-1|trade.0.label",
+   "e": "Take architecture lesson"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-builder-1|trade.0.description",
+   "e": "Edouard will teach you 1 level of building skill."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-worker-1|name",
+   "e": "Grint"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-worker-1|profession",
+   "e": "Former Steward"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-worker-1|introFirst",
+   "e": "Your Highness, your old Steward has somehow survived among the ruins of the old overworld castle — how we managed to overlook him until now is beyond me. He refuses to join us in your new stronghold but insists on speaking with you about something he calls stockpiling."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-worker-1|introRepeat.0",
+   "e": "Your Highness, your former steward Grint has returned from the ruins, still refusing to join us."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-worker-1|introRepeat.1",
+   "e": "The mad steward awaits your audience, eager to share more of his peculiar stockpiling wisdom."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-worker-1|introRepeat.2",
+   "e": "Grint has appeared at our gates again, Your Highness, clinging to his memories of the old castle."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-worker-1|introRepeat.3",
+   "e": "Your Highness, that stubborn old steward has returned, offering more lessons in exchange for supplies."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-worker-1|introRepeat.4",
+   "e": "Your former castle’s steward stands before you once more, his mind fixed on the past yet his knowledge potentially useful."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-worker-1|trade.0.label",
+   "e": "Take stewardship lesson"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-worker-1|trade.0.description",
+   "e": "Grint will teach you 1 level of working skill."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-textiles-1|name",
+   "e": "Gisela"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-textiles-1|profession",
+   "e": "Shepherdess"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-textiles-1|introFirst",
+   "e": "Your Highness, our scouts came across a Shepherdess named Gisela in the mists. At least, that’s what she claims to be — but we couldn’t find a single sheep anywhere."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-textiles-1|introRepeat.0",
+   "e": "Your Highness, the shepherdess Gisela has returned with her textiles. Still no sheep in sight."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-textiles-1|introRepeat.1",
+   "e": "That mysterious shepherdess is back at the gates, offering more of her fine textiles."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-textiles-1|introRepeat.2",
+   "e": "Gisela the shepherdess awaits your audience, Your Highness. Her wool appears from nowhere, yet her textiles are exceptional."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-textiles-1|introRepeat.3",
+   "e": "The shepherdess from the mists has returned. Gisela claims her flock is just \"elsewhere\" this time too."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-textiles-1|introRepeat.4",
+   "e": "Your Highness, Gisela has emerged from the mists again with her cart of textiles. We continue to wonder where she keeps her alleged sheep."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-forager-1|name",
+   "e": "Marn"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-forager-1|profession",
+   "e": "Hoarder"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-forager-1|introFirst",
+   "e": "Your Highness, Marn, a madwoman has appeared at your castle gate. She was carrying a great deal of money, which — naturally — is why we saw fit to grant her the safety of your walls."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-forager-1|introRepeat.0",
+   "e": "Your Highness, the unhinged Marn has returned, her pockets jingling with coins and her eyes wild."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-forager-1|introRepeat.1",
+   "e": "The mad hoarder awaits your audience, clutching her purse and mumbling about precious resources."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-forager-1|introRepeat.2",
+   "e": "Marn has appeared at our gates again, Your Highness, her wealth matched only by her madness."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-forager-1|introRepeat.3",
+   "e": "Your Highness, that unstable woman Marn has returned, eager to trade coin for more things to hoard."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-forager-1|introRepeat.4",
+   "e": "The crazed collector stands before your castle once more, offering to teach others her compulsive gathering skills."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-forager-1|trade.0.label",
+   "e": "Take hoarding lesson"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mad-forager-1|trade.0.description",
+   "e": "Marn will teach you 1 level of foraging skill."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-coal-1|name",
+   "e": "Hecate"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-coal-1|profession",
+   "e": "Warden"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-coal-1|introFirst",
+   "e": "Your Highness, a woman in simple, clean clothes appeared near the charcoal pits. She calls herself Hecate, the Warden, though she looks no different than a common villager."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-coal-1|introRepeat.0",
+   "e": "Your Highness, the woman called Hecate has come again, humble in her dress but with a quiet strength in her eyes."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-coal-1|introRepeat.1",
+   "e": "Hecate returns, dressed in plain homespun and spotless, offering aid without fanfare or demands."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-coal-1|introRepeat.2",
+   "e": "The Warden appeared once more, a commoner by garb but carrying the weight of ember and ash in her gaze."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-coal-1|introRepeat.3",
+   "e": "Your Highness, Hecate the Warden visits again, her simple, clean clothes and silent presence unsettling yet comforting."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-coal-1|introRepeat.4",
+   "e": "The woman named Hecate stands at the gates again, humble in appearance, appreciated as the coal she guards."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-drifter-1|name",
+   "e": "Havren"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-drifter-1|profession",
+   "e": "Drifter"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-drifter-1|introFirst",
+   "e": "Your Highness, a most peculiar individual has appeared in our castle. We have no idea how he got in, nor do we know his name. He simply claims to have brought an offer."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-drifter-1|introRepeat.0",
+   "e": "Your Highness, the mysterious Havren has appeared again, offering new blueprints."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-drifter-1|introRepeat.1",
+   "e": "That enigmatic drifter has somehow entered our castle again. Havren awaits your audience."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-drifter-1|introRepeat.2",
+   "e": "Havren has returned, Your Highness, bearing strange knowledge that he claims will benefit us."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-drifter-1|introRepeat.3",
+   "e": "Your Highness, the drifter who calls himself Havren stands within our walls once more, uninvited yet present."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-drifter-1|introRepeat.4",
+   "e": "The bizarre stranger Havren has appeared again, offering mysterious plans for your consideration."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-shaman-1|name",
+   "e": "Druven"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-shaman-1|profession",
+   "e": "Shaman"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-shaman-1|introFirst",
+   "e": "Your Highness, a strange man that goes by the name of Druven requests an audience. He claims to be a seller of mighty charms."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-shaman-1|introRepeat.0",
+   "e": "Your Highness, the enigmatic shaman Druven has returned to offer his mysterious charms and trinkets."
+  }
+ ]
+}

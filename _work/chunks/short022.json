@@ -1,0 +1,630 @@
+{
+ "id": "short022",
+ "cat": "short",
+ "units": [
+  {
+   "k": "PrefabPersons|person-male.json|male-70|flavorText",
+   "e": "He insists maps are lies unless stained in blood. His sword hand twitches during meetings, but no one mentions it."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-71|name",
+   "e": "Philip"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-71|profession",
+   "e": "Mercer"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-71|flavorText",
+   "e": "Philip can spot lies in how you fold your sleeves. He’s been bartering with rats lately — says they drive a hard bargain."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-72|name",
+   "e": "Nigel"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-72|profession",
+   "e": "Millwright"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-72|flavorText",
+   "e": "A master millwright whose grinding wheels once fed entire villages."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-73|name",
+   "e": "Giselbert"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-73|profession",
+   "e": "Moneyer"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-73|flavorText",
+   "e": "A cunning moneyer who minted coins bearing the faces of dead kings. Did someone say coin? Coin! You could surely make good use of his skills."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-74|name",
+   "e": "Eustace"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-74|profession",
+   "e": "Navigator"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-74|flavorText",
+   "e": "A star-reading navigator who guided ships by constellations that are no longer visible."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-75|name",
+   "e": "Desmond"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-75|profession",
+   "e": "Parchmenter"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-75|flavorText",
+   "e": "An obsessive man. He once was a parchmenter who scraped animal skins until they gleamed like pearl."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-76|name",
+   "e": "Paul"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-76|profession",
+   "e": "Pewterer"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-76|flavorText",
+   "e": "A melancholic man. He was a pewterer whose plates once graced royal tables."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-77|name",
+   "e": "Cedric"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-77|profession",
+   "e": "Porter"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-77|flavorText",
+   "e": "A back-bent porter with an immeasurable sense of duty."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-78|name",
+   "e": "Percival"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-78|profession",
+   "e": "Ratcatcher"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-78|flavorText",
+   "e": "A rat-whisperer whose traps caught vermin with uncanny precision. Sounds useful."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-79|name",
+   "e": "Lionel"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-79|profession",
+   "e": "Stableboy"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-79|flavorText",
+   "e": "A horse-whispering stableboy who knew every mount’s secret fears. None of them saw the great burn coming."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-80|name",
+   "e": "Herbert"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-80|profession",
+   "e": "Scrivener"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-80|flavorText",
+   "e": "A ink-stained scrivener whose perfect script preserved the wisdom of ages. His quill now records the final chapter of everything."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-81|name",
+   "e": "Aldwin"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-81|profession",
+   "e": "Silversmith"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-81|flavorText",
+   "e": "A silver-blessed smith whose ornaments adorned queens and saints."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-82|name",
+   "e": "Hugh"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-82|profession",
+   "e": "Spicer"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-82|flavorText",
+   "e": "A spice-dreaming merchant who remembered when food had a thousand flavors. Ash was none of them."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-83|name",
+   "e": "Leon"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-83|profession",
+   "e": "Spurrier"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-83|flavorText",
+   "e": "A spur-crafting master. Luckily, he is also versatile in other trades that are more useful nowadays."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-84|name",
+   "e": "Roland"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-84|profession",
+   "e": "Steward"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-84|flavorText",
+   "e": "A ledger-keeping steward who balanced the books of a monastery that you never heard of."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-85|name",
+   "e": "Godwin"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-85|profession",
+   "e": "Butcher"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-85|flavorText",
+   "e": "A cleaver-wielding butcher who carved roasts for harvest festivals. Do not get in his way."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-86|name",
+   "e": "Gerard"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-86|profession",
+   "e": "Sutler"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-86|flavorText",
+   "e": "A camp-following sutler whose madness reveals prophetic truths. His constant whispers foretell tomorrow’s fresh disasters."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-87|name",
+   "e": "Miles"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-87|profession",
+   "e": "Furrier"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-87|flavorText",
+   "e": "A pelt-mourning furrier who wept for every skinned creature."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-88|name",
+   "e": "Robert"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-88|profession",
+   "e": "Thatcher"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-88|flavorText",
+   "e": "A weather-wise thatcher whose roofs weathered century storms. Nobody checked how good they fared against the great burn, though."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-89|name",
+   "e": "Albert"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-89|profession",
+   "e": "Tiler"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-89|flavorText",
+   "e": "A tile-obsessed craftsman who covers floors with geometric perfection."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-90|name",
+   "e": "Edward"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-90|profession",
+   "e": "Trapper"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-90|flavorText",
+   "e": "A trapper who caught beasts without leaving footprints. You heard people talk that many are quite scared of him."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-91|name",
+   "e": "Gerald"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-91|profession",
+   "e": "Turner"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-91|flavorText",
+   "e": "A steady turner who shaped wood on his spinning lathe. His hands craft simple tools for an increasingly simple world."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-92|name",
+   "e": "Cuthbert"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-92|profession",
+   "e": "Undercook"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-92|flavorText",
+   "e": "A humble undercook who prepared meals in noble kitchens. He makes edible whatever questionable ingredients can be found."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-93|name",
+   "e": "Walter"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-93|profession",
+   "e": "Wainwright"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-93|flavorText",
+   "e": "A wainwright who built wagons and carts for transport. Some say he went mad during the great burn."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-94|name",
+   "e": "Godfrey"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-94|profession",
+   "e": "Weaver"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-94|flavorText",
+   "e": "A patient weaver who worked his loom with rhythmic precision. He weaves cloth from whatever fibers can be salvaged."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-95|name",
+   "e": "Bryce"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-95|profession",
+   "e": "Wright"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-95|flavorText",
+   "e": "A wright who built structures with obsessive attention. Most structures crumble immediately afterwards, but he does not mind at all."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-96|name",
+   "e": "Baldric"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-96|profession",
+   "e": "Yeoman"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-96|flavorText",
+   "e": "A resourceful yeoman who farmed his own land with pride. His practical knowledge is quite useful nowadays."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-97|name",
+   "e": "Arnold"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-97|profession",
+   "e": "Ploughman"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-97|flavorText",
+   "e": "A ploughman who tilled fields with single-minded determination."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-98|name",
+   "e": "Harvey"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-98|profession",
+   "e": "Bellmaker"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-98|flavorText",
+   "e": "A bellmaker who cast bronze into resonant church bells. Sometimes at night he makes loud chiming noises through empty halls. Very annoying."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-99|name",
+   "e": "Rupert"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-99|profession",
+   "e": "Brewer"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-99|flavorText",
+   "e": "A fierce brewer who knew how to defend his tavern from rowdy customers."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-100|name",
+   "e": "Tarte"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-100|profession",
+   "e": "Scallywag"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-100|flavorText",
+   "e": "An eccentric cheese enthusiast who keeps pointing at walls and talking about 'controllers' and 'behaviors.' He's convinced someone invisible is pulling all the strings."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-101|name",
+   "e": "Bertold"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-101|profession",
+   "e": "Tinker"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-101|flavorText",
+   "e": "A tinker who repairs pots with obsessive fervor. His mad genius even fixes things that were never broken."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-102|name",
+   "e": "Edmund"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-102|profession",
+   "e": "Chamberlain"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-102|flavorText",
+   "e": "A chamberlain who managed a noble household with frantic efficiency. His organization now mostly creates chaos from order."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-103|name",
+   "e": "Thilmann"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-103|profession",
+   "e": "Carpenter"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-103|flavorText",
+   "e": "A reliable carpenter who built everything from cradles to coffins. Business was good until coffin demand surpassed all capacity."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-104|name",
+   "e": "Henry"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-104|profession",
+   "e": "Miller"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-104|flavorText",
+   "e": "A miller who used to grind grain. Some say his devotion sometimes produced flour from substances best left unnamed."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-105|name",
+   "e": "George"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-105|profession",
+   "e": "Baker"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-105|flavorText",
+   "e": "A baker who kneads dough with frenzied enthusiasm. When he’s hungry, he gets moody and slightly angry."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-106|name",
+   "e": "Roger"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-106|profession",
+   "e": "Cooper"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-106|flavorText",
+   "e": "A mad cooper who shapes barrels with frenzied precision. This is what he does. This is what he has always done."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-107|name",
+   "e": "Salman"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-107|profession",
+   "e": "Tanner"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-107|flavorText",
+   "e": "A strange tanner who used to work with hides of questionable origin. Madness took hold of him long before the great burn."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-108|name",
+   "e": "Gilbert"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-108|profession",
+   "e": "Stonemason"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-108|flavorText",
+   "e": "A steady stonemason who carved monuments to forgotten kings."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-109|name",
+   "e": "Ralph"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-109|profession",
+   "e": "Cobbler"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-109|flavorText",
+   "e": "Ralph wasn’t always a cobbler, but it is the only trade he learned. That is all he was willing to reveal for now."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-110|name",
+   "e": "Simon"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-110|profession",
+   "e": "Tinkerer"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-110|flavorText",
+   "e": "A mad tinkerer who repairs things that were never meant to work. His genius borders on lunacy and often crosses that line."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-111|name",
+   "e": "Rania"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-111|profession",
+   "e": "Rogue"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-111|flavorText",
+   "e": "A time-obsessed scholar surrounded by dice and character sheets. He mutters about 'world building' and 'cards' while treating reality like a badly designed tabletop game."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-112|name",
+   "e": "Seiryuu"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-112|profession",
+   "e": "Ranger"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-112|flavorText",
+   "e": "A ranger who knows more about underground ecosystems than surface navigation. He occasionally makes cryptic references to 'crusades' and 'extraterrestrial protocols' between soil sample analyses."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-113|name",
+   "e": "Gala"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-113|profession",
+   "e": "Wordsmith"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-113|flavorText",
+   "e": "A flamboyant artist who paints invisible masterpieces while providing live commentary to an unseen audience. He treats every moment like a thrilling episode and keeps winking at empty air."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-114|name",
+   "e": "Dormeus"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-114|profession",
+   "e": "Bard"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-114|flavorText",
+   "e": "A musical bard obsessed with agricultural themes. He performs sheep-herding ballads and chicken-coop serenades while addressing someone called 'the player' that only he can see..."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-115|name",
+   "e": "Perignon"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-115|profession",
+   "e": "Cellerer"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-115|flavorText",
+   "e": "A mysterious cellarer who seems to have always been part of the group, despite no one remembering when he joined. He knows everyone's secrets and favorite drinks."
+  },
+  {
+   "k": "PrefabPersons|person-special.json|ruler-0|name",
+   "e": "Reginald"
+  },
+  {
+   "k": "PrefabPersons|person-special.json|ruler-0|profession",
+   "e": "Sovereign"
+  },
+  {
+   "k": "PrefabPersons|person-special.json|ruler-0|flavorText",
+   "e": "That’s you, Your Majesty."
+  },
+  {
+   "k": "PrefabPersons|person-special.json|special-archdame|name",
+   "e": "Lazy Zyren"
+  },
+  {
+   "k": "PrefabPersons|person-special.json|special-archdame|profession",
+   "e": "Archdame"
+  },
+  {
+   "k": "PrefabPersons|person-special.json|special-archdame|flavorText",
+   "e": "An undead noble too weary to work or die properly."
+  },
+  {
+   "k": "PrefabPersons|person-special.json|special-archmagus|name",
+   "e": "Hungry Zeb"
+  },
+  {
+   "k": "PrefabPersons|person-special.json|special-archmagus|profession",
+   "e": "Archmagus"
+  },
+  {
+   "k": "PrefabPersons|person-special.json|special-archmagus|flavorText",
+   "e": "An undead archmage whose appetite transcends death itself. Their vast knowledge comes at the price of endless, gnawing hunger."
+  },
+  {
+   "k": "PrefabPersons|person-special.json|special-archpriestess|name",
+   "e": "Greedy Zora"
+  },
+  {
+   "k": "PrefabPersons|person-special.json|special-archpriestess|profession",
+   "e": "Archpriestess"
+  },
+  {
+   "k": "PrefabPersons|person-special.json|special-archpriestess|flavorText",
+   "e": "A priestess who hoarded temple gold while her faithful burned. Even undeath cannot break her obsession with coin and earthly wealth."
+  },
+  {
+   "k": "PrefabPersons|person-special.json|special-companion-rock|name",
+   "e": "Companion Rock"
+  },
+  {
+   "k": "PrefabPersons|person-special.json|special-companion-rock|profession",
+   "e": "Uncarved Rock"
+  },
+  {
+   "k": "PrefabPersons|person-special.json|special-companion-rock|flavorText",
+   "e": "A silent stone that witnessed empires rise and fall. It offers no counsel but someone carved a heart on it. How nice."
+  },
+  {
+   "k": "PrefabPersons|person-special.json|special-golem|name",
+   "e": "Golem"
+  },
+  {
+   "k": "PrefabPersons|person-special.json|special-golem|profession",
+   "e": "Clay"
+  },
+  {
+   "k": "PrefabPersons|person-special.json|special-golem|flavorText",
+   "e": "A towering construct of mud and will, animated by desperate prayers. It labors tirelessly while flesh and spirit crumble around it."
+  },
+  {
+   "k": "PrefabPersons|person-special.json|special-pet-rock|name",
+   "e": "Pet Rock"
+  },
+  {
+   "k": "PrefabPersons|person-special.json|special-pet-rock|profession",
+   "e": "Uncarved Rock"
+  }
+ ]
+}

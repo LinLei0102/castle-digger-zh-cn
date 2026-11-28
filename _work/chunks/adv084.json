@@ -1,0 +1,122 @@
+{
+ "id": "adv084",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|regular.0",
+   "e": "Eerie mist clung to our skin as [we] entered the quarry, bringing strange scents and whispered echoes. [Our] exploration yielded decent stone and modest veins of precious metals — nothing legendary, but valuable nonetheless. The magical fog made navigation challenging, though it preserved what resources remained from the Burn's destruction."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|regular.1",
+   "e": "The quarry's peculiar fog carried memories of ancient industry. [We] recovered serviceable stone and traces of silver amid the ruins. Though [we] found no great treasures, the materials gathered will serve our needs. The mysterious vapors neither hindered nor helped our modest success."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|regular.2",
+   "e": "Magical residue had transformed the quarry into a place of strange beauty. [Our] cautious exploration uncovered workable stone deposits and small caches of precious metals. Not the motherload of legend, but enough to justify our efforts. The fog-preserved resources will benefit our struggling settlement."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|regular.3",
+   "e": "The fog was a constant companion as [we] explored the quarry, revealing veins of modest silver and stone. The journey wasn’t without its dangers, but the resources [we] found will serve [us] well. Not a fortune, but far from nothing."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|regular.4",
+   "e": "The fog had preserved the quarry’s essence, but it offered little more than a few veins of silver and some usable stone. The journey was uneventful, but the materials [we] gathered will keep our settlement running for now."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|regular.5",
+   "e": "The quarry’s magical fog made the path treacherous, but [we] recovered some stone and a few veins of precious metals. Not the treasure we’d hoped for, but enough to keep our efforts from being in vain."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|regular.6",
+   "e": "Though the fog gave the quarry an air of mystery, the bounty it held was less than legendary. A few ore deposits, some usable stone, and a handful of minor relics were all [we] recovered. The fog’s magic didn’t help [us] find a fortune, but it did preserve what was left."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|regular.7",
+   "e": "The fog clung to [us] as [we] explored the quarry, offering no grand discoveries, just decent ore and usable stone. It wasn’t much, but the quarry had preserved what little was left — a fair reward for our effort."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|regular.8",
+   "e": "Navigating the fog was difficult, but [we] managed to extract some useful stone and traces of silver. No riches, but at least the quarry’s magic spared [us] from total disappointment. Our haul may not be legendary, but it’ll be put to good use."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|regular.9",
+   "e": "The fog hung heavy as [we] searched the quarry, finding some decent ores and stone but no great treasures. "
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|regular.10",
+   "e": "The fog didn’t reveal any grand treasures, but [we] did recover some valuable stone and small veins of metal. It’s not the legend of riches [we] were hoping for, but it’s something to bring back."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|regular.11",
+   "e": "The quarry yielded some decent stone and a few veins of silver, but nothing to write home about. The fog kept things preserved, but not abundant. The magic didn’t create a fortune, but [we] made the most of it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|regular.12",
+   "e": "After wandering through the fog, [we] discovered some decent resources — a few veins of silver and usable stone. Not the fortune [we] dreamed of, but useful nonetheless. The fog, at least, helped preserve the quarry’s offerings."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|bad.0",
+   "e": "The quarry's magical mist clung with malevolent purpose, disorienting [us] as [we] searched. Unstable passages collapsed, nearly trapping [us] inside. [We] escaped with only meager scraps of stone and barely a hint of precious metal. The mystical fog preserved nothing but danger in this cursed place."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|bad.1",
+   "e": "Sweet-scented vapor masked the quarry's treacherous depths. Cave-ins forced hasty retreats as [we] sought resources within. [Our] minimal findings — poor-quality stone and negligible ore — hardly justified the risks [we] faced. The magical preservation these ruins supposedly enjoyed proved nothing but empty legend."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|bad.2",
+   "e": "The legendary quarry held only bitter disappointment. Magical fog obscured unstable passages that threatened to become our tomb. [We] salvaged little beyond basic stone fragments and a handful of tarnished metal flakes. Some mysteries of the pre-Burn world deserve to remain buried."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|bad.3",
+   "e": "The fog grew thick and malevolent, obscuring our path as [we] stumbled through unstable passages. [We] recovered little but broken tools and tarnished ore. The quarry’s magic preserved only disappointment."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|bad.4",
+   "e": "The quarry’s fog led [us] into dangerous, crumbling tunnels. [We] found no treasures, only a handful of scrap stone and rusted metal. The magic preserved only danger, not riches."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|bad.5",
+   "e": "The fog tricked [us] into searching treacherous paths. [We] returned with only a few chipped stones and tarnished ore. The quarry’s promises turned to dust, leaving only wasted effort behind."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|bad.6",
+   "e": "[We] fought against the thick fog, but the quarry had nothing to offer but broken stone and a few specks of tarnished metal. The fog preserved little but frustration and sore feet."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|bad.7",
+   "e": "The fog made navigation near impossible, and what little [we] found were shards of worthless stone and rusted fragments. The quarry offered only false hope."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|bad.8",
+   "e": "Cave-ins and unstable ground made the fog a deadly companion. [We] found only a handful of useless rock and a few flecks of tarnished metal. The quarry’s magic preserved only ruin."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|bad.9",
+   "e": "The fog misled [us] into dangerous areas of the quarry, where the only treasures were collapsed passages and shattered stone. No gold, no silver — just disappointment."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|bad.10",
+   "e": "The fog was no friend, guiding [us] into treacherous areas where only scrap stone and broken metal awaited. The quarry’s so-called treasures were just ruins in disguise."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|bad.11",
+   "e": "The quarry’s fog hid its true nature well. [We] returned with only a handful of debris and rusted metal. The magic of the place preserved nothing but our time wasted."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|bad.12",
+   "e": "The fog’s strange whispers led [us] down a path of ruin. [We] found no treasure, just collapsed tunnels and a few scraps of stone. The quarry’s secrets remain hidden — or forgotten."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|found_person.0",
+   "e": "During the exploration, [we] encountered a lone traveler named [NAME]. After a brief discussion, [he] revealed [himself] to be an experienced [PROFESSION]. [He] expressed interest in joining [us] for future mining expeditions."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|found_person.1",
+   "e": "At the quarry, [we] met a [PROFESSION] named [NAME]. Despite the eerie conditions, [he] was intrigued by the quarry’s potential and offered to join [our] team for future mining ventures."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-2|found_person.2",
+   "e": "While exploring the depths, [we] came across a skilled [PROFESSION] named [NAME]. [He] was fascinated by the quarry’s history and requested to join [our] efforts in future expeditions."
+  }
+ ]
+}

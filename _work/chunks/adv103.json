@@ -1,0 +1,230 @@
+{
+ "id": "adv103",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.10",
+   "e": "Crystalline spiders spun webs of solid light that could snare thoughts themselves. [We] watched memories being pulled into gleaming threads and ran before forgetting who [we] were."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.11",
+   "e": "Reversed fires froze instead of burned, creating ice so cold it felt molten against skin. [We] escaped with frostbite and hard-won respect for impossible dangers."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.12",
+   "e": "The investigation into strange phenomena nearly cost [us] [our] sanity. The anomalies proved far more dangerous than expected, with reality-warping effects that left several team members disoriented and confused. [We] retreated before worse harm could befall [us], learning that some mysteries are better left unexplored."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.13",
+   "e": "[Our] attempt to study the reported phenomena ended in disaster. The anomalies were not just strange but actively hostile, seeming to respond to [our] presence with increasing intensity. [We] barely escaped as the distortions threatened to trap [us] in impossible geometries."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.14",
+   "e": "The phenomena investigation was a catastrophic failure. What [we] found defied not just explanation but safety — the anomalies began affecting [our] equipment and people in dangerous ways. [We] lost valuable gear and nearly lost team members to effects [we] still don't understand."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.15",
+   "e": "The strange events turned hostile when [we] tried to study them. [We] fled as reality itself seemed to turn against [us]. Some knowledge comes at too high a price."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.16",
+   "e": "The phenomena were more dangerous than mysterious. [We] barely escaped with [our] lives as the anomalies grew more violent. [We] learned to stay away from such places."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.17",
+   "e": "What seemed like scientific opportunity became a nightmare. The phenomena fought back, and [we] retreated with nothing but terror and confusion."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.18",
+   "e": "The mysteries tried to make [us] part of them. [We] ran before they succeeded."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.19",
+   "e": "Investigated the impossible, nearly became impossible [ourselves]. Terrifying failure."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.20",
+   "e": "The phenomena studied [us] instead. [We] didn't like the results."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.21",
+   "e": "Some things are strange for good reason. [We] learned that the hard way."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.22",
+   "e": "The anomalies turned predatory. [We] barely escaped their embrace."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.23",
+   "e": "Reality got angry at [our] questions. [We] stopped asking."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.24",
+   "e": "Screaming winds stole [our] voices. [We] fled mute and terrified from the sound-hungry gales."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.25",
+   "e": "Living paintings reached out to drag [us] inside. [We] ran before becoming trapped art ourselves."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.26",
+   "e": "Mirrors showed [us] aging rapidly to death. [We] smashed them and fled from [our] reflected doom."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.27",
+   "e": "Phantom hands emerged from walls to clutch at [us]. [We] barely escaped their cold, desperate grasp."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.28",
+   "e": "Colors that don't exist burned [our] eyes. [We] stumbled away blind until normal sight returned."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.29",
+   "e": "Time flowed backwards, unmaking [our] memories. [We] retreated before forgetting [our] own names."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.30",
+   "e": "Gravity reversed and tried to fling [us] skyward. [We] clung to trees until the effect passed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.31",
+   "e": "Our shadows tried to strangle [us]. [We] fled into bright sunlight where they couldn't follow."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.32",
+   "e": "Phantom children sang lullabies that induced nightmares. [We] covered [our] ears and ran from their cursed melodies."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.33",
+   "e": "Ice-fire froze and burned simultaneously. [We] escaped with contradictory wounds that still ache."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.34",
+   "e": "Invisible thorns tore at [our] flesh. [We] fled bleeding from the unseen brambles."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.35",
+   "e": "Reality folded inward like closing books. [We] ran before being compressed between the pages."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.36",
+   "e": "A fog-born reflection begged for help — then screamed when [we] turned away. Its face was familiar."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.37",
+   "e": "Mist swallowed [our] shadows. They returned later... altered and wrong."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.38",
+   "e": "A tunnel stretched endlessly, then snapped back, breaking [our] sense of direction. I for one still feel lost."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.39",
+   "e": "Echoes mocked [us] in [our] own voices. One said it would take [our] place. We fled."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.40",
+   "e": "Mist turned solid underfoot, then vanished. One scout dropped and didn’t resurface."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.41",
+   "e": "A voice called each of [our] names in perfect imitation. No one dared answer back."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.42",
+   "e": "A mirror caught [our] reflections, then kept them. [We] moved, but they stayed behind."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.43",
+   "e": "Blood froze mid-vein when mist thickened. [We] barely escaped before breath turned to frost."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.44",
+   "e": "Every step felt heavier until one scout collapsed under unseen weight. We carried them home, silent."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.45",
+   "e": "A gust of mist peeled memories like bark. One of [us] forgot their own name."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.46",
+   "e": "The fog bled downward from the sky. It tasted of metal and regret. [We] refused to drink again."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.47",
+   "e": "A pit opened beneath [us], lined with teeth made of broken tools. So we turned around."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.48",
+   "e": "The fog clung to our skin, whispering names we hadn’t told anyone. One name wasn’t ours. Am I going insane?"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.49",
+   "e": "Something laughed when [we] turned back. None of us had made a sound."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.50",
+   "e": "A mirror cracked in a room with no walls. Our reflections kept walking."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.51",
+   "e": "Blood seeped from the stone underfoot. It wasn’t ours — at first."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.52",
+   "e": "The path back home circled twice before letting [us] go. One scout now walks in loops at night."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.53",
+   "e": "The mist blinked. When it opened again, one of [us] had aged a decade."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.54",
+   "e": "Rusted armor stood upright, filled with nothing. Still, it screamed when [we] touched it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.55",
+   "e": "Our footsteps echoed ahead of us. Then behind us. Then beside us."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.56",
+   "e": "Eyes blinked in the stone, then vanished. One of [us] hasn’t spoken since."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.57",
+   "e": "A rope bridge swayed, though there was no wind. Halfway across, it wept quietly."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.58",
+   "e": "A rat stared [us] down until we left. I think it had a tiny spear. We didn’t ask questions."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.59",
+   "e": "One of [us] waved at a shadow. It waved back, then slapped him. Not hard, just disrespectfully."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|found_person.0",
+   "e": "While tracing a rift echo, [we] found [NAME], a [PROFESSION] meditating at its epicenter. [He] claimed to have achieved partial attunement to the anomaly and offered to guide [us] through its patterns."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|found_person.1",
+   "e": "In a warped stretch of ruined ground, [we] stumbled upon [NAME], a disoriented [PROFESSION] who had been mapping the disturbances. [He] eagerly joined [our] team to continue the work with proper support."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|found_person.2",
+   "e": "Caught between overlapping time echoes, [NAME], a seasoned [PROFESSION], had been watching the distortion loops unfold. [He] emerged when [we] approached, ready to collaborate on decoding the event."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|found_person.3",
+   "e": "As shadows moved against the flow of light, [we] encountered [NAME], a [PROFESSION] who had survived on instinct and scattered notes. [He] saw [our] arrival as a sign and joined [us] without hesitation."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|found_person.4",
+   "e": "Deep in the anomaly’s spiral, [we] found [NAME], a [PROFESSION] who’d been studying the shifts alone for weeks. [He] considered [our] methods impressive and saw the potential in joining forces."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|found_person.5",
+   "e": "Within the soundless zone, [we] located [NAME], a [PROFESSION] conducting solitary experiments. Impressed by [our] resilience, [he] brought [his] instruments and observations to aid the cause."
+  }
+ ]
+}

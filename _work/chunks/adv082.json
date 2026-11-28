@@ -1,0 +1,82 @@
+{
+ "id": "adv082",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|good.5",
+   "e": "A fortunate rockslide had shielded an entire hillside from the Burn's fury. There, trees stood tall and proud, untouched by flame. [We] worked methodically, taking only what was needed while preserving the miracle grove. [Our] return causes celebration — prime timber enough for the winter and seeds that promise new beginnings."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|good.6",
+   "e": "The Burn hadn’t reached the submerged forest in the valley's swampland. Wading through murky waters, [we] harvested lumber preserved by nature's foresight. The waterlogged wood will require drying but promises superior quality. [Our] sodden clothes and leeches were small prices for such unexpected abundance."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|good.7",
+   "e": "In the shadow of the ancient cliffs, [we] discovered an isolated canyon where the Burn's fury had somehow missed. Trees stretched skyward, green and vibrant. [We] harvested with reverence, taking only fallen timber and leaving the living to repopulate. [Our] haul will sustain the settlement for seasons to come."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|good.8",
+   "e": "The underground root network had survived the Burn's wrath, giving rise to healthy saplings in a hidden valley. [We] selectively harvested, ensuring regrowth while securing valuable timber. [Our] return brings not just wood but hope — evidence that nature rebuilds even from devastation."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|good.9",
+   "e": "Wandering at the forest's edge, [we] spotted unnatural shapes among charred remains — a pre-Burn lumber stockpile, abandoned and forgotten. Partially protected by collapsed structures, much of the cut timber remained usable. [We] return with a bounty of pre-cut planks — a windfall that will accelerate reconstruction efforts tenfold."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|regular.0",
+   "e": "Wind whispered through the charred forest as [we] searched for anything worth salvaging. Even saplings have become precious. [Our] efforts yielded modest results — enough usable pieces to justify the journey, though far from abundant. The wood [we] gathered will serve immediate needs, but the scarcity grows more apparent with each passing season."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|regular.1",
+   "e": "The skeletal remains of once-towering trees stretched before [us] like grasping hands. Finding useful timber meant venturing deeper than before. [We] collected what [we] could from scattered patches. Not a bountiful harvest, but sufficient. [Our] haul is adequate — neither cause for celebration nor despair. It will serve our basic needs while [we] pray for new growth."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|regular.2",
+   "e": "Dawn revealed the true devastation of the forest — blackened trunks stretching to the horizon like monuments to what was lost. Small stands of timber dotted the wasteland, yielding steady but meager returns for our labor. The wood we've gathered will suffice for now, though it reminds [us] how the Burn has forever changed our relationship with the forest."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|regular.3",
+   "e": "The remains of a lightning-struck tree provided unexpected bounty — its core somehow spared from the Burn's touch. However, much of the surrounding woodland offered little beyond charcoal. [Our] haul balances precariously between success and failure — enough for repairs but not for new construction."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|regular.4",
+   "e": "A small copse of trees had partially survived, though twisted and stunted by the Burn's passing. [We] harvested what [we] could, separating usable timber from warped waste. [Our] return with half-filled carts provokes neither praise nor disappointment. The wood will serve, if used sparingly."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|regular.5",
+   "e": "Beneath the surface of a dried lakebed, [we] discovered preserved stumps and roots — not ideal building material but serviceable for crafting and fuel. The day's labor yielded adequate returns though nothing to inspire songs. [Our] realistic assessment: it will do, for now."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|regular.6",
+   "e": "The old orchard, half-consumed by the Burn, offered scattered treasures amid widespread devastation. Fruit trees, though dead, provided dense hardwood suitable for tools and small structures. [Our] modest harvest will sustain immediate needs while leaving future expeditions increasingly challenging."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|regular.7",
+   "e": "Scavenging through the remains of abandoned homesteads yielded weathered boards and broken furniture — hardly prime timber, but wood nonetheless. [Our] patchwork collection will require significant processing to become truly useful. Not failure, but certainly no triumph either."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|regular.8",
+   "e": "The forest floor, while stripped of living trees, offered unexpected bounty in exposed root systems preserved beneath the soil. Difficult to extract and irregular in shape, this wood requires additional labor to process. [Our] return with these gnarly treasures meets muted appreciation — better than nothing in these desperate times."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|regular.9",
+   "e": "A patch of woods had survived through chance — a sudden rainstorm during the Burn's height had spared it complete destruction. However, smoke damage and partial burning left much of the timber compromised. [Our] selective harvesting yields modest results — enough for urgent needs but little surplus for future projects."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|bad.0",
+   "e": "The forest is but memory now — a graveyard of charred stumps where life once flourished. [Our] task seemed hopeless from the start. Hours of searching yielded only a handful of twisted branches, barely worth the sweat expended to collect them. [We] return with pitifully little. The Burn's hunger was more thorough than [we] feared. Perhaps next time [we] should seek elsewhere."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|bad.1",
+   "e": "Brittle remnants crumbled at our touch as [we] searched the desolate woodland. The Burn's appetite had been voracious here. [Our] efforts were largely futile. What little [we] found was rotten or too damaged to serve any proper purpose. The meager scraps we've brought back mock our ambitions. [We] must face the truth: these woods are dying, perhaps already dead."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|bad.2",
+   "e": "Scorched earth crunched beneath our boots as [we] ventured into what maps still call a forest. Reality tells a different tale. Despite methodical searching, [we] found mere splinters where trees once stood. The Burn's devastation was absolute here. [Our] sacks hang limp with disappointment — a handful of sticks hardly worth the danger faced. [We] must look elsewhere or learn to build with stone."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-wood|bad.3",
+   "e": "The promising stand of timber marked on our map had become a mockery — blackened spears jutting from ash-covered ground. Hours of searching yielded a pathetic pile of twigs barely suitable for kindling. [Our] return with such meager findings prompted the carpenter to laugh until he realized [we] weren’t joking."
+  }
+ ]
+}

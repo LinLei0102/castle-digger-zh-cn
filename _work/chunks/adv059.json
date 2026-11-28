@@ -1,0 +1,190 @@
+{
+ "id": "adv059",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|good.13",
+   "e": "Behind a dusty wall, [we] found the guild’s forgotten tools and prime materials. It’s a game changer."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|good.14",
+   "e": "It wasn’t a myth. The workshops hid great treasures. Tools, fabric, and wood — just waiting for us."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|good.15",
+   "e": "The guild's loss is our gain. Perfectly preserved tools and fine materials, exactly what [we] needed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|regular.0",
+   "e": "The workshops yielded modest bounty after thorough searching. [We] recovered serviceable tools and a reasonable collection of materials from hidden corners. While not exceptional, these resources will aid our ongoing projects. Even modest finds sustain [us] in these desperate times."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|regular.1",
+   "e": "Careful exploration of the workshops uncovered scattered caches. The tools showed wear but remained functional, while fabric scraps and wood pieces will serve basic needs. [Our] haul proves adequate, if unexceptional — much like our fortunes since the Burn."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|regular.2",
+   "e": "The abandoned workshops offered neither abundant treasure nor complete disappointment. [We] gathered usable tools and moderate materials from various storerooms. These resources will support our crafting efforts, though they inspire no celebrations. [We] continue our measured survival."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|regular.3",
+   "e": "Not a fortune, but [we] found some decent tools and a few fabric scraps. The workshops yielded just enough to keep [us] going — a minor win in these times."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|regular.4",
+   "e": "[We] were hoping for more, but a handful of usable tools and wood scraps made their way into our packs. It’s nothing to celebrate, but it’ll do."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|regular.5",
+   "e": "The search through the workshops wasn’t a total waste. [We] found some decent tools, a few bits of fabric, and enough wood to build... well, something. No complaints, but no joy either."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|regular.6",
+   "e": "[We] didn’t find treasure, but some usable tools and wood scraps will keep [us] going."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|regular.7",
+   "e": "Not a jackpot, but some decent tools and fabric scraps to make it worth the search."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|regular.8",
+   "e": "A few good finds — tools and timber, but not the riches [we] were hoping for."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|regular.9",
+   "e": "It’s not much, but some useful tools and wood scraps will help. Barely worth the trip."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|regular.10",
+   "e": "Some functional tools and materials, but nothing to write home about. We’ll make do."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|regular.11",
+   "e": "A decent haul of tools and materials, though it’s nothing to get excited over."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|regular.12",
+   "e": "The workshops didn’t yield much, but [we] got enough to not feel completely empty-handed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|regular.13",
+   "e": "The hunt wasn’t fruitless, but a few tools and scraps is hardly a treasure trove."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|regular.14",
+   "e": "Not a loss, but not a victory. [We] found some useful tools and fabric, nothing more."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|regular.15",
+   "e": "[We] found the basics: usable tools and some scraps. Not a fortune, but enough to keep going."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|bad.0",
+   "e": "The workshops had been thoroughly picked clean before our arrival. [We] discovered only broken tool handles and rotted material scraps after exhaustive searching. [Our] disappointing haul barely justifies the energy expended."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|bad.1",
+   "e": "Collapsed roofs had exposed the workshops to elements and scavengers alike. Hours of digging yielded only rusted tool fragments and decayed textile remnants. [Our] futile effort brings home nothing of value — just another bitter reminder of the Burn's totality."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|bad.2",
+   "e": "The fabled workshops proved a cruel mirage. Previous looters had claimed anything worthwhile, leaving [us] with corroded metal bits and splintered wood scraps. Such meager findings mock our desperate hopes."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|bad.3",
+   "e": "Turns out, the workshops had been stripped clean by previous scavengers. [We] found only broken handles and soggy fabric scraps. Hardly worth the trip."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|bad.4",
+   "e": "After hours of digging through the ruins, all [we] got were rusted tools and warped wood. It was like looking for treasure in a junkyard, except the junk was even worse."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|bad.5",
+   "e": "The workshops were nothing but a mockery of treasure hunting. The only thing [we] found were rusted tools and half-eaten fabric. At least [we] got some exercise, I guess."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|bad.6",
+   "e": "The workshops were looted to the bone. [We] found a broken hammer, a soggy piece of cloth, and a whole lot of disappointment. This adventure could’ve used some better luck."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|bad.7",
+   "e": "What a letdown. All [we] found were remnants of tools that had no business being called tools and fabrics that wouldn’t make a decent rag. The workshops are officially a bust."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|bad.8",
+   "e": "The workshop yielded nothing but rust and broken dreams. Not a single useful item was found."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|bad.9",
+   "e": "Everything of value was long gone. [We] left with nothing but dust and disappointment."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|bad.10",
+   "e": "The workshops were completely gutted. All that’s left are broken tools and a whole lot of regret."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|bad.11",
+   "e": "The search was a waste. [We] found nothing but splintered wood and rusted metal. No treasures here."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|bad.12",
+   "e": "Nothing worth keeping. [We] searched for hours and came up with only junk."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|bad.13",
+   "e": "The workshops were a dead end. Rusty tools and ruined fabric were all [we] got."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|bad.14",
+   "e": "A complete bust. All [we] found were some useless scraps and a growing sense of defeat."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|bad.15",
+   "e": "[We] came, [we] searched, [we] found nothing. The workshops are completely picked clean."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|bad.16",
+   "e": "The workshops were stripped bare. No tools, no fabric, just a lot of broken junk."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|bad.17",
+   "e": "All that’s left are remnants. Old, broken tools and no treasures to speak of. Time wasted."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|found_person.0",
+   "e": "In one of the workshops, [we] discovered a lone [PROFESSION] named [NAME], who had been scavenging for supplies. [He] agreed to join [us], bringing valuable skills to [our] group."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|found_person.1",
+   "e": "While searching the workshops, [we] encountered a [PROFESSION] named [NAME]. [He] had been living off the remnants and was eager to join [us], hoping for better prospects."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|found_person.2",
+   "e": "Among the abandoned tools, [we] found a solitary figure named [NAME], a [PROFESSION] with a knack for repairs. [He] joined [us], adding his expertise to [our] team."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|found_person_multiple.0",
+   "e": "[We] stumbled upon a group of survivors in the workshops, scavenging for tools and materials. They decided to join [us], bringing their skills and knowledge to aid [our] cause."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|found_person_multiple.1",
+   "e": "In the workshops, [we] encountered several people who had been living off the scraps. After some discussion, they agreed to join [us], adding to [our] strength in numbers."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-abandoned-workshops-1|found_person_multiple.2",
+   "e": "[We] found a small group of people in the workshops, all skilled in various trades. They joined [us], hopeful for better opportunities and a safer future."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|preview",
+   "e": "Venture into the mist-shrouded remains of what was once a bustling market forum in the Free Cities of Liris. Devastated by the Great Burn, only a few pillars remain standing, possibly guarding forgotten treasures or dangerous secrets."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|names.0",
+   "e": "Explore the Forlorn Market"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|good.0",
+   "e": "The scorched pillars of the Forlorn Market jutted from the mist like blackened teeth. Beneath a half-melted statue, [we] discovered a merchant's vault the Great Burn had accidentally sealed. Inside lay textiles wrapped in protective oils, silver trinkets, and coins from across the realm. The merchant had prepared for disaster but never returned to claim his fortune."
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "id": "adv091",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|good.5",
+   "e": "The road was treacherous, but [we] kept watch over the merchant's caravan with careful eyes. He muttered more than once that he just needed to 'keep pushing east' — why, he never quite explained. When a group of raiders attempted to strike, [we] foiled their plans. By the end, the merchant handed [us] a flask of rare elixir, the kind found nowhere [we] could name."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|good.6",
+   "e": "The merchant's wares sparkled even in the shadow of the dead forests he swore he'd never seen before, despite claiming to have traveled through them for weeks. [We] guarded him through cursed lands where danger lurked at every corner. Once [we] reached safety, he rewarded [us] with arcane brews and vials of rare elixirs."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|good.7",
+   "e": "The merchant's goods were safe, and our blades sharper still. He rewarded [us] with vials of elixir and a smile, both rare in these times — and neither of us any closer to figuring out where his road had truly begun."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|good.8",
+   "e": "Through storm and ruin, [we] led the merchant safely, past landmarks that shouldn't have lined up the way they did. His gratitude came in the form of potions, worth more than gold in this desolate land."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|good.9",
+   "e": "Bandits came, but they left empty-handed. The merchant, ever grateful, handed [us] a flask of rare brew — one sip was worth the entire journey, and worth not asking again where he'd come from."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|good.10",
+   "e": "The merchant’s goods were safe, and our blades sharper still. He rewarded [us] with vials of elixir and a smile, both rare in these times."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|good.11",
+   "e": "Through storm and ruin, [we] led the merchant safely. His gratitude came in the form of potions, worth more than gold in this desolate land."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|good.12",
+   "e": "Bandits came, but they left empty-handed. The merchant, ever grateful, handed [us] a flask of rare brew—one sip was worth the entire journey."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|good.13",
+   "e": "A dangerous pass, but [we] saw it through. The merchant, in his relief, gifted [us] with alchemical wonders. A fair trade for our sword’s edge."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|good.14",
+   "e": "Raiders tried their luck, but [we] turned them back. For our troubles, the merchant offered potions that might just keep [us] alive a little longer."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|good.15",
+   "e": "The merchant’s cargo stayed untouched, and in return, [we] were rewarded with the finest elixirs. Sometimes, patience and steel are all you need."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|good.16",
+   "e": "[We] kept the merchant’s treasures safe, and he rewarded [us] with potions that sparkled like hope itself."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|good.17",
+   "e": "Through cursed lands, [we] guided the merchant. He gave [us] vials of enchanted brews, a fitting reward for our skill in protecting him."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|good.18",
+   "e": "The road was quiet, but [we] stayed vigilant. The merchant handed [us] vials of strange potions as thanks—strange, but valuable."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|good.19",
+   "e": "Raids avoided, paths clear. The merchant’s gratitude was a chest full of potions and promises of future trade."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|regular.0",
+   "e": "The merchant eyed the ash-choked road warily as [we] set forth, admitting with a shrug that he couldn't quite place how this road connected to anywhere he remembered. [Our] journey proved uneventful though taxing. [We] delivered him safely, earning a modest selection of potions for our efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|regular.1",
+   "e": "[We] departed at first light, the merchant checking his precious cargo obsessively and dodging every question about where he'd started from. The path proved difficult but mostly safe. Upon arrival, he offered humble thanks and a few useful elixirs."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|regular.2",
+   "e": "The merchant's wares clinked softly as [we] navigated a route that seemed, more than once, to pass the same landmark twice. Though weary from constant watchfulness, [we] encountered no significant threats. [Our] arrival brought visible relief to the merchant, who provided a small assortment of potions in appreciation."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|regular.3",
+   "e": "The merchant's route was plagued with obstacles, none significant enough to threaten our progress, and none of which he could explain having crossed before. [We] escorted him through ash-choked roads, keeping the caravan safe. The merchant's gratitude came in the form of a modest collection of potions."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|regular.4",
+   "e": "The road was quiet, save for the occasional rustling of ruined trees the merchant swore looked nothing like the ones he remembered passing an hour before. Nothing more dangerous than wild dogs appeared. Upon reaching the destination, he presented [us] with a few vials of potion — enough to soothe the aches of the journey, not enough to celebrate."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|regular.5",
+   "e": "The path was rough, but the merchant's goods remained untouched. Our vigilance ensured a relatively uneventful journey, though the merchant's mood stayed tense, and he never did settle on a straight answer about his origins. His reward was a handful of potions, modest yet functional."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|regular.6",
+   "e": "The journey was long, the merchant cautious, and the question of where he'd actually come from left unanswered as usual. In the end, [we] received a few potions — not much, but it's something."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|regular.7",
+   "e": "The road was calm enough. The merchant gave [us] a small gift, though it was hardly a fortune, and no clearer account of his travels than when [we] started."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|regular.8",
+   "e": "Not much danger, not much reward. The merchant offered a few potions—sufficient for our efforts, but no more."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|regular.9",
+   "e": "A safe journey, though not without its tedium. The merchant was kind, if frugal with his reward."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|regular.10",
+   "e": "Through silence and ash, [we] guided him. He handed [us] a few potions, just enough to keep [us] moving forward."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|regular.11",
+   "e": "The merchant’s goods arrived unharmed, but the reward was... modest. Still, a little magic goes a long way."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|regular.12",
+   "e": "[We] kept the road clear, and the merchant was grateful enough. A small reward—better than none."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|bad.0",
+   "e": "The merchant's optimism faded with each mile of our ill-fated journey down a road he'd claimed, unconvincingly, to know well. Ambushers struck from mist-shrouded ruins, claiming several precious vials despite our defense. [We] delivered him safely, but his losses left only the meagerest payment."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|bad.1",
+   "e": "A dark omen shadowed our departure as toxic rain pelted the merchant's fragile goods. Disaster struck when shadow-creatures attacked near a burned forest that, by his own admission, he didn't remember passing on the way in. The merchant's disappointment manifested in minimal compensation upon arrival."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|bad.2",
+   "e": "The merchant's precious cargo suffered greatly during our journey. First came the acid storm, then marauders who stole several valuable potions. He couldn't say why the road out was so much longer than the one that had somehow brought him here. Though he survived, his grim expression matched the paltry reward he could spare."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|bad.3",
+   "e": "Despite our best efforts, the merchant's goods suffered during our journey. A swarm of bandits struck as [we] crossed a ridge that didn't match any of his own descriptions of the route. The merchant's face was grim, and his reward was scarcely enough to cover our efforts."
+  }
+ ]
+}

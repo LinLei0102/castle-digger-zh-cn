@@ -1,0 +1,546 @@
+{
+ "id": "short020",
+ "cat": "short",
+ "units": [
+  {
+   "k": "PrefabPersons|person-female.json|female-106|flavorText",
+   "e": "A steady fletcher who crafted arrows for hunters and soldiers. Her arrows now pierce things that shouldn’t still move."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-107|name",
+   "e": "Ysmay"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-107|profession",
+   "e": "Soap Boiler"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-107|flavorText",
+   "e": "A resourceful soap boiler who rendered fat into cleansing bars. Now that the world reeks of ash and death she made cleanliness her calling."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-108|name",
+   "e": "Zephyra"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-108|profession",
+   "e": "Confectioner"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-108|flavorText",
+   "e": "A sweet confectioner who created delicate pastries and treats. She still craves fine foods despite the world’s ruin."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-109|name",
+   "e": "Ermengarde"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-109|profession",
+   "e": "Tapestry Weaver"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-109|flavorText",
+   "e": "A visionary tapestry weaver who wove prophecies into cloth. Every thread told of fire and ash, though none believed her warnings."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-110|name",
+   "e": "Godiva"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-110|profession",
+   "e": "Pilgrim"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-110|flavorText",
+   "e": "A devout pilgrim who walked sacred roads barefoot for penance. She counts her steps aloud obsessively, believing numbers are prayers the gods still hear."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-111|name",
+   "e": "Helewisa"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-111|profession",
+   "e": "Ink Maker"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-111|flavorText",
+   "e": "A meticulous ink maker who mixed pigments with her own tears for \"true black\". She claims sorrow makes the finest writing fluid."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-112|name",
+   "e": "Gisela"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-112|profession",
+   "e": "Combmaker"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-112|flavorText",
+   "e": "A careful combmaker who carved grooming tools from bone and horn. She whispers the names of the dead into each tooth she cuts."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-113|name",
+   "e": "Imma"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-113|profession",
+   "e": "Dairymaid"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-113|flavorText",
+   "e": "A devoted dairymaid who churned butter in perfect rhythm. She still hums the old milking songs whenever she is working."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-114|name",
+   "e": "Cordula"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-114|profession",
+   "e": "Peddler"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-114|flavorText",
+   "e": "A shrewd peddler who never forgot a single price from her traveling days. She recites old market rates like prayers, haggling with memories."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-115|name",
+   "e": "Roswitha"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-115|profession",
+   "e": "Servant"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-115|flavorText",
+   "e": "An educated servant who polished silver until it gleamed like mirrors. She still buffs any metal surface obsessively, searching for her reflection in a broken world."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-116|name",
+   "e": "Fastrada"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-116|profession",
+   "e": "Servant"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-116|flavorText",
+   "e": "A diligent servant who folded linens into perfect squares each dawn. She creases and refolds the same rags endlessly, finding comfort in precise corners."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-117|name",
+   "e": "Liutgard"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-117|profession",
+   "e": "Poet"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-117|flavorText",
+   "e": "A gifted poet who carved verses into her own arms when parchment ran out. She reads her skin like scripture, reciting pain as poetry."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-118|name",
+   "e": "Sieglinde"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-118|profession",
+   "e": "Apothecary"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-118|flavorText",
+   "e": "A wise apothecary who tastes every remedy before dispensing it. Her tongue has turned black from sampling poisons, but she claims it helps her diagnose."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-119|name",
+   "e": "Engelberga"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-119|profession",
+   "e": "Librarian"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-119|flavorText",
+   "e": "A devoted librarian who memorized entire books before they burned. She recites random pages aloud to prevent the words from dying in her mind."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-120|name",
+   "e": "Hildegunde"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-120|profession",
+   "e": "Farmwoman"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-120|flavorText",
+   "e": "A simple farmwoman who plants seeds in her pockets and forgets them. Sprouts peek from her clothes like tiny green hopes."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-121|name",
+   "e": "Barbara"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-121|profession",
+   "e": "Farmwoman"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-121|flavorText",
+   "e": "A humble farmwoman who talks to earthworms as old friends. She claims they whisper secrets about which soil might still grow food."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-122|name",
+   "e": "Oda"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-122|profession",
+   "e": "Bone Carver"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-122|flavorText",
+   "e": "A friendly bone carver who crafts intricate trinkets from animal remains. Her lunatic ramblings irritate everyone around her, though."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-123|name",
+   "e": "Radegunde"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-123|profession",
+   "e": "Farmwoman"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-123|flavorText",
+   "e": "A sturdy farmwoman who hoards every bent nail and broken wheel. She builds useless contraptions, convinced one will restore the world."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-124|name",
+   "e": "Mathilde"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-124|profession",
+   "e": "Spinner"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-124|flavorText",
+   "e": "Mathilde ran the village gossip network from her spinning wheel, trading secrets for wool. She once caused three broken betrothals with a single afternoon of weaving."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-125|name",
+   "e": "Jordana"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-125|profession",
+   "e": "Farmwoman"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-125|flavorText",
+   "e": "Jordana stockpiled enough grain to feed her village through seven lean winters. Neighbors thought she was mad until the drought came and she became their savior."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-1|name",
+   "e": "Kim"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-1|profession",
+   "e": "Peddler"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-1|flavorText",
+   "e": "A wandering peddler who hauled trinkets and tools between distant villages. He hawks rusty nails like they’re precious gems."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-2|name",
+   "e": "Alaric"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-2|profession",
+   "e": "Steward"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-2|flavorText",
+   "e": "A shrewd steward who managed noble estates with careful accounting. His negotiating skills secure scraps in a world of nothing."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-3|name",
+   "e": "Cassian"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-3|profession",
+   "e": "Stonemason"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-3|flavorText",
+   "e": "A melancholy stonemason who carved cathedrals that touched the heavens. He builds tombs now, since no one constructs for the future."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-4|name",
+   "e": "Bartholomew"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-4|profession",
+   "e": "Miller"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-4|flavorText",
+   "e": "A steady miller who ground grain between massive stone wheels. He grinds whatever kernels survive into flour gray as ash."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-5|name",
+   "e": "Arne"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-5|profession",
+   "e": "Merchant"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-5|flavorText",
+   "e": "A seasoned merchant who led trading caravans across treacherous roads. He still seeks profit in a world where coins mean nothing."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-6|name",
+   "e": "Zemislav"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-6|profession",
+   "e": "Scout"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-6|flavorText",
+   "e": "A keen-eyed scout who tracked paths through wilderness and enemy territory. He maps the wasteland’s new and terrible geography."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-7|name",
+   "e": "Mauritius"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-7|profession",
+   "e": "Architect"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-7|flavorText",
+   "e": "A brilliant architect who designed palaces and soaring bridges. His blueprints now sketch shelters from the endless rain of ash."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-8|name",
+   "e": "Gomes"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-8|profession",
+   "e": "Boatman"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-8|flavorText",
+   "e": "A sturdy boatman. You are unsure of what to do with him, as you don’t own any boats."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-9|name",
+   "e": "Gerold"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-9|profession",
+   "e": "Distiller"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-9|flavorText",
+   "e": "A skilled distiller who brewed spirits from grain and fruit. His bottles now hold liquid that burns away memory and pain."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-10|name",
+   "e": "Gregory"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-10|profession",
+   "e": "Confectionist"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-10|flavorText",
+   "e": "A gentle confectionist who crafted delicate sweets and pastries. He mourns a world where sugar and joy have both vanished."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-11|name",
+   "e": "Reinhardt"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-11|profession",
+   "e": "Blacksmith"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-11|flavorText",
+   "e": "A powerful blacksmith who forged swords and horseshoes at his roaring forge. His hammer shapes tools for a world breaking apart."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-12|name",
+   "e": "Marquard"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-12|profession",
+   "e": "Chaplain"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-12|flavorText",
+   "e": "A devoted chaplain who tended souls and performed sacred rites. He stands up for others but questions why the gods stayed silent."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-13|name",
+   "e": "Emmeric"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-13|profession",
+   "e": "Tailor"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-13|flavorText",
+   "e": "A precise tailor who stitched fine garments for wealthy clients. He only abandons his needle when hunger gnaws his empty belly."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-14|name",
+   "e": "Erik"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-14|profession",
+   "e": "Falconer"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-14|flavorText",
+   "e": "A patient falconer who trained hunting birds with gentle expertise. His hawks died screaming when the great burn came, and he survived."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-15|name",
+   "e": "Hawk"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-15|profession",
+   "e": "Friar"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-15|flavorText",
+   "e": "A melancholy friar who served the poor and tended monastery gardens. His education can’t explain why heaven allowed this hell."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-16|name",
+   "e": "Asmi"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-16|profession",
+   "e": "Physician"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-16|flavorText",
+   "e": "A learned physician who healed the sick with herbs and surgery. He demands payment and food though few can afford either."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-17|name",
+   "e": "Baldwin"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-17|profession",
+   "e": "Fletcher"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-17|flavorText",
+   "e": "A careful fletcher who crafted arrows with perfect balance and keen points. His shafts now hunt the few animals left alive."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-18|name",
+   "e": "Ulrich"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-18|profession",
+   "e": "Miner"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-18|flavorText",
+   "e": "A strong miner who dug coal and ore from deep underground shafts. He likes to tunnel deeper and deeper seeking anything of value."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-19|name",
+   "e": "Konrad"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-19|profession",
+   "e": "Farrier"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-19|flavorText",
+   "e": "A skilled farrier who shod horses with iron shoes and gentle hands. He traded his last horse for metal to keep working, unable to reason."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-20|name",
+   "e": "Robin"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-20|profession",
+   "e": "Candlemaker"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-20|flavorText",
+   "e": "A methodical candlemaker who dipped wicks in tallow to bring light. His candles burn in a world grown permanently dim."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-21|name",
+   "e": "Ulbert"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-21|profession",
+   "e": "Herbalist"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-21|flavorText",
+   "e": "A learned herbalist who gathered healing plants from field and forest. His knowledge finds medicine in the poisoned, twisted roots."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-22|name",
+   "e": "Gustav"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-22|profession",
+   "e": "Appraiser"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-22|flavorText",
+   "e": "An educated appraiser who valued gems and antiques with expert eyes."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-23|name",
+   "e": "Ferdinand"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-23|profession",
+   "e": "Cooper"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-23|flavorText",
+   "e": "A sturdy cooper who shaped barrel staves with precise cuts. That’s really all one can say about him."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-24|name",
+   "e": "Hugo"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-24|profession",
+   "e": "Dyer"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-24|flavorText",
+   "e": "A patient dyer who stained cloth in brilliant reds and royal blues. Now he works with colors drawn from ash and rust and bone."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-25|name",
+   "e": "Rutger"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-25|profession",
+   "e": "Innkeeper"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-25|flavorText",
+   "e": "A melancholy innkeeper who welcomed travelers with warm beds and hearty meals. His empty inn now echoes with ghostly laughter, so he rather stays here."
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-26|name",
+   "e": "Oswald"
+  },
+  {
+   "k": "PrefabPersons|person-male.json|male-26|profession",
+   "e": "Apiarist"
+  }
+ ]
+}

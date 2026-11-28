@@ -1,0 +1,174 @@
+{
+ "id": "adv064",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|bad.3",
+   "e": "Blinding fog transformed the ruins into a labyrinth of false promises. The survivors [we] discovered after exhausting hours were in pitiful condition. Their injuries matched their broken spirits. They offered token gifts with trembling hands, but their eyes revealed the truth — they had already abandoned hope for this land."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|bad.4",
+   "e": "The search through impenetrable fog led [us] astray countless times. When [we] finally located survivors, [we] found them diminished by hardship. They accepted [our] help with resigned nods rather than gratitude. Most confessed plans to seek fortune elsewhere, seeing nothing worth salvaging in these cursed ruins. Their paltry offerings reflected their dwindling faith."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|bad.5",
+   "e": "The fog seemed to laugh as it led [us] in circles through the devastation. [We] eventually found survivors, but too late to prevent their suffering. Injuries and despair had left their mark. They barely acknowledged [our] efforts, lost in their own misery. The few who spoke expressed only desire to leave this place of memories and ghosts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|bad.6",
+   "e": "Survivors limped forward, eyes dull. Their gifts were apologies in disguise."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|bad.7",
+   "e": "The fog had broken them. [We] received little but silence and sorrow."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|bad.8",
+   "e": "They barely spoke, barely stood. Their offerings were fragments of a broken past."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|bad.9",
+   "e": "Hope had already fled. They followed, but looked only backwards."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|bad.10",
+   "e": "Their wounds spoke louder than thanks. [We] took what little they could spare."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|bad.11",
+   "e": "Found not hope, but ruin in human form. Their hands shook as they gave."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|found_person.0",
+   "e": "After the search, a lone survivor emerged from the fog. Introducing [himself] as [NAME], a [PROFESSION], [he] asked to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|found_person.1",
+   "e": "Amidst the ruins, a person named [NAME] approached [us]. After a conversation, [we] persuaded [him] to join [our group]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|found_person.2",
+   "e": "A [PROFESSION] named [NAME] had been observing [us]. As [we] were about to leave, [he] approached and offered to join [our] cause."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|found_person.3",
+   "e": "While exploring the ruins, [we] encountered [NAME], a [PROFESSION]. After speaking with [him], [he] expressed a desire to join [our] mission."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|found_person.4",
+   "e": "In the midst of the fog, [NAME], a [PROFESSION], approached [us]. After a discussion, [he] asked to join [our] efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|found_person.5",
+   "e": "As [we] wrapped up [our] search, [NAME], a [PROFESSION], emerged from the fog and requested to join [our] team after learning about [our] mission."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|found_person.6",
+   "e": "[NAME], a lone [PROFESSION], emerged from the mist and offered [his] service."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|found_person.7",
+   "e": "[NAME], a [PROFESSION], stepped forth and swore loyalty without hesitation."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|found_person.8",
+   "e": "Silent until the end, [NAME] approached and asked to join [our] cause."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|found_person.9",
+   "e": "As the fog cleared, [NAME] stood waiting. A [PROFESSION] seeking purpose."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|found_person.10",
+   "e": "[NAME], hardened by solitude, requested a place among [us]. [We] agreed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|found_person.11",
+   "e": "[NAME], a watchful [PROFESSION], emerged with quiet resolve and joined [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|found_person_multiple.0",
+   "e": "As [we] were about to leave, another small group of survivors emerged from the fog. After talking for a while, some asked if they could join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|found_person_multiple.1",
+   "e": "Just as [we] [were] preparing to depart, a group of survivors approached [us]. After some discussion, several expressed interest in joining [our] efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|found_person_multiple.2",
+   "e": "Near the end of [our] search, a group of individuals appeared through the fog. After a conversation, some of them asked if they could join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|found_person_multiple.3",
+   "e": "As [we] were finishing up, a group of people emerged from the fog and expressed a desire to join [us] after hearing about [our] mission."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|found_person_multiple.4",
+   "e": "While concluding the search, a group of survivors approached [us]. After talking, a few of them requested to join [our] cause."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-1|found_person_multiple.5",
+   "e": "Just as [we] were about to leave, a small group of people came forward from the fog and asked to join [us] after learning about [our] efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|preview",
+   "e": "Search the castle ruins for stone and scrap metal. You might even find more survivors."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|names.0",
+   "e": "Search the Ruins"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|names.1",
+   "e": "Rummage the Old Ruins"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|good.0",
+   "e": "Wisps of blue mist curled around ancient stones as [we] entered the decaying castle. The crumbling walls held surprising treasures — well-preserved stone blocks and salvageable iron pieces hidden among the rubble. A rare stroke of luck! These materials will significantly boost our rebuilding efforts, offering hope amid the desolation."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|good.1",
+   "e": "Pushing through the castle's shattered gate, [we] faced walls of eerie fog that danced between fallen towers. Beneath layers of debris lay a cache of quality iron ore and pristine stone blocks. Sometimes ruins hide the best surprises — these materials will be invaluable for repairs. The Great Burn couldn’t destroy everything after all."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|good.2",
+   "e": "The castle's remains loomed like a jagged monument to what was lost. Magical mist clung to every surface as [we] navigated the labyrinth of destruction. [Our] persistence paid off with a bounty of intact stone and valuable metal scraps. The haul gives our restoration efforts a fighting chance — perhaps the old world isn’t completely beyond recovery."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|good.3",
+   "e": "The fog curled lazily over the shattered ramparts as [we] uncovered a collapsed storeroom — somehow untouched by scavengers. Inside: cut stone stacked like forgotten treasure, and iron bars untouched by rust. A true blessing from the ruins."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|good.4",
+   "e": "Hidden beneath a tangle of scorched ivy and shattered masonry, [we] found a builder’s cache — chisels, refined blocks, and metal fittings. Whoever left them didn’t come back. Their loss, our gain."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|good.5",
+   "e": "The castle’s bones still remembered purpose. In its cellar, buried beneath centuries of collapse, [we] found stone blocks precisely cut and ready to move. The fog parted just long enough to guide our way."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|good.6",
+   "e": "Fog shimmered strangely as [we] entered a ruined chapel. Beneath the altar, bundled in oilcloth and hope, were iron rods and quarried stone — clearly set aside for rebuilding before the end. We’ll finish what they could not."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|good.7",
+   "e": "Every step through the castle groaned with memory. In a forgotten turret [we] found stonemason’s tools and fine ashlar, untouched. The mist watched but did not stop us."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|good.8",
+   "e": "The ruins yielded not only stone and iron, but dignity. Some chambers had collapsed just right to protect their contents. For once, the past was generous."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|good.9",
+   "e": "[We] found a collapsed granary repurposed as a storeroom — crates of salvageable tools, some high-quality stone, even a few intact iron chains. The Great Burn missed a spot."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|good.10",
+   "e": "Just when [we] were ready to give up, one toppled column gave way to a vault of construction stockpiles. Seems someone once meant to rebuild. [We] will take up their task."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|good.11",
+   "e": "A scorched spiral stair led to a hidden sublevel. Inside, still wrapped in waxed cloth, were bundles of carved blocks and carefully sorted metal parts. Not forgotten — simply waiting."
+  }
+ ]
+}

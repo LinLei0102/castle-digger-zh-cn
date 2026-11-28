@@ -1,0 +1,558 @@
+{
+ "id": "ui001",
+ "cat": "ui",
+ "units": [
+  {
+   "k": "L|game.adventure.long.tooltip",
+   "e": "Instruct your people to search every nook and cranny. Takes 4x longer but yields 2x the loot. Instead of {minutes} minutes this will take {longMinutes} minutes.<br/><br/><span class=\"less-important\">Enable this if you prefer a more idle playstyle.</span>"
+  },
+  {
+   "k": "L|game.adventure.long.lockedTooltip",
+   "e": "Unlocks once you reach a population of {icon}"
+  },
+  {
+   "k": "L|game.adventure.money.lockedTooltip",
+   "e": "Unlocks once you amass more than {icon}"
+  },
+  {
+   "k": "L|game.adventure.rations.lockedTooltip",
+   "e": "Unlocks once you acquire {icon}"
+  },
+  {
+   "k": "L|game.wound.hospital.none",
+   "e": "You have no hospital. This is weird? Maybe you constructed it before this tooltip was added."
+  },
+  {
+   "k": "L|game.wound.hospital.waiting",
+   "e": "No wounded people. Waiting."
+  },
+  {
+   "k": "L|game.wound.hospital.needTextiles.one",
+   "e": "Need {count} textile per healing attempt."
+  },
+  {
+   "k": "L|game.wound.hospital.chance",
+   "e": "Now healing. Chance: {chance}%"
+  },
+  {
+   "k": "L|game.visitor.hall.waiting",
+   "e": "Waiting for visitor"
+  },
+  {
+   "k": "L|game.visitor.hall.visiting",
+   "e": "{name} is visiting. Time left: {seconds}s"
+  },
+  {
+   "k": "L|game.visitor.hall.waitingAudience",
+   "e": "{name} is waiting for an audience."
+  },
+  {
+   "k": "L|game.reward.hidden",
+   "e": "Hidden"
+  },
+  {
+   "k": "L|game.reward.aStatusEffect",
+   "e": "a status effect"
+  },
+  {
+   "k": "L|game.reward.mindAltering",
+   "e": "Mind-altering"
+  },
+  {
+   "k": "L|game.reward.skillImproved",
+   "e": "<em>{skill}</em> improved for {person}"
+  },
+  {
+   "k": "L|game.reward.traitGained",
+   "e": "<em>{trait}</em> trait gained by {person}"
+  },
+  {
+   "k": "L|game.reward.traitLost",
+   "e": "{person} lost the trait <em>{trait}</em>"
+  },
+  {
+   "k": "L|game.reward.buffGainedWithContent",
+   "e": "<em>{person} {content}</em>"
+  },
+  {
+   "k": "L|game.reward.buffGained",
+   "e": "<em>{person}</em> gained <em>{buff}</em>"
+  },
+  {
+   "k": "L|game.reward.buffRemovedWithContent",
+   "e": "<em>{person} {content}</em>"
+  },
+  {
+   "k": "L|game.reward.buffRemoved",
+   "e": "<em>{person}</em> lost <em>{buff}</em>"
+  },
+  {
+   "k": "L|game.reward.buildingUnlocked",
+   "e": "Unlocked blueprint for <em>{building}</em>"
+  },
+  {
+   "k": "L|game.reward.person",
+   "e": "New Subject: <em>{person}</em>"
+  },
+  {
+   "k": "L|game.reward.personUndead",
+   "e": "<em>New Subject?</em>"
+  },
+  {
+   "k": "L|game.reward.visitor",
+   "e": "New visitor <em>{visitor}</em> unlocked ({profession}). They will randomly visit from now on."
+  },
+  {
+   "k": "L|game.reward.innovationBuilding",
+   "e": "New innovation <em>{innovation}</em> for <em>{building}</em> discovered"
+  },
+  {
+   "k": "L|game.reward.innovation",
+   "e": "New innovation <em>{innovation}</em> discovered ({category})"
+  },
+  {
+   "k": "L|game.resource.accounting.payday",
+   "e": "<div class='accounting'><span class=\"heading\">Last payday:</span><span class='accounting-item negative'>{total} denar in wages</span><span class='accounting-item positive'>-{rent} deducted for rent</span><span class='accounting-item total'>=${wage} denar demanded</span><span class='note'>{note}</span></div>"
+  },
+  {
+   "k": "L|game.resource.accounting.paid",
+   "e": "(Wages were paid in full)"
+  },
+  {
+   "k": "L|game.resource.accounting.unpaid",
+   "e": "(Wages were not paid)"
+  },
+  {
+   "k": "L|game.resource.food.consumption.one",
+   "e": "<div class='accounting'><span class=\"heading\">Daily food consumption:</span><span class='accounting-item negative'>{count} food ration</span><span class='note'>{note}</span></div>"
+  },
+  {
+   "k": "L|game.resource.food.everyone",
+   "e": "(Everyone got their fill)"
+  },
+  {
+   "k": "L|game.resource.food.hungry",
+   "e": "(Some had to go hungry)"
+  },
+  {
+   "k": "L|game.construction.speed",
+   "e": "{percent}% Speed"
+  },
+  {
+   "k": "L|game.production.efficiency",
+   "e": "{percent}% production efficiency"
+  },
+  {
+   "k": "L|game.production.missingRequiredBuilding",
+   "e": "Missing required building"
+  },
+  {
+   "k": "L|game.production.notEnoughResource",
+   "e": "Not enough {resource}"
+  },
+  {
+   "k": "L|game.production.fullStorage",
+   "e": "Full storage"
+  },
+  {
+   "k": "L|game.production.indicatorFull",
+   "e": "(full)"
+  },
+  {
+   "k": "L|game.production.changeTooltip",
+   "e": "Change production:<br/>{description}"
+  },
+  {
+   "k": "L|game.production.change",
+   "e": "Change production"
+  },
+  {
+   "k": "L|game.building.school.timeLeft",
+   "e": "Time left: {seconds}s"
+  },
+  {
+   "k": "L|game.building.school.assignMasterStudent",
+   "e": "Assign at least one master and student"
+  },
+  {
+   "k": "L|game.building.school.notAffordable",
+   "e": "Lesson not affordable"
+  },
+  {
+   "k": "L|game.building.school.ready",
+   "e": "Ready"
+  },
+  {
+   "k": "L|game.building.school.cannotTrainFurther",
+   "e": "{master} cannot train {student} any further"
+  },
+  {
+   "k": "L|game.building.school.teach",
+   "e": "Teach"
+  },
+  {
+   "k": "L|game.building.school.abortTooltip",
+   "e": "Abort. Money will be refunded."
+  },
+  {
+   "k": "L|game.building.selfReplacement.blocked",
+   "e": "Target area blocked"
+  },
+  {
+   "k": "L|game.building.selfReplacement.working",
+   "e": "Currently working"
+  },
+  {
+   "k": "L|game.excavation.notReachable",
+   "e": "Currently not reachable. "
+  },
+  {
+   "k": "L|game.building.constructionName.collectingMushrooms",
+   "e": "Collecting mushrooms"
+  },
+  {
+   "k": "L|game.building.constructionName.miningCoal",
+   "e": "Mining coal"
+  },
+  {
+   "k": "L|game.building.constructionName.miningIronOre",
+   "e": "Mining iron ore"
+  },
+  {
+   "k": "L|game.building.constructionName.miningSilverOre",
+   "e": "Mining silver ore"
+  },
+  {
+   "k": "L|game.building.constructionName.miningGoldOre",
+   "e": "Mining gold ore"
+  },
+  {
+   "k": "L|game.building.constructionName.exploring",
+   "e": "Exploring"
+  },
+  {
+   "k": "L|game.building.visitors.talk",
+   "e": "Talk to visitor"
+  },
+  {
+   "k": "L|game.building.visitors.dismissTooltip",
+   "e": "Send the visitor away"
+  },
+  {
+   "k": "L|game.building.abortConstructionTooltip",
+   "e": "Abort construction"
+  },
+  {
+   "k": "L|game.building.nexus.joinDiscord",
+   "e": "Join us on discord"
+  },
+  {
+   "k": "L|game.building.nexus.activate",
+   "e": "Activate the Nexus"
+  },
+  {
+   "k": "L|game.building.nameProgress",
+   "e": "{name}: {percent}%"
+  },
+  {
+   "k": "L|game.grid.depthTooltip",
+   "e": "Depth {depth}.\nDigging here takes {digging}× as long.\nConstruction takes {construction}× as long.\nRocks and ores are {richness}× richer."
+  },
+  {
+   "k": "L|game.grid.depthTitle",
+   "e": "Depth {depth}"
+  },
+  {
+   "k": "L|game.inventory.free",
+   "e": "free"
+  },
+  {
+   "k": "L|game.inventory.uniqueSuffix",
+   "e": "&nbsp;x1"
+  },
+  {
+   "k": "L|game.move.lockedTooltip",
+   "e": "Unlocked after discovering 5 world regions."
+  },
+  {
+   "k": "L|game.move.unlockedTooltip",
+   "e": "Move buildings to new positions."
+  },
+  {
+   "k": "L|game.move.underConstruction",
+   "e": "currently under construction"
+  },
+  {
+   "k": "L|game.move.budgetEmpty",
+   "e": "Construction time budget: no buildings moved"
+  },
+  {
+   "k": "L|game.move.budget",
+   "e": "Construction time budget: {old} vs. {new}<br/> Moved buildings start at {percent}% progress."
+  },
+  {
+   "k": "L|game.overworld.stageLabel",
+   "e": "Stage {current} of {total}"
+  },
+  {
+   "k": "L|game.overworld.requirements.subjects.one",
+   "e": "{count} subject"
+  },
+  {
+   "k": "L|game.overworld.requirements.and",
+   "e": " and "
+  },
+  {
+   "k": "L|game.overworld.requirements.structureAtStage",
+   "e": "{name} at stage {stage}"
+  },
+  {
+   "k": "L|game.overworld.requirements.innovations.one",
+   "e": "{count} unlocked innovation"
+  },
+  {
+   "k": "L|game.overworld.requirements.requiresSubjects.one",
+   "e": "Requires {icon} subject"
+  },
+  {
+   "k": "L|game.overworld.requirements.requiresStructure",
+   "e": "Requires {name} at stage {stage}"
+  },
+  {
+   "k": "L|game.overworld.requirements.requiresInnovations.one",
+   "e": "Requires {count} unlocked innovation"
+  },
+  {
+   "k": "L|game.overworld.claimResources",
+   "e": "Claim resources"
+  },
+  {
+   "k": "L|game.overworld.tooltipTitle",
+   "e": "{name} — {stage}"
+  },
+  {
+   "k": "L|game.overworld.upgrade",
+   "e": "Upgrade"
+  },
+  {
+   "k": "L|game.overworld.fullyUpgraded",
+   "e": "Fully upgraded"
+  },
+  {
+   "k": "L|game.overworld.upgradeInProgress",
+   "e": "Upgrade in progress"
+  },
+  {
+   "k": "L|game.overworld.inProgress",
+   "e": "In progress"
+  },
+  {
+   "k": "L|game.overworld.notEnoughResources",
+   "e": "Not enough resources"
+  },
+  {
+   "k": "L|game.overworld.requiresSummary",
+   "e": "Requires {requirements}"
+  },
+  {
+   "k": "L|game.person.tokenAlt",
+   "e": "Character token (can be dragged)"
+  },
+  {
+   "k": "L|game.person.skill.build",
+   "e": "Build:"
+  },
+  {
+   "k": "L|game.person.skill.forage",
+   "e": "Forage:"
+  },
+  {
+   "k": "L|game.person.skill.work",
+   "e": "Work:"
+  },
+  {
+   "k": "L|game.adventure.money.tooltip",
+   "e": "Provide {count} {coin} to improve all dice rolls. Every adventurer is issued one coin."
+  },
+  {
+   "k": "L|game.adventure.rations.tooltip",
+   "e": "Provide {count} of {need} travel rations to speed up the time by up to 50%. Every adventurer is issued rations depending on the duration of the adventure."
+  },
+  {
+   "k": "L|game.wound.hospital.needTextiles",
+   "e": "Need {count} textiles per healing attempt."
+  },
+  {
+   "k": "L|game.resource.food.consumption",
+   "e": "<div class='accounting'><span class=\"heading\">Daily food consumption:</span><span class='accounting-item negative'>{count} food rations</span><span class='note'>{note}</span></div>"
+  },
+  {
+   "k": "L|game.overworld.requirements.subjects",
+   "e": "{count} subjects"
+  },
+  {
+   "k": "L|game.overworld.requirements.innovations",
+   "e": "{count} unlocked innovations"
+  },
+  {
+   "k": "L|game.overworld.requirements.requiresSubjects",
+   "e": "Requires {icon} subjects"
+  },
+  {
+   "k": "L|game.overworld.requirements.requiresInnovations",
+   "e": "Requires {count} unlocked innovations"
+  },
+  {
+   "k": "L|game.overworld.pendingPersons",
+   "e": "{count} waiting"
+  },
+  {
+   "k": "L|game.trait.brainVariant",
+   "e": "{name} Brain"
+  },
+  {
+   "k": "L|game.trait.heartVariant",
+   "e": "{name} Heart"
+  },
+  {
+   "k": "L|help.title",
+   "e": "Royal Handbook"
+  },
+  {
+   "k": "L|help.intro",
+   "e": "Castle Digger is a slow-paced management game about building your underground castle while uncovering the mysteries below. You do not need to rush: the game saves automatically, and your subjects keep working while you are away. (They insist so, and the ledgers mostly agree.)"
+  },
+  {
+   "k": "L|help.intro.search",
+   "e": "This window covers the essentials first and the details afterwards. Use the topic list or the search to jump to a section."
+  },
+  {
+   "k": "L|help.search.placeholder",
+   "e": "Search help..."
+  },
+  {
+   "k": "L|help.search.aria",
+   "e": "Search help"
+  },
+  {
+   "k": "L|help.quickStart.title",
+   "e": "Quick start"
+  },
+  {
+   "k": "L|help.quickStart.dig",
+   "e": "<strong>Dig.</strong> Drag a character onto a rock tile next to your castle. <a href=\"#help-digging\">Details</a>"
+  },
+  {
+   "k": "L|help.quickStart.build",
+   "e": "<strong class=\"no-enrichment\">Build.</strong> Drag a blueprint from the inventory bar onto a free tile. <a href=\"#help-building\">Details</a>"
+  },
+  {
+   "k": "L|help.quickStart.assign",
+   "e": "<strong>Assign.</strong> Drag characters onto your buildings to construct or <span class=\"no-enrichment\">work</span> there. <a href=\"#help-assigning\">Details</a>"
+  },
+  {
+   "k": "L|help.quickStart.recruit",
+   "e": "<strong>Recruit.</strong> Send your subjects on adventures to find survivors, resources, equipment, traits and new quests. <a href=\"#help-adventures\">Details</a>"
+  },
+  {
+   "k": "L|help.quickStart.upkeep",
+   "e": "<strong>Keep them supplied.</strong> Almost every character needs a bed, food and daily wages. <a href=\"#help-upkeep\">Details</a>"
+  },
+  {
+   "k": "L|help.quickStart.grow",
+   "e": "<strong>Grow.</strong> Unlock innovations, regions, new buildings and deeper levels, then repeat with a stronger castle. <a href=\"#help-progress\">Details</a>"
+  },
+  {
+   "k": "L|help.toc.aria",
+   "e": "Help topics"
+  },
+  {
+   "k": "L|help.toc.title",
+   "e": "Topics"
+  },
+  {
+   "k": "L|help.toc.castle",
+   "e": "Digging, building and the castle"
+  },
+  {
+   "k": "L|help.toc.subjects",
+   "e": "Subjects and assignments"
+  },
+  {
+   "k": "L|help.toc.adventures",
+   "e": "Adventures and dice"
+  },
+  {
+   "k": "L|help.toc.resources",
+   "e": "Resources, storage and money"
+  },
+  {
+   "k": "L|help.toc.upkeep",
+   "e": "Upkeep: beds, food and wages"
+  },
+  {
+   "k": "L|help.toc.progress",
+   "e": "Progress, innovations and new game+"
+  },
+  {
+   "k": "L|help.toc.visitors",
+   "e": "Visitors and trading"
+  },
+  {
+   "k": "L|help.toc.controls",
+   "e": "Controls and interface"
+  },
+  {
+   "k": "L|help.toc.tips",
+   "e": "Troubleshooting"
+  },
+  {
+   "k": "L|help.toc.glossary",
+   "e": "Glossary"
+  },
+  {
+   "k": "L|help.castle.title",
+   "e": "Digging, building and the castle"
+  },
+  {
+   "k": "L|help.castle.intro",
+   "e": "Your playable area is a grid of rooms and rock. Select any tile to see what it is and what you can do with it. The area expands downwards as you dig further."
+  },
+  {
+   "k": "L|help.digging.title",
+   "e": "Digging"
+  },
+  {
+   "k": "L|help.digging.reach",
+   "e": "Rock can only be dug where you can reach it. Drag subjects onto it and they dig it out over time."
+  },
+  {
+   "k": "L|help.digging.yield",
+   "e": "Digging yields the rock's resource, often stone - sometimes ore or other valuables."
+  },
+  {
+   "k": "L|help.digging.tunnel",
+   "e": "A completed excavation leaves a tunnel you can <span class=\"no-enrichment\">build</span> in."
+  },
+  {
+   "k": "L|help.digging.finds",
+   "e": "Some tiles can also contain special finds. Keep an eye on the message list after a dig."
+  },
+  {
+   "k": "L|help.building.place",
+   "e": "Open the inventory bar at the bottom of the screen and drag a blueprint onto a tile. Highlighted tiles show valid placements; the tile must be empty and large enough."
+  },
+  {
+   "k": "L|help.building.cost",
+   "e": "Each building has a construction time and a cost. A more skilled builder works faster."
+  },
+  {
+   "k": "L|help.building.requirements",
+   "e": "Some buildings require certain neighbours or a certain depth, or give bonuses to nearby buildings. Read the building tooltip before placing them."
+  },
+  {
+   "k": "L|help.building.slots",
+   "e": "Most buildings have worker slots; see <a href=\"#help-assigning\">Assigning people</a>."
+  }
+ ]
+}

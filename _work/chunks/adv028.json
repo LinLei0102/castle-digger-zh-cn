@@ -1,0 +1,494 @@
+{
+ "id": "adv028",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-glacier-splinter-1|preview",
+   "e": "Ice that shouldn't exist, wrapped around good ore."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-glacier-splinter-1|names.0",
+   "e": "A Glacier Splinter, Warm to the Touch"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-fused-riverbank-1|preview",
+   "e": "The heat boiled the water clean out of it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-fused-riverbank-1|names.0",
+   "e": "A Riverbank Fused to Glass"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-screaming-altar-1|preview",
+   "e": "You only notice when it finally stops."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-screaming-altar-1|names.0",
+   "e": "The Screaming Altar"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-shattered-vanguard-1|preview",
+   "e": "Shields split clean through, still holding shape."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-shattered-vanguard-1|names.0",
+   "e": "Where the Vanguard Broke"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-tideline-scrap-1|preview",
+   "e": "The sea gives back what it takes."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-tideline-scrap-1|names.0",
+   "e": "Iron Scrap Left by the Tide"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-coral-shard-1|preview",
+   "e": "Merchants love this stuff. No one's quite sure why."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-coral-shard-1|names.0",
+   "e": "A Coral Shard Worth Real Money"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-whispering-stone-idol-1|preview",
+   "e": "It's started to know your name."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-whispering-stone-idol-1|names.0",
+   "e": "A Second Whispering Idol"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-whispering-stone-idol-1|possibleRewardsBase.0.content",
+   "e": "The idol's crack widens ever so slightly."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-permafrost-seam-1|preview",
+   "e": "The cold bites through gloves in seconds."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-permafrost-seam-1|names.0",
+   "e": "A Seam Locked in Permafrost"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-hymning-megaliths-1|preview",
+   "e": "The ground beneath is always wet."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-hymning-megaliths-1|names.0",
+   "e": "Megaliths That Hum in Unison"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-carved-tablet-1|preview",
+   "e": "Old symbols, carefully etched, worth a closer look."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-carved-tablet-1|names.0",
+   "e": "Ancient Tablet"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-gallows-tree-1|preview",
+   "e": "Old rope still hangs from the branch."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-gallows-tree-1|names.0",
+   "e": "The Gallows Tree"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-emberless-hearth-1|preview",
+   "e": "Someone left here in a great hurry."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-emberless-hearth-1|names.0",
+   "e": "A Hearth Long Since Emptied"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-fungus-cluster-1|preview",
+   "e": "They look edible. They probably are. Probably."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-fungus-cluster-1|names.0",
+   "e": "Mushrooms of Questionable Origin"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-unbroken-keystone-1|preview",
+   "e": "Holding firm while everything else crumbles."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-unbroken-keystone-1|names.0",
+   "e": "The Quarry's Unbroken Keystone"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-profaned-offering-table-1|preview",
+   "e": "The offerings still rot, slower than they should."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-profaned-offering-table-1|names.0",
+   "e": "The Profaned Offering Table"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-sickhouse-1|preview",
+   "e": "Nailed shut from the outside, for good reason."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-sickhouse-1|names.0",
+   "e": "The Sickhouse Nobody Cleared"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-icebound-hollow-1|preview",
+   "e": "Something down there keeps the frost alive."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-icebound-hollow-1|names.0",
+   "e": "The Icebound Hollow"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-brinewashed-iron-1|preview",
+   "e": "The ocean keeps giving back what it takes."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-brinewashed-iron-1|names.0",
+   "e": "Brine-Washed Iron Scraps"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-abandoned-burn-pit-1|preview",
+   "e": "Embers still glow somewhere deep below."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-abandoned-burn-pit-1|names.0",
+   "e": "An Abandoned Charcoal Burn-Pit"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-reclaimed-hoard-1|preview",
+   "e": "Half of it is already gone."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-reclaimed-hoard-1|names.0",
+   "e": "A Hoard Someone Came Back For"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-lost-peoples-tablet-1|preview",
+   "e": "Carved warnings meant for ears long gone."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-lost-peoples-tablet-1|names.0",
+   "e": "A Tablet for a Lost People"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-squirrel-larder-1|preview",
+   "e": "Crammed with more nuts than one creature needs."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-squirrel-larder-1|names.0",
+   "e": "A Forgotten Squirrel's Larder"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-splintered-vane-1|preview",
+   "e": "The wind hasn't turned it in years."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-splintered-vane-1|names.0",
+   "e": "A Splintered Windmill Vane"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-slagheap-shard-1|preview",
+   "e": "Half-melted into slag, but still worth cracking free."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-slagheap-shard-1|names.0",
+   "e": "A Shard Fused Into Old Slag"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-sunken-gallows-1|preview",
+   "e": "The rope sways gently with the current now."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-sunken-gallows-1|names.0",
+   "e": "Gallows Sunk to the Waterline"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-burrow-stockpile-1|preview",
+   "e": "Whatever dug this never came back for it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-burrow-stockpile-1|names.0",
+   "e": "A Burrow's Winter Stockpile"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-toppled-sailarm-1|preview",
+   "e": "Something pushed it further than wind ever could."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-toppled-sailarm-1|names.0",
+   "e": "A Toppled Sail-Arm"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-idols-echo-1|preview",
+   "e": "The crack widens a little more each visit."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-idols-echo-1|names.0",
+   "e": "The Cracked Idol's Echo"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-idols-echo-1|possibleRewardsBase.0.content",
+   "e": "The idol's crack widens ever so slightly."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-soot-streaked-child-1|preview",
+   "e": "Too young to be out here without a guardian."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-soot-streaked-child-1|names.0",
+   "e": "A Soot-Streaked Child, Alone"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-hanging-cage-1|preview",
+   "e": "Whatever was locked in here left in a hurry."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-hanging-cage-1|names.0",
+   "e": "A Cage Someone Forgot to Take Down"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-corpse-cart-1|preview",
+   "e": "Nobody came to collect what was inside."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-corpse-cart-1|names.0",
+   "e": "A Cart the Crows Never Left"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-tidepolished-shard-1|preview",
+   "e": "Sharp enough at the edges to still be useful."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-tidepolished-shard-1|names.0",
+   "e": "Glass Tumbled Smooth by the Tide"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-glittering-cave-wall-1|preview",
+   "e": "Whoever mined this far clearly meant to come back for more."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-glittering-cave-wall-1|names.0",
+   "e": "A Cave Wall Glittering with Ore"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-goldstreaked-cavern-1|preview",
+   "e": "The glitter here cuts deeper than the last one."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-goldstreaked-cavern-1|names.0",
+   "e": "A Cavern Streaked with Gold"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-priced-coral-fragment-1|preview",
+   "e": "No one's sure why merchants pay so well for it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-priced-coral-fragment-1|names.0",
+   "e": "A Coral Fragment Traders Still Want"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-mineral-vein-1|preview",
+   "e": "Glinting just beneath the surface for anyone willing to dig."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-mineral-vein-1|names.0",
+   "e": "A Vein of Gold, Barely Hidden"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-rusted-snareline-1|preview",
+   "e": "The buckles are rusted shut, but still usable."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-rusted-snareline-1|names.0",
+   "e": "A Rusted Snare-Line Kit"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-wrongness-altar-1|preview",
+   "e": "Touch it if you must know. Everyone touches it eventually."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-wrongness-altar-1|names.0",
+   "e": "An Altar Radiating Wrongness"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-ash-pile-1|preview",
+   "e": "Ash from earlier firestorms."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-ash-pile-1|names.0",
+   "e": "Ash Pile"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-hollow-eyed-drifter-1|preview",
+   "e": "He hasn't blinked since you found him."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-hollow-eyed-drifter-1|names.0",
+   "e": "A Hollow-Eyed Drifter"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-hullbolt-cache-1|preview",
+   "e": "Bent but unbroken, pried loose with some effort."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-hullbolt-cache-1|names.0",
+   "e": "A Cache of Rusted Hull-Bolts"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-sacrificial-stone-1|preview",
+   "e": "Someone carved careful grooves into it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-sacrificial-stone-1|names.0",
+   "e": "A Stone Stained the Wrong Colour"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-mute-pilgrim-1|preview",
+   "e": "Her hands tell a story her mouth won't."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-mute-pilgrim-1|names.0",
+   "e": "A Pilgrim Who Speaks in Gestures"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-heat-cracked-boulder-1|preview",
+   "e": "The heat cracked it clean through."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-heat-cracked-boulder-1|names.0",
+   "e": "A Boulder Split by the Firestorm"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-namesake-idol-1|preview",
+   "e": "It's started recognizing returning visitors."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-namesake-idol-1|names.0",
+   "e": "The Idol That Remembers Faces"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-namesake-idol-1|possibleRewardsBase.0.content",
+   "e": "The idol's crack widens ever so slightly."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-battlefield-bones-1|preview",
+   "e": "Broken blades and older bones, half-swallowed by the ash."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-battlefield-bones-1|names.0",
+   "e": "Where an Army Stopped Marching"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-smugglers-chest-1|preview",
+   "e": "Marked only by a stone that doesn't quite match the ones around it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-smugglers-chest-1|names.0",
+   "e": "A Smuggler's Buried Chest"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-heretics-scrawl-1|preview",
+   "e": "The ink still looks wet, though it's been years."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-heretics-scrawl-1|names.0",
+   "e": "A Heretic's Hurried Scrawl"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-damp-standing-circle-1|preview",
+   "e": "Another ring, the same strange moisture."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-damp-standing-circle-1|names.0",
+   "e": "A Damp Standing Circle"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-2|preview",
+   "e": "Venture into the deepest recesses of the Fiery Pits to recover an unending source of iron."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-2|names.0",
+   "e": "Unending Iron"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-2|good.0",
+   "e": "The ancient writings led [us] through a labyrinth of superheated tunnels to a hidden shrine far away from the fiery pits. At its center rested a sphere of unknown metal composition — This 'Ironheart,' as it was quickly named, bears the distinctive markings described in the inscriptions, but centuries of inactivity left their mark. When carefully removed from its resting place, the Ironheart revealed minuscule iron shavings beneath it, hinting at its dormant power. Now safely transported to [our] settlement, this remarkable artifact awaits to be reactivated to its full capabilities."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-2|bad.0",
+   "e": "As [we] neared the supposed source, the volcano rumbled to life. Poisoned air and collapsing tunnels forced [our] retreat."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-2|bad.1",
+   "e": "Just before reaching the supposed artifact, ancient metal guardians rose from the walls. Naturally, [we] fled."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-2|bad.2",
+   "e": "[We] triggered ancient traps and fled empty-handed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-2|bad.3",
+   "e": "[We] located the chamber, or at least what [we] believed to be the correct chamber. There was no artifact, but only bitter disappointment."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-2|possibleRewardsBase.0.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|preview",
+   "e": "Join an adventurer's quest for treasure in the treacherous Fiery Pits."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|names.0",
+   "e": "Treasure Hunt in the Fiery Pits"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|names.1",
+   "e": "Seek the Smoldering Riches"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|names.2",
+   "e": "Venture into the Scorching Depths"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|names.3",
+   "e": "Inferno's Bounty"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|names.4",
+   "e": "Fiery Pits' Secrets"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|names.5",
+   "e": "Blazing Chasm"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|good.0",
+   "e": "Hidden beneath a slag-covered ridge, [we] uncovered a third inscription — newer than the others, and etched in strangely gleaming stone. It spoke of a <em>'Crown beneath the molten sky'</em>, and warned that only those bearing the marks of Iron and Silver may approach. The implication was clear: the Ironheart and Silvercrest are keys, and a third orb — golden, radiant — lies deeper still."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|bad.0",
+   "e": "The Fiery Pits lived up to their terrible reputation. Searing winds and treacherous ground thwarted [our] every move. [We] found only worthless trinkets before a sudden magma eruption forced a hasty retreat. [We] returned exhausted and empty-handed, with nothing but blisters and regrets to show for [our] efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|bad.1",
+   "e": "[Our] treasure hunt in the Fiery Pits ended in disaster. Choking sulfur clouds and deceptive mirages led [us] astray until the ground began collapsing beneath [our] feet. [We] barely escaped with [our] lives, let alone any treasure. Some legends are best left as cautionary tales rather than expedition goals."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|bad.2",
+   "e": "The Fiery Pits expedition was a spectacular failure. The oppressive heat and volcanic activity intensified unexpectedly, forcing [us] to focus solely on survival. [We] returned defeated and scorched, dreams of riches reduced to ash. At least [we] gained firsthand knowledge of which death trap to avoid in the future."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|bad.3",
+   "e": "The Fiery Pits were a deadly trap. [We] returned empty-handed, with burns and regrets. Not even a trinket for [our] trouble."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|bad.4",
+   "e": "A disaster in the Fiery Pits. Molten rivers and sulfurous clouds scattered [our] hopes. We barely escaped with [our] lives."
+  }
+ ]
+}

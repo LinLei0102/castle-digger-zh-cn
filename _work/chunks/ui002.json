@@ -1,0 +1,202 @@
+{
+ "id": "ui002",
+ "cat": "ui",
+ "units": [
+  {
+   "k": "L|help.building.recipes",
+   "e": "You can switch between recipes of many production buildings. Select the building and choose what it should make. Finished goods wait in the building until claimed; see <a href=\"#help-storage\">Storage</a>."
+  },
+  {
+   "k": "L|help.building.demolish",
+   "e": "Demolishing a building returns its full cost and is four times faster than constructing it. Use this to correct mistakes freely."
+  },
+  {
+   "k": "L|help.depth.title",
+   "e": "Depth"
+  },
+  {
+   "k": "L|help.depth.intro",
+   "e": "Depth is both a difficulty and a reward scale. Digging and building take longer the deeper you go, but deeper rock yields more valuable materials, and some buildings gain an explicit depth bonus."
+  },
+  {
+   "k": "L|help.subjects.title",
+   "e": "Subjects and assignments"
+  },
+  {
+   "k": "L|help.subjects.intro",
+   "e": "All characters (subjects and your ruler) have three base skills ranging from 0 to 10 and may have special traits. These limits may be increased by innovations."
+  },
+  {
+   "k": "L|help.subjects.build",
+   "e": "<strong>Build</strong> helps with digging and construction."
+  },
+  {
+   "k": "L|help.subjects.forage",
+   "e": "<strong>Forage</strong> helps while adventuring and in production buildings that gather resources."
+  },
+  {
+   "k": "L|help.subjects.work",
+   "e": "<strong>Work</strong> helps in production buildings and increases output."
+  },
+  {
+   "k": "L|help.subjects.practice",
+   "e": "Skills improve through practice. Working, digging and completing adventures can raise the relevant skill, up to the maximum. After unlocking schools, you may teach your subjects directly. A few very special subjects marked as unable to learn will never improve."
+  },
+  {
+   "k": "L|help.assigning.title",
+   "e": "Assigning people"
+  },
+  {
+   "k": "L|help.assigning.oneAtATime",
+   "e": "A subject has one assignment at a time: a building or an adventure. Unassigned subjects do nothing, but still cost beds, food and wages - so get them to work. The crown does not fund idle contemplation."
+  },
+  {
+   "k": "L|help.assigning.drag",
+   "e": "Drag a subject token onto a building to assign them as a worker, or onto an adventure to add them to its party. Drag them back to the unassigned area to release them."
+  },
+  {
+   "k": "L|help.assigning.rightClick",
+   "e": "Right-click an assigned subject to quickly unassign them, or right-click an idle subject to fill the next free slot in a staged adventure."
+  },
+  {
+   "k": "L|help.assigning.rosterShortcut",
+   "e": "Press {keys} to open the full subject roster. It shows everyone, their skills, buffs, wages and current assignment. It also features a pretty complex search bar."
+  },
+  {
+   "k": "L|help.assigning.anywhere",
+   "e": "You can assign subjects from almost anywhere: The idle characters list at the top, their current assignment, their personal character sheet, or the roster."
+  },
+  {
+   "k": "L|help.traits.title",
+   "e": "Traits"
+  },
+  {
+   "k": "L|help.traits.intro",
+   "e": "Special traits are listed on a subject's profile. Some adventures name traits that are helpful for that mission; see <a href=\"#help-dice\">How the dice work</a>."
+  },
+  {
+   "k": "L|help.adventures.title",
+   "e": "Adventures and dice"
+  },
+  {
+   "k": "L|help.adventures.intro",
+   "e": "Adventures are how you find survivors, resources, rare rewards and how you progress the main story. Open the adventure camp from the overworld (it needs to be constructed first), then click an adventure marker on the map."
+  },
+  {
+   "k": "L|help.adventures.starting.title",
+   "e": "Starting an adventure"
+  },
+  {
+   "k": "L|help.adventures.starting.choose",
+   "e": "Choose an available quest. Minor points of interest are smaller, one-time missions; quests may advance the story or unlock new content."
+  },
+  {
+   "k": "L|help.adventures.starting.assign",
+   "e": "<a href=\"#help-assigning\">Assign</a> enough subjects to form a party. Their combined Build, Forage and Work skills are compared against the mission's requirements."
+  },
+  {
+   "k": "L|help.adventures.starting.options",
+   "e": "Choose any unlocked extra options, then start the mission. Your party is away until it finishes."
+  },
+  {
+   "k": "L|help.adventures.starting.upgrades",
+   "e": "Additional features (e.g. more adventure choices, detailed staging view, loot knowledge, re-roll, party presets) are unlocked by upgrading the camp."
+  },
+  {
+   "k": "L|help.adventures.starting.abort",
+   "e": "You may abort an adventure at any time; subjects return immediately and all costs will be refunded. Subjects that are out adventuring scavenge their own food while away and do not require food from your royal pantry."
+  },
+  {
+   "k": "L|help.dice.title",
+   "e": "How the dice work"
+  },
+  {
+   "k": "L|help.dice.checks",
+   "e": "Each adventure makes three skill checks: one for Build, one for Forage and one for Work. Each check rolls a twenty-sided die (D20)."
+  },
+  {
+   "k": "L|help.dice.odds",
+   "e": "If your party's skill exactly meets the requirement, the check is roughly a coin flip. Twice the requirement always succeeds. Each helpful trait in the party and some extra options make all three checks easier."
+  },
+  {
+   "k": "L|help.dice.natural",
+   "e": "A natural 20 counts as two wins. A failed check counts as none."
+  },
+  {
+   "k": "L|help.dice.outcomes",
+   "e": "With zero or one win the mission ends badly, with two wins it succeeds regularly, with three it succeeds well, and with four or more it is a critical success. Better outcomes give better rewards and better story results."
+  },
+  {
+   "k": "L|help.dice.tooHard",
+   "e": "If a mission is too hard, send subjects with higher skills, include subjects with helpful traits, or use an extra option."
+  },
+  {
+   "k": "L|help.adventures.after.title",
+   "e": "After the mission"
+  },
+  {
+   "k": "L|help.adventures.after.report",
+   "e": "When the party returns, open the mission report to read what happened and see the rewards."
+  },
+  {
+   "k": "L|help.adventures.after.claim",
+   "e": "Claim the rewards to send the party home. Until you claim, the party remains away."
+  },
+  {
+   "k": "L|help.adventures.after.followUp",
+   "e": "Some quests unlock follow-up quests only on success. Others can be attempted again, and some disappear once completed."
+  },
+  {
+   "k": "L|help.adventures.after.several",
+   "e": "You can run several adventures at once. Camp upgrades raise the limit."
+  },
+  {
+   "k": "L|help.adventures.after.reroll",
+   "e": "Re-rolling replaces the offered quests. The first re-roll is free, then it costs 1, 2 and finally 3 Denar until you claim an adventure."
+  },
+  {
+   "k": "L|help.resources.title",
+   "e": "Resources, storage and money"
+  },
+  {
+   "k": "L|help.resources.resources.title",
+   "e": "Resources"
+  },
+  {
+   "k": "L|help.resources.resources.intro",
+   "e": "Resources are shown in the top bar. Hover or tap one to see its description and current amount. Production buildings create resources; construction, adventures and upkeep consume them. Some resources are only found in certain regions or at certain depths."
+  },
+  {
+   "k": "L|help.storage.intro",
+   "e": "Production buildings hold their output until it is claimed. A full building stops producing. Collect regularly, or use a lifter building to collect from neighbouring producers automatically."
+  },
+  {
+   "k": "L|help.money.title",
+   "e": "Money"
+  },
+  {
+   "k": "L|help.money.intro",
+   "e": "The currency has three denominations: 1 Florin = 30 Albus = 240 Denar. Wages, trades and most purchases are paid in Denar, but larger sums are displayed in the higher denominations."
+  },
+  {
+   "k": "L|help.upkeep.title",
+   "e": "Upkeep: beds, food and wages"
+  },
+  {
+   "k": "L|help.upkeep.intro",
+   "e": "Every living subject needs a bed, food and daily wages. If one of these is missing, the subject receives a temporary penalty. You can inspect a subject's buffs and penalties in their profile; removing the cause removes the penalty."
+  },
+  {
+   "k": "L|help.upkeep.beds",
+   "e": "<strong>Beds.</strong> Each subject needs one. Bedrooms raise your bed capacity. Subjects without a bed receive a penalty."
+  },
+  {
+   "k": "L|help.upkeep.food",
+   "e": "<strong>Food.</strong> Food is a normal resource with one difference: it is consumed continuously during the day. If the pantry empties, subjects become hungry one after another and receive a food deficiency penalty that slows their work. A hungry subject eats again as soon as food is available, which removes the penalty immediately. Farms, foraging buildings, adventures and visitors are the usual food sources. Adventurers scavange their own food while away and do not eat from your pantry."
+  },
+  {
+   "k": "L|help.upkeep.wages",
+   "e": "<strong>Wages.</strong> Wages are paid once per day, whether a subject works or not, so idle subjects still cost money. If the treasury cannot cover them, subjects become underpaid: they work more slowly, but their foraging improves as they try to make ends meet. To keep the treasury filled, earn rent from bedrooms or unique buildings like the tavern, put idle subjects to work in production or a mint, and trade with visitors."
+  }
+ ]
+}

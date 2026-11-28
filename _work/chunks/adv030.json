@@ -1,0 +1,202 @@
+{
+ "id": "adv030",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|bad.21",
+   "e": "Lava? Yes. Treasure? Not so much."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|possibleRewardsBase.0.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|possibleRewardsBase.1.content",
+   "e": "We can investigate this further"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-1|preview",
+   "e": "Embark on a mission to explore the library's remnants in search of knowledge that could aid our rebuilding efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-1|names.0",
+   "e": "Library Exploration"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-1|names.1",
+   "e": "Knowledge Retrieval"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-1|good.0",
+   "e": "Behind a crumbling wall, [we] discovered a forgotten wing of the library. Though time has claimed most of it, several fragile manuscripts remain, alongside correspondence between the librarian and a certain Monastery. Sadly, the most important part — its name —  is written in a completely illegible handwriting. The texts repeatedly mention 'the sun' and a mysterious crystal said to hold sacred light. It might be wise to investigate this further, Your Majesty."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-1|good.1",
+   "e": "The team uncovers a sealed-off section of the library. It's mostly empty, but a few deteriorated manuscripts and faded letters survive. Repeated references to 'the sun' and a crystal are found, along with letters exchanged with a certain Monastery. Sadly, mice have eaten the part where it states the name. The details are too fragmented to piece together. It might be wise to investigate this further, Your Majesty."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-1|bad.0",
+   "e": "A section of the eastern wall felt oddly solid — too smooth, too whole. But without tools or time, [we] moved on. Whatever hid behind it remained untouched, its secrets sealed away by stone and stubbornness."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-1|bad.1",
+   "e": "Something about the layout felt wrong — corridors ending abruptly, gaps in the shelving pattern. [We] suspected a hidden wing, but lacked the means to confirm it. The ruins kept their silence."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-1|bad.2",
+   "e": "An archway led nowhere, bricked up with care centuries ago. [We] knocked, listened, hesitated. In the end, the wall remained. Whatever lay beyond was not for [us] to find."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-1|bad.3",
+   "e": "A faint draft hinted at a cavity behind the old masonry, but the wall held firm. [Our] efforts to breach it proved fruitless, and time was not on our side."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-1|bad.4",
+   "e": "One of the expedition swore they heard echoes behind a sealed wall — but no passage revealed itself. With no tools to break through, [we] left the mystery intact and walked away with empty hands."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-1|bad.5",
+   "e": "Dust patterns and floor scarring suggested a long-lost hallway, now blocked. The sealed stones were too thick, and [our] gear too meager. Another forgotten archive, just out of reach."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-1|bad.6",
+   "e": "A collapsed section revealed a sliver of hidden structure beyond, just enough to torment the imagination. With no way to safely clear the debris, [we] had no choice but to turn back."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-1|bad.7",
+   "e": "Old architectural notes hinted at an additional wing — yet no such space could be found. [We] searched, tapped, mapped — nothing. Either it was gone, or it never was."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-1|bad.8",
+   "e": "Something was off. The air shifted near a far wall, and old blueprints hinted at more. But [we] lacked the knowledge or tools to act on it. Whatever was hidden remains so."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-1|bad.9",
+   "e": "A sealed archway bore traces of recent collapse. Beyond it, silence. [We] tried to force a way through, but stone answered with indifference. No lore, no relics — just frustration."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-1|found_person.0",
+   "e": "Just as [we] [were] about to leave the library, a person approached [us]. [He] introduced [himself] as [NAME], a [PROFESSION] by trade, and offered to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-1|found_person_multiple.0",
+   "e": "Just as [we] [were] about to leave the library, a small group of people approached [us]. After talking for a while, some of them asked if they could join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-1|possibleRewardsBase.0.content",
+   "e": "We can investigate this further"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|preview",
+   "e": "Join an adventurer's quest for treasure in the treacherous Fiery Pits."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|names.0",
+   "e": "Treasure Hunt in the Fiery Pits"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|names.1",
+   "e": "Seek the Smoldering Riches"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|names.2",
+   "e": "Venture into the Scorching Depths"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|names.3",
+   "e": "Inferno's Bounty"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|names.4",
+   "e": "Fiery Pits' Secrets"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|names.5",
+   "e": "Blazing Chasm"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|good.0",
+   "e": "This latest expedition into the Fiery Pits yielded a remarkable discovery: a second inscription, carved next to a circular pedestal in matching style to the one that led us to the Ironheart artifact. The script itself was partially submerged beneath molten magma. The readable part referenced a <em>'silver that caps the heart of fire'</em>. Though damaged by centuries of tremors, the message reaffirmed the existence of a second artifact. Hope swells in [our] ranks — the signs align too closely to be coincidence."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|bad.0",
+   "e": "The Fiery Pits lived up to their terrible reputation. Searing winds and treacherous ground thwarted [our] every move. [We] found only worthless trinkets before a sudden magma eruption forced a hasty retreat. [We] returned exhausted and empty-handed, with nothing but blisters and regrets to show for [our] efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|bad.1",
+   "e": "[Our] treasure hunt in the Fiery Pits ended in disaster. Choking sulfur clouds and deceptive mirages led [us] astray until the ground began collapsing beneath [our] feet. [We] barely escaped with [our] lives, let alone any treasure. Some legends are best left as cautionary tales rather than expedition goals."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|bad.2",
+   "e": "The Fiery Pits expedition was a spectacular failure. The oppressive heat and volcanic activity intensified unexpectedly, forcing [us] to focus solely on survival. [We] returned defeated and scorched, dreams of riches reduced to ash. At least [we] gained firsthand knowledge of which death trap to avoid in the future."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|bad.3",
+   "e": "The Fiery Pits were a deadly trap. [We] returned empty-handed, with burns and regrets. Not even a trinket for [our] trouble."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|bad.4",
+   "e": "A disaster in the Fiery Pits. Molten rivers and sulfurous clouds scattered [our] hopes. We barely escaped with [our] lives."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|bad.5",
+   "e": "[We] ventured into the Fiery Pits for treasure, but found only death. The ground gave way, and all [we] gained was ash and burns."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|bad.6",
+   "e": "The treasure of the Fiery Pits was but a mirage. [We] returned scorched and empty-handed, narrowly escaping the lava flows."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|bad.7",
+   "e": "What was supposed to be a treasure hunt turned into a survival test. The Fiery Pits showed no mercy, leaving [us] with nothing but scars."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|bad.8",
+   "e": "The Pits swallowed [us] whole. No treasure, just ash and a hasty retreat. The heat was too much to bear."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|bad.9",
+   "e": "The Fiery Pits took more than it gave. We barely escaped the magma flows, without a single gem to show for [our] suffering."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|bad.10",
+   "e": "Not even a single trinket from the Fiery Pits. Only soot-covered bodies and tales of a deadly place best left alone."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|bad.11",
+   "e": "[We] went into the Fiery Pits for treasure but returned with burns and nothing else. Some treasures are better left undiscovered."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|bad.12",
+   "e": "The Fiery Pits were no place for treasure hunters. [We] left with nothing but a scorched backside and a reminder of [our] failure."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|bad.13",
+   "e": "[We]nt in for treasure, came out with blisters."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|bad.14",
+   "e": "The only thing [we] found was lava. And regret."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|bad.15",
+   "e": "No treasure, just burns and bad decisions."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|bad.16",
+   "e": "The Pits took everything — except [our] will to live."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|bad.17",
+   "e": "[We] went in. The Pits won."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|bad.18",
+   "e": "Nothing but ash and disappointment. Thanks, Pits."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|bad.19",
+   "e": "Almost burned alive, came back empty-handed. Fun trip."
+  }
+ ]
+}

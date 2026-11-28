@@ -1,0 +1,118 @@
+{
+ "id": "adv094",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-4|good.0",
+   "e": "The coastal ruins revealed a disturbing truth — an entire medieval city swallowed by the sea. Unlike the scorched earth elsewhere, this metropolis fell to catastrophic flooding, not fire. Scattered trees still stand sentinel over the watery grave. [We] dove beneath the waves to explore sunken streets and buildings, discovering artifacts that challenge our understanding of the Great Burn. Most remarkably, [we] recovered an ancient stone tablet — centuries old yet inscribed in our current tongue — referencing historical events from millennia past and warning of some <em>Nexus-thingy</em>. Troubling questions arise: Did the land itself rise against humanity? How did the ancients know our language? [We] must ponder these implications carefully."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-4|bad.0",
+   "e": "The sunken city defeated [our] best efforts, Your Majesty. Treacherous currents and limited visibility prevented safe exploration of the submerged structures. [We] retrieved no useful information, leaving the city's fate shrouded in mystery. This discovery raises doubts about the term 'Great Burn' — perhaps our understanding of the cataclysm is incomplete."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-4|bad.1",
+   "e": "The submerged ruins proved more challenging than anticipated, Sire. [We] could neither safely navigate the underwater structures nor recover meaningful artifacts. The sunken city guards its secrets well, leaving [us] to question the true nature of the cataclysm that reshaped [our] world."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-4|bad.2",
+   "e": "Perilous waters thwarted [our] expedition, Your Highness. Treacherous currents and unstable structures nearly claimed [our] lives before [we] could gather significant findings. [We] return empty-handed, the mystery of this city's demise unresolved and casting doubt on [our] understanding of the Great Burn."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-4|bad.3",
+   "e": "The underwater ruins proved too unstable for thorough investigation, forcing [us] to abandon [our] efforts prematurely. Without concrete evidence, [we] can only speculate about the disaster that befell this place. Alternative methods must be considered if [we] are to uncover the truth behind this watery grave."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-4|found_person.0",
+   "e": "While diving beneath the waves to explore the sunken ruins, [we] encountered a [PROFESSION] named [NAME], who had been studying the city's history. [He] eagerly joined our expedition, sharing [his] extensive knowledge."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-4|found_person.1",
+   "e": "A [PROFESSION] named [NAME] approached us, drawn by the mysteries of the submerged city. [He] was eager to lend [his] expertise to our investigation, determined to uncover the truth behind its demise."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-4|found_person.2",
+   "e": "Amidst the underwater ruins, [we] came across a solitary figure, a [PROFESSION] named [NAME], who had been tirelessly searching for answers. [He] agreed to join our expedition, adding [his] unique insights to our quest."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-4|found_person_multiple.0",
+   "e": "Sheltering in a dry section of the sunken city, [we] discovered a group of scholars who had been separately exploring the ruins. After some discussion, they agreed to pool their findings with [ours], strengthening our expedition."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-4|found_person_multiple.1",
+   "e": "Delving deeper into the submerged structures, [we] encountered several individuals who had been drawn to unravel the mysteries of this lost coastal settlement. United by our shared purpose, they joined our party, bringing their collective expertise to bear."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-4|found_person_multiple.2",
+   "e": "A small band of intrepid explorers, all drawn to the secrets of the sunken city, agreed to cast their lot with [ours]. Impressed by our determination, they pledged their support, adding their varied skills and experiences to our quest."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-4|possibleRewardsBase.0.content",
+   "e": "The stone tablet told of some frozen citadel. We must find it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-5|preview",
+   "e": "Scale the frozen peaks to reach a derelict citadel, where the hubris of mages may have led to our all downfall."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-5|names.0",
+   "e": "Search for the Frozen Citadel"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-5|good.0",
+   "e": "Atop a remote mountain range, [our] expedition uncovered a magnificent citadel entirely encased in ice, as though the cataclysm instantly transformed this region into a frozen wasteland. Careful excavation revealed ancient tablets describing how the citadel's mages attempted to harness elemental forces — powers that seemingly spiraled beyond their control, dooming the entire region. This revelation challenges the belief that the Great Burn was a single catastrophic event. Rather, it appears the mages of old tampered with powers beyond comprehension, their hubris catalyzing the devastation that followed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-5|bad.0",
+   "e": "The frozen citadel denied [us] its secrets, Your Majesty. Encased in thick, unyielding ice and battered by extreme conditions, [we] could neither explore the site nor recover artifacts. [We] were forced to turn back, leaving this enigmatic fortress unexplored and adding yet more questions about the cataclysm that transformed [our] world."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-5|bad.1",
+   "e": "Bitter mountain cold proved [our] undoing, Sire. Frostbite and exhaustion forced [us] to abandon [our] exploration before uncovering meaningful information. [Our] tools proved useless against the magical ice entombing the structure, leaving [us] frustrated and empty-handed despite [our] best efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-5|bad.2",
+   "e": "An avalanche nearly claimed [our] lives at the frozen citadel. [We] escaped by abandoning all equipment necessary for proper investigation. The icy fortress's defenses and treacherous surroundings thwarted every attempt to uncover its mysteries. [We] return defeated and humbled by nature's wrath."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-5|found_person.0",
+   "e": "[We] discovered a lone [PROFESSION] named [NAME], also seeking answers. [He] joined [us], hoping to combine [our] efforts in uncovering the truth about this place."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-5|found_person.1",
+   "e": "While exploring, [we] encountered a [PROFESSION] named [NAME], who had been studying this place. [He] eagerly joined [us], bringing valuable knowledge and skills to [our] quest."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-5|found_person.2",
+   "e": "[We] found a solitary figure named [NAME], a [PROFESSION] dedicated to uncovering ancient secrets. [He] agreed to join [us], his expertise a valuable addition to [our] team."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-5|found_person_multiple.0",
+   "e": "[We] stumbled upon a group of scholars hiding from us. They were cautious at first, but [our] shared goal of rebuilding this kingdom convinced them to join [us], strengthening [our] expedition."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-5|found_person_multiple.1",
+   "e": "In the crypt's depths, [we] discovered several people who had been searching for answers. After some discussion, they agreed to accompany [us], bringing their knowledge and skills to [our] quest."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-5|found_person_multiple.2",
+   "e": "[We] found a small band of explorers, all seeking for answers. Impressed by [our] determination, they decided to join [us], adding their expertise to [our] efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-5|possibleRewardsBase.0.content",
+   "e": "We will investigate this further"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-5|possibleRewardsBase.1.content",
+   "e": "Unease between your subjects and their (guilty) Majesty will rise"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-6|preview",
+   "e": "Delve underground to uncover the archived records that chronicle the events leading up to the Great Burn."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-main-story.json|main-story-mission-6|names.0",
+   "e": "Excavate the Buried Archives"
+  }
+ ]
+}

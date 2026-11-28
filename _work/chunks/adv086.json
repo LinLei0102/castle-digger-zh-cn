@@ -1,0 +1,158 @@
+{
+ "id": "adv086",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|regular.16",
+   "e": "Nothing to write home about, but at least the merchant wasn’t writing a complaint letter. His payment was okay."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|bad.0",
+   "e": "Fear etched deep lines in the merchant's face as he surveyed his meager goods. Where he'd come from, he wouldn't — or couldn't — say, only that he had to keep going. Ambushers struck at dusk, forcing [us] into a desperate retreat. The merchant's cart overturned in our haste to escape danger. [Our] payment barely covers the resources expended. The merchant's disappointment mirrors our own, though he acknowledges [we] all survived."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|bad.1",
+   "e": "The merchant's trembling hands belied his forced confidence as [we] reviewed a route whose origin he himself didn't know. This journey would test even seasoned guards. Disaster struck at the mountain pass. Bandits had prepared well, and though [we] fought them off, several valuable items were lost in the chaos. The reduced payment reflects our partial failure."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|bad.2",
+   "e": "Ancient trade routes now serve as death traps, the merchant explained as [we] departed — routes he didn't seem to actually recognize. The journey became a nightmare when [we] encountered a roving band of marauders. Though [we] eventually drove them off, the cost was steep. [Our] reward is but a token — acknowledgment of our effort rather than our success."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|bad.3",
+   "e": "The merchant's cart was half-empty, and so was his gratitude. At least [we] all survived, though barely. Where he'd actually wandered in from, as usual, went unexplained."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|bad.4",
+   "e": "Bandits made sure this journey was memorable, but not in a good way. The merchant's payment was... underwhelming."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|bad.5",
+   "e": "The merchant's goods were reduced to a few scraps, and so was the payment. A victory, if you squint."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|bad.6",
+   "e": "The journey was a disaster, but at least [we] made it out alive. The merchant's payment didn't make up for much — and neither did his usual vague nonsense about his origins."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|bad.7",
+   "e": "Bandits made sure this journey was memorable, but not in a good way. The merchant’s payment was... underwhelming."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|bad.8",
+   "e": "The merchant’s goods were reduced to a few scraps, and so was the payment. A victory, if you squint."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|bad.9",
+   "e": "The journey was a disaster, but at least [we] made it out alive. The merchant’s payment didn’t make up for much, though."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|bad.10",
+   "e": "[We] fought off bandits, but the merchant still lost plenty. His payment barely covered the effort."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|bad.11",
+   "e": "A rocky journey ended with less than [we] started. The merchant’s reward? Dismally small."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|bad.12",
+   "e": "The merchant’s hopes were dashed before [we] even reached the halfway point. His payment reflected that perfectly."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|bad.13",
+   "e": "An ambush, a fight, and a merchant who lost more than just his goods. The reward was... minimal."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|bad.14",
+   "e": "By the time [we] finished, even the merchant’s smile was tired. His payment was just enough to call it a wash."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|bad.15",
+   "e": "The journey was a mess. The merchant’s goods were ruined, and his payment was just enough to avoid a formal complaint."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|found_person.0",
+   "e": "While on the road, a person approached [us]. Luckily, [he] meant [us] no harm and introduced [himself] as [NAME], a [PROFESSION] by trade — though [he] couldn't quite explain how [he] had ended up wandering the mist out here. [We] started talking and after a while [he] offered to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|found_person.1",
+   "e": "At [our] target location a person called [NAME] came to [us], seeming just as unsure as anyone about where exactly they had come from. After talking to [him] for a while [we] persuaded [him] to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|found_person.2",
+   "e": "The [son] of a merchant, a [PROFESSION] called [NAME], approached [us]. [He] doesn't want to keep wandering this fog alone anymore and offered to join [us] at [our] [new castle]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|found_person_multiple.0",
+   "e": "Just as [we] [were] about to leave, a small group of people approached [us] — none of them quite able to say where they'd come from. After talking for a while, some of them asked if they could join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-1|possibleRewardsBase.0.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|preview",
+   "e": "Return to the remnants of the old library in search of knowledge that could aid our rebuilding efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|names.0",
+   "e": "Check the Old Library Again"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|names.1",
+   "e": "Search for Scraps of Knowledge"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|good.0",
+   "e": "[Our] previous visit to the library had yielded much, but instinct told [us] secrets remained buried deeper. This time, [we] discovered a hidden vault accessible only through a collapsed wall. Inside, pristine manuscripts contained revolutionary techniques from the ancients. These newly recovered texts perfectly complement our earlier finds. Together, they form a complete picture that will transform our understanding and capabilities."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|good.1",
+   "e": "The knowledge gained from our first expedition emboldened [us] to return to the library's deeper chambers. Equipped with better tools and insights, [we] unlocked a sealed archive untouched since the Burn. Within lay preservation-sealed scrolls of advanced technology. This expedition proves even more valuable than the first. The missing pieces we've recovered complete the puzzle begun months ago."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|good.2",
+   "e": "Armed with clues from our previous visit, [we] returned to the library determined to breach its innermost sanctum. A concealed mechanism revealed a chamber purposely hidden from casual discovery. Inside were the most precious texts — those deemed too valuable to risk. [We] return with complete knowledge the ancients intended to preserve. [Our] prior findings were merely prologue to this greater wisdom."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|good.3",
+   "e": "Deep in the rubble, [we] found a vault that previous <s>looters</s> expeditions had missed. The texts inside were clean, sharp, and oddly optimistic."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|good.4",
+   "e": "A steel cabinet had protected its contents well. The guides on medicine and energy may actually still work."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|good.5",
+   "e": "Somehow, in a forgotten corner, a cache of knowledge remained untouched. [We] read in stunned silence, then packed carefully."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|good.6",
+   "e": "Preservation spells or sheer luck — either way, [we] found pristine volumes on everything from irrigation to insulation."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|good.7",
+   "e": "Beneath the collapsed main hall was a locked archive. Opening it felt like winning an argument with history."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|good.8",
+   "e": "A sealed basement yielded crates of well-organized manuals. Someone planned for this, and now so do [we]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|good.9",
+   "e": "The fire stopped just short of one secure wing. Inside: documents, charts, and a pamphlet on rebuilding better this time."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|good.10",
+   "e": "The map was wrong, but the hidden study wasn’t. [We] found working schematics and recipes that don’t begin with ‘hope.’"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|good.11",
+   "e": "The rarest find: useful instructions that assumed readers had no magical talent whatsoever. Perfect."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|good.12",
+   "e": "Among the ruins: legible blueprints, clear labels, and diagrams not scrawled in panic. A professional left this behind."
+  }
+ ]
+}

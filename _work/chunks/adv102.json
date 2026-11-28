@@ -1,0 +1,230 @@
+{
+ "id": "adv102",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.12",
+   "e": "[Our] study of the reported phenomena yielded mixed results. [We] confirmed that unusual events are indeed occurring, but [we] could only partially understand their nature. [We] collected some useful materials affected by the anomalies, though their properties remain largely unpredictable."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.13",
+   "e": "The strange occurrences proved real but difficult to harness. [We] observed fascinating effects that defy normal understanding, but [we] couldn't reliably reproduce or control them. Still, the knowledge gained will contribute to [our] growing understanding of the post-Burn world."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.14",
+   "e": "The phenomena were real but elusive. [We] gathered evidence and some affected materials, but couldn't fully unlock their secrets. The research continues."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.15",
+   "e": "Strange things are definitely happening, but [we] only scratched the surface. [We] brought back samples and observations, though more study is needed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.16",
+   "e": "The mysteries remain mostly unsolved, but [we] collected valuable data and some unusual materials that might prove useful later."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.17",
+   "e": "Confirmed the weirdness, couldn't explain it. [We] got some interesting samples though."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.18",
+   "e": "The phenomena are real, the answers are not. [We] brought back mysteries."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.19",
+   "e": "Saw impossible things, couldn't make them work for [us]. Yet."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.20",
+   "e": "The strangeness continues, but [we] learned something from it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.21",
+   "e": "More questions than answers, but [we] didn't come back empty-handed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.22",
+   "e": "Glowing mushrooms hummed in harmonies. [We] documented the songs but couldn't decode their meaning."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.23",
+   "e": "Puddles reflected places that don't exist. [We] confirmed the visions but can't reach those locations."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.24",
+   "e": "Clockwork butterflies emerged from fog. [We] followed them briefly before they vanished into mist."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.25",
+   "e": "Books rewrote themselves as [we] read. [We] copied some pages but the text keeps changing."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.26",
+   "e": "Bells rang thirteen times at midnight. [We] counted carefully but found no bell towers."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.27",
+   "e": "Fish swam through air above our heads. [We] observed them closely but couldn't catch any."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.28",
+   "e": "Doors opened in empty space. [We] confirmed they're real but lead nowhere visible."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.29",
+   "e": "Children's toys moved without wind. [We] watched them play but found no children."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.30",
+   "e": "Candles lit themselves in patterns. [We] memorized the sequences but can't replicate them."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.31",
+   "e": "Armor walked without bodies inside. [We] followed the empty suits until they collapsed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.32",
+   "e": "Roses bloomed in winter snow. [We] picked some petals but they crumbled to ash."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.33",
+   "e": "Rain whispered half-formed words. [We] listened, but their meaning remains unclear."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.34",
+   "e": "Shadow puppets danced without puppeteers. [We] watched in silence, unsure if they were warnings or art."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.35",
+   "e": "A breeze carried scents of meals never cooked. [We] followed it to nowhere."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.36",
+   "e": "Time repeated for a few minutes. [We] experienced the same conversation twice, but changed nothing."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.37",
+   "e": "Footsteps echoed long after stopping. [We] measured the delay but found no pattern."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.38",
+   "e": "Mist flickered like firelight, though no flame burned. [We] studied it but couldn’t explain the glow."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.39",
+   "e": "A rusted gate opened for no one. [We] marked it, in case it opens again."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.40",
+   "e": "A child’s voice hummed lullabies in reverse. [We] felt unease but heard no threat."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.41",
+   "e": "Mist shaped itself into vague silhouettes. [We] watched them walk, unsure if they were us."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.42",
+   "e": "The fog turned our voices into whispers of others. [We] couldn't tell who was speaking anymore."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.43",
+   "e": "Burned trees bled amber that crystallized instantly. [We] collected samples, but they dissolved at dawn."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.44",
+   "e": "A door in the ground refused to open, but whispered every time [we] walked by."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.45",
+   "e": "Soft humming from the rocks matched no tune [we] knew. Still, it quieted arguments."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.46",
+   "e": "The fog felt thin and dry. One of [us] said it smelled like burnt parchment."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.47",
+   "e": "[We] found a message carved into the wall: 'Almost There.' There was nothing nearby."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.48",
+   "e": "A lantern stayed lit without fuel, but only while upside down. No one touched it again."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.49",
+   "e": "Something unseen offered [us] a coin. No hand. No voice. Just a coin on the path."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.50",
+   "e": "Chalk drawings covered a stone wall — games, maybe. [We] didn’t win or lose. They erased themselves."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.51",
+   "e": "An old skeleton was seated like a guest. [We] left quietly, unsure what dinner had been."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.52",
+   "e": "The wind spoke in countdowns, but never reached zero."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.53",
+   "e": "Every compass spun differently. [We] picked one and arrived somewhere ordinary."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.54",
+   "e": "A distant horn blew just once. The mist thickened, then calmed. We carried on."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.55",
+   "e": "A rock kept following [us]. Rolled a few meters behind whenever we weren’t looking. Eventually, we named it Greg. But then we lost it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.56",
+   "e": "An empty helmet was making snoring sounds. [We] tiptoed past. No one wanted to test it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.57",
+   "e": "A bat dropped a pebble into someone’s hood. It seemed deliberate. [We] took it as a mild threat."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.0",
+   "e": "Screaming stones wailed when touched by moonlight, each shriek burrowing into [our] minds with splitting headaches. [We] retreated before the alien sound could drive [us] completely insane."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.1",
+   "e": "Mirror-mist reflected [our] worst possible futures instead of faces, showing vivid deaths that felt like prophecy. [We] fled before these nightmare visions could convince [us] they were inevitable."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.2",
+   "e": "Gravity-defying waterfalls flowed upward, pelting [us] with acid-like droplets that left welts and supernatural dread. [We] sought shelter, learning that defying nature comes with painful consequences."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.3",
+   "e": "A phantom marketplace materialized in empty fields, spectral merchants offering trades for [our] memories and years. [We] ran before temptation could unmake [us] entirely."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.4",
+   "e": "Singing flowers harmonized in impossible chords, creating beauty so intense it became torture. [We] fled with hands over ears, all other sounds now harsh by comparison."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.5",
+   "e": "Walking shadows with no owners pursued [us] with malevolent intent, their ice-cold dark fingers reaching hungrily. [We] barely outran these mysteries too dangerous to investigate."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.6",
+   "e": "Backwards-flowing rivers carried debris from the future, including corpses wearing [our] faces with tracking dead eyes. [We] fled in existential terror from [our] own deaths."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.7",
+   "e": "Nameless color painted surfaces with madness-inducing hues that caused severe nausea and disorientation. [We] retreated with eyes shut tight, unable to look directly at the impossible pigment."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.8",
+   "e": "Phantom children invited [us] to join games where losing meant forgetting [our] names. Their innocent laughter masked reality-violating rules. [We] declined and backed away slowly."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|bad.9",
+   "e": "Clockwork rain fell upward in geometric patterns, each droplet aging whatever it touched by years. [We] fled with patches of grey hair before we could age to death."
+  }
+ ]
+}

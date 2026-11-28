@@ -1,0 +1,70 @@
+{
+ "id": "adv068",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|good.5",
+   "e": "A once-renowned agronomist, now barely recognizable beneath Burn scars, stumbled to our gates. [We] combined his academic knowledge with our practical survival skills. Together [we] revitalized soil that science claimed was dead for generations. His gratitude arrived in groaning carts — and secret techniques worth more than gold in this ash-choked world."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|good.6",
+   "e": "'Just need hands that know building,' he claimed, eyes downcast. The reality? His village was a charred skeleton. [We] introduced reinforced construction techniques and salvaged materials even they hadn’t considered. Their compensation exceeded all promises — preserved meats, fermented goods, and two volunteers eager to join our ranks. Some ruins hide unexpected treasures."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|good.7",
+   "e": "The survivor carried soil samples in precious glass vials — his village's last scientific equipment. [We] analyzed the toxic composition and devised counteragents from common weeds. His return brought not just overflowing baskets but tearful embraces. 'First harvest since the Burn,' he whispered. 'You've given [us] more than food. You've given back our future.'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|good.8",
+   "e": "A haggard woman with engineer's calluses requested aid rebuilding 'just one essential structure.' That structure? A revolutionary hydroponic system she designed pre-Burn. [We] helped complete her vision despite skepticism. Now both settlements feast on the results, and the blueprint spreads to others. Sometimes the Burn's greatest gift is forced innovation."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|good.9",
+   "e": "The survivor arrived balanced on a makeshift crutch, determined despite obvious disability. His village needed defensive walls as much as fertile fields — marauders circled like vultures. [We] delivered both. Now their sentries stand strong and their gardens flourish. Their payment included something priceless: a hand-drawn map of safe passages through Burn-twisted territories. Knowledge worth more than gold."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|regular.0",
+   "e": "A haggard survivor trudged to our doorstep, the Great Burn's devastation evident in his hollow eyes and singed garments. [Our] aid helped somewhat, though the challenges facing his half-rebuilt village proved more stubborn than anticipated. Some crops took hold among the ashes; others withered. The food he brought was adequate — neither feast nor famine. His settlement endures, as do we, in this half-life after the flames."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|regular.1",
+   "e": "Soil samples clutched in bony hands, a survivor arrived seeking wisdom to restore fields the Burn had blighted. Hope and doubt warred in his fire-haunted eyes. [Our] assistance yielded mixed results. Some methods proved effective while others failed against the poisoned earth. The modest provisions delivered will supplement our stores for a time. The survivor's gratitude seemed genuine, despite the limited revival of his ruined lands."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|regular.2",
+   "e": "A representative from a half-rebuilt hamlet approached with hesitant steps, offering future harvest shares in exchange for immediate agricultural aid. [We] provided what knowledge and tools [we] could spare. The fire-ravaged land responded reluctantly, yielding enough to survive but not thrive. Their payment arrived — simple fare but honest. Neither party gained great advantage, yet both reclaimed something the Burn had nearly stolen. Survival enough in these cruel times."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|regular.3",
+   "e": "The survivor carried architectural plans etched on scorched leather — ambitious designs for a settlement risen from ashes. Reality proved less accommodating. [We] managed basic rebuilding, but materials failed repeatedly. Their food payment was similarly middling — edible but uninspiring. At least nobody starves...for now. The Burn teaches that 'good enough' is sometimes victory."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|regular.4",
+   "e": "A former botanist with trembling hands begged assistance revitalizing soil turned to glass by the Burn's unnatural heat. [Our] methods worked partially — plants grew stunted but alive. His payment reflected this half-success: mealy potatoes and bitter greens. Better than empty bellies, though the taste reminds all that recovery remains distant."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|regular.5",
+   "e": "Three survivors arrived, arguing constantly about reconstruction priorities. [We] mediated their disputes while teaching rudimentary farming techniques. Their village stabilized but hardly flourished — too much energy wasted on old grievances. Their payment proved similarly adequate if uninspiring. Sometimes the Burn's greatest damage isn’t to land but to trust."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|regular.6",
+   "e": "The village spokesperson wore a salvaged uniform from some pre-Burn institution, absurdly formal amid devastation. [We] rebuilt their water mill, though downstream contamination limited its utility. Their compensation came precisely as promised — no more, no less. Bureaucracy, it seems, survived the flames with cockroach-like tenacity."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|regular.7",
+   "e": "A young leader, barely more than a child, requested aid with surprising eloquence. [We] taught what [we] could, though the settlement's inexperience led to numerous setbacks. Their eventual harvest yielded acceptable results — sustenance without abundance. The youth returned older-eyed but still standing: perhaps the most one can hope for now."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|regular.8",
+   "e": "The survivor brought samples of strange fungi growing in Burn-scorched groves. Half our experiments failed spectacularly; others showed promise as soil rejuvenators. Their eventual payment reflected this patchwork success — some provisions nutritious, others barely palatable. Research continues on both sides. The Burn created as many mysteries as it destroyed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|regular.9",
+   "e": "'Just need to restart the greenhouses,' the survivor claimed, overlooking extensive structural damage and contaminated water sources. [We] managed repairs sufficient for limited production. Their payment: precisely half what was promised, which seemed fair given the results. The survivor shrugged wearily: 'Half is the new whole since the Burn.'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|bad.0",
+   "e": "A skeletal figure who once called himself farmer staggered to our threshold, eyes wild with hunger and the memory of flames. Despite our best efforts, the Burn-cursed soil rejected most interventions. Seedlings emerged only to wither, mocking our labors amid blackened stumps. He returned with barely a sackful of withered crops — meager payment reflecting our shared failure against the Great Burn's legacy."
+  }
+ ]
+}

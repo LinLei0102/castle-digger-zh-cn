@@ -1,0 +1,190 @@
+{
+ "id": "adv088",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|good.5",
+   "e": "After prying open a half-buried hatch, [we] discovered a perfectly preserved chamber. Dusty riches, yes, but also silence. Sacred, somehow."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|good.6",
+   "e": "[We] expected traps. Instead, [we] found craftsmanship. The chamber was intact, untouched by fire or thief. Its walls still gleamed faintly."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|good.7",
+   "e": "[We] found a stairwell leading down and down and down. At the bottom, a small room and a single chest. Quiet. Simple. Full."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|good.8",
+   "e": "The madman appeared, warned [us] not to ‘disturb his geometry,’ then vanished. [We] avoided the patterned stones. The rest he didn’t seem to mind."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|good.9",
+   "e": "Strange how treasure glitters differently in the mist. [We] almost missed it. The real challenge was carrying it all back."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|good.10",
+   "e": "Found a hoard wrapped in oilcloth and clever paranoia. Someone hid this well. Shame about the architect — his traps didn’t work."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|good.11",
+   "e": "One cracked flagstone, one well-placed boot, and there it was: a secret compartment filled with the kind of wealth people die for."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|good.12",
+   "e": "It felt like stealing from ghosts, but ghosts don’t spend gold. [We] took what was there. The mist let [us] leave without a word."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|regular.0",
+   "e": "Fog thickened unnaturally inside the church, obscuring everything beyond a few feet. Occasional whispers from empty corners kept [us] on edge as [we] collected a modest assortment of tarnished relics from around the altar. The items might prove useful, though the experience left [us] questioning if some places are better left undisturbed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|regular.1",
+   "e": "The church's magical mist swallowed sound and light, broken only by disquieting noises that seemed to come from everywhere at once. [Our] search yielded a handful of old church supplies and worn relics — nothing extraordinary, but usable. Some places extract their own price for giving up their treasures."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|regular.2",
+   "e": "Impenetrable fog filled the church, strange whispers following our every step. [We] managed to gather some dusty relics and ceremonial items from the murky depths. Not the most valuable haul, but enough to justify the unsettling experience. At least whatever watched [us] from the fog allowed [us] to leave."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|regular.3",
+   "e": "The ruins had clearly been picked over. Still, [we] found a few overlooked coins and a child's bracelet buried in ash."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|regular.4",
+   "e": "There was treasure here, once. We’re sure of it. What's left might pay for a meal or two."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|regular.5",
+   "e": "[We] unearthed a box. It was locked, and very old. Inside: two rings, a cracked mirror, and disappointment."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|regular.6",
+   "e": "Not a complete loss. [We] found a few valuables among the rubble, but most had fused into the stone from heat or time."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|regular.7",
+   "e": "[We] found signs others had been here before. What they left behind wasn’t much, but [we] took it just the same."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|regular.8",
+   "e": "The madman watched [us] work. He didn’t interfere, but muttered about 'angles' and 'unspoken permissions.' [We] left before he changed his mind."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|regular.9",
+   "e": "[We] retrieved a handful of charred ingots. Not quite a king’s ransom, but better than stories and smoke."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|regular.10",
+   "e": "There were coins, melted together like old lovers. Difficult to carry, harder to clean, but technically valuable."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|regular.11",
+   "e": "The treasure was real, just... smaller than expected. Maybe someone beat [us] to it. Or maybe legends exaggerate."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|regular.12",
+   "e": "[We] left with less than [we] hoped, more than [we] feared. Sometimes, that’s success."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|bad.0",
+   "e": "The church's fog seemed alive, thickening whenever [we] approached anything of interest. Unsettling sounds tracked our movements, making concentration impossible. After hours of searching, [we] found only damaged trinkets and worthless debris. Some sacred places keep their secrets, no matter how desperately [we] need them."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|bad.1",
+   "e": "Oppressive mist choked the church interior, strange noises emanating from unseen corners. Every step felt watched by hostile eyes. [We] discovered nothing but broken relics and shattered glass — useless junk not worth the dread that permeated our souls. Some places are best left to ghosts and memories."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|bad.2",
+   "e": "The church proved more haunted than helpful. Magical fog concealed everything while disembodied whispers followed our every move. Despite thorough searching, [we] found only worthless trinkets and damaged artifacts. The overwhelming sense of being unwelcome eventually drove [us] out, empty-handed and shaken."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|bad.3",
+   "e": "[We] found a promising vault — filled with a single stone. Someone had a cruel sense of humor."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|bad.4",
+   "e": "The madman greeted [us] with a scream and a thrown brick. [We] left with bruises and no treasure."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|bad.5",
+   "e": "[We] spent hours digging through soot and shattered tiles. No treasure, just rats and regret."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|bad.6",
+   "e": "A stone gave way and half the ceiling collapsed. [We] weren’t hurt, but our hopes certainly were."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|bad.7",
+   "e": "[We] were chased off by a man wielding a broken gargoyle figurine and very strong opinions about architecture."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|bad.8",
+   "e": "Everything was ash and scorched lies. If treasure had ever been here, the fire claimed it long ago."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|bad.9",
+   "e": "[We] did find a vault — filled with bones. Very organized bones. [We] chose not to investigate further."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|bad.10",
+   "e": "The mist thickened until [we] could barely see each other. [We] left when the whispering started using our names."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|bad.11",
+   "e": "Something watched [us] from the mist. Every time [we] got close to digging, it growled. [We] listened. [We] left."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|bad.12",
+   "e": "[We] found a beautiful chest and opened it eagerly — full of nothing but dust and a single dead mouse. Mocking us."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|found_person.0",
+   "e": "Just as [we] [were] about to leave the former church, a person approached [us]. [He] introduced [himself] as [NAME], a [PROFESSION] by trade, and asked if [he] could join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|found_person.1",
+   "e": "While searching the church a person called [NAME] approached [us]. After talking to [him] for a while [we] persuaded [him] to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|found_person.2",
+   "e": "Another thing of note was a [PROFESSION] called [NAME] who saw [us] searching the church. After some time [he] came nearer and introduced [himself]. After learning that the kingdom is still alive, [he] wanted to join [us] back into the underground."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|found_person_multiple.0",
+   "e": "Just as [we] [were] about to leave, a small group of people approached [us]. After talking for a while, some of them asked if they could join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|preview",
+   "e": "Join an adventurer's quest for treasure in the treacherous Fiery Pits."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|names.0",
+   "e": "Treasure Hunt in the Fiery Pits"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|names.1",
+   "e": "Seek the Smoldering Riches"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|names.2",
+   "e": "Venture into the Scorching Depths"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|names.3",
+   "e": "Inferno's Bounty"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|names.4",
+   "e": "Fiery Pits' Secrets"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|names.5",
+   "e": "Blazing Chasm"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|good.0",
+   "e": "The Fiery Pits expedition exceeded all expectations. Navigating rivers of molten rock and toxic gases, [we] discovered a hidden cavern filled with heat-forged gemstones and ancient artifacts. These rare treasures will transform [our] struggling community into a flourishing sanctuary."
+  }
+ ]
+}

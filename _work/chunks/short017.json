@@ -1,0 +1,854 @@
+{
+ "id": "short017",
+ "cat": "short",
+ "units": [
+  {
+   "k": "Innovations|innovations-building.json|double-storage-building-artificial-sun|name",
+   "e": "Double Storage Capacity"
+  },
+  {
+   "k": "Innovations|innovations-building.json|slot-aura-building-storage|name",
+   "e": "+1 Worker Slot for All Neighbouring Rooms (max. +2)"
+  },
+  {
+   "k": "Innovations|innovations-building.json|recipe-time-building-collector-wood|name",
+   "e": "-25% Recipe Time"
+  },
+  {
+   "k": "Innovations|innovations-building.json|bunk-beds-building-tavern|name",
+   "e": "Bunk Beds"
+  },
+  {
+   "k": "Innovations|innovations-building.json|double-storage-building-rationers-workshop|name",
+   "e": "Double Storage Capacity"
+  },
+  {
+   "k": "Innovations|innovations-building.json|extra-slot-building-sheepfold|name",
+   "e": "+1 Worker Slot"
+  },
+  {
+   "k": "Innovations|innovations-building.json|double-storage-building-collector-wood|name",
+   "e": "Double Storage Capacity"
+  },
+  {
+   "k": "Innovations|innovations-building.json|extra-slot-building-school-build|name",
+   "e": "+1 Student Slot"
+  },
+  {
+   "k": "Innovations|innovations-building.json|extra-slot-building-farmstead|name",
+   "e": "+1 Worker Slot"
+  },
+  {
+   "k": "Innovations|innovations-building.json|extra-slot-building-school-work|name",
+   "e": "+1 Student Slot"
+  },
+  {
+   "k": "Innovations|innovations-building.json|extra-slot-building-rationers-workshop|name",
+   "e": "+1 Worker Slot"
+  },
+  {
+   "k": "Innovations|innovations-building.json|extra-slot-building-mint|name",
+   "e": "+1 Worker Slot"
+  },
+  {
+   "k": "Innovations|innovations-building.json|extra-rent-building-chapel|name",
+   "e": "Tithe (+5 denar)"
+  },
+  {
+   "k": "Innovations|innovations-global-variable.json|minor-adventures-per-region-1|name",
+   "e": "+1 Minor Adventures per Region"
+  },
+  {
+   "k": "Innovations|innovations-global-variable.json|minor-adventures-per-region-1|category.0",
+   "e": "Adventuring Upgrade"
+  },
+  {
+   "k": "Innovations|innovations-global-variable.json|clairvoyance-1|name",
+   "e": "+1 Clairvoyance (see further down)"
+  },
+  {
+   "k": "Innovations|innovations-global-variable.json|clairvoyance-1|category.0",
+   "e": "Knowledge Upgrade"
+  },
+  {
+   "k": "Innovations|innovations-global-variable.json|person-traits-max-1|name",
+   "e": "+1 Max Trait Limit"
+  },
+  {
+   "k": "Innovations|innovations-global-variable.json|person-traits-max-1|category.0",
+   "e": "Knowledge Upgrade"
+  },
+  {
+   "k": "Innovations|innovations-global-variable.json|minor-adventures-per-region-2|name",
+   "e": "+1 Minor Adventures per Region"
+  },
+  {
+   "k": "Innovations|innovations-global-variable.json|minor-adventures-per-region-2|category.0",
+   "e": "Adventuring Upgrade"
+  },
+  {
+   "k": "Innovations|innovations-global-variable.json|person-skill-max-1|name",
+   "e": "+1 Max Skill Limit"
+  },
+  {
+   "k": "Innovations|innovations-global-variable.json|person-skill-max-1|category.0",
+   "e": "Knowledge Upgrade"
+  },
+  {
+   "k": "Innovations|innovations-global-variable.json|clairvoyance-3|name",
+   "e": "+1 Clairvoyance (see further down)"
+  },
+  {
+   "k": "Innovations|innovations-global-variable.json|clairvoyance-3|category.0",
+   "e": "Knowledge Upgrade"
+  },
+  {
+   "k": "Innovations|innovations-global-variable.json|clairvoyance-2|name",
+   "e": "+1 Clairvoyance (see further down)"
+  },
+  {
+   "k": "Innovations|innovations-global-variable.json|clairvoyance-2|category.0",
+   "e": "Knowledge Upgrade"
+  },
+  {
+   "k": "Innovations|innovations-global-variable.json|max-concurrent-adventures-1|name",
+   "e": "+1 Adventure Choice"
+  },
+  {
+   "k": "Innovations|innovations-global-variable.json|max-concurrent-adventures-1|category.0",
+   "e": "Adventuring Upgrade"
+  },
+  {
+   "k": "Innovations|innovations-global-variable.json|camp-upgrade-additional-adventure-choice-1|name",
+   "e": "+1 Adventure Choice"
+  },
+  {
+   "k": "Innovations|innovations-global-variable.json|camp-upgrade-additional-adventure-choice-1|category.0",
+   "e": "Adventuring Upgrade"
+  },
+  {
+   "k": "Innovations|innovations-global-variable.json|camp-upgrade-additional-adventure-choice-2|name",
+   "e": "+1 Adventure Choice"
+  },
+  {
+   "k": "Innovations|innovations-global-variable.json|camp-upgrade-additional-adventure-choice-2|category.0",
+   "e": "Adventuring Upgrade"
+  },
+  {
+   "k": "Innovations|innovations-global-variable.json|camp-upgrade-additional-minor-adventures-1|name",
+   "e": "+1 Minor Adventures per Region"
+  },
+  {
+   "k": "Innovations|innovations-global-variable.json|camp-upgrade-additional-minor-adventures-1|category.0",
+   "e": "Adventuring Upgrade"
+  },
+  {
+   "k": "Innovations|innovations-global-variable.json|person-skill-max-2|name",
+   "e": "+1 Max Skill Limit"
+  },
+  {
+   "k": "Innovations|innovations-global-variable.json|person-skill-max-2|category.0",
+   "e": "Knowledge Upgrade"
+  },
+  {
+   "k": "Innovations|innovations-global-variable.json|adventure-choices-amount-1|name",
+   "e": "+1 Adventure Choice"
+  },
+  {
+   "k": "Innovations|innovations-global-variable.json|adventure-choices-amount-1|category.0",
+   "e": "Adventuring Upgrade"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-rationers-workshop|name",
+   "e": "Bark Bread"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-rationers-workshop|effectDescription",
+   "e": "New recipe: make your food go further by adding supplements."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-rationers-workshop|recipes.0.requirementVerbal",
+   "e": "Requires workshop vicinity"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-sunforge-smelter|name",
+   "e": "Sunforge Reach (+1 Range, even diagonally)"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-sunforge-smelter|effectDescription",
+   "e": "Extends the range of this building’s vicinity bonus."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-collector-food|name",
+   "e": "Hunting Spoils"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-collector-food|effectDescription",
+   "e": "Working buildings produces 5 extra food per completed adventure."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-mint|name",
+   "e": "Gold Standard"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-mint|effectDescription",
+   "e": "New recipe: gold and sun crystal are struck into florin."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-collector-wood|name",
+   "e": "Scavenged Timber"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-collector-wood|effectDescription",
+   "e": "Working buildings produces 5 extra wood per completed adventure."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-toolsmithy|name",
+   "e": "Stone Tools"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-toolsmithy|effectDescription",
+   "e": "New recipe: wood and stone are knapped into tools."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-smelter|name",
+   "e": "Far-reaching Heat (+1 Range, even diagonally)"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-smelter|effectDescription",
+   "e": "Extends the range of this building’s vicinity bonus."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-mushroom-farm|name",
+   "e": "Fungal Fuel"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-mushroom-farm|effectDescription",
+   "e": "New recipe: surplus food is fermented into a coal-like slurry."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-farmstead|name",
+   "e": "Husbandry"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-farmstead|effectDescription",
+   "e": "New recipe: Synergy between Sheepfold and Farmstead."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-farmstead|recipes.0.requirementVerbal",
+   "e": "Requires workshop, artificial sun and sheepfold"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-sheepfold|name",
+   "e": "Lonely Shepherd"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-sheepfold|effectDescription",
+   "e": "The sheepfold is three times as efficient when only a single worker tends it."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-artificial-sun|name",
+   "e": "Solar Reach (+1 Range, even diagonally)"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-artificial-sun|effectDescription",
+   "e": "Extends the range of this building’s vicinity bonus."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-quarry-a|name",
+   "e": "Living Quarry"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-quarry-a|effectDescription",
+   "e": "The quarry may produce stone directly. Scales with depth."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-stonemasons-guild|name",
+   "e": "Guild Commissions"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-stonemasons-guild|effectDescription",
+   "e": "The guild takes commissions: stone and tools become coin."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-school-work|name",
+   "e": "Inspired Teaching"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-school-work|effectDescription",
+   "e": "Every lesson raises the teacher’s skill by 0.1 levels."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-storage|name",
+   "e": "Efficient Storage (+10% Neighbour Efficiency)"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-storage|effectDescription",
+   "e": "All neighbouring rooms produce 10% faster."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-workshop|name",
+   "e": "Efficient Workshop (+10% Neighbour Efficiency)"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-workshop|effectDescription",
+   "e": "All neighbouring rooms produce 10% faster."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-tavern|name",
+   "e": "Tavern Kitchen"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-tavern|effectDescription",
+   "e": "The tavern kitchen distills mushrooms into travel rations."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-tavern|recipes.0.requirementVerbal",
+   "e": "Requires mushroom farm"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-infinite-silver-ore|name",
+   "e": "Resonant Silver"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-infinite-silver-ore|effectDescription",
+   "e": "Silver yield now grows with the forage skill of its workers."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-infinite-iron-ore|name",
+   "e": "Ironheart Resonance"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-infinite-iron-ore|effectDescription",
+   "e": "Iron yield now grows with the forage skill of its workers."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-infinite-gold-ore|name",
+   "e": "Goldflare Resonance"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-infinite-gold-ore|effectDescription",
+   "e": "Gold yield now grows with the forage skill of its workers."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-collector-coal|name",
+   "e": "Scavenged Coal"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-collector-coal|effectDescription",
+   "e": "Working buildings produces 5 extra coal per completed adventure."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-hospital|name",
+   "e": "Routine Checkup"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-hospital|effectDescription",
+   "e": "Routine checkups bring in 5 denar per completed adventure."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-bedroom-servants|name",
+   "e": "Servants’ Comfort"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-bedroom-servants|effectDescription",
+   "e": "Quarters cost only 5 stone and 1 wood."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-chapel|name",
+   "e": "Chapel Blessing"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-chapel|effectDescription",
+   "e": "A permanent blessing raises all skills by another 0.5 levels."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-school-build|name",
+   "e": "Inspired Teaching"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-school-build|effectDescription",
+   "e": "Every lesson raises the teacher’s skill by 0.1 levels."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-visitors-hall|name",
+   "e": "Rumor Mill"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-visitors-hall|effectDescription",
+   "e": "Visitors bring rumors: one more minor adventure per region."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-school-forage|name",
+   "e": "Inspired Teaching"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-school-forage|effectDescription",
+   "e": "Every lesson raises the teacher’s skill by 0.1 levels."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-bedroom|name",
+   "e": "Roommates"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-bedroom|effectDescription",
+   "e": "Adds one more bed."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-adventurers-guild|name",
+   "e": "Guild Expeditions"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-adventurers-guild|effectDescription",
+   "e": "Unlocking the Explorers' Guild immediately adds twelve minor adventures."
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-lifter|name",
+   "e": "+1 Collection Amount"
+  },
+  {
+   "k": "Innovations|innovations-ultimate-building.json|ultimate-building-lifter|effectDescription",
+   "e": "Every resource the lifter collects is increased by 1."
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-flag|description",
+   "e": "A tattered banner on a leaning pole, marking the now literal center of your realm."
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-flag|maxedTooltip",
+   "e": "Change your banner"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-flag|stageNames.0",
+   "e": "Mountain"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-flag|stageNames.1",
+   "e": "Mountain"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-flag|stageDescription.0",
+   "e": "Fly your banner from the highest mountain to show who rules these lands."
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-flag|stageActions.0",
+   "e": "Hoist Your Banner"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-gate|description",
+   "e": "The only way into your realm. Everyone has to pass through here."
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-gate|maxedTooltip",
+   "e": "Welcome the newcomers"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-gate|stageNames.0",
+   "e": "Ruins"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-gate|stageNames.1",
+   "e": "Construction site"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-gate|stageNames.2",
+   "e": "Gatehouse"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-gate|stageNames.3",
+   "e": "Gatehouse"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-gate|stageNames.4",
+   "e": "Gatehouse"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-gate|stageDescription.0",
+   "e": "Reclaim for resources"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-gate|stageDescription.1",
+   "e": "Construct a Gatehouse where newcomers must be accepted"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-gate|stageDescription.2",
+   "e": "Upgrade your Gatehouse:<br/><br/><em>Unlock feature: Roster of the Realm</em>"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-gate|stageDescription.3",
+   "e": "Upgrade your Gatehouse:<br/><br/><em>Manage known visitors</em><br/>and<br/><em>Fleeing subjects may be imprisoned</em>"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-gate|stageActions.0",
+   "e": "Claim resources"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-gate|stageActions.1",
+   "e": "Construct Gatehouse"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-gate|stageActions.2",
+   "e": "Upgrade"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-gate|stageActions.3",
+   "e": "Upgrade"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-camp|description",
+   "e": "A place where adventurers gather before setting out."
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-camp|maxedTooltip",
+   "e": "Plan your adventures"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-camp|stageNames.0",
+   "e": "Ruins"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-camp|stageNames.1",
+   "e": "Construction site"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-camp|stageNames.2",
+   "e": "Camp"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-camp|stageNames.3",
+   "e": "Camp"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-camp|stageNames.4",
+   "e": "Camp"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-camp|stageNames.5",
+   "e": "Camp"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-camp|stageNames.6",
+   "e": "Camp"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-camp|stageNames.7",
+   "e": "Camp"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-camp|stageDescription.0",
+   "e": "Reclaim for resources"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-camp|stageDescription.1",
+   "e": "Construct a camp where you can plan adventures"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-camp|stageDescription.2",
+   "e": "Upgrade your camp:<br/><br/><em>+1 adventure choice</em><br/>and<br/><em>Unlock feature: detailed preview</em>"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-camp|stageDescription.3",
+   "e": "Upgrade your camp:<br/><br/><em>+1 adventure choice</em><br/>and<br/><em>Unlock feature: minor adventures</em>"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-camp|stageDescription.4",
+   "e": "Upgrade your camp:<br/><br/><em>+1 minor adventures</em><br/>and<br/><em>Unlock feature: re-roll</em>"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-camp|stageDescription.5",
+   "e": "Upgrade your camp:<br/><br/><em>Unlock feature: loot knowledge learning</em>"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-camp|stageDescription.6",
+   "e": "Upgrade your camp:<br/><br/><em>Unlock feature: party presets</em>"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-camp|stageActions.0",
+   "e": "Claim resources"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-camp|stageActions.1",
+   "e": "Construct Camp"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-camp|stageActions.2",
+   "e": "Upgrade"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-camp|stageActions.3",
+   "e": "Upgrade"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-camp|stageActions.4",
+   "e": "Upgrade"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-camp|stageActions.5",
+   "e": "Upgrade"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-camp|stageActions.6",
+   "e": "Upgrade"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-archive|description",
+   "e": "This is where your scribes keep the royal records of your new world order."
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-archive|maxedTooltip",
+   "e": "Progress reports"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-archive|stageNames.0",
+   "e": "Ruins"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-archive|stageNames.1",
+   "e": "Construction site"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-archive|stageNames.2",
+   "e": "Archive"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-archive|stageNames.3",
+   "e": "Archive"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-archive|stageNames.4",
+   "e": "Archive"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-archive|stageDescription.0",
+   "e": "Reclaim for resources"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-archive|stageDescription.1",
+   "e": "Construct Archive"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-archive|stageDescription.2",
+   "e": "Expand the Archive with an annex for a peculiar guest<br/><br/><em>Unlock Visitor: Drifter</em>"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-archive|stageDescription.3",
+   "e": "Expand the Archive to store <b>ULTIMATE</b> knowledge"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-archive|stageActions.0",
+   "e": "Claim resources"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-archive|stageActions.1",
+   "e": "Construct Archive"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-archive|stageActions.2",
+   "e": "Upgrade"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-archive|stageActions.3",
+   "e": "Upgrade"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-unused-e|description",
+   "e": "An empty space, carefully arranged. Experts call it 'minimalism'."
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-unused-e|maxedTooltip",
+   "e": "All ruins claimed - nothing to do here"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-unused-e|stageNames.0",
+   "e": "Ruins"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-unused-e|stageNames.1",
+   "e": "Empty"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-unused-e|stageDescription.0",
+   "e": "Reclaim for resources"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-unused-e|stageActions.0",
+   "e": "Claim resources"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-unused-f|description",
+   "e": "Nothing to see here. Believe us, we looked everywhere."
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-unused-f|maxedTooltip",
+   "e": "All ruins claimed - nothing to do here"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-unused-f|stageNames.0",
+   "e": "Ruins"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-unused-f|stageNames.1",
+   "e": "Empty"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-unused-f|stageDescription.0",
+   "e": "Reclaim for resources"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-unused-f|stageActions.0",
+   "e": "Claim resources"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-unused-g|description",
+   "e": "This site has been thoroughly reclaimed. Please stop poking it."
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-unused-g|maxedTooltip",
+   "e": "All ruins claimed - nothing to do here"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-unused-g|stageNames.0",
+   "e": "Ruins"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-unused-g|stageNames.1",
+   "e": "Empty"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-unused-g|stageDescription.0",
+   "e": "Reclaim for resources"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-unused-g|stageActions.0",
+   "e": "Claim resources"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-unused-h|description",
+   "e": "A stern stone figure, silently judging your life choices. Mostly the bad ones."
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-unused-h|maxedTooltip",
+   "e": "An old statue - nothing to do here"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-unused-h|stageNames.0",
+   "e": "Statue of Judgement"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-garden|description",
+   "e": "A shrine to nothing in particular. Attendance has been consistently zero."
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-garden|maxedTooltip",
+   "e": "Old Shrine - nothing to do here"
+  },
+  {
+   "k": "PrefabOverworldStructures|overworld-structures.json|overworld-structure-garden|stageNames.0",
+   "e": "Old Shrine"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-1|name",
+   "e": "Carissima"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-1|profession",
+   "e": "Herbalist"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-1|flavorText",
+   "e": "A learned herbalist who gathered healing plants from poisoned soil."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-2|name",
+   "e": "Loretta"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-2|profession",
+   "e": "Impostor"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-2|flavorText",
+   "e": "She masqueraded effortlessly as an imposter within nobility before the great burn. Nowadays, she often gets mixed up in what remains of her various identities."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-3|name",
+   "e": "Kunigunde"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-3|profession",
+   "e": "Seamstress"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-3|flavorText",
+   "e": "A skilled seamstress who stitched garments from the finest silks. Now she mends whatever scraps we find."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-4|name",
+   "e": "Isolde"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-4|profession",
+   "e": "Milliner"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-4|flavorText",
+   "e": "To the surprise of many, her fighting skills developed long before the great burn. She made a life of topping heads — either with hats or with hits."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-5|name",
+   "e": "Astrid"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-5|profession",
+   "e": "Scribe"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-5|flavorText",
+   "e": "An educated scribe, she calls herself. You don’t know which parts of her story are true, though."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-6|name",
+   "e": "Mechthild"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-6|profession",
+   "e": "Healer"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-6|flavorText",
+   "e": "A learned healer who mended bodies with herb and prayer."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-7|name",
+   "e": "Giselle"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-7|profession",
+   "e": "Grocer"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-7|flavorText",
+   "e": "A practical grocer who sold provisions to families now scattered as ash."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-8|name",
+   "e": "Fiona"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-8|profession",
+   "e": "Musician"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-8|flavorText",
+   "e": "A musician whose strange melodies somehow capture the world’s new rhythm."
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-9|name",
+   "e": "Marianne"
+  },
+  {
+   "k": "PrefabPersons|person-female.json|female-9|profession",
+   "e": "Midwife"
+  }
+ ]
+}

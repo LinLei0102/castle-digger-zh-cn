@@ -1,0 +1,202 @@
+{
+ "id": "adv090",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|bad.6",
+   "e": "The treasure of the Fiery Pits was but a mirage. [We] returned scorched and empty-handed, narrowly escaping the lava flows."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|bad.7",
+   "e": "What was supposed to be a treasure hunt turned into a survival test. The Fiery Pits showed no mercy, leaving [us] with nothing but scars."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|bad.8",
+   "e": "The Pits swallowed [us] whole. No treasure, just ash and a hasty retreat. The heat was too much to bear."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|bad.9",
+   "e": "The Fiery Pits took more than it gave. We barely escaped the magma flows, without a single gem to show for [our] suffering."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|bad.10",
+   "e": "Not even a single trinket from the Fiery Pits. Only soot-covered bodies and tales of a deadly place best left alone."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|bad.11",
+   "e": "[We] went into the Fiery Pits for treasure but returned with burns and nothing else. Some treasures are better left undiscovered."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|bad.12",
+   "e": "The Fiery Pits were no place for treasure hunters. [We] left with nothing but a scorched backside and a reminder of [our] failure."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|bad.13",
+   "e": "Went in for treasure, came out with blisters."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|bad.14",
+   "e": "The only thing [we] found was lava. And regret."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|bad.15",
+   "e": "No treasure, just burns and bad decisions."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|bad.16",
+   "e": "The Pits took everything — except [our] will to live."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|bad.17",
+   "e": "[We] went in. The Pits won."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|bad.18",
+   "e": "Nothing but ash and disappointment. Thanks, Pits."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|bad.19",
+   "e": "Almost burned alive, came back empty-handed. Fun trip."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|bad.20",
+   "e": "The Fiery Pits turned [us] into ash collectors."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|bad.21",
+   "e": "Lava? Yes. Treasure? Not so much."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|found_person.0",
+   "e": "In a sheltered alcove, [we] discovered a lone [PROFESSION] named [NAME], who had been stranded in the Fiery Pits. Grateful for the rescue, [he] joined [our] group, offering valuable expertise about the treacherous terrain."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|found_person.1",
+   "e": "Amidst the scorching wasteland, [we] encountered a resourceful [PROFESSION] called [NAME]. [He] had been studying the Fiery Pits and eagerly joined [us], sharing crucial knowledge about the area."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|found_person.2",
+   "e": "While exploring a series of caves, [we] found a [PROFESSION] named [NAME], who had taken refuge from the harsh environment. [He] joined [our] expedition, contributing unique insights about the Fiery Pits' mysteries."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|found_person.3",
+   "e": "[We] came across [NAME], a skilled [PROFESSION], near an ancient lava tube. [He] had been mapping the Fiery Pits and gladly joined [our] quest, offering invaluable navigational aid."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|found_person.4",
+   "e": "In a makeshift shelter built from heat-resistant materials, [we] met [NAME], a [PROFESSION] with extensive knowledge of the Fiery Pits' geology. [He] joined [us], eager to continue [his] research alongside [our] expedition."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|found_person.5",
+   "e": "[We] rescued [NAME], a [PROFESSION] trapped by a recent rockslide. Grateful and intrigued by [our] mission, [he] joined the group, sharing [his] expertise on surviving the Fiery Pits' dangers."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|found_person_multiple.0",
+   "e": "[We] came across a group of survivors in an ancient, heat-resistant structure. They had valuable knowledge about the Fiery Pits and decided to join [us], bolstering [our] numbers and expertise."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|found_person_multiple.1",
+   "e": "In a hidden oasis within the smoldering landscape, [we] encountered a small community of researchers. They joined [our] cause, bringing their collective wisdom about the Fiery Pits' secrets."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|found_person_multiple.2",
+   "e": "[We] discovered a band of skilled individuals in a fortified enclave. Impressed by [our] mission, they chose to ally with [us], adding their diverse talents to [our] quest in the Fiery Pits."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|found_person_multiple.3",
+   "e": "A team of daring explorers crossed paths with [us] in a vast cavern. Realizing the benefits of joining forces, they integrated into [our] group, sharing their specialized equipment and knowledge."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|found_person_multiple.4",
+   "e": "[We] stumbled upon a secret sanctuary where a group of scholars had been studying the Fiery Pits. Excited by the prospect of new discoveries, they eagerly joined [our] expedition."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|found_person_multiple.5",
+   "e": "In the depths of an ancient mine, [we] found a community of expert craftsmen. Intrigued by [our] quest and seeking a way out of the Fiery Pits, they decided to accompany [us] on [our] journey."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|possibleRewardsBase.0.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|possibleRewardsBase.1.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|possibleRewardsBase.2.content",
+   "e": "</em> inhaled too much sulfurous smoke and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|possibleRewardsBase.3.content",
+   "e": "</em> stepped on smoldering embers and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|possibleRewardsBase.4.content",
+   "e": "</em> got caught in a sudden geyser of steam and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|possibleRewardsBase.5.content",
+   "e": "</em> brushed against a superheated metal surface and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|possibleRewardsBase.6.content",
+   "e": "</em> misjudged the distance to a lava flow and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|possibleRewardsBase.7.content",
+   "e": "</em> forgot to drink, had a heat stroke and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|possibleRewardsBase.8.content",
+   "e": "</em> just had to touch a very hot rock and was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|preview",
+   "e": "A caravan of rare goods arrives, its merchant unable to say how he found this fog-locked place, offering pay for escort and foraging."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|names.0",
+   "e": "Guard the Trade Caravan"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|names.1",
+   "e": "Protect the Traveling Merchant"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|names.2",
+   "e": "Safeguard the Goods"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|names.3",
+   "e": "Escort the Merchant Caravan"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|names.4",
+   "e": "Safeguard the Traveling Trader"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|names.5",
+   "e": "Escort the Valuable Convoy"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|good.0",
+   "e": "The merchant clutched his rare elixirs nervously as [we] departed, admitting he couldn't quite recall the road that had brought him to our gates in the first place. [Our] vigilance prevented an ambush in the shadow-haunted pass. He shared arcane knowledge during quiet evenings, his trust growing with each secure mile. Upon safe arrival, he presented [us] with his most potent concoctions — rewards well-earned for protection well-provided."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|good.1",
+   "e": "Dawn's first light glinted off the merchant's exotic wares as [we] began our journey down a route that, he confessed, seemed to double back on itself more than any road should. [We] deftly navigated forgotten paths, avoiding the dangers that claimed less cautious travelers. The grateful merchant rewarded our skill with precious potions and promised future partnership, however uncertain where that future trade would actually originate."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|good.2",
+   "e": "The merchant's caravan of arcane goods required our constant vigilance. Asked where he'd set out from, he only frowned and said the fog behind him 'doesn't really answer that kind of question.' A band of desperate scavengers tested our resolve, but fell before our defense. Impressed by our prowess, the merchant gifted [us] rare alchemical brews upon reaching safety."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|good.3",
+   "e": "[We] began the journey with the merchant's nervous glances at his precious cargo, and an equally nervous shrug whenever anyone asked how he'd ended up wandering this mist-bound stretch of road. After several days of constant vigilance, [we] reached safety. The merchant's trust in [us] grew, and in gratitude, he offered rare scrolls and potions."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-4|good.4",
+   "e": "The merchant's goods shimmered beneath the oppressive sun as [we] trekked through terrain that matched no map any of [us] had ever seen. Our sharp eyes spotted an ambush just in time, and our swift response turned the tables. By the time [we] arrived, the merchant was singing our praises, presenting [us] with exotic spices and alchemical ingredients — a bounty well-earned, if oddly untraceable in origin."
+  }
+ ]
+}

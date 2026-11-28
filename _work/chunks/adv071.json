@@ -1,0 +1,114 @@
+{
+ "id": "adv071",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|found_person.1",
+   "e": "At [our] target location a person called [NAME] came to [us]. After talking to [him] for a while [we] persuaded [him] to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|found_person.2",
+   "e": "A [PROFESSION] called [NAME] was watching [us] the whole time. Just as [we] [were] leaving [he] approached [us] and offered to join [our] cause."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|found_person_multiple.0",
+   "e": "Just as [we] [were] about to leave, a small group of people approached [us]. After talking for a while, some of them asked if they could join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|possibleRewardsBase.0.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|preview",
+   "e": "A trader lost in the mist hides precious cargo and pays for escort east, unable to explain how he ever arrived."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|names.0",
+   "e": "Guard the Trader"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|names.1",
+   "e": "Aid the Merchant"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|names.2",
+   "e": "Escort the Supplier"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|good.0",
+   "e": "Clutching a mysterious artifact wrapped in tattered cloth, the trader sought our protection along a road whose beginning he'd lost somewhere in the fog himself. 'I just need to keep heading east,' was all he'd say about it. [Our] route remained remarkably peaceful. The artifact's occasional soft glow seemed to ward off the usual dangers that plague travelers. The trader's reward exceeded expectations — rare coins and an enchanted trinket that whispers of forgotten magic."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|good.1",
+   "e": "The trader's eyes never rested as he picked his way through landscapes none of [us] recognized — and neither, it seemed, did he. When marauders emerged from the ruins, our coordinated defense left them in awe. [We] completed our task flawlessly. The grateful trader's payment included both promised gold and rumors of other valuable relics, though no one could say from which direction those rumors had actually traveled."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|good.2",
+   "e": "Mist curled around the trader's boots as he described the dangerous path ahead — a path he admitted, with a helpless shrug, seemed to 'loop back on itself, somehow.' His cargo would attract unwanted attention. Not a single hostile encounter breached our defenses. The venture concluded with handsome payment and promises of future collaboration, however uncertain the origin of that promise remained."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|good.3",
+   "e": "The artifact hummed gently within its protective wrappings as [we] escorted the trader through notorious bandit territory. Asked exactly where he'd come from, he just laughed nervously and called it 'a long story I don't fully remember myself.' His generous compensation included both tangible wealth and information none of [us] could quite place."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|good.4",
+   "e": "The trader claimed his package contained 'bottled starlight' from before the Burn. Whether true or not, it certainly attracted attention. [Our] expert maneuvering through contested territories — territories our own maps insisted shouldn't connect at all — delivered both trader and cargo unscathed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|good.5",
+   "e": "'Just a family heirloom,' the trader claimed, though it occasionally phased through solid matter. Asked where his family lived, he had no answer — just an awkward shrug and the urge to keep moving."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|regular.0",
+   "e": "The trader clutched his shrouded artifact with white-knuckled intensity. Its value made him both wealthy and vulnerable in these lawless times. [Our] path crossed territories marked by strange shadows and distorted echoes — territories none of [us] could have marked on any map. Most dangers gave [us] wide berth. [We] delivered the trader safely, if somewhat shaken, and no closer to explaining where he'd truly come from."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|regular.1",
+   "e": "Ancient symbols adorned the trader's mysterious package as he entrusted it to our protection. Its contents remained his secret — as did the direction he'd originally traveled from. The journey presented typical challenges. Nothing our experienced team couldn't navigate. Upon reaching our destination, the trader offered fair payment. The mission concluded without remarkable incident."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|regular.2",
+   "e": "The trader's nervous glances betrayed the value of his concealed cargo. Midway through our journey, unsettling shapes traced our progress from ridgelines but kept their distance. [We] completed our contract without significant incident. The trader's gratitude was evident in his fair payment, though not lavish enough to suggest exceptional service — much like his account of his own origins stayed thin."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|regular.3",
+   "e": "The artifact occasionally emitted soft chimes that set [our] teeth on edge. The journey proceeded without major incident, though strange tracks followed [our] path each morning. Payment was adequate — neither disappointing nor impressive."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|regular.4",
+   "e": "The trader refused to discuss his cargo's nature, and equally refused — or was unable — to discuss where he was actually from. The journey proved uneventful if tense. His payment was fair compensation for a job adequately performed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|regular.5",
+   "e": "The trader's suspicious package periodically adjusted its own weight. Weird thing. [Our] passage through contested territories raised eyebrows but attracted no serious opposition. Payment arrived as promised — nothing more to report, including on the question of the trader's origins."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|bad.0",
+   "e": "The trader's hands shook as he revealed glimpses of his precious cargo — an artifact that predated even the world before the Burn, or so he claimed. Exactly where, he couldn't say. Disaster struck under cover of night. Figures moved with unnatural speed, overwhelming our defenses. The artifact was snatched amidst the chaos. [We] received minimal compensation for our efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|bad.1",
+   "e": "Strange glyphs marked the trader's cargo, occasionally shifting position when no one was watching. Such items commanded high prices — and attracted dangerous attention. The ambush came from beneath — creatures erupting from the earth itself. Though [we] fought valiantly, the trader lost half his goods in our desperate escape. [Our] payment reflected the partial failure of our mission."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|bad.2",
+   "e": "The trader whispered of his cargo's origins in the time before time, seeming genuinely unsure how he — and it — had wound up lost in this fog-locked stretch of the world. [Our] journey crumbled into chaos when attacked by beings that seemed more shadow than substance. [We] returned with the trader but not his precious cargo. [Our] meager payment acknowledges effort without success."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|bad.3",
+   "e": "The artifact [we] were supposed to protect vanished along with the trader's right arm. Payment was understandably sparse."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|bad.4",
+   "e": "The ambush left [us] with fewer members than [we] started with. The trader no longer responds to his name. The artifact is somewhere in the wasteland, growing a legend of its own — as mysterious now as its owner's origins ever were."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|bad.5",
+   "e": "The cargo's strange pulsing attracted unwanted attention. [We] escaped. The artifact and most of our supplies didn't."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-2|bad.6",
+   "e": "Turns out the trader was transporting bottled plague. [We] fled the caravan before being paid in full."
+  }
+ ]
+}

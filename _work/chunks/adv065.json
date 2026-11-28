@@ -1,0 +1,154 @@
+{
+ "id": "adv065",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|good.12",
+   "e": "Some ruins fight back. This one offered [us] a deal. [We] took the stone, the metal, and a strange peace that came with leaving before dusk."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|regular.0",
+   "e": "Blue mist swirled through the castle ruins as [we] picked our way across scattered debris. [Our] search yielded modest results — some usable stone and mediocre metal scraps. The haunting fog made everything harder to find, but what [we] gathered should handle minor repairs. Not a triumph, but not a waste either."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|regular.1",
+   "e": "Ghostly fog embraced the castle's shattered skeleton as [we] searched among tumbled walls. [We] salvaged a reasonable amount of stone and bent metal parts — nothing spectacular, but serviceable. The materials aren’t perfect, yet they'll contribute to smaller projects. Sometimes average finds are all you can hope for after the Great Burn."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|regular.2",
+   "e": "The castle courtyard resembled a maze of broken dreams and magical mist. [Our] expedition uncovered just enough stone and twisted metal to make the journey worthwhile. The fog certainly didn’t help matters. The materials aren’t impressive, but they'll serve — beggars can’t be choosers in these blighted times."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|regular.3",
+   "e": "The castle held echoes of purpose. [We] found some stone worth salvaging, and rusted metal that might be reforged. Not much, but better than stories."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|regular.4",
+   "e": "Despite the oppressive fog and shifting rubble, [we] managed to gather a fair load of cracked but usable stone, and some corroded fittings. It’ll do."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|regular.5",
+   "e": "The ruins offered little and charged much. [We] came away with rough stone and bent iron. Nothing heroic, but enough to mend a wall or two."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|regular.6",
+   "e": "The mist muddled our senses, and the castle had little patience for us. Still, a few usable blocks and scraps made the journey not entirely in vain."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|regular.7",
+   "e": "Some walls had fallen just right to preserve their stone. [We] took what [we] could. Iron was harder to come by — mostly rust and regret."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|regular.8",
+   "e": "[We] followed the blue fog through broken corridors and ended up with a cartload of second-rate stone and questionably usable metal. A salvage, not a success."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|regular.9",
+   "e": "For all the ruin, some parts remained intact. Not many, and not the best, but enough to patch the cracks in our plans."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|regular.10",
+   "e": "There was once order here — [we] found what little remained of it: a pile of cut stone, half-buried and waterlogged. It'll dry."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|regular.11",
+   "e": "Between the rats and the fog, [we] managed to grab some mid-grade masonry and a few iron hinges. Not much to celebrate, but not empty-handed either."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|regular.12",
+   "e": "One pile of stone, one bucket of scrap, and one very haunted corridor. That’s what [we] left with. The materials will be put to use. The memories less so."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|bad.0",
+   "e": "Morning light barely penetrated the magical mist enshrouding the fallen castle. Despite hours searching, [we] found only worthless stone fragments and rust-eaten metal scraps. The fog seemed to mock our efforts, concealing anything valuable. A frustrating expedition that yielded little more than sore backs and disappointment."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|bad.1",
+   "e": "The fog-drenched castle ruins offered nothing but false hopes. Each promising shadow revealed only shattered stone and corroded metal scraps, nearly all beyond salvation. The magical mist made everything twice as difficult to find and half as useful. Some ruins should just be left to rest in peace."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|bad.2",
+   "e": "The castle's devastation proved more complete than expected. Through choking magical fog, [we] discovered only broken stones and twisted metal waste. Hours of searching yielded barely a handful of usable materials. The Great Burn was thorough here — some places are simply beyond salvaging, no matter how desperate our needs."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|bad.3",
+   "e": "The castle coughed up nothing but ruin. Crumbling stone too brittle to use, and metal that turned to flakes at the touch. A fool’s errand."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|bad.4",
+   "e": "Fog thick as tar, debris everywhere. [We] found one brick worth keeping. Just one. Not exactly a victory. So [we] brought back some others as well."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|bad.5",
+   "e": "Every passage led to collapse. Every vault was empty. The mist led [us] in circles — by the end, even our tools were worse for wear."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|bad.6",
+   "e": "A promising chamber turned out to be a tomb. Stone cracked beyond use, and metal offerings fused to the floor. [We] took nothing but the chill."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|bad.7",
+   "e": "The ruins had already been picked clean — or maybe the fire took everything before [we] arrived. Either way, [we] left with aching backs and nothing to show for it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|bad.8",
+   "e": "The castle groaned and shifted as [we] searched. [We] left before it swallowed us. Not a stone worth keeping was found."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|bad.9",
+   "e": "The mist mocked our efforts, hiding rubble and revealing it only once we’d tripped over it. [We] left sore, empty, and slightly insulted."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|bad.10",
+   "e": "Everything crumbled as [we] touched it. Stone turned to powder, iron to rust in our hands. It was like the place had given up — and wanted [us] to do the same."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|bad.11",
+   "e": "[Our] carts returned empty, save for one dented bucket and a piece of stone shaped like a duck. Not useful. Not funny, either."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|bad.12",
+   "e": "A waste of time. A waste of hope. Not all ruins offer second chances — some only offer reminders of how far we’ve fallen."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|found_person.0",
+   "e": "Just as [we] [were] about to go back underground, a person shouted at [us] from the distance. [We] waited for him and [he] introduced [himself] as [NAME], a [PROFESSION] by trade — even if that does not matter much these days."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-1|found_person_multiple.0",
+   "e": "Just as [we] [were] about to go back underground, multiple persons started shouting at [us] from the distance. After talking for a while, some of them asked if they could join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|preview",
+   "e": "Search the abandoned castle ruins for clues about the magic mist."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|names.0",
+   "e": "Explore the Fogs"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|names.1",
+   "e": "Investigate the Mists"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|names.2",
+   "e": "Search for Clues about the Mist"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|good.0",
+   "e": "The ancient castle beckoned with secrets of the Great Burn. Deep within crumbling halls, [we] discovered an untouched library. Musty tomes revealed crucial information about the magic mist's origins. [We] returned with knowledge that could save [us] all — and a newfound purpose burning brighter than the disaster that created this world."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|good.1",
+   "e": "The desolate castle ruins held mysteries beyond [our] expectations. Beneath collapsed towers, [we] uncovered a hidden chamber adorned with arcane symbols. These markings explained the magic mist's nature and potential weaknesses. This discovery could shift the balance in [our] struggle for survival."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|good.2",
+   "e": "Castle ruins usually offer nothing but ghosts and rubble. Not this time. Within a forgotten laboratory, [we] found detailed experiments documenting the magic mist's properties. These records provide insights no living soul possesses. With this knowledge, [we] might finally push back against the creeping fog."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-castle-ruins-2|good.3",
+   "e": "The ruins hid an untouched library. Ancient tomes revealed the magic mist's origins. [We] returned with powerful knowledge."
+  }
+ ]
+}

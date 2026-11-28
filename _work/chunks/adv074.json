@@ -1,0 +1,182 @@
+{
+ "id": "adv074",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|good.8",
+   "e": "Among cracked stones and scorched moss, [we] found fresh droppings. They led [us] to a sheltered sinkhole — and a sleeping herd. A swift ambush left [us] with packs full of meat and minds full of disbelief. [We] return victorious."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|good.9",
+   "e": "[We] scaled an old tower for vantage and spotted movement below. Beneath rusted beams and shattered stone, game flourished. Their meat was clean, their eyes unclouded. [We] bring back more than supplies: [we] bring morale."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|good.10",
+   "e": "Collapsed chimneys funneled warmth into the cracks where ash-rooted grasses grew — and where prey lingered. The hunt was swift, the kill merciful. Tonight, [we] eat well."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|good.11",
+   "e": "What [we] found shouldn’t have survived — horned creatures with glowing eyes and steam for breath. But they fell like any beast. Their meat cooked strangely, but filled us. The Burn does not win today."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|regular.0",
+   "e": "Mist coiled through shattered ruins as [we] searched for prey amid desolation. [Our] efforts yielded a modest catch — enough to supplement our dwindling stores but hardly a feast. The creatures were lean but untainted. [We] return neither triumphant nor defeated, merely enduring."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|regular.1",
+   "e": "[We] tracked faint signs across the scorched plains, magical fog hampering visibility. [Our] persistence paid off with a few small animals — tough but edible. The meat will extend our supplies briefly. In these blighted times, even modest success counts as victory."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|regular.2",
+   "e": "The wasteland offered meager sustenance. Between crumbling structures and ash drifts, [we] captured several scrawny creatures. Their meat will feed [us] for a few days, though portions will be thin. [We] survive, if barely, in this cruel new world the Burn has left us."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|regular.3",
+   "e": "Mist coiled through shattered ruins as [we] searched for prey amid desolation. [Our] efforts yielded a modest catch — enough to supplement our dwindling stores but hardly a feast. The creatures were lean but untainted. [We] return neither triumphant nor defeated, merely enduring."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|regular.4",
+   "e": "[We] tracked faint signs across the scorched plains, magical fog hampering visibility. [Our] persistence paid off with a few small animals — tough but edible. The meat will extend our supplies briefly. In these blighted times, even modest success counts as victory."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|regular.5",
+   "e": "The wasteland offered meager sustenance. Between crumbling structures and ash drifts, [we] captured several scrawny creatures. Their meat will feed [us] for a few days, though portions will be thin. [We] survive, if barely, in this cruel new world the Burn has left us."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|regular.6",
+   "e": "[We] followed cracked trails and faded scat. What [we] found was edible, if unappetizing. The meat was sinewy, the blood thin. Enough to keep [us] going, but not to lift spirits."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|regular.7",
+   "e": "Among collapsed dwellings and rusted beams, [we] trapped a few sluggish beasts. Their hides were burned, their eyes cloudy. Still, meat is meat."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|regular.8",
+   "e": "No bounty. No disaster. Just another day spent clawing a meal from a dying land. A pair of stringy hares, nothing more. Barely worth the effort, but better than returning empty-handed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|regular.9",
+   "e": "[We] reached a dried streambed, and found signs of life — not many, not healthy, but alive. A handful of burnt-feathered birds and a thin stag kept [us] from failure."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|regular.10",
+   "e": "[We] circled a blasted trench for hours before something moved. A quick strike — one good hit. Enough meat for a day or two, no more."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|regular.11",
+   "e": "A rusted trap caught our only prize — a wheezing creature with more bones than flesh. Still, it’ll stretch our broth."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|regular.12",
+   "e": "The prey was fast. [We] were patient. The result: just enough meat to matter. Not glory — just survival."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.0",
+   "e": "The plains have been stripped of life. [We] hunted through toxic mists for hours, finding only a pair of emaciated rodents — their flesh barely worth the effort to cook. [Our] return with near-empty bags cast a pall over hungry faces. The Burn's devastation grows more absolute with each passing day."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.1",
+   "e": "Ash storms lashed [us] as [we] searched the barren wasteland. Despite exhaustive efforts, [we] found only diseased creatures — most too dangerous to consume. [Our] hunt yielded nothing but fatigue and disappointment. The Burn continues to claim us, long after its flames subsided."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.2",
+   "e": "The twisted wasteland held nothing but mockery for our hunger. Magical fog disoriented [us] among ruins where [we] found only the bones of creatures long dead. [We] return empty-handed and weary, our failure written in hollow cheeks and desperate eyes."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.3",
+   "e": "An owl stared [us] down. [We] apologized and went {home} hungry."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.4",
+   "e": "[We] laid traps. Something stole them. Even the ropes."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.5",
+   "e": "[We] stalked a boar for hours. It turned out to be two tree stumps and wishful thinking."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.6",
+   "e": "The only thing [we] harvested was blisters."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.7",
+   "e": "Spotted tracks! Followed them enthusiastically — straight into a thorn patch."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.8",
+   "e": "[We] walked for hours. Found nothing. Lost a boot."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.9",
+   "e": "[We] caught a rat. It bit the hunter and stole the bait."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.10",
+   "e": "The fog parted just long enough to reveal a carcass. [We] approached with hope — and found only charred bones and laughter on the wind."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.11",
+   "e": "[We] gave chase to a shape in the mist. It turned out to be a coat snagged on a burnt tree. [We] still approached it with weapons drawn."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.12",
+   "e": "A buzzard followed [us] for hours. Eventually, [we] began to wonder if it knew something [we] didn’t."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.13",
+   "e": "[We] found hoofprints in the ash. Followed them eagerly. They led in a circle — and ended behind us."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.14",
+   "e": "[We] tried fishing in a cracked basin. The only thing biting was the wind."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.15",
+   "e": "A beast roared in the distance. [We] ran toward it. Then [we] heard a second roar. [We] ran the other way."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.16",
+   "e": "[We] saw something move behind a ruined wall. Turned out to be our own reflection in a shard of old glass."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.17",
+   "e": "One of [us] swore he saw a hare. He flung his spear and missed. The hare didn’t flinch. It was a rock."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.18",
+   "e": "[We] found a nest — warm, fresh, abandoned. Then [we] found the mother. [We] ran. She didn’t."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.19",
+   "e": "A squirrel-sized thing dashed through our camp. By the time [we] reacted, it had stolen the last of our trail bread."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.20",
+   "e": "[We] followed a trail of feathers into a hollow. Inside, [we] found a pile of bones and a very full snake."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.21",
+   "e": "Something shrieked in the fog. [We] froze. Then it shrieked again. Closer. [We] left."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.22",
+   "e": "A lone deer stared at [us] across a swamp, unafraid. It vanished the moment [we] blinked. Some say it spoke."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.23",
+   "e": "[We] found a squirrel's hoard of burnt acorns. The squirrel was not amused."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.24",
+   "e": "A sudden wind carried off our arrows. One returned, bent like a curse. [We] took it as a sign and left."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.25",
+   "e": "[We] spotted a beast with too many legs. [We] chose hunger over curiosity."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|bad.26",
+   "e": "A bird led [us] deep into the fog, chirping sweetly. When [we] stopped following, it laughed."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "adv040",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|bad.3",
+   "e": "Rumors had been circulating about a peculiar ranger who seemed more comfortable with dirt and tunnels than sunlight. [We] knew this was going to be an... interesting investigation. [We] searched the tunnels, but the mysterious man seemed to have vanished — leaving behind only a meticulously organized collection of rock samples and a note that read: 'Gone tracking. Back in a geological epoch.' [We] lost track almost immediately after their initial encounter. Somewhere, a mole probably knew exactly where he was."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|bad.4",
+   "e": "[We] had heard whispers of a ranger so specialized in underground tracking that he was practically useless anywhere else. Challenge accepted. The underground passages revealed no trace of the person. Just a complex map with cryptic annotations about underground creature migration patterns. His farewell was a complicated geological chart that [we] couldn't quite decipher. Par for the course."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|bad.5",
+   "e": "The castle staff spoke in hushed tones about a ranger who could track a mole through solid rock but would get lost on a straight road. [We] were intrigued. All [we] found was evidence of someones passage: perfectly measured tunnel markings and a half-completed geological survey. The ranger himself was conspicuously absent. As quickly as he appeared, he seemed to sink back into the underground, leaving behind only a meticulously labeled rock sample."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|found_person.0",
+   "e": "Seiryuu grinned, or at least made a geological approximation of a grin. 'Looks like I'm joining the expedition! Try to keep up with my underground navigation skills.'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|found_person.1",
+   "e": "'Another party? Excellent. I've been looking for test subjects for my underground ecosystem research,' Seiryuu declared with academic enthusiasm."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|found_person.2",
+   "e": "Seiryuu clapped his hands. 'Oh, this will be scientifically fascinating! A chance to study surface dwellers in their natural habitat!'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|possibleRewardsBase.1.content",
+   "e": "Compass of Profound Confusion"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|possibleRewardsBase.2.content",
+   "e": "One Loot Box"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|possibleRewardsBase.3.content",
+   "e": "Mole Tracking Whistle"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-seiryuu|possibleRewardsBase.4.content",
+   "e": "Rock Sample Collection Kit"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-soso|preview",
+   "e": "Investigate strange voices coming from inside the castle."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-soso|names.0",
+   "e": "The Cubbyhole Conundrum"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-soso|good.0",
+   "e": "As [we] approached the old cubbyhole room, strange voices echoed from within. [We] exchanged puzzled glances, wondering if [we] were all hearing the same thing. With a deep breath, [we] pushed open the door, ready to face whatever lay beyond. As soon as [we] entered the room, a shimmering portal materialized in the air. Without thinking, [we] stepped through and found [ourselves] in a strange, two-dimensional version of the castle. A woman named Soso greeted [us] with a knowing smile. 'Welcome to the other side of the fourth wall,' she said, gesturing to an invisible audience. 'Your readers have been waiting for you.' After a mind-bending tour of [our] two-dimensional world, Soso decided to join [our] adventure. 'It'll be fun to be part of the story,' she said with a wink, 'instead of just watching it unfold.' As [we] stepped back through the portal, [we] couldn't help but wonder who else might be watching [our] journey."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-soso|good.1",
+   "e": "The cubbyhole room had always been a bit odd, but today it was downright bizarre. Whispers and giggles seemed to emanate from the very walls. [We] steeled [ourselves] and entered, unprepared for the mind-bending journey that awaited. [We] barely had time to register the cubbyhole room before reality seemed to fold in on itself. Suddenly, [we] were standing in a flattened version of the castle, where a cheerful woman introduced herself as Soso. 'Oh good, you're here!' she exclaimed, waving at something over [our] shoulders. 'Say hello to your audience!' Soso guided [us] through the flat castle, showing [us] how [our] world looked to the 'players' on the other side. Fascinated by the idea of being part of the story, she agreed to come with [us]. 'Besides,' she added, 'someone needs to explain all the game mechanics to you!'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-soso|good.2",
+   "e": "A peculiar energy radiated from the cubbyhole room, drawing [us] in like moths to a flame. The voices [we] heard seemed to be discussing... [us]? Curiosity overcame caution as [we] stepped inside, about to embark on a quest that would challenge [our] very perception of reality. The cubbyhole room dissolved around [us], replaced by a surreal, side-view version of the castle. A woman named Soso appeared, grinning from ear to ear. 'Congratulations!' she said, pointing to an unseen presence. 'You've just broken the fourth wall. Wave to your fans — they've been controlling your every move!' With a newfound awareness of [our] world as a 'game', [we] prepared to return. Soso surprised [us] by announcing she'd join the adventure. 'The developers probably intended me as a tutorial NPC,' she mused, 'but I think I'll be more useful in your party. Let's give the players a real show!'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-soso|regular.0",
+   "e": "As [we] approached the old cubbyhole room, strange voices echoed from within. [We] exchanged puzzled glances, wondering if [we] were all hearing the same thing. With a deep breath, [we] pushed open the door, ready to face whatever lay beyond. [We] stumbled through a ripple in the air and found [ourselves] in a bizarre, flat version of the castle. A woman named Soso approached, looking slightly disappointed. 'Oh, it's you,' she said, glancing at an invisible camera. 'I was hoping for the protagonist. No offense, but the readers prefer the main character.' [We] spent some time exploring the two-dimensional castle with Soso, marveling at how different everything looked. As [we] prepared to leave, Soso sighed. 'I suppose I should come with you,' she said. 'Someone needs to make sure you don't break the game... more than you already have, anyway.'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-soso|regular.1",
+   "e": "The cubbyhole room had always been a bit odd, but today it was downright bizarre. Whispers and giggles seemed to emanate from the very walls. [We] steeled [ourselves] and entered, unprepared for the mind-bending journey that awaited. The room swirled around [us], and suddenly [we] were in a two-dimensional castle. A woman called Soso materialized, muttering to herself. 'Side characters? Really?' She sighed and addressed [us] directly. 'Well, I suppose you'll have to do. Welcome to the world behind the fourth wall.' After an awkward tour of the flattened castle, Soso shrugged and decided to join [us]. 'The main character's probably busy with the plot anyway,' she reasoned. 'Might as well tag along with you lot. Who knows? Maybe we'll stumble into a side quest or two.'"
+  }
+ ]
+}

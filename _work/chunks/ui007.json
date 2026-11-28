@@ -1,0 +1,274 @@
+{
+ "id": "ui007",
+ "cat": "ui",
+ "units": [
+  {
+   "k": "L|message.person.leaves.hungry.3",
+   "e": "The last straw was a day when even the castle dogs ate better than [NAME]. With a final, bitter glance at the stone walls, [he] gathered [his] few possessions and walked away, hunger burning brighter than any hope of a meal."
+  },
+  {
+   "k": "L|message.person.leaves.hungry.4",
+   "e": "Hunger made a mockery of loyalty. [NAME] had watched nobles feast while [he] withered, and now the open road seemed a more generous master than the castle that had starved [him]."
+  },
+  {
+   "k": "L|message.person.leaves.hungry.5",
+   "e": "No longer able to bear the torment of watching others eat while [his] own stomach collapsed in on itself, [NAME] slipped past the castle gates, trading certain hunger for a chance at survival."
+  },
+  {
+   "k": "L|message.person.leaves.hungry.6",
+   "e": "The castle had fed [NAME] nothing but false hopes and empty promises. When [his] hunger became unbearable, [he] chose freedom — and the slimmest chance of a meal — over certain starvation."
+  },
+  {
+   "k": "L|message.person.leaves.reason.hungry",
+   "e": "hungry"
+  },
+  {
+   "k": "L|message.person.leaves.reason.lossOfTrust",
+   "e": "loss of trust"
+  },
+  {
+   "k": "L|message.person.leaves.reason.underpaid",
+   "e": "underpaid"
+  },
+  {
+   "k": "L|message.person.leaves.slavery.1",
+   "e": "[NAME]’s hands were still shaking from the horror of witnessing you casually barter a human life, the weight of that moment driving [him] to flee the castle’s suffocating walls before [his] own humanity could be further corrupted."
+  },
+  {
+   "k": "L|message.person.leaves.slavery.2",
+   "e": "The transaction had been cold, clinical — a human reduced to nothing more than coin. [NAME] realized then that [he] could no longer breathe the same air as those who traded in human souls, and so [he] walked away, each step a silent protest."
+  },
+  {
+   "k": "L|message.person.leaves.slavery.3",
+   "e": "When you sealed the slave contract with a callous smile, something broke inside [NAME]. The castle that had once seemed a home now felt like a prison of moral decay, and [he] knew [he] could not stay another moment."
+  },
+  {
+   "k": "L|message.person.leaves.slavery.4",
+   "e": "[NAME] had seen many cruelties within the castle walls, but watching a fellow human being sold like cattle was the final betrayal. [He] gathered [his] meager belongings, the image of the transaction seared into [his] memory, and walked away without looking back."
+  },
+  {
+   "k": "L|message.person.leaves.slavery.5",
+   "e": "The sound of chains and your dispassionate negotiation echoed in [NAME]’s ears — a brutal symphony of human suffering that drove [him] to abandon everything [he] had known, unable to be complicit even by silence."
+  },
+  {
+   "k": "L|message.person.leaves.slavery.6",
+   "e": "In that moment when the slave was handed over, [NAME] understood that loyalty meant nothing in the face of such profound inhumanity. [He] left the castle, carrying with [him] a burden of witnessed horror that would never truly be lifted."
+  },
+  {
+   "k": "L|message.person.leaves.underpaid.1",
+   "e": "[NAME], tired of counting coppers instead of earning them, slipped away from the castle walls under cover of night. Their muttered curse about ungrateful nobles echoed softly in the darkness as [he] vanished into the misty countryside."
+  },
+  {
+   "k": "L|message.person.leaves.underpaid.2",
+   "e": "[NAME]’s pockets jingled with so few coins that mice would have laughed at [his] wages, prompting [him] to bid farewell to a castle that valued [his] labor less than a beggar values a broken cup."
+  },
+  {
+   "k": "L|message.person.leaves.underpaid.3",
+   "e": "With wages so meager they could barely purchase a loaf of stale bread, [NAME] chose poverty on [his] own terms over servitude, slipping away from the castle’s miserly grasp."
+  },
+  {
+   "k": "L|message.person.leaves.underpaid.4",
+   "e": "The castle’s idea of fair payment made a pauper look wealthy, and [NAME] — tired of working for scraps that wouldn’t feed a sparrow — vanished before dawn’s first light."
+  },
+  {
+   "k": "L|message.person.leaves.underpaid.5",
+   "e": "When [NAME] realized [his] labor was valued less than the castle’s stable rats, [he] packed [his] meager belongings and walked away, leaving behind nothing but a reputation for being criminally underpaid."
+  },
+  {
+   "k": "L|message.person.leaves.underpaid.6",
+   "e": "The castle’s concept of payment was so laughable that [NAME] could earn more by begging, and so [he] chose freedom over perpetual financial insult."
+  },
+  {
+   "k": "L|message.visitor.arrived.body.one",
+   "e": "{image}<br/><em>{name}</em> arrived at your castle. They will stay here for {count} minute after the first audience."
+  },
+  {
+   "k": "L|message.visitor.arrived.grantAudience",
+   "e": "Grant Audience"
+  },
+  {
+   "k": "L|message.visitor.arrived.heading",
+   "e": "{name} ({profession}) arrived"
+  },
+  {
+   "k": "L|message.visitor.departed.body",
+   "e": "{image}<br/><em>{name}</em> ({profession}) has left your castle."
+  },
+  {
+   "k": "L|message.visitor.departed.heading",
+   "e": "{name} departed"
+  },
+  {
+   "k": "L|message.visitor.hecate.letter.body",
+   "e": "{image}<br/>A large, rough parchment lies before you, its surface blackened with thick strokes of coal ink. Clearly a message from <em>Hecate</em>: <br/><br/>“The ember you once sought in shadow now burns bright by your own hand.<br/> I step back into the ash — your flame no longer needs a Warden.”"
+  },
+  {
+   "k": "L|message.visitor.hecate.letter.heading",
+   "e": "A letter from Hecate"
+  },
+  {
+   "k": "L|message.visitor.joan.horrified.body",
+   "e": "{image}<br/>Someone in your castle told <em>Joan</em> that you put a price on human life. Supposedly, she was horrified. It is unlikely that she will ever return to your castle."
+  },
+  {
+   "k": "L|message.visitor.joan.horrified.heading",
+   "e": "Joan is horrified"
+  },
+  {
+   "k": "L|message.visitor.joined.heading",
+   "e": "{name} joined"
+  },
+  {
+   "k": "L|message.wound.worsened.body.critical",
+   "e": "<img src=\"../portraits/{image}\"><br/><br/>Sending a wounded subject on adventures carries a risk. <em>{name}</em> was unlucky and <em>their wounds are now critical</em>. <br/><br/>They need rest from adventuring to heal. Building a hospital can speed this process up significantly."
+  },
+  {
+   "k": "L|message.wound.worsened.body.incapacitated",
+   "e": "<img src=\"../portraits/{image}\"><br/><br/>Sending a wounded subject on adventures carries a risk. <em>{name}</em> was unlucky. They are now <em>incapacitated</em>. <br/><br/>They need rest from adventuring to heal. Building a hospital can speed this process up significantly."
+  },
+  {
+   "k": "L|message.wound.worsened.heading",
+   "e": "{name}'s wounds have worsened"
+  },
+  {
+   "k": "L|message.adventure.report.success",
+   "e": "Success! {long} Your rewards:"
+  },
+  {
+   "k": "L|message.adventure.report.failure",
+   "e": "This was a failure. {long} The loot is meager:"
+  },
+  {
+   "k": "L|message.adventure.report.good",
+   "e": "Notable success! {long} Your rewards:"
+  },
+  {
+   "k": "L|message.adventure.report.critical",
+   "e": "CRITICAL SUCCESS! {long} Enormous spoils await!"
+  },
+  {
+   "k": "L|message.adventure.report.completeFailure",
+   "e": "This was a complete failure. There is no loot. {long}"
+  },
+  {
+   "k": "L|message.adventure.report.long.success",
+   "e": "<br/>We searched every nook and cranny.<br/>"
+  },
+  {
+   "k": "L|message.adventure.report.long.failure",
+   "e": "<br/>We tried to search every nook and cranny...<br/>"
+  },
+  {
+   "k": "L|message.adventure.report.long.good",
+   "e": "<br/>We even searched every nook and cranny.<br/>"
+  },
+  {
+   "k": "L|message.adventure.report.long.critical",
+   "e": "<br/>To make it even better: We searched every nook and cranny.<br/>"
+  },
+  {
+   "k": "L|message.adventure.report.long.completeFailure",
+   "e": "We couldn't even find any nooks or crannies to search..."
+  },
+  {
+   "k": "L|message.adventure.report.greeting.majesty",
+   "e": "Your Majesty! "
+  },
+  {
+   "k": "L|message.adventure.report.greeting.graciousLord",
+   "e": "Most Gracious Lord! "
+  },
+  {
+   "k": "L|message.adventure.report.greeting.graciousLady",
+   "e": "Most Gracious Lady! "
+  },
+  {
+   "k": "L|message.adventure.report.greeting.gracious",
+   "e": "Most Gracious! "
+  },
+  {
+   "k": "L|message.adventure.report.greeting.esteemedMonarch",
+   "e": "Esteemed Monarch! "
+  },
+  {
+   "k": "L|message.adventure.report.greeting.myLiege",
+   "e": "My Liege! "
+  },
+  {
+   "k": "L|message.adventure.report.greeting.honored",
+   "e": "Honored {profession}! "
+  },
+  {
+   "k": "L|message.adventure.report.greeting.mostRevered",
+   "e": "Most Revered {profession}! "
+  },
+  {
+   "k": "L|message.adventure.report.closing.loyalSubject",
+   "e": "Your loyal subject, "
+  },
+  {
+   "k": "L|message.adventure.report.closing.humbleServant",
+   "e": "Your humble servant, "
+  },
+  {
+   "k": "L|message.adventure.report.closing.atYourService",
+   "e": "At your service, "
+  },
+  {
+   "k": "L|message.adventure.report.closing.obedientServant",
+   "e": "Your obedient servant, "
+  },
+  {
+   "k": "L|message.adventure.report.closing.utmostRespect",
+   "e": "With utmost respect, "
+  },
+  {
+   "k": "L|message.adventure.report.closing.everInYourFavor",
+   "e": "Ever in your favor, "
+  },
+  {
+   "k": "L|message.adventure.report.closing.inLoyalService",
+   "e": "In loyal service, "
+  },
+  {
+   "k": "L|message.adventure.report.closing.devotedFollower",
+   "e": "Your devoted follower, "
+  },
+  {
+   "k": "L|message.adventure.report.closing.faithfulSubject",
+   "e": "Your faithful subject, "
+  },
+  {
+   "k": "L|message.adventure.report.closing.journal",
+   "e": "The Royal Majesty, {profession} "
+  },
+  {
+   "k": "L|message.adventure.report.heading.journal",
+   "e": "Journal: {name}"
+  },
+  {
+   "k": "L|message.adventure.report.heading.report",
+   "e": "Report: {name}"
+  },
+  {
+   "k": "L|message.adventure.long.unlockedReward",
+   "e": "Unlocked adventuring option: Search every nook and cranny"
+  },
+  {
+   "k": "L|message.adventure.rations.unlockedReward",
+   "e": "Unlocked adventuring option: Travel rations"
+  },
+  {
+   "k": "L|message.tips.assignments.body",
+   "e": "You now have a sizeable following. Here are two quick tips: <br/><br/>(1) Did you know that you can sort them according to their skills using the buttons at the top left? <br/><br/>(2) Right-click on people to quickly assign them to an adventure or remove them from a building.<br/><br/>Tip number (2) also works from within the 'show all' Roster of the Realm menu (hotkey {rosterKeys}) after unlocking it in the Gatehouse."
+  },
+  {
+   "k": "L|message.tips.camera.body",
+   "e": "You can move around in your castle with the arrow keys, or by dragging. You can zoom in and out with minus and plus or by pressing {keys} and scrolling. If you are playing on a touch-screen device, use gestures."
+  },
+  {
+   "k": "L|message.tips.demolish.body",
+   "e": "When demolishing a building, you will always reclaim the full cost. Demolishing is also four times faster than constructing."
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "id": "adv070",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|good.5",
+   "e": "Mechanical components filled the engineer's pack train — gears and circuitry salvaged from ruins few dare to enter, let alone locate on a map. [Our] vigilance kept would-be thieves at bay throughout the journey. The payment jingled satisfyingly in [our] pockets — premium rates for premium protection, however unclear the source of that premium remained."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|good.6",
+   "e": "The glassblower's delicate wares arrived without a single crack. His gratitude translated to generous compensation."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|good.7",
+   "e": "The physician's medicines reached their destination untouched. Payment in pre-Burn coins—each worth a week's provisions."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|good.8",
+   "e": "The metallurgist's wagon crossed contested territory without incident. Her bonus payment recognized our flawless execution."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|good.9",
+   "e": "[We] delivered the radio engineer without encountering a single bandit. Apparently our reputation now precedes us. Payment reflected this growing status."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|good.10",
+   "e": "The toymaker's cheerful wagon attracted curious onlookers but no threats. His coin pouch was surprisingly heavy for such whimsical cargo."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|good.11",
+   "e": "The perfumer's caravan smelled of lavender and prosperity. [We] returned with purses as full as our lungs."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|good.12",
+   "e": "Not a single animal escaped the beast master's cages during transit. He paid double without hesitation."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|regular.0",
+   "e": "Carefully nestled in straw, the merchant's potion vials glowed with unnatural colors. Each represented both opportunity and risk on a dangerous road whose beginning nobody — not even the merchant — could name. The journey proceeded without major incident, though constant vigilance was required. [Our] payment consisted of a modest selection of useful potions."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|regular.1",
+   "e": "The potion merchant recited warnings about his volatile inventory as [we] prepared to depart — warnings, but never an explanation of where he'd actually come from. One mishandled flask could bring disaster to [us] all. The road presented typical challenges. [Our] escort maintained adequate security throughout."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|regular.2",
+   "e": "Sunrise illuminated the merchant's collection of bubbling concoctions as [we] secured them for transport. Their value made them prime targets in times when hardly anyone knows which road leads where anymore. The journey tested our standard protocols. No significant problems arose."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|regular.3",
+   "e": "The scribe's wagon carried ink, parchment, and binding materials — humble tools for preserving whatever knowledge remains, knowledge whose origin, in this fog-bound stretch of land, nobody could quite trace either. [Our] journey encountered expected difficulties. The scribe counted out payment with methodical precision."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|regular.4",
+   "e": "Tools and spare parts filled the traveling blacksmith's packs — valuable in any settlement, though organized raiders seem an odd thing to expect in a corner of the world this isolated. [We] maintained standard vigilance throughout the journey."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|regular.5",
+   "e": "The salt merchant's mules carried white crystals, more valuable than silver in inland communities whose exact location he himself only described vaguely. [Our] route encountered typical hazards — washed-out roads and territorial markers of unknown groups."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|regular.6",
+   "e": "The tanner's cargo smelled worse than any bandit [we] might have encountered. Fortunately, [we] met none. Payment was fair."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|regular.7",
+   "e": "Salvaged metal rattled in the junk merchant's cart. Our fee rattled similarly in our coinpurses afterward."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|regular.8",
+   "e": "Preserved seeds rattled in the agriculturalist's containers. Our payment was equally dry but adequate."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|regular.9",
+   "e": "The butcher's wagon drew flies but nothing that could pose a threat. Payment delivered without commentary."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|bad.0",
+   "e": "The merchant hovered nervously over his wagon of potions, each more vibrant and dangerous than the last. Such cargo attracts the worst elements of this ruined world — elements that, it seems, know no better than the merchant himself how they ended up in this mist. Ambushers struck with unexpected coordination. Despite our resistance, several valuable potions shattered in the chaos."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|bad.1",
+   "e": "Volatile elixirs sloshed in their containers as the merchant explained their worth, never once mentioning where they'd originally come from. A sudden storm forced [us] to seek shelter in unstable ruins. The subsequent collapse damaged a portion of the merchant's precious cargo beyond recovery."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|bad.2",
+   "e": "The merchant's hands trembled as he checked each potion's seal. His entire fortune balanced precariously in glass containers of dubious stability — a fortune as mysterious in origin as his path into this fog. Disaster struck when [we] encountered territorial creatures unknown even to those born before the Burn."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|bad.3",
+   "e": "Preserved texts filled the historian's reinforced cases — knowledge that could rebuild rather than merely survive. Asked where these texts had come from, he only shrugged helplessly. The ambush came at dusk — figures moving with unnatural coordination."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|bad.4",
+   "e": "The merchant's prize livestock bolted during the night. Payment reduced to an apologetic handshake and a bewildered 'I don't even know how they got here in the first place.'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|bad.5",
+   "e": "Bandits knew exactly when to hit us. The wine merchant suspects someone in our ranks sold the route — though in this fog, nobody's ever fully sure the route was even known to begin with."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|bad.6",
+   "e": "Strange lights lured the caravan off course. By morning, half the supplies were missing and none of [us] remembered the detour — no more than the merchant remembered how he'd found this place at all."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|bad.7",
+   "e": "[We] were stalked for days by silent figures. When they finally struck, they took nothing — just smashed the cargo and vanished back to wherever it is such things come from out here."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|bad.8",
+   "e": "A foul stench followed [us] for miles. When [we] finally reached town, no one would touch the merchant’s goods. Payment lost to nausea and superstition."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|bad.9",
+   "e": "Local militia mistook the scholar for a smuggler. By the time [we] cleared things up, his scrolls had been used for kindling. Payment withheld pending an apology."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|bad.10",
+   "e": "The enchanted chest refused to open after crossing the cursed pass. The client considered this a failure. [We] were paid in shrugs and scorn."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|bad.11",
+   "e": "A misplaced charm turned the beasts of burden into actual beasts. Chaos ensued. The merchant escaped, but the contract didn’t survive."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|bad.12",
+   "e": "A 'harmless' mist seeped from the cargo crates and induced strange dreams. When [we] awoke, half the goods — and the buyer — were gone."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|bad.13",
+   "e": "The client demanded discretion. Unfortunately, the flaming arrows said otherwise. Most of the goods were reduced to ash. Payment was symbolic at best."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|escort-merchant-3|found_person.0",
+   "e": "While on the road, a person approached [us]. Luckily, [he] meant [us] no harm and introduced [himself] as [NAME], a [PROFESSION]. Even [he] couldn't say how [he] had wound up here, but after a while [he] offered to join [us]."
+  }
+ ]
+}

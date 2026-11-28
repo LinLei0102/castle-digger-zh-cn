@@ -1,0 +1,94 @@
+{
+ "id": "adv056",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|regular.5",
+   "e": "The charcoal harvest yielded mixed results. Quality material abounded, but the oppressive feeling of scrutiny limited [our] productivity. Halfway through filling the sacks, whispers began at the edge of hearing. [We] departed with a reasonable amount, though less than hoped. Some areas extract payment in forms beyond physical danger."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|regular.6",
+   "e": "Fallen trees converted to perfect charcoal lay scattered across the burn-scarred terrain. [We] worked methodically until the constant sensation of hidden observation became too distracting. [Our] partial success will meet basic needs. These lands offer resources at the cost of certainty — fair trade for some, too steep for others."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|regular.7",
+   "e": "The charred forest remnants provided adequate charcoal, though collection proved more taxing than anticipated. Every rustling sound or shifting shadow sent [us] reaching for weapons that never needed using. [Our] moderate haul reflects divided attention between gathering and watching. The burned lands give, but never freely."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|regular.8",
+   "e": "Blackened trunks yielded reasonable charcoal deposits, though gathering efficiency suffered as unseen presences paced [our] perimeter. [We] managed half of what was possible before the psychological weight became unbearable. Sufficient for current needs if used judiciously. Some regions remain deeply changed by the Burn in ways beyond physical transformation."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|regular.9",
+   "e": "The charcoal-rich site initially promised exceptional bounty, but [our] pace slowed as the day progressed. Something in the burned landscape observed with increasing intensity. [We] departed with adequate fuel though far less than available. Sometimes partial success represents wisdom rather than failure when dealing with the Burn's strange legacy."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|bad.0",
+   "e": "What should have been an easy charcoal gathering mission turned nightmarish. The overwhelming sensation of being stalked by unseen watchers made concentration impossible. [We] collected only a pitiful amount before retreating. Some places extract too high a price for their resources — this burned wasteland demands more than we're willing to pay."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|bad.1",
+   "e": "The charcoal-rich landscape promised easy pickings, but the oppressive feeling of hidden eyes tracking our movements proved too distressing. [We] barely filled half a sack before abandoning the task. Sometimes abundant resources aren’t worth the cost to one's sanity. These burned lands belong to something else now."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|bad.2",
+   "e": "[Our] charcoal gathering expedition failed miserably. The constant, skin-crawling sensation of being observed from all directions made effective work impossible. [We] returned with barely enough to heat a small room. Some areas feel fundamentally wrong now, as though the Great Burn left more than physical scars on the world."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|bad.3",
+   "e": "The promising charcoal deposits became secondary concerns when the whispering started. Not wind through dead branches — something deliberate and almost comprehensible. [We] fled with nearly empty sacks, grateful to escape with sanity intact. Some resources carry costs invisible until too late. The Burn changed more than just the landscape."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|bad.4",
+   "e": "What began as routine gathering deteriorated when shadows began moving against the wind. Formless observers tracked [our] every movement, growing bolder with each passing hour. [We] abandoned most of [our] charcoal in the panicked retreat. Material abundance means nothing when something hungry studies your movements."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|bad.5",
+   "e": "The blackened forest should have yielded plentiful fuel. Instead, it yielded terror. The weight of malevolent observation grew until breathing became difficult. [We] gathered barely a handful before fleeing. The pitiful collection hardly justifies the nightmares that now plague [our] sleep. Some places are best surrendered to whatever claimed them after the Burn."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|bad.6",
+   "e": "Harvesting ceased when [we] noticed the footprints — appearing in the ash behind [us], yet made by nothing visible. Each time [we] turned, they multiplied, circling closer. [We] left with almost nothing, running until [our] lungs burned. The settlement will need to find fuel elsewhere. These haunted wastes demand more than [we] can afford to give."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|bad.7",
+   "e": "The expedition collapsed when one of [us] began responding to voices no one else could hear. By the time [we] dragged our disoriented companion away, [we] had collected mere scraps of charcoal. Whatever entities claimed this burned land have found ways to reach into minds. No fuel is worth the risk of losing oneself to their whispers."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|bad.8",
+   "e": "What seemed like ideal gathering grounds became a trap when the mist rose — unnatural vapor that moved with purpose through the charred remains. [We] abandoned [our] collection efforts entirely, barely escaping with our lives. The empty sacks mock [us], but [we] count ourselves fortunate. The Great Burn awakened things better left undisturbed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|bad.9",
+   "e": "The terrain looked promising — endless charcoal requiring mere collection. Reality proved otherwise when the ground itself seemed to resist [our] presence, shifting underfoot and swallowing tools. [We] retreated with almost nothing to show for [our] efforts. Some areas remain hostile to human intrusion, as though the land itself remembers who brought the flames."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|found_person.0",
+   "e": "Just as [we] [were] about to leave a burned down hamlet in search of charcoal, a person approached [us]. [He] introduced [himself] as [NAME], a [PROFESSION] by trade, and asked if [he] could join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|found_person.1",
+   "e": "While searching a pile of refuse for usable charcoal a person called [NAME] approached [us]. After talking to [him] for a while [we] persuaded [him] to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|found_person.2",
+   "e": "A major success of today was that a [PROFESSION] called [NAME] approached [us] and offered to join [us] at [our] [new castle]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|collect-charcoal|found_person_multiple.0",
+   "e": "Just as [we] [were] about to leave, a small group of people approached [us]. After talking for a while, some of them asked if they could join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|first-step-old-church|preview",
+   "e": "Search the old church in the hope for a godly sign. Or anything else of use."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|first-step-old-church|names.0",
+   "e": "Go to See the Church"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|first-step-old-church|good.0",
+   "e": "Saint Louis' church lay like a fallen giant, its stone bones scattered across hallowed ground. The fog parted as if in reverence as I entered. Amid tumbled pews and shattered stained glass, a glint caught my eye — coins, untouched by the devastation. I gathered them quickly, feeling fortune's rare smile. Perhaps the old saints still watched over this place, offering this blessing to aid our kingdom's resurrection."
+  }
+ ]
+}

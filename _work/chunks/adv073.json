@@ -1,0 +1,146 @@
+{
+ "id": "adv073",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|bad.0",
+   "e": "Unstable ground shifted beneath our feet as [we] entered the ancient quarry. Warning signs were evident in every crumbling surface and rusted tool. Dangerous conditions limited our exploration. What little stone [we] gathered was often flawed, and metal scraps were corroded beyond easy salvage. [We] return with meager findings hardly worth the risks endured. The quarry appears largely exhausted of valuable resources — another dead end in this dying world."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|bad.1",
+   "e": "The quarry's darkness concealed treacherous drops and unstable passages. What once provided the foundation for civilization now offered only danger. A partial collapse separated our team temporarily. When reunited, [we] had gathered only minimal stone and a few metal fragments from decaying equipment. [Our] disappointing haul barely justifies the resources expended. The quarry's promise proves as hollow as its echoing chambers — depleted long before our arrival."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|bad.2",
+   "e": "Stagnant water reflected our torchlight as [we] ventured deeper into the abandoned quarry. The air grew thick with dust and foreboding. Hazardous conditions forced a premature retreat. [Our] brief exploration yielded only low-quality stone and negligible metal scraps — hardly worth the effort. The expedition ends with minimal return on significant risk. Some ventures fail to meet even modest expectations; the quarry stands as testament to diminishing returns."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|bad.3",
+   "e": "One misstep triggered a rockfall. No one was crushed, but the stone wasn’t worth the bruises. A grim haul."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|bad.4",
+   "e": "Flooded shafts made most routes impassable. What little [we] scraped up was heavy with disappointment."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|bad.5",
+   "e": "Stone cracked wrong, tools broke, and tempers flared. A bad day underground."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|bad.6",
+   "e": "Wind howled through hollow chambers — eerie and empty. [We] found little but echoes."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|bad.7",
+   "e": "Dust choked every breath, and the stone crumbled under our hands. Not all ruins are worth reclaiming."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|bad.8",
+   "e": "A team member twisted an ankle early on. The rest of the trip limped along — and so did our results."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|bad.9",
+   "e": "Even the metal was too corroded to salvage. The quarry’s best days are long gone."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|bad.10",
+   "e": "Collapsed tunnels blocked the promising routes. [We] made do, but it wasn’t enough."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|bad.11",
+   "e": "Strange vibrations unnerved the group. [We] cut the trip short — safety over spoils. Barely anything recovered."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|bad.12",
+   "e": "A fight broke out over nothing — nerves frayed by empty carts. The quarry gave [us] grief, not goods."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|found_person.0",
+   "e": "While exploring the quarry, [we] encountered a lone survivor. Introduced as [NAME], a [PROFESSION], [he] had been hiding from danger. After a brief conversation, [NAME] agreed to join [us] in further exploration."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|found_person.1",
+   "e": "In the depths of the quarry, [we] came across [NAME], a [PROFESSION] who had been living in hiding. After discussing their plight, [NAME] chose to accompany [us] for safety."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|found_person.2",
+   "e": "Amidst the quarry’s ruins, [we] found [NAME], a [PROFESSION] who had been lost and alone. After a brief introduction, [NAME] expressed gratitude and offered to join [us] in [our] further investigations."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|found_person.3",
+   "e": "While exploring, [we] stumbled upon [NAME], a [PROFESSION] who had been trapped in the quarry. [NAME] was relieved to be found and decided to aid [us] in the continued search."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|found_person.4",
+   "e": "In the shadowy recesses of the quarry, [we] discovered [NAME], a [PROFESSION] who had been seeking shelter. [NAME] was eager to assist and joined [us] for the remainder of the exploration."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|found_person_multiple.0",
+   "e": "As [we] explored deeper into the quarry, a group of survivors emerged from hiding. They had been seeking refuge from the dangers of the ruins. They offered to join [us] in the search for more valuable finds."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|found_person_multiple.1",
+   "e": "During the exploration, [we] encountered a small group of individuals who had taken shelter in the quarry. They were eager to assist and decided to join [us] in further exploration."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|found_person_multiple.2",
+   "e": "In the course of [our] search, [we] found several survivors hiding in the quarry. They were grateful for the company and offered their help in the quest."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|found_person_multiple.3",
+   "e": "While investigating the quarry, [we] came across a group of survivors. After sharing their stories, they decided to join [us] in the ongoing exploration."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-stone-quarry-1|found_person_multiple.4",
+   "e": "Among the ruins of the quarry, [we] discovered a few individuals who had been hiding from the dangers outside. They agreed to join [us] after a brief discussion."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|preview",
+   "e": "Hunt the last of the roaming wildlife for food."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|names.0",
+   "e": "Go on a Hunt"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|names.1",
+   "e": "Go Hunting"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|names.2",
+   "e": "Search for Game in the Ashlands"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|good.0",
+   "e": "[We] ventured across blackened plains where time itself seemed scorched away. Through swirling mist and ruins, [we] tracked a herd of strange beasts — mutated by the Burn yet thriving. Their meat, tinged with magic, filled our packs. The bounty promises feasting tonight and renewed strength for tomorrow's trials."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|good.1",
+   "e": "Ghostly ruins dotted the foggy wasteland as [we] stalked our prey. Persistence led [us] to a hidden valley where hardy animals grazed on ash-nourished plants. [We] returned triumphant, heavy with fresh meat. Even in desolation, life finds ways to endure — as must we."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|good.2",
+   "e": "The Burn's remnants stretched before [us] — a bleak canvas of ash and stone. Yet beneath a collapsed bridge, [we] discovered a den of robust creatures. Their unusual coloration betrayed magical adaptation, but their meat was sweet and plentiful. [Our] successful hunt has restored both provisions and hope."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|good.3",
+   "e": "[We] ventured across blackened plains where time itself seemed scorched away. Through swirling mist and ruins, [we] tracked a herd of strange beasts — mutated by the Burn yet thriving. Their meat, tinged with magic, filled our packs. The bounty promises feasting tonight and renewed strength for tomorrow's trials."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|good.4",
+   "e": "Ghostly ruins dotted the foggy wasteland as [we] stalked our prey. Persistence led [us] to a hidden valley where hardy animals grazed on ash-nourished plants. [We] returned triumphant, heavy with fresh meat. Even in desolation, life finds ways to endure — as must we."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|good.5",
+   "e": "The Burn's remnants stretched before [us] — a bleak canvas of ash and stone. Yet beneath a collapsed bridge, [we] discovered a den of robust creatures. Their unusual coloration betrayed magical adaptation, but their meat was sweet and plentiful. [Our] successful hunt has restored both provisions and hope."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|good.6",
+   "e": "Ruined walls offered shelter to animals born of ash and instinct. [We] moved quietly through bone-littered hollows until the moment struck. Our haul was heavy, the meat unmarred. For once, hunger will not wake [us] early."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|hunt-for-food-2|good.7",
+   "e": "Signs of life led [us] into a crumbling culvert, where a nest of fat, soot-coated creatures nestled safe from predators. [We] struck quick and clean. Their meat is strange but rich. A rare stroke of fortune in a ruined land."
+  }
+ ]
+}

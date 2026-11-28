@@ -1,0 +1,17 @@
+{
+ "Visitors|visitors.json|trader-woodseeker-1|profession": "寻木人",
+ "Visitors|visitors.json|trader-woodseeker-1|introFirst": "陛下，一位名叫卡修斯的寻木人在等您。他说手下人正四处搜集枯木和倒树，愿意拿这批木料换口饭吃。",
+ "Visitors|visitors.json|trader-woodseeker-1|introRepeat.0": "陛下，卡修斯和他的寻木人回来了，带着更多木料要交易。",
+ "Visitors|visitors.json|trader-woodseeker-1|introRepeat.1": "寻木人卡修斯等候觐见。他的手下又从乡间捡回一堆枯木。",
+ "Visitors|visitors.json|trader-woodseeker-1|introRepeat.2": "卡修斯带着新木料来了，陛下。他的肚子叫得比车轱辘还响。",
+ "Visitors|visitors.json|trader-woodseeker-1|introRepeat.3": "陛下，寻木人一行回来了，车上的木料沉，肚子却空着。",
+ "Visitors|visitors.json|trader-woodseeker-1|introRepeat.4": "卡修斯又站在城门前，想用手下捡来的枯木换些口粮。",
+ "Visitors|visitors.json|visitor-3|name": "索萨伊",
+ "Visitors|visitors.json|visitor-3|profession": "执事官",
+ "Visitors|visitors.json|visitor-3|introFirst": "陛下，一位只揣着一把硬币的疲惫旅人走近城门。他自称索萨伊，是个在迷雾中迷失的执事官。他愿意无偿为本国效力，献上他那套独门本事。相当可疑。",
+ "Visitors|visitors.json|visitor-3|introRepeat.0": "陛下，执事官索萨伊回来了，经历迷雾中的磨难后仍在寻找自己的去处。他再次提出愿为您打理领地。",
+ "Visitors|visitors.json|visitor-3|trade.0.label": "收入麾下",
+ "Visitors|visitors.json|visitor-3|trade.0.description": "索萨伊将成为城堡的一员。他不要任何工钱，只是看着有点可疑。",
+ "Visitors|visitors.json|visitor-3|trade.1.label": "请他离开",
+ "Visitors|visitors.json|visitor-3|trade.1.description": "索萨伊会离开，再也不回来。"
+}

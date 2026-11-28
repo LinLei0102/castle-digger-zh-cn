@@ -1,0 +1,210 @@
+{
+ "id": "adv054",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|preview",
+   "e": "Deep in the swampy ruins, an otherworldly sorceress is said to dwell. She mends the broken and empowers the strong. Do we dare seek her aid?"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|names.0",
+   "e": "The Swamp Witch's Blessing"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|names.1",
+   "e": "Mysteries of the Marsh"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|names.2",
+   "e": "The Mending Sorceress"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|names.3",
+   "e": "Whispers in the Wetlands"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|names.4",
+   "e": "The Bog Enchantress"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|names.5",
+   "e": "Powers of the Deep"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|good.0",
+   "e": "The swamp was thick with mist, but I found the sorceress, and her magic was as potent as promised. With a flick of her wrist, she healed my wounds and imbued me with new strength. I left her lair more powerful, ready for the trials ahead."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|good.1",
+   "e": "In the heart of the swamp, the sorceress greeted me with a knowing smile. She offered her aid freely, mending my body and fortifying my spirit. With her blessing, I emerged stronger, my path ahead now clearer than ever."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|good.2",
+   "e": "Amid the damp and mist, the sorceress gave me her aid, effortlessly mending my wounds and granting me new power. Her presence was otherworldly, but I left the swamp feeling invincible, as if I could face any challenge that came my way."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|good.3",
+   "e": "The sorceress welcomed me with open arms, her magic flowing like water through the swamp. She healed my injuries and gave me the strength to continue. I left her abode with new resolve, grateful for the power she had shared."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|good.4",
+   "e": "In the depths of the swamp, the sorceress offered her aid, and I felt the weight of my burdens lift. She mended my body and spirit, granting me the strength to face the dangers ahead. With her gift, I departed more prepared than ever."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|regular.0",
+   "e": "The swamp’s mist was thick, but I found the sorceress who offered to mend my wounds. Her magic helped, though not as much as I had hoped. It did give me enough strength to continue, but left me uncertain of what the future holds."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|regular.1",
+   "e": "The sorceress helped, but with a cryptic warning. She healed my wounds and restored some of my strength, but left me with a nagging sense of unease. Her aid was useful, but at a price I couldn't fully understand yet."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|regular.2",
+   "e": "In the swamp, the sorceress provided some much-needed help, healing my wounds and granting me some magical insight. Yet, something about her magic left me uneasy. I wasn’t sure if I was truly better off, but at least I was able to leave the swamp in one piece."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|regular.3",
+   "e": "The sorceress mended my body and spirit, but there was something cold about her aid. While I felt stronger, the magic didn’t feel entirely right. I left the swamp with her blessings but an unease settling in my mind."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|regular.4",
+   "e": "The sorceress offered her help in the swamp, healing my wounds and bolstering my strength. But her gift came with a strange feeling, as though I had been marked. Still, I left the swamp with newfound power, unsure of what her aid truly meant."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.0",
+   "e": "I searched the swamp for hours, but the sorceress was nowhere to be found. The mist swallowed me whole, and I returned empty-handed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.1",
+   "e": "The swamp was silent. The sorceress's home was gone, as if it had never existed. I left, no magic, no help, just the bitter taste of failure."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.2",
+   "e": "I ventured deep into the swamp, but the sorceress was a phantom. No trace, no aid, just the endless fog and a growing sense of despair."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.3",
+   "e": "I found the ruins of her home, but the sorceress was long gone. There was no magic, no healing—just the swamp mocking me as I left empty-handed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.4",
+   "e": "The swamp gave nothing but silence. No witch, no answers, just a hollow journey that left me with more questions than when I started."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.5",
+   "e": "I sought the sorceress in the swamp, but she never came. The mist choked my hopes, and I returned with nothing but the weight of my failure."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.6",
+   "e": "Her home was abandoned, her magic gone. The swamp offered no answers, and I was left wandering, weaker than before, with nothing to show for it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.7",
+   "e": "The witch’s dwelling was just an empty shell. The swamp swallowed my hopes, and I walked away with nothing but unanswered questions."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.8",
+   "e": "I searched for her, but the sorceress never appeared. The swamp had no magic for me, just empty promises and a long journey {home}."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.9",
+   "e": "The sorceress never showed. I wandered the swamp in vain, searching for aid that never came. Only the oppressive fog remained, mocking my efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.10",
+   "e": "The witch? Nowhere to be found. Guess the swamp had other plans for me."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.11",
+   "e": "No witch, no help—just swamp. And disappointment. Mostly disappointment."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.12",
+   "e": "Found the swamp. Didn't find the witch. Left with wet boots and zero magic."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.13",
+   "e": "The witch must have taken a nap. Or maybe she was just really good at hiding."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.14",
+   "e": "No sorceress, just me and the swamp."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.15",
+   "e": "Swamp zero, witch zero, me… soaked and annoyed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.16",
+   "e": "Looked everywhere. Found nothing.<br/> I guess magic isn't real after all."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.17",
+   "e": "The swamp gave me no magic. Just wet socks and regret."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.18",
+   "e": "The witch was a ghost story, and I was the fool who believed it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.19",
+   "e": "I searched the swamp, but all I found were mud and misery. No witch in sight."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.20",
+   "e": "The swamp held nothing but dampness and disappointment.<br/> The witch? Nowhere."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.21",
+   "e": "The witch? Not even a shadow. Just me, my sword, and a very soggy tunic."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.22",
+   "e": "I thought I found magic. Instead, I found a whole lot of nothing and wet boots."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.23",
+   "e": "The swamp gave me no sorceress, only more muck and the sweet scent of failure."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.24",
+   "e": "Not a trace of the witch. Only more swamp and my growing regret."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.25",
+   "e": "The witch must be in hiding. Or maybe she just doesn’t like me."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|bad.26",
+   "e": "The swamp’s magic? All I got was dampness and a sore back from searching."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|found_person.0",
+   "e": "In an ancient crypt, [we] encountered something strange, a long-dead [PROFESSION] who retained both consciousness and courtesy. Intrigued by [our] quest, [he] offered to join [us], bringing centuries of accumulated knowledge."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|found_person.1",
+   "e": "Among the graves, [we] met 'it', an unusually articulate undead. [His] expertise about the cemetery's history proved invaluable, and [he] chose to accompany [our] group."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|found_person.2",
+   "e": "[We] discovered someone who does not want to rest, still maintaining [his] own grave site. Fascinated by the scholar's research, [he] decided to join [our] expedition."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|found_person.3",
+   "e": "A peculiar encounter led [us] to the thing, an undead [PROFESSION] who maintained [his] faculties. [His] intimate knowledge of the graveyard's layout made [him] a valuable addition to [our] party."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|found_person.4",
+   "e": "[We] found someone, a surprisingly cordial undead [PROFESSION], tending to the mysterious candles. [His] extensive knowledge of the cemetery's secrets prompted [him] to join [our] mission."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|found_person.5",
+   "e": "In a well-preserved tomb, [we] met [him]: An eloquent undead [PROFESSION] who had been observing the graveyard's changes for centuries. [He] offered to join [us], sharing [his] unique insights."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|ask-swamp-witch-for-blessing|found_person_multiple.0",
+   "e": "In a grand mausoleum, [we] encountered a small gathering of well-mannered undead, engaged in what appeared to be a scholarly debate. Fascinated by [our] research, several decided to join [our] expedition."
+  }
+ ]
+}

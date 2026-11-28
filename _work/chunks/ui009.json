@@ -1,0 +1,890 @@
+{
+ "id": "ui009",
+ "cat": "ui",
+ "units": [
+  {
+   "k": "L|ui.person.payoutDuesTooltip",
+   "e": "You did not pay this subject for yesterday's work. Do you want to pay out their due wage now? Requires {wage} denar."
+  },
+  {
+   "k": "L|ui.person.emancipate",
+   "e": "Emancipate"
+  },
+  {
+   "k": "L|ui.person.emancipateTooltip",
+   "e": "This person was imprisoned. You can emancipate them. This will remove the imprisoned buff and the thrall trait."
+  },
+  {
+   "k": "L|ui.person.banishForever",
+   "e": "Banish Forever"
+  },
+  {
+   "k": "L|ui.person.banishTooltip",
+   "e": "Banish this person. They will leave the castle and not be allowed back under any circumstances. This cannot be undone!"
+  },
+  {
+   "k": "L|ui.person.profileTitle",
+   "e": "Person Profile"
+  },
+  {
+   "k": "L|ui.person.reportStyle.royal",
+   "e": "Royal"
+  },
+  {
+   "k": "L|ui.person.reportStyle.feral",
+   "e": "Feral"
+  },
+  {
+   "k": "L|ui.person.reportStyle.dulled",
+   "e": "Dulled"
+  },
+  {
+   "k": "L|ui.person.reportStyle.ordinary",
+   "e": "Ordinary"
+  },
+  {
+   "k": "L|ui.person.rulerJoinDays",
+   "e": "<br/>You've been here for {days} days."
+  },
+  {
+   "k": "L|ui.person.joinedDaysAgo",
+   "e": "<br/>Joined {days} days ago."
+  },
+  {
+   "k": "L|ui.person.waitingAtGate",
+   "e": "Waiting at the Gate"
+  },
+  {
+   "k": "L|ui.person.tag.cannotLevel",
+   "e": "Can not gain levels."
+  },
+  {
+   "k": "L|ui.person.tag.cannotBuff",
+   "e": "Is not affected by any bonuses."
+  },
+  {
+   "k": "L|ui.person.tag.cannotAdventureAlone",
+   "e": "Can not go on adventures alone."
+  },
+  {
+   "k": "L|ui.person.tag.leaveUnderpaid",
+   "e": "Might leave if underpaid."
+  },
+  {
+   "k": "L|ui.person.tag.leaveImmoral",
+   "e": "Might leave if you do something immoral."
+  },
+  {
+   "k": "L|ui.person.tag.leaveHungry",
+   "e": "Might leave if hungry for too long."
+  },
+  {
+   "k": "L|ui.person.tag.zombie",
+   "e": "Might tell you more, if you can lift the curse."
+  },
+  {
+   "k": "L|ui.person.colorFor",
+   "e": "Color for {name}"
+  },
+  {
+   "k": "L|ui.person.colorPicker",
+   "e": "Color Picker"
+  },
+  {
+   "k": "L|ui.pending.waitingHeading",
+   "e": "Waiting for acceptance"
+  },
+  {
+   "k": "L|ui.pending.empty",
+   "e": "No one is waiting for acceptance."
+  },
+  {
+   "k": "L|ui.pending.allowed",
+   "e": "Allowed"
+  },
+  {
+   "k": "L|ui.pending.blocked",
+   "e": "Blocked"
+  },
+  {
+   "k": "L|ui.pending.accept",
+   "e": "Accept"
+  },
+  {
+   "k": "L|ui.pending.refuse",
+   "e": "Refuse"
+  },
+  {
+   "k": "L|ui.pending.knownVisitors",
+   "e": "Known visitors"
+  },
+  {
+   "k": "L|ui.pending.knownVisitorsHint",
+   "e": "Blocked visitors will not be allowed to enter your castle. Blocking some visitors does not make the rest appear more often."
+  },
+  {
+   "k": "L|ui.pending.noVisitors",
+   "e": "No visitors are known yet."
+  },
+  {
+   "k": "L|ui.adventure.report",
+   "e": "Report"
+  },
+  {
+   "k": "L|ui.adventure.unsigned",
+   "e": "The report arrived unsigned."
+  },
+  {
+   "k": "L|ui.adventure.claimTooltip",
+   "e": "Claim the spoils. Let the adventurers return."
+  },
+  {
+   "k": "L|ui.adventure.couldNotPrepare",
+   "e": "This report could not be prepared. Please report this."
+  },
+  {
+   "k": "L|ui.adventure.abandon",
+   "e": "Abandon this adventure"
+  },
+  {
+   "k": "L|ui.adventure.abandoned",
+   "e": "The adventure was abandoned."
+  },
+  {
+   "k": "L|ui.adventure.claimFailed",
+   "e": "The rewards could not be granted in full. Please report this."
+  },
+  {
+   "k": "L|ui.adventure.reportUnreadable",
+   "e": "This report could not be read."
+  },
+  {
+   "k": "L|ui.adventure.alreadyClaimed",
+   "e": "This report has already been claimed."
+  },
+  {
+   "k": "L|ui.adventure.sidebar.skillTooltip",
+   "e": "Total skill value: {total}.<br/> Skill requirement: {required}<br/> → Required roll: {threshold}.<br/>Reduced roll requirement with traits by {traits}.<br/>Reduced roll requirement with bonus by {bonus}."
+  },
+  {
+   "k": "L|ui.adventure.sidebar.explanation",
+   "e": "If your dice roll is higher than the requirement, you win that dice. You need to win at least 2 of 3 to succeed. A critical win (rolling a 20) counts double.<br/><br/>A better result means better rewards.<br/><br/>Roll requirements are based on your skills and the adventure difficulty. Fitting traits further reduce the skill requirement of all dice rolls (currently: {traits}/{total}). There are additional options to improve your odds."
+  },
+  {
+   "k": "L|ui.adventure.skill.builder",
+   "e": "Building skill"
+  },
+  {
+   "k": "L|ui.adventure.skill.forager",
+   "e": "Foraging skill"
+  },
+  {
+   "k": "L|ui.adventure.skill.worker",
+   "e": "Working skill"
+  },
+  {
+   "k": "L|ui.adventure.dieLabel",
+   "e": "{skill} die. Click to roll."
+  },
+  {
+   "k": "L|ui.adventure.unit.hours",
+   "e": "h"
+  },
+  {
+   "k": "L|ui.adventure.unit.minutes",
+   "e": "min"
+  },
+  {
+   "k": "L|ui.adventure.unit.seconds",
+   "e": "s"
+  },
+  {
+   "k": "L|ui.adventure.assignAdventurer",
+   "e": "Assign an adventurer here"
+  },
+  {
+   "k": "L|ui.adventure.assignDrag",
+   "e": "Assign subjects to this adventure party by dragging and dropping them here"
+  },
+  {
+   "k": "L|ui.adventure.startMinorTooltip",
+   "e": "Send a subject to collect this resource."
+  },
+  {
+   "k": "L|ui.adventure.startTooltip",
+   "e": "Send your subjects onto this adventure."
+  },
+  {
+   "k": "L|ui.adventure.start",
+   "e": "Start"
+  },
+  {
+   "k": "L|ui.adventure.assignMore.one",
+   "e": "Assign {count} more subject"
+  },
+  {
+   "k": "L|ui.adventure.abort",
+   "e": "Abort"
+  },
+  {
+   "k": "L|ui.adventure.abortStarted",
+   "e": "↻ Abort"
+  },
+  {
+   "k": "L|ui.adventure.abortMinorTooltip",
+   "e": "Subject returns immediately."
+  },
+  {
+   "k": "L|ui.adventure.abortTooltip",
+   "e": "Subjects return immediately. Costs will be refunded."
+  },
+  {
+   "k": "L|ui.adventure.claimButtonTooltip",
+   "e": "Open the report of this adventure. Your subjects come home when you claim the rewards."
+  },
+  {
+   "k": "L|ui.adventure.readReport",
+   "e": "Read report"
+  },
+  {
+   "k": "L|ui.adventure.preset.partyMembers",
+   "e": "<b>Party members:</b><br>{names}"
+  },
+  {
+   "k": "L|ui.adventure.preset.delete",
+   "e": "Delete this preset"
+  },
+  {
+   "k": "L|ui.adventure.preset.deleteAria",
+   "e": "Delete preset {name}"
+  },
+  {
+   "k": "L|ui.adventure.preset.empty",
+   "e": "No party presets saved yet."
+  },
+  {
+   "k": "L|ui.adventure.preset.namePlaceholder",
+   "e": "Preset name"
+  },
+  {
+   "k": "L|ui.adventure.preset.save",
+   "e": "Save"
+  },
+  {
+   "k": "L|ui.adventure.preset.saveTooltip",
+   "e": "Save the currently assigned party under this name"
+  },
+  {
+   "k": "L|ui.adventure.loading",
+   "e": "Loading..."
+  },
+  {
+   "k": "L|ui.adventure.titleCount",
+   "e": "Adventures: {done}/{total}"
+  },
+  {
+   "k": "L|ui.adventure.campUpgrade",
+   "e": "Camp upgrade"
+  },
+  {
+   "k": "L|ui.adventure.rerollPay",
+   "e": "Pay <img src=\"../images/resource-money-denar.png\"> <span class=\"coin-count\">{count}</span> to Re-Roll"
+  },
+  {
+   "k": "L|ui.adventure.rerollRequires",
+   "e": "Requires <img src=\"../images/resource-money-denar.png\"> <span class=\"coin-count\">{count}</span> to Re-Roll"
+  },
+  {
+   "k": "L|ui.adventure.rerollUnavailable",
+   "e": "Not available right now"
+  },
+  {
+   "k": "L|ui.adventure.title",
+   "e": "Adventures"
+  },
+  {
+   "k": "L|ui.adventure.winChanceTooltip",
+   "e": "This is the estimated chance of your subjects returning successfully."
+  },
+  {
+   "k": "L|ui.adventure.skillRequired.work",
+   "e": "Work skill required for this adventure."
+  },
+  {
+   "k": "L|ui.adventure.skillRequired.forage",
+   "e": "Forage skill required for this adventure."
+  },
+  {
+   "k": "L|ui.adventure.skillRequired.build",
+   "e": "Build skill required for this adventure."
+  },
+  {
+   "k": "L|ui.adventure.skillRequiredWithValues",
+   "e": "{skill} skill required for this adventure. ({current}/{required})"
+  },
+  {
+   "k": "L|ui.adventure.skillName.build",
+   "e": "Build"
+  },
+  {
+   "k": "L|ui.adventure.skillName.forage",
+   "e": "Forage"
+  },
+  {
+   "k": "L|ui.adventure.skillName.work",
+   "e": "Work"
+  },
+  {
+   "k": "L|ui.adventure.thumb.work",
+   "e": "If you reach this point, you have a 50:50 chance of winning the work skill dice roll."
+  },
+  {
+   "k": "L|ui.adventure.thumb.forage",
+   "e": "If you reach this point, you have a 50:50 chance of winning the forage skill dice roll."
+  },
+  {
+   "k": "L|ui.adventure.thumb.build",
+   "e": "If you reach this point, you have a 50:50 chance of winning the build skill dice roll."
+  },
+  {
+   "k": "L|ui.adventure.traitsTooltip",
+   "e": "Each helpful trait reduces dice roll difficulty by one."
+  },
+  {
+   "k": "L|ui.castle.namerLegend",
+   "e": "Choose a name worthy of your castle"
+  },
+  {
+   "k": "L|ui.castle.namerPlaceholder",
+   "e": "Type here"
+  },
+  {
+   "k": "L|ui.castle.randomize",
+   "e": "Randomize"
+  },
+  {
+   "k": "L|ui.castle.title",
+   "e": "Name Your Castle"
+  },
+  {
+   "k": "L|ui.visitor.resetTooltip",
+   "e": "reset current trade"
+  },
+  {
+   "k": "L|ui.visitor.confirmTooltip",
+   "e": "confirm trade"
+  },
+  {
+   "k": "L|ui.visitor.you",
+   "e": "(you)"
+  },
+  {
+   "k": "L|ui.visitor.title",
+   "e": "Visitor"
+  },
+  {
+   "k": "L|ui.visitor.assignAny",
+   "e": "Assign any subject here"
+  },
+  {
+   "k": "L|ui.visitor.innovationDescription",
+   "e": "This is an innovation. <br/>It is expensive, but you will keep it forever."
+  },
+  {
+   "k": "L|ui.visitor.innovationForBuilding",
+   "e": "{innovation} for {building}"
+  },
+  {
+   "k": "L|ui.message.title",
+   "e": "Message"
+  },
+  {
+   "k": "L|ui.message.turnAway",
+   "e": "Turn them away"
+  },
+  {
+   "k": "L|ui.message.acceptHotkey",
+   "e": "Accept (hotkey {hotkey})"
+  },
+  {
+   "k": "L|ui.element.undockedTooltip",
+   "e": "Undocked Tooltip"
+  },
+  {
+   "k": "L|ui.element.titleWithSkills",
+   "e": "{heading} (Skills)"
+  },
+  {
+   "k": "L|ui.element.titleWithCoords",
+   "e": "{heading} [{coords}]"
+  },
+  {
+   "k": "L|ui.element.locateTooltip",
+   "e": "Locate this entity in your castle."
+  },
+  {
+   "k": "L|ui.element.pinTooltip",
+   "e": "Pin this window to keep it in place, even after reloading the game."
+  },
+  {
+   "k": "L|ui.onboarding.step.initial",
+   "e": "Click over there if you want help. — Or don't.<br/>This is your castle, after all."
+  },
+  {
+   "k": "L|ui.onboarding.step.demolishTool",
+   "e": "Activate the demolish tool in the toolbar above the inventory."
+  },
+  {
+   "k": "L|ui.onboarding.step.wineCellar",
+   "e": "No wine left. Click the wine cellar to demolish it for resources."
+  },
+  {
+   "k": "L|ui.onboarding.step.dragPortrait",
+   "e": "(1) Drag your character portrait..."
+  },
+  {
+   "k": "L|ui.onboarding.step.dropWorker",
+   "e": "(2) ...and drop it here to assign as worker."
+  },
+  {
+   "k": "L|ui.onboarding.step.openInventory",
+   "e": "Open the inventory to reach the construction toolbar."
+  },
+  {
+   "k": "L|ui.onboarding.step.claimReward",
+   "e": "Well done! Claim your reward."
+  },
+  {
+   "k": "L|ui.onboarding.step.openBlueprints",
+   "e": "Open your blueprint inventory."
+  },
+  {
+   "k": "L|ui.onboarding.step.dragBlueprint",
+   "e": "(1) Drag your bedroom blueprint..."
+  },
+  {
+   "k": "L|ui.onboarding.step.dropTile",
+   "e": "(2) ... and drop it on any empty tile."
+  },
+  {
+   "k": "L|ui.onboarding.step.assignWorker",
+   "e": "Assign a worker to the construction as before. Or just click the empty worker slot."
+  },
+  {
+   "k": "L|ui.onboarding.step.claimRuins",
+   "e": "Claim these ruins of the old world."
+  },
+  {
+   "k": "L|ui.onboarding.step.constructCamp",
+   "e": "Construct your camp here."
+  },
+  {
+   "k": "L|ui.onboarding.step.enterCamp",
+   "e": "Enter the camp to open the map."
+  },
+  {
+   "k": "L|ui.onboarding.step.chooseAdventure",
+   "e": "Choose an adventure."
+  },
+  {
+   "k": "L|ui.onboarding.step.assignCharacter",
+   "e": "Assign your character to the adventure."
+  },
+  {
+   "k": "L|ui.onboarding.step.startAdventure",
+   "e": "Start the adventure."
+  },
+  {
+   "k": "L|ui.onboarding.step.watchAdventure",
+   "e": "Watch the adventure, or close this window."
+  },
+  {
+   "k": "L|ui.onboarding.step.underway",
+   "e": "Your adventure is underway.<br/>Its report will arrive here."
+  },
+  {
+   "k": "L|ui.onboarding.step.readReport",
+   "e": "Read the adventure report and claim your reward."
+  },
+  {
+   "k": "L|ui.onboarding.step.alwaysClaim",
+   "e": "Always remember to claim your rewards."
+  },
+  {
+   "k": "L|ui.onboarding.step.digRock",
+   "e": "Assign a worker to dig rock."
+  },
+  {
+   "k": "L|ui.onboarding.step.constructQuarters",
+   "e": "Construct some servants' quarters.<br/>You know the drill."
+  },
+  {
+   "k": "L|ui.onboarding.dismiss",
+   "e": "Dismiss this hint"
+  },
+  {
+   "k": "L|ui.component.colorPicker.legend",
+   "e": "Choose a color"
+  },
+  {
+   "k": "L|ui.component.colorPicker.custom",
+   "e": "Create a custom color"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.deepAshBlack",
+   "e": "Deep Ash Black"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.charredStone",
+   "e": "Charred Stone"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.smoke",
+   "e": "Smoke"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.ashenWhite",
+   "e": "Ashen White"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.parchment",
+   "e": "Parchment"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.goldenDust",
+   "e": "Golden Dust"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.amber",
+   "e": "Amber"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.firedClay",
+   "e": "Fired Clay"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.sandstone",
+   "e": "Sandstone"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.loam",
+   "e": "Loam"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.tarnishedBronze",
+   "e": "Tarnished Bronze"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.boneAsh",
+   "e": "Bone Ash"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.wornLeather",
+   "e": "Worn Leather"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.oldTimber",
+   "e": "Old Timber"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.dirtyDirt",
+   "e": "Dirty Dirt"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.dryHay",
+   "e": "Dry Hay"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.soggyHay",
+   "e": "Soggy Hay"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.cucumber",
+   "e": "Cucumber"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.lichenGrowth",
+   "e": "Lichen Growth"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.caveFern",
+   "e": "Cave Fern"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.olive",
+   "e": "Olive"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.greenFlame",
+   "e": "Green Flame"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.moldyMint",
+   "e": "Moldy Mint"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.viridianGreen",
+   "e": "Viridian Green"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.jade",
+   "e": "Jade"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.polishedPine",
+   "e": "Polished Pine"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.dampDungeon",
+   "e": "Damp Dungeon"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.sadness",
+   "e": "Sadness"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.limestoneDust",
+   "e": "Limestone Dust"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.oldGrumpy",
+   "e": "Old Grumpy"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.dungeonBlue",
+   "e": "Dungeon Blue"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.rustySteel",
+   "e": "Rusty Steel"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.forgottenBanner",
+   "e": "Forgotten Banner"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.kashmirBlue",
+   "e": "Kashmir Blue"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.regentGray",
+   "e": "Regent Gray"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.veinstoneViolet",
+   "e": "Veinstone Violet"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.dusklightPurple",
+   "e": "Dusklight Purple"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.fadedAmethyst",
+   "e": "Faded Amethyst"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.mistyPurple",
+   "e": "Misty Purple"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.bouquet",
+   "e": "Bouquet"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.pinkPearl",
+   "e": "Pink Pearl"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.rosestone",
+   "e": "Rosestone"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.blushLinen",
+   "e": "Blush Linen"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.candlebrick",
+   "e": "Candlebrick"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.castleBeacon",
+   "e": "Castle Beacon"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.burnScar",
+   "e": "Burn Scar"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.ironOxide",
+   "e": "Iron Oxide"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.memoryOfAClearSky",
+   "e": "Memory of a Clear Sky"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.lavender",
+   "e": "Lavender"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.pickles",
+   "e": "Pickles"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.hotCrystal",
+   "e": "Hot Crystal"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.fadedCobalt",
+   "e": "Faded Cobalt"
+  },
+  {
+   "k": "L|ui.component.colorPicker.colors.arcaneViolet",
+   "e": "Arcane Violet"
+  },
+  {
+   "k": "L|ui.shortcut.key.space",
+   "e": "Space"
+  },
+  {
+   "k": "L|ui.shortcut.key.leftClick",
+   "e": "Left click"
+  },
+  {
+   "k": "L|ui.shortcut.key.rightClick",
+   "e": "Right click"
+  },
+  {
+   "k": "L|ui.shortcut.pause.label",
+   "e": "Pause"
+  },
+  {
+   "k": "L|ui.shortcut.pause.helpAction",
+   "e": "Pause or continue time (clicking the time display does the same)"
+  },
+  {
+   "k": "L|ui.shortcut.roster.label",
+   "e": "open the Roster of the Realm"
+  },
+  {
+   "k": "L|ui.shortcut.roster.helpAction",
+   "e": "Open or close the Roster of the Realm"
+  },
+  {
+   "k": "L|ui.shortcut.help.label",
+   "e": "open the Royal Handbook"
+  },
+  {
+   "k": "L|ui.shortcut.help.helpAction",
+   "e": "Open or focus this Royal Handbook"
+  },
+  {
+   "k": "L|ui.shortcut.gatehouse.label",
+   "e": "open the Gatehouse"
+  },
+  {
+   "k": "L|ui.shortcut.gatehouse.helpAction",
+   "e": "Open the Gatehouse in the overworld"
+  },
+  {
+   "k": "L|ui.shortcut.camp.label",
+   "e": "open the Camp"
+  },
+  {
+   "k": "L|ui.shortcut.camp.helpAction",
+   "e": "Open the Camp in the overworld"
+  },
+  {
+   "k": "L|ui.shortcut.archive.label",
+   "e": "open the Archive"
+  },
+  {
+   "k": "L|ui.shortcut.archive.helpAction",
+   "e": "Open the Archive in the overworld"
+  },
+  {
+   "k": "L|ui.shortcut.assign.label",
+   "e": "assign"
+  },
+  {
+   "k": "L|ui.shortcut.assign.helpAction",
+   "e": "Right-click an idle subject to assign them"
+  },
+  {
+   "k": "L|ui.shortcut.assignSlot.label",
+   "e": "assign the first idle subject"
+  },
+  {
+   "k": "L|ui.shortcut.assignSlot.helpAction",
+   "e": "Fill a free worker or adventure slot with the first idle subject"
+  },
+  {
+   "k": "L|ui.shortcut.unassign.label",
+   "e": "unassign"
+  },
+  {
+   "k": "L|ui.shortcut.unassign.helpAction",
+   "e": "Right-click an assigned subject to unassign them"
+  },
+  {
+   "k": "L|ui.shortcut.presetAppend.label",
+   "e": "append to party"
+  },
+  {
+   "k": "L|ui.shortcut.sortSum.label",
+   "e": "sort by sum of all skills"
+  },
+  {
+   "k": "L|ui.shortcut.confirm.label",
+   "e": "confirm"
+  },
+  {
+   "k": "L|ui.shortcut.confirm.helpAction",
+   "e": "Accept the focused message, confirm a dialog, start or skip the dice animation"
+  },
+  {
+   "k": "L|ui.shortcut.close.label",
+   "e": "close"
+  },
+  {
+   "k": "L|ui.shortcut.close.helpAction",
+   "e": "Close the focused window"
+  },
+  {
+   "k": "L|ui.shortcut.closePointer.helpAction",
+   "e": "Close the window under the pointer"
+  },
+  {
+   "k": "L|ui.shortcut.dice.label",
+   "e": "start or skip the dice animation"
+  },
+  {
+   "k": "L|ui.shortcut.dice.helpAction",
+   "e": "Start or skip the dice animation in a mission report"
+  },
+  {
+   "k": "L|ui.shortcut.undock.label",
+   "e": "undock"
+  },
+  {
+   "k": "L|ui.shortcut.undock.helpAction",
+   "e": "Undock a tooltip into a movable window. Often a simple left click also does the same thing."
+  },
+  {
+   "k": "L|ui.shortcut.zoom.label",
+   "e": "zoom at the pointer"
+  },
+  {
+   "k": "L|ui.shortcut.resetZoom.label",
+   "e": "reset the zoom"
+  },
+  {
+   "k": "L|ui.shortcut.hint.assignSlot",
+   "e": "assign {name}"
+  },
+  {
+   "k": "L|ui.alert.connectionFailedTitle",
+   "e": "Connection failed"
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "id": "adv031",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|bad.20",
+   "e": "The Fiery Pits turned [us] into ash collectors."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|bad.21",
+   "e": "Lava? Yes. Treasure? Not so much."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|possibleRewardsBase.0.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-1|possibleRewardsBase.1.content",
+   "e": "We can investigate this further"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-3|preview",
+   "e": "With the Monastery of Kitosia lost to the mists, return to the old library archives to search for alternative sources of Sun Crystals."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-3|names.0",
+   "e": "Return to the Hidden Wing of the Library Once More"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-3|good.0",
+   "e": "The dusty archives yielded a tattered map of exceptional value. Despite numerous holes and faded sections, several monasteries were clearly circled by hand: The Brotherhood of Ardenvale, The Monastic Order of Glimmering Depths, and most intriguingly, 'The Vault of Eternal Light Monastery.' These sacred sites, preserved through centuries of records, now guide our desperate quest for more Sun Crystals."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-3|good.1",
+   "e": "Beneath a collapsed bookshelf, we discovered a fragile map riddled with age and water damage. Though much was lost, a careful hand had circled multiple monasteries: The Silent Brothers of the Shattered Plains, Mount Luminar's Monastic Hollow, and the 'Chamber of Radiance Cloister.' Kitosia was but one of many orders who guarded these crystals."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-3|good.2",
+   "e": "Our diligent search uncovered a map hidden in a sealed case. While badly deteriorated, the hand-circled monastery locations remained legible: The Order of the Crystalline Forest, The Underground Monks of Brightkeep, and mysteriously, 'The Nexus of Dawn Sanctuary.' These forgotten monasteries may still hold the treasures we seek."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-3|good.3",
+   "e": "Hours of searching yielded a fragmentary map with tantalizing clues. Several monasteries were circled in a shaky hand: The Whispering Order of the Catacombs and something called 'The Monks of the Radiant Pools.' Much of the map has rotted away, and the remaining markings are faint, but these few names offer a tenuous hope for finding more Sun Crystals."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-3|good.4",
+   "e": "Behind a panel of loose stones, we found the remnants of a map. Though mostly ruined by time, a few circled monasteries remained visible: The Sunken Temple Brotherhood and The Veiled Summit Order. The map's condition makes certainty impossible, but these fragmentary clues may lead to new crystal sources."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-3|good.5",
+   "e": "A crumbling desk drawer contained what remained of an ancient map. Mold and decay had claimed most of it, yet we could still discern several circled monasteries: The Crystal Quarry Cloister and what appears to be 'The Luminous Cavern Brotherhood.' The evidence is sparse, but may be enough to continue our search."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-3|bad.0",
+   "e": "The library's archives had suffered greatly since our last visit. A leaking roof destroyed what remained of the cartography section, leaving only pulp and faded ink where maps once lay. Our search yielded nothing but frustration."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-3|bad.1",
+   "e": "Countless hours sifting through crumbling shelves revealed nothing of value. Any maps that once existed had long since been claimed by time or looters. We leave with empty hands and dwindling hope."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-3|bad.2",
+   "e": "The promising section containing geographical records had collapsed entirely. Despite careful excavation, we found only fragments too small to discern any meaningful locations. The knowledge we sought remains buried."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-3|bad.3",
+   "e": "Days of meticulous searching ended in bitter disappointment. The library's archives contained no maps of crystal sources — only mundane charts of trade routes and agricultural regions. Our quest faces a troubling setback."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-3|bad.4",
+   "e": "A devastating mold had consumed nearly every document in the cartography wing. What few scraps remained intact bore no mention of crystals or their locations. This avenue of research has proven fruitless."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-3|bad.5",
+   "e": "Our thorough examination of the library revealed a cruel truth: someone before us had systematically removed all references to Sun Crystal locations. Empty spaces on shelves and cut pages tell a story of deliberate censorship."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-3|bad.6",
+   "e": "The library yielded no useful information. Only dust and regret."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-3|bad.7",
+   "e": "All crystal records were deliberately destroyed. Someone doesn't want them found."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-3|bad.8",
+   "e": "No useful documents survived the years. Our search was in vain."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-3|bad.9",
+   "e": "The relevant shelves were emptied long ago. We return empty-handed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-3|found_person.0",
+   "e": "Just as [we] [were] about to leave the library, a person approached [us]. [He] introduced [himself] as [NAME], a [PROFESSION] by trade, and offered to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-3|found_person_multiple.0",
+   "e": "Just as [we] [were] about to leave the library, a small group of people approached [us]. After talking for a while, some of them asked if they could join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-3|possibleRewardsBase.0.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-3|possibleRewardsBase.1.content",
+   "e": "Uncovered new sources of Sun Crystals"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-2|preview",
+   "e": "The earlier clues were incomplete, but promising. Return to the ruins and dig deeper — there may be more to uncover about the mysterious monastery."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-2|names.0",
+   "e": "Return to the Hidden Wing of the Library"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-2|good.0",
+   "e": "A brittle scroll tucked behind a false panel revealed a detailed exchange between the librarian and a distant religious order — the Monastery of Kitosia. This is the first time a name appears. Finally, a direction."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-2|good.1",
+   "e": "In a forgotten ledger wedged between collapsed stonework, [we] found the monastery’s name at last: Kitosia. The text hints at their reverence for sunlight and a 'crystal of sacred bearing.'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-2|good.2",
+   "e": "Among the faded records and half-burned documents, one contained the name 'Kitosia' — scrawled in the margin beside a sun symbol. Little else could be salvaged, but at least now [we] have a name."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-2|good.3",
+   "e": "Most texts had long since crumbled, but one parchment bore a faint reference: 'the brothers of Kitosia.' It’s scant, but it confirms the monastery’s name — and its importance to whatever was hidden here."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-2|bad.0",
+   "e": "A fresh collapse had buried the shelves [we] intended to search. No new information could be recovered."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-2|bad.1",
+   "e": "Ash and mildew had overtaken the section with the librarian’s correspondence. [We] found nothing but smudges and scraps."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-2|bad.2",
+   "e": "A rival party had clearly scoured the area. [We] found disturbed furniture, empty drawers, and no useful documents left behind."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-2|bad.3",
+   "e": "Time had done its work. The few texts not turned to mush repeated information we already knew. No name. No direction."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-2|bad.4",
+   "e": "Water damage had ruined what little had survived the Burn. Ink ran, pages stuck together, and the name [we] sought stayed hidden."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-2|bad.5",
+   "e": "The second expedition yielded only frustration. Clues circled the mystery, but never named it. Whatever was meant to be known lies lost in rot and rubble."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-2|bad.6",
+   "e": "The scroll we sought had become a nest for particularly literate mice."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-2|bad.7",
+   "e": "The texts dissolved upon contact, much like the alchemist who wrote them."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|explore-library-sun-crystal-2|found_person.0",
+   "e": "Just as [we] [were] about to leave the library, a person approached [us]. [He] introduced [himself] as [NAME], a [PROFESSION] by trade, and offered to join [us]."
+  }
+ ]
+}

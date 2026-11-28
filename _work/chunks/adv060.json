@@ -1,0 +1,118 @@
+{
+ "id": "adv060",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|good.1",
+   "e": "Fortune favored [us] at the Forlorn Market. Under collapsed flagstones, [we] found an untouched guild treasury sealed by the Great Burn. Silver currency, fine fabrics in ceramic jars, and trading ledgers detailing the mist phenomena will vastly improve our understanding of the calamity that befell this place."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|good.2",
+   "e": "The Forlorn Market yielded unexpected treasures. A hollow column base concealed a textile merchant's emergency cache – valuable silks, silver weights, and coins hidden just before the Great Burn devastated the forum. [We] return laden with both material wealth and crucial knowledge of the mists."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|good.3",
+   "e": "The Great Burn spared little of the Forlorn Market save a few towering pillars and one nobleman's reinforced vault. Inside lay ceremonial silver vessels, ritual textiles, and substantial coinage – a trove of pre-calamity wealth. The magical mists parted just long enough for [us] to claim these treasures."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|good.4",
+   "e": "Beneath a scorched mosaic floor in the Forlorn Market, [we] found a banker's strongbox untouched by the Great Burn's fury. Silver ingots of unusual purity, ledgers, and exotic fabric samples lay perfectly preserved alongside arcane observations about the mists that now plague these lands."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|good.5",
+   "e": "The few pillars that survived the Great Burn guided [us] to a hidden merchant vault in the Forlorn Market. Silver trade bars, preservation-wrapped textiles, and substantial coinage will greatly aid our settlement. Some merchants clearly foresaw disaster but could not escape their fate."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|good.6",
+   "e": "Four blackened columns were all that remained of the once-grand Forlorn Market after the Great Burn. [We] found a tax collector's secret vault beneath a collapsed well. Ceremonial robes, silver weights and coin hordes lay untouched alongside invaluable records documenting the early spread of the magical mists."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|good.7",
+   "e": "Amid the Great Burn's devastation at the Forlorn Market, [we] discovered a perfectly preserved vault. Silver assaying tools, luxury textiles and various coins will enrich our coffers, while detailed journals offer new insights into the mists that now shroud these lands."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|good.8",
+   "e": "The Great Burn left nothing but ash and a few pillars at the Forlorn Market. Beneath one column, [we] uncovered a merchant prince's sanctuary containing ceremonial silver, rare textiles, and foreign currencies. His observations of the mists' early manifestations may prove more valuable than gold."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|good.9",
+   "e": "A lucky find in the charred ruins of the Forlorn Market! We've returned with silver guild badges and premium textiles from a master's vault that somehow survived the Great Burn."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|regular.0",
+   "e": "The Forlorn Market's charred columns loomed through the mist. [We] found modest treasures – some salvageable textiles from a half-burned stall, tarnished silver coins, and fragments of trading records that survived the Great Burn. The mist limited thorough exploration, though [we] gained some useful observations."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|regular.1",
+   "e": "Wandering among the blackened pillars of the Forlorn Market, [we] recovered scattered valuables overlooked by previous scavengers. Faded fabrics, silver coins, and partial trader's notes provided adequate compensation for [our] efforts despite the mist's interference."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|regular.2",
+   "e": "The expedition yielded moderate success. Some textiles survived the Great Burn in protected corners, alongside a small pouch of silver fragments. The mist's unpredictable behavior limited our effectiveness."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|regular.3",
+   "e": "Scorched pillars were all that remained of the once-grand Forlorn Market after the Great Burn. [We] gathered textile remnants from protected alcoves and several silver trading tokens. The magical mist made thorough exploration challenging."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|regular.4",
+   "e": "The mist ebbed between the burned columns of the Forlorn Market. [Our] search uncovered moderately preserved fabrics from a collapsed guild hall and a small collection of silver ornaments that survived the Great Burn."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|regular.5",
+   "e": "Morning light revealed modest treasures in the fire-ravaged Forlorn Market. [We] collected salvageable fabric remnants and tarnished silver coins from various mints. The Great Burn had claimed most valuables."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|regular.6",
+   "e": "The burned-out Forlorn Market yielded just enough to justify our expedition. A few textiles survived in collapsed cellars alongside silver trade markers and coins. The magical mist complicated our efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|regular.7",
+   "e": "Between charred columns, [we] found a merchant's lockbox partially melted by the Great Burn. Inside: modest quantities of damaged textiles and silver trinkets. Not a fortune, but useful nonetheless."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|regular.8",
+   "e": "The mist-shrouded market contained little of value. Most goods perished in the Great Burn, but [we] salvaged some fabric scraps and silver bits from the ruins."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|regular.9",
+   "e": "A satisfactory expedition to the Forlorn Market. The Great Burn destroyed most valuables, but [we] gathered enough textiles and silver items to cover our costs."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|bad.0",
+   "e": "The Forlorn Market's charred pillars vanished in treacherous mist. [We] became separated immediately, finding only worthless scraps of burnt fabric and melted metal. The mist seemed to feed on the lingering energy of the Great Burn, disorienting [us] at every turn."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|bad.1",
+   "e": "Impenetrable mist transformed the fire-ravaged Market into a maze of deception. Illusory treasures dissolved at our touch. The Great Burn left nothing of value here, only dangerous ruins and malevolent mist that guards its secrets."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|bad.2",
+   "e": "The scorched columns stood like warnings [we] ignored. The mist closed in with unnatural speed, causing terrifying hallucinations of the Great Burn repeating itself. [We] fled empty-handed, lucky to escape with our lives."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|bad.3",
+   "e": "The Great Burn transformed the Forlorn Market into a death trap. Hidden sinkholes and unstable ruins concealed by mist nearly claimed us. [We] found nothing but ash and disappointment."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|bad.4",
+   "e": "Toxic mist filled our lungs at the Forlorn Market. Between violent coughing fits, [we] found only worthless debris. The Great Burn's residual magic has poisoned this place beyond recovery."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|bad.5",
+   "e": "The Market proved a complete waste. Everything of value burned in the Great Burn or was taken by earlier scavengers. The mist only concealed dangerous ruins and empty storerooms."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|bad.6",
+   "e": "[We] failed. The mist disoriented [us] completely among the burned-out market stalls. We're lucky to have escaped with our lives."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|bad.7",
+   "e": "The Great Burn left nothing but ash and dangerous magic. The mist seems to feed on visitors' hope, creating illusions of treasures that crumble to soot when touched."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|forlorn-market|bad.8",
+   "e": "The market pillars mocked our efforts as [we] struggled through disorienting mist. Several companions experienced horrifying visions of the Great Burn. [We] returned with nothing but nightmares."
+  }
+ ]
+}

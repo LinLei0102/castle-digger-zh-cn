@@ -1,0 +1,226 @@
+{
+ "id": "adv101",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.23",
+   "e": "The phenomena were teachers in disguise. [We] learned their lessons well."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.24",
+   "e": "Birds flew backwards through solid walls. [We] learned mist reverses natural laws in predictable patterns."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.25",
+   "e": "Coins turned to ice when fog touched them. [We] discovered how to predict dangerous cold pockets."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.26",
+   "e": "Whispers emerged from our own shadows. [We] mastered shadow-speech to communicate across great distances."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.27",
+   "e": "Flowers grew downward into stone. [We] learned these inverted blooms mark safe shelter spots."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.28",
+   "e": "Our footsteps echoed before we took them. [We] can now hear temporal distortions that reveal shortcuts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.29",
+   "e": "Water flowed uphill in spiraling columns. [We] mapped these gravity wells as reliable navigation markers."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.30",
+   "e": "Dead languages spoke from empty bottles. [We] deciphered ancient warnings about mist behavior."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.31",
+   "e": "Compasses pointed to yesterday's sun. [We] learned to read temporal directions through thick fog."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.32",
+   "e": "Spider webs caught falling stars. [We] discovered how to harvest light from crystalline strands."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.33",
+   "e": "Bones sang lullabies in abandoned fields. [We] interpret these melodies to locate buried supplies."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.34",
+   "e": "Rain fell sideways in perfect squares. [We] use geometric precipitation to predict weather changes."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.35",
+   "e": "Moths emerged from solid rock. [We] follow their stone-paths to find hidden cave networks."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.36",
+   "e": "Fog sang old hymns that matched pre-Burn lullabies. [We] can now use these songs to calm frightened friends. Or was it fiends?"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.37",
+   "e": "Lanterns flickered blue before danger struck. [We] learned to read their pulses like warnings."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.38",
+   "e": "Faint music led [us] to intact cellars full of preserved supplies. Mist echoes now guide our scavenging."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.39",
+   "e": "Mist traced maps in frost on stone. [We] copied these routes and found safer roads."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.40",
+   "e": "Trees whispered true names of things. [We] listen to the forest now when choosing paths."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.41",
+   "e": "Lost time reappeared as vivid dreams. [We] sleep in misty fields to recover forgotten knowledge."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.42",
+   "e": "A single snowflake glowed for hours. [We] learned to find power stored in frozen mist."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.43",
+   "e": "Footprints in reverse led [us] to those who vanished. [We] now follow backward trails to rescue the lost."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.44",
+   "e": "Mist wrapped around [us] like a cocoon. When it lifted, we understood forgotten languages."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.45",
+   "e": "Sleeping near singing stones brought visions of old cities. [We] chart ancient ruins from those dreams."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.46",
+   "e": "Blue fog parted on its own, forming paths. [We] now trust its guidance more than our maps."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.47",
+   "e": "Someone had built a perfect sundial underground. It tracked moonlight. [We] can now use it to time our ventures whenever we venture exactly here."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.48",
+   "e": "Echoes from collapsed tunnels replayed ancient laughter. [We] mapped their pattern to avoid cave-ins."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.49",
+   "e": "A broken automaton saluted [us] once. Its hand pointed toward a stash of untouched gear."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.50",
+   "e": "A shimmer in the dust revealed a staircase that hadn’t existed yesterday. [We] took notes before it vanished."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.51",
+   "e": "Old ruins hummed a low chord when approached. [We] found supplies hidden at the resonance’s peak."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.52",
+   "e": "[We] walked for hours, but no one tired. The mist had stolen our fatigue — for now."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.53",
+   "e": "An empty helmet nodded when passed. Underneath it: clean water and preserved food, still warm."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.54",
+   "e": "An ancient bell rang on its own. [We] waited. Minutes later, a wounded traveler stumbled into view."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.55",
+   "e": "A forgotten campfire was still warm. [We] borrowed its luck and made it home early."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.56",
+   "e": "The mist parted to show bones arranged in a map. [We] followed it and came back fed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.57",
+   "e": "Faint laughter led [us] into a fogbank. We came out richer, though no one had spoken."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.58",
+   "e": "Someone had labeled a sealed crate <em>DO NOT OPEN – DEFINITELY NOT FOOD</em>. [We] opened it. It was food. Good food."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.59",
+   "e": "A curious squirrel skull had been fitted with a crown. [We] took it. Now it's my mascot."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.60",
+   "e": "We found a boot filled with dried meat. The boot fit no one, but the meat was excellent."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.61",
+   "e": "[We] found a journal with only one entry: 'They never look up.' [We] looked up. Nothing happened. <em>Or did it?</em>"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.62",
+   "e": "A cracked statue had been holding a basket. Inside: snacks, perfectly preserved. And a note: 'Good try.'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.63",
+   "e": "A voice shouted 'Wrong turn!' We turned anyway. Found gear and a very smug-looking skull."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.64",
+   "e": "Someone had built a tiny shrine to a spoon. [We] paid respects. Nearby, a hidden cache awaited."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|good.65",
+   "e": "A stone door read <em>DO NOT FEED THE SHADOWS</em>. [We] didn’t. That was probably one of my wiser decisions, Your Majesty."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.0",
+   "e": "Floating stones clicked together like wind chimes, creating melodies that seemed like warnings. [We] couldn't decode their meaning but no longer fear their strange songs in the fog."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.1",
+   "e": "Phantom footprints appeared in mud without any walker, always pointing toward safer routes. While [we] can't explain how air leaves tracks, [we] learned to trust their guidance."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.2",
+   "e": "Trees grew backward with roots skyward and branches underground. [We] confirmed the phenomenon is real and learned these groves mark unpredictable mist behavior."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.3",
+   "e": "A pond reflected different skies depending on the viewer. Though [we] couldn't tell truth from illusion, [we] learned that mist changes how [we] understand reality itself."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.4",
+   "e": "Animals walked through solid rock like air, foxes phasing through boulders. [We] couldn't replicate it but now expect the impossible in thick fog."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.5",
+   "e": "Our compass spun wildly before pointing to nothing visible. Though [we] never found its target, [we] learned normal navigation fails in thick mist."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.6",
+   "e": "Echoes answered questions before they were asked. [We] documented precognitive sounds but couldn't find patterns — at least [we] know mist affects time strangely."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.7",
+   "e": "Perfectly preserved flowers bloomed in fields of ash. [We] brought back specimens that never age but can't explain why only these blooms were spared."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.8",
+   "e": "Books wrote themselves with indecipherable script as [we] watched. Though [we] couldn't read the text, [we] learned mist influences objects in subtle ways."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.9",
+   "e": "Children's laughter echoed from abandoned playgrounds with no visible source. [We] confirmed these phantom voices cause no harm and no longer flee in terror."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.10",
+   "e": "Doorways appeared in solid cliffs, sometimes opening to reveal more stone. [We] confirmed these phantom portals but couldn't predict when they manifest."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-strange-phenomena.json|strange-phenomena|regular.11",
+   "e": "The investigation provided partial answers to the strange phenomena. [We] documented several unusual events and gathered evidence, but the underlying causes remain mysterious. The information [we] collected will be useful for future research, even if [we] couldn't fully explain or control the anomalies."
+  }
+ ]
+}

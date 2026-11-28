@@ -1,0 +1,366 @@
+{
+ "id": "short025",
+ "cat": "short",
+ "units": [
+  {
+   "k": "Visitors|visitors.json|trader-shaman-1|introRepeat.1",
+   "e": "The strange man who calls himself Druven awaits your audience again, Your Highness. He claims to bring you mighty artifacts."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-shaman-1|introRepeat.2",
+   "e": "Druven the shaman has appeared at our gates once more, his eyes gleaming with unnatural knowledge, his backpack full of mysterious items."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-shaman-1|introRepeat.3",
+   "e": "Your Highness, that unsettling shaman has returned. Druven wishes to speak with you about matters arcane."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-shaman-1|introRepeat.4",
+   "e": "The shaman Druven stands at your threshold again, offering his peculiar items for your consideration."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-shaman-1|trade.0.label",
+   "e": "Buy Talisman"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-shaman-1|trade.0.description",
+   "e": "Druven insists this <em>[BUFF]</em> is a mighty trinket, but we have no way to prove it."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-shaman-1|trade.1.label",
+   "e": "Occult Teaching"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-shaman-1|trade.1.description",
+   "e": "Druven offers to improve your <em>[BUFF]</em>, though it seems suspiciously simple."
+  },
+  {
+   "k": "Visitors|visitors.json|visitor-1|name",
+   "e": "Fenn"
+  },
+  {
+   "k": "Visitors|visitors.json|visitor-1|profession",
+   "e": "Thief"
+  },
+  {
+   "k": "Visitors|visitors.json|visitor-1|introFirst",
+   "e": "Your Highness, a poor man named Fenn has requested entry to your castle. He admits to having committed crimes in the past, but says he is reformed."
+  },
+  {
+   "k": "Visitors|visitors.json|visitor-1|introRepeat.0",
+   "e": "Your Highness, a poor man named Fenn has requested entry to your castle. He admits to having committed crimes in the past, but says he is reformed."
+  },
+  {
+   "k": "Visitors|visitors.json|visitor-1|trade.0.label",
+   "e": "Take into your service"
+  },
+  {
+   "k": "Visitors|visitors.json|visitor-1|trade.0.description",
+   "e": "Fenn will become a member of your castle. He will require food and wages. Wages are very important to him."
+  },
+  {
+   "k": "Visitors|visitors.json|visitor-1|trade.1.label",
+   "e": "Banish"
+  },
+  {
+   "k": "Visitors|visitors.json|visitor-1|trade.1.description",
+   "e": "Fenn will leave and never return."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-survivor-1|name",
+   "e": "Joan"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-survivor-1|profession",
+   "e": "Stranger"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-survivor-1|introFirst",
+   "e": "Your Highness, a weary damsel by the name of Joan has arrived at your castle. She seeks shelter for a survivor she rescued from the mists and begs you for supplies — so she may venture out once more."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-survivor-1|introRepeat.0",
+   "e": "Your Highness, Joan has returned with another survivor rescued from the mists."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-survivor-1|introRepeat.1",
+   "e": "The tireless Joan awaits your audience, having found one more soul lost in the wilderness."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-survivor-1|introRepeat.2",
+   "e": "Joan has arrived at our gates again, Your Highness, exhausted but with another rescued survivor."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-survivor-1|introRepeat.3",
+   "e": "Your Highness, that brave woman Joan has returned from the mists with someone she saved."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-survivor-1|introRepeat.4",
+   "e": "Joan stands wearily at your threshold once more, having guided another lost soul to safety."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-survivor-1|trade.0.label",
+   "e": "Take in the survivor"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-survivor-1|trade.0.description",
+   "e": "<em>[NAME]</em> will join you. They will require food and wages."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-survivor-1|trade.1.label",
+   "e": "Take in the survivor"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-survivor-1|trade.1.description",
+   "e": "Joan has also rescued <em>[NAME]</em>. She is thankful for your previous support."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-survivor-1|trade.2.label",
+   "e": "Take in the survivor"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-survivor-1|trade.2.description",
+   "e": "Joan has also rescued <em>[NAME]</em>. She is thankful for your previous support."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-survivor-1|trade.3.description",
+   "e": "Joan cannot pay for your resources. But if you support her, she might have an easier time rescuing more lost survivors."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-peasant-1|name",
+   "e": "Colette"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-peasant-1|profession",
+   "e": "Farmer"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-peasant-1|introFirst",
+   "e": "Your Highness, a farmer from the village we assisted is visiting us. She offers to sell us affordable food in exchange for construction materials."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-peasant-1|introRepeat.0",
+   "e": "Your Highness, Colette from the neighboring village has returned with more food to trade."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-peasant-1|introRepeat.1",
+   "e": "The farmer from the village we helped is back, seeking to exchange food for building materials once more."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-peasant-1|introRepeat.2",
+   "e": "Colette has arrived with a fresh cart of provisions, hoping to trade for tools and materials as before."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-peasant-1|introRepeat.3",
+   "e": "Your Highness, the grateful farmer Colette is here again, offering the bounty of her fields in exchange for supplies."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-peasant-1|introRepeat.4",
+   "e": "That resourceful farmer from the neighboring village has returned. Colette still seeks construction materials for her food."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-hunter-1|name",
+   "e": "Wulfram"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-hunter-1|profession",
+   "e": "Mist Hunter"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-hunter-1|introFirst",
+   "e": "Your Highness, the hunter we met during our adventures has arrived. He goes by the name Wulfram and would like to trade food and furs with us."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-hunter-1|introRepeat.0",
+   "e": "Wulfram the hunter has returned, Your Highness. He brings fresh game and fine furs for trade."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-hunter-1|introRepeat.1",
+   "e": "Your Highness, Wulfram is here once more. He has pelts and provisions to offer, if you’re interested."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-hunter-1|introRepeat.2",
+   "e": "Wulfram approaches, laden with the spoils of the hunt. He wishes to speak with you, Your Highness."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-hunter-1|introRepeat.3",
+   "e": "The hunter Wulfram stands at our gates again, Your Highness. He hopes to barter his latest catch."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-hunter-1|introRepeat.4",
+   "e": "Wulfram has come back from the wilds, Your Highness. He seeks an audience to discuss trade."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mercenary-1|name",
+   "e": "Federico"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mercenary-1|profession",
+   "e": "Mercenary Captain"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mercenary-1|introFirst",
+   "e": "Your Highness, a lowborn who arrogates to himself the title of captain, is waiting for you. Federico is his name and he seems to be leading some sort of mercenary band."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mercenary-1|introRepeat.0",
+   "e": "Your Highness, Federico and his band of sellswords have returned, seeking employment."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mercenary-1|introRepeat.1",
+   "e": "The self-styled mercenary captain Federico awaits your audience, offering his men’s services once more."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mercenary-1|introRepeat.2",
+   "e": "Federico has arrived with more fighters for hire, Your Highness. His band grows with each visit."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mercenary-1|introRepeat.3",
+   "e": "Your Highness, that lowborn captain and his mercenaries have returned, looking for work."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mercenary-1|introRepeat.4",
+   "e": "The mercenary Federico stands at your gates again, eager to sell you the loyalty of his armed followers."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mercenary-1|trade.0.label",
+   "e": "Hire a mercenary"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mercenary-1|trade.0.description",
+   "e": "<em>[NAME]</em> will join you. They will require wages and food."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mercenary-1|trade.1.label",
+   "e": "Hire a mercenary"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-mercenary-1|trade.1.description",
+   "e": "<em>[NAME]</em> will join you. They will require wages and food."
+  },
+  {
+   "k": "Visitors|visitors.json|visitor-2|name",
+   "e": "Joan"
+  },
+  {
+   "k": "Visitors|visitors.json|visitor-2|profession",
+   "e": "Nobody cares. She is a hero."
+  },
+  {
+   "k": "Visitors|visitors.json|visitor-2|introFirst",
+   "e": "Your Highness, Joan returned! It seems like she has found all the survivors in the proximity. She offers her services to help with your rebuilding efforts."
+  },
+  {
+   "k": "Visitors|visitors.json|visitor-2|introRepeat.0",
+   "e": "Your Highness, Joan returned! It seems like she has found all the survivors in the proximity. She offers her services to help with your rebuilding efforts."
+  },
+  {
+   "k": "Visitors|visitors.json|visitor-2|trade.0.label",
+   "e": "Take into your service"
+  },
+  {
+   "k": "Visitors|visitors.json|visitor-2|trade.0.description",
+   "e": "Joan will become a member of your castle. She is a true savioress and will be loved by everyone."
+  },
+  {
+   "k": "Visitors|visitors.json|visitor-2|trade.1.label",
+   "e": "Send away"
+  },
+  {
+   "k": "Visitors|visitors.json|visitor-2|trade.1.description",
+   "e": "Joan will leave and never return."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-slaver-1|name",
+   "e": "Vorn"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-slaver-1|profession",
+   "e": "Slaver"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-slaver-1|introFirst",
+   "e": "Your Highness, this man requested entry. The poor souls that accompany him refered to him as Vorn. He would not take no for an answer."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-slaver-1|introRepeat.0",
+   "e": "Your Highness, the slaver Vorn has returned with more unfortunate souls in chains."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-slaver-1|introRepeat.1",
+   "e": "That detestable man Vorn is at our gates again, with fresh captives seeking your audience."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-slaver-1|introRepeat.2",
+   "e": "Vorn and his chained followers have returned, Your Highness. He demanded entrance as before."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-slaver-1|introRepeat.3",
+   "e": "Your Highness, the slaver has appeared once more. Vorn’s scowl is as unpleasant as his trade."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-slaver-1|introRepeat.4",
+   "e": "The slaver Vorn awaits your judgment at the gates, new prisoners shuffling behind him in misery."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-slaver-1|trade.0.label",
+   "e": "Purchase as thrall"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-slaver-1|trade.0.description",
+   "e": "[NAME] will work for free, but is not thrilled about it."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-slaver-1|trade.1.label",
+   "e": "Sell into slavery"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-slaver-1|trade.1.description",
+   "e": "Swap your loyal subjects for a handful of gold. Surely, they’ll appreciate your grand vision for the realm! <br/><em>They will be gone forever.<br/>Subjects with a moral compass might find this alarming, too.</em>"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-slaver-1|trade.3.label",
+   "e": "Imprison Vorn"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-slaver-1|trade.3.description",
+   "e": "Imprison the slaver himself. He will no longer enslave others."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-ores-1|name",
+   "e": "Ferris"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-ores-1|profession",
+   "e": "Prospector"
+  },
+  {
+   "k": "Visitors|visitors.json|trader-ores-1|introFirst",
+   "e": "Your Highness, a prospector with the name Ferris is awaiting you. He has been searching for us for many days and comes bearing precious metals to offer."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-ores-1|introRepeat.0",
+   "e": "Your Highness, Ferris the prospector has returned with more ore from his excavations."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-ores-1|introRepeat.1",
+   "e": "The prospector Ferris awaits you at the gate with his cart full of stones and precious metals."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-ores-1|introRepeat.2",
+   "e": "Ferris has emerged from the depths again, Your Highness. His packs are heavy with ores and minerals."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-ores-1|introRepeat.3",
+   "e": "Your Highness, the prospector Ferris has returned, dust-covered but bearing valuable resources from the earth."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-ores-1|introRepeat.4",
+   "e": "Ferris stands at your gates once more, his cart laden with the fruits of his mining expeditions."
+  },
+  {
+   "k": "Visitors|visitors.json|trader-woodseeker-1|name",
+   "e": "Cassius"
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "id": "adv067",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|regular.0",
+   "e": "Eerie silence filled the mist-cloaked mill as [we] entered. [Our] search turned up a modest collection — stale bread and questionable dried meats hidden among the ruins. Not exactly a feast, but it'll keep hunger at bay for a short while. The magical fog made everything taste slightly off, though that might just be age."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|regular.1",
+   "e": "Shattered wooden gears cast strange shadows through the magical fog. [We] scraped together a mediocre haul — some dried beans and cracked pottery jars with faded wax seals. Nothing to celebrate, but [we] won’t go hungry tonight. The unsettling mist made everything feel slightly cursed — hopefully that's not reflected in the taste."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|regular.2",
+   "e": "The mill's interior felt frozen in time, magical mist swirling between broken storage bins. [Our] efforts yielded a handful of aged food supplies — mostly dried grains that somehow survived the abandonment. The quality is middling at best, but when you're hungry, standards quickly become flexible. Better than eating rats again."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|regular.3",
+   "e": "Moldy bread and half-empty barrels. Edible, barely."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|regular.4",
+   "e": "The mill offered meager findings — a few salvageable grains mixed with chaff. Better than nothing."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|regular.5",
+   "e": "Ancient oat cakes filled a forgotten cabinet. Some remained wrapped in cloth, though they had seen better days."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|regular.6",
+   "e": "Magical mist swirled around as [we] located partially spoiled grain sacks. About half might be salvageable with proper cooking."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|regular.7",
+   "e": "[We] found scattered provisions throughout the mill. Some edible, some questionable — a mixed bag at best."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|regular.8",
+   "e": "The mill's storage yielded dusty clay pots with faded markings. Contents preserved but unappetizing — sustenance without satisfaction."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|regular.9",
+   "e": "Mediocre results from [our] search. A few root vegetables, some stale hardtack, nothing spectacular but enough to quiet rumbling stomachs for now."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|bad.0",
+   "e": "The mill's fog-filled interior groaned with each step [we] took. Despite thorough searching, [we] found only spoiled provisions and empty barrels. Even the rats had abandoned this place. The magical mist seemed to laugh as [we] left empty-handed, stomachs still growling. Some quests are doomed from the start."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|bad.1",
+   "e": "Twisted wooden machinery and fog created a nightmarish landscape inside the old mill. [We] discovered nothing but moldy crusts and rancid supplies not even desperate peasants would touch. The pervasive mist made everything smell worse. Some places promise bounty but deliver only disappointment — this mill was definitely one of them."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|bad.2",
+   "e": "The mill proved a waste of precious time. Through choking magical fog, [we] found only rotten food and empty sacks. Whatever wasn’t spoiled had been claimed by vermin long ago. [Our] bags remain as empty as our stomachs. Sometimes hope is the cruelest thing of all in this forsaken realm."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|bad.3",
+   "e": "Nothing but mold and rat droppings. Complete waste of time."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|bad.4",
+   "e": "The mist-filled mill held only bitter disappointment — rancid grain bins crawling with weevils and contaminants."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|bad.5",
+   "e": "Broken crocks and black mold covered every surface. The air inside seemed poisoned with decay."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|bad.6",
+   "e": "All storage areas had been thoroughly looted. Not even scraps remained."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|bad.7",
+   "e": "A colony of giant rats had claimed all edible supplies. They hissed menacingly as [we] retreated empty-handed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|bad.8",
+   "e": "The magical fog concealed a horrible truth — everything organic in the mill had rotted into unrecognizable sludge."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|bad.9",
+   "e": "False hope. The promising storeroom contained nothing but dust and broken dreams. Another day without food awaits."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|found_person.0",
+   "e": "Just as [we] [were] about to leave the ruined mill, a person approached [us]. [He] introduced [himself] as [NAME], a [PROFESSION] by trade, and asked if [he] could join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|found_person.1",
+   "e": "While searching the mill a person called [NAME] approached [us]. After talking to [him] for a while [we] persuaded [him] to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|found_person.2",
+   "e": "Another thing of note was a [PROFESSION] called [NAME] who saw [us] searching the mill. After some time [he] came nearer and introduced [himself]. After learning that the kingdom is still alive, [he] wanted to join [us] back into the underground."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-mill|found_person_multiple.0",
+   "e": "While searching the mill a small group of people approached [us]. After talking to them for a while [we] persuaded some of them to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|preview",
+   "e": "Some survivors are rebuilding a neighboring hamlet and require workers and skilled builders to aid with reconstruction."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|names.0",
+   "e": "Aid the Neighbouring Farm"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|names.1",
+   "e": "Help the Survivor in Need"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|names.2",
+   "e": "Aid the Struggling Farmer"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|good.0",
+   "e": "A dust-caked survivor appeared at our gates, desperation etched into his fire-scarred face. His settlement starved while ash-choked fields lay fallow. [We] surpassed his modest hopes, repairing crucial implements and teaching methods to revive soil the Burn had nearly destroyed. His gratitude manifested as wagons groaning with hard-won harvest bounty. [Our] stores now overflow and a valuable alliance is forged among the ashes."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|good.1",
+   "e": "Clutching a tattered map and the last of his seed, a survivor begged for aid. His once-thriving village now teetered on final collapse after the Burn's devastation. [Our] assistance proved both timely and effective. Wells were dug through scorched ground, blackened fields cleared, and hope rekindled among the ruins. The promised food arrived in abundance — far more than expected from such ravaged land. His settlement rebuilds while our larders fill. A fair exchange amid desolation."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|good.2",
+   "e": "A grim-faced farmer sought our help, his burn-scarred hands trembling with urgency. Without intervention, his settlement would perish before winter claimed what the Great Burn had spared. [Our] knowledge of recovery techniques transformed their prospects. Barren, ash-crusted plots now show green shoots where devastation once dominated. Carts laden with produce arrived today — the first fruits wrested from dying soil. His people reclaim life from catastrophe, and now so shall we."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|good.3",
+   "e": "The village elder arrived wearing what remained of pre-Burn finery, swallowing pride with each step. [We] taught them to coax life from soot-choked earth with ingenious irrigation. Their payment? A caravan so bountiful our cook fainted dead away. Turns out desperation breeds innovation — and excellent turnip wine. Who knew?"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|farmer-request-assistance|good.4",
+   "e": "Three sunrises of hard labor in fields where hope seemed ash-buried folly. [Our] alchemical knowledge neutralized the toxic soil, while [our] engineers redesigned their failed irrigation. The survivor returned not just with promised food but rare pre-Burn seeds thought extinct. Sometimes salvation hides in the most scorched corners."
+  }
+ ]
+}

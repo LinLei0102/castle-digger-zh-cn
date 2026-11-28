@@ -1,0 +1,406 @@
+{
+ "id": "ui004",
+ "cat": "ui",
+ "units": [
+  {
+   "k": "L|message.oldPlayers.pixelArt.heading",
+   "e": "Something happened"
+  },
+  {
+   "k": "L|message.revenge.body",
+   "e": "As Tarte is taken away, he casts a final, burning look of hatred your way. \"You dare banish the architect of your reality?!\" he bellows. \"OH, so we're banishing people now?!\" he shouts, stomping toward your throne. \"I literally CTRL+C'd you into existence!\" <br/><br/><h3><em>slap!</em></h3><br/><br/><h2><em>Slap!</em></h2><br/><br/><h1><em>SLAP!</em></h1><br/><br/>The sound echoes through the great hall. A nearby knight faints."
+  },
+  {
+   "k": "L|message.revenge.close",
+   "e": "Ouch!"
+  },
+  {
+   "k": "L|message.revenge.heading",
+   "e": "A Vengeful Departure"
+  },
+  {
+   "k": "L|message.revenge.slap1",
+   "e": " was slapped by Tarte"
+  },
+  {
+   "k": "L|message.revenge.slap2",
+   "e": " was Slapped by Tarte"
+  },
+  {
+   "k": "L|message.revenge.slap3",
+   "e": " was SLAPPED by Tarte"
+  },
+  {
+   "k": "L|message.reward.bonusSkill.constructing.body",
+   "e": "<figure class=\"person-ui-token\" data-tooltip-keys=\"@person\" data-prefab-id=\"{prefabId}\">{portrait}<figcaption>{name}</figcaption></figure><em data-prefab-id=\"{prefabId}\" data-tooltip-keys=\"@person\">{name}</em> learned something extra while constructing."
+  },
+  {
+   "k": "L|message.reward.bonusSkill.digging.body",
+   "e": "<figure class=\"person-ui-token\" data-tooltip-keys=\"@person\" data-prefab-id=\"{prefabId}\">{portrait}<figcaption>{name}</figcaption></figure><em data-tooltip-keys=\"@person\" data-prefab-id=\"{prefabId}\">{name}</em> learned something extra while digging a tunnel."
+  },
+  {
+   "k": "L|message.reward.bonusSkill.heading",
+   "e": "Bonus skill"
+  },
+  {
+   "k": "L|message.reward.bonusSkill.working.body",
+   "e": "<figure class=\"person-ui-token\" data-tooltip-keys=\"@person\" data-prefab-id=\"{prefabId}\">{portrait}<figcaption>{name}</figcaption></figure><em data-tooltip-keys=\"@person\" data-prefab-id=\"{prefabId}\">{name}</em> learned something extra while working at the <em data-tooltip-keys=\"@building\" data-coords=\"{coords}\" data-prefab-id=\"{buildingPrefabId}\">{buildingName}</em>."
+  },
+  {
+   "k": "L|message.reward.extraLoot.digging.body",
+   "e": "{image}<em data-prefab-id=\"{prefabId}\" data-tooltip-keys=\"@person\">{name}</em> found something extra while digging away at some <em>{resourceName}</em>."
+  },
+  {
+   "k": "L|message.reward.extraLoot.heading",
+   "e": "Extra loot"
+  },
+  {
+   "k": "L|message.reward.extraLoot.working.body",
+   "e": "{image}<em data-prefab-id=\"{prefabId}\" data-tooltip-keys=\"@person\">{name}</em> produced something extra while working at the <em data-tooltip-keys=\"@building\" data-coords=\"{coords}\" data-prefab-id=\"{buildingPrefabId}\">{buildingName}</em>."
+  },
+  {
+   "k": "L|message.ruins.ascetic",
+   "e": " has stopped eating. The shadows will sustain."
+  },
+  {
+   "k": "L|message.ruins.championBuff",
+   "e": " is now known as the {title}"
+  },
+  {
+   "k": "L|message.ruins.close",
+   "e": "The Champion Returns!"
+  },
+  {
+   "k": "L|message.ruins.collapsed",
+   "e": " The ruins started collapsing and then just vanished, leaving nothing but tunnels full of air and mist behind."
+  },
+  {
+   "k": "L|message.ruins.explored.body",
+   "e": "{name} has explored the ruins. It was just moments on our side, but years have passed for {name}."
+  },
+  {
+   "k": "L|message.ruins.explored.heading",
+   "e": "{ruinName} explored"
+  },
+  {
+   "k": "L|message.ruins.flavor.1.closing.0",
+   "e": "Few who enter these halls emerge unchanged by their experience."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.closing.1",
+   "e": "The vault's undying custodians ensure its secrets remain protected."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.closing.2",
+   "e": "Those who linger too long risk becoming part of the ruins forever."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.closing.3",
+   "e": "Time itself seems to conspire to protect the vault's secrets."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.closing.4",
+   "e": "The deeper one delves, the more reality seems to unravel."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.closing.5",
+   "e": "Ancient magics still pulse through the vault's flooded halls."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.closing.6",
+   "e": "Shadows of the old world still claim dominion here."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.closing.7",
+   "e": "Something ancient stirs in the timeless depths below."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.closing.8",
+   "e": "The vault's true nature defies mortal understanding."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.closing.9",
+   "e": "The undying continue their vigil, unchanged by the eons."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.middle.0",
+   "e": "Whispers of long-dead guardians linger in the stale air."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.middle.1",
+   "e": "Time flows like molasses through the sunken corridors."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.middle.2",
+   "e": "The vault's treasures lie suspended in temporal stasis."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.middle.3",
+   "e": "Reality bends and warps around sealed doorways."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.middle.4",
+   "e": "Shadows of the old world move with purpose through the halls."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.middle.5",
+   "e": "The boundary between past and present blurs in the depths."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.middle.6",
+   "e": "Chronological anomalies dance at the edge of perception."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.middle.7",
+   "e": "Undying archivists continue their eternal cataloging."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.middle.8",
+   "e": "Time-locked chambers hold secrets of forgotten magic."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.middle.9",
+   "e": "Fragments of the old reality bleed through weakened barriers."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.opening.0",
+   "e": "Time-worn pillars pierce through stagnant pools of ancient water."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.opening.1",
+   "e": "An undying guardian, flesh long since turned to coral, maintains their endless vigil."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.opening.2",
+   "e": "Shadows dance across waterlogged marble floors, some casting reflections of a different age."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.opening.3",
+   "e": "The air hangs heavy with the weight of forgotten centuries."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.opening.4",
+   "e": "Ethereal lights flicker beneath the surface of dark waters."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.opening.5",
+   "e": "Geometric patterns carved into the walls seem to shift and flow."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.opening.6",
+   "e": "The sound of dripping water echoes through flooded chambers."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.opening.7",
+   "e": "A figure from the old reality stands frozen in their final task, covered in barnacles."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.opening.8",
+   "e": "Temporal distortions ripple through the saturated air."
+  },
+  {
+   "k": "L|message.ruins.flavor.1.opening.9",
+   "e": "Ancient mechanisms tick beneath the murky depths, maintained by hands that never died."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.closing.0",
+   "e": "Those who wander these halls risk losing themselves to time."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.closing.1",
+   "e": "The hollow's mysteries defy conventional understanding."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.closing.2",
+   "e": "Reality bends to the will of this forgotten place."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.closing.3",
+   "e": "The undying keepers maintain their eternal watch."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.closing.4",
+   "e": "The hollow's purpose remains lost to the ages."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.closing.5",
+   "e": "Ancient powers still guard these twisted corridors."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.closing.6",
+   "e": "Shadows of the old world claim these halls as their domain."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.closing.7",
+   "e": "The boundary between what was and what is blurs here."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.closing.8",
+   "e": "Something watches from between moments of time."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.closing.9",
+   "e": "The hollow holds secrets best left forgotten."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.middle.0",
+   "e": "Each chamber exists in multiple timestreams simultaneously."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.middle.1",
+   "e": "The hollow's depths harbor tears in the fabric of reality."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.middle.2",
+   "e": "Undying residents continue their ancient routines."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.middle.3",
+   "e": "Ancient wards flicker between moments of existence."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.middle.4",
+   "e": "The boundary between times grows thin in these halls."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.middle.5",
+   "e": "Memories of other worlds bleed through weakened barriers."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.middle.6",
+   "e": "Reality shifts and changes with each passing moment."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.middle.7",
+   "e": "Shadows of what once was linger in quiet corners."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.middle.8",
+   "e": "Time-lost travelers leave echoes in the twisted spaces."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.middle.9",
+   "e": "The walls themselves seem to breathe between seconds."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.opening.0",
+   "e": "Twisted roots breach the hollow's crystalline walls."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.opening.1",
+   "e": "Shadows of the old reality dance across impossible geometries."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.opening.2",
+   "e": "The air shimmers with temporal distortions."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.opening.3",
+   "e": "An undying scholar continues their endless research."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.opening.4",
+   "e": "Strange geometries defy natural laws."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.opening.5",
+   "e": "The hollow's entrance shifts and relocates at random."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.opening.6",
+   "e": "Time-warped vegetation grows in impossible directions."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.opening.7",
+   "e": "Reality seems to fold in on itself at the edges."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.opening.8",
+   "e": "Fragments of the old world persist in forgotten corners."
+  },
+  {
+   "k": "L|message.ruins.flavor.2.opening.9",
+   "e": "Temporal echoes create ghostly reflections of the past."
+  },
+  {
+   "k": "L|message.ruins.flavor.3.closing.0",
+   "e": "Few dare to plumb the ruins' deepest secrets."
+  },
+  {
+   "k": "L|message.ruins.flavor.3.closing.1",
+   "e": "Time itself conspires to protect these depths."
+  },
+  {
+   "k": "L|message.ruins.flavor.3.closing.2",
+   "e": "The ruins guard their mysteries jealously."
+  },
+  {
+   "k": "L|message.ruins.flavor.3.closing.3",
+   "e": "The undying maintain their vigil in darkness."
+  },
+  {
+   "k": "L|message.ruins.flavor.3.closing.4",
+   "e": "The deeper levels remain forever changed."
+  },
+  {
+   "k": "L|message.ruins.flavor.3.closing.5",
+   "e": "Reality bends to the will of the ruins."
+  },
+  {
+   "k": "L|message.ruins.flavor.3.closing.6",
+   "e": "Those who delve too deep rarely return unchanged."
+  },
+  {
+   "k": "L|message.ruins.flavor.3.closing.7",
+   "e": "Shadows of the old world still hold dominion here."
+  },
+  {
+   "k": "L|message.ruins.flavor.3.closing.8",
+   "e": "Something watches from the timeless depths."
+  },
+  {
+   "k": "L|message.ruins.flavor.3.closing.9",
+   "e": "The boundary between times grows thin here."
+  },
+  {
+   "k": "L|message.ruins.flavor.3.middle.0",
+   "e": "Each level descends further from normal time."
+  },
+  {
+   "k": "L|message.ruins.flavor.3.middle.1",
+   "e": "The ruins hold echoes of long-lost civilizations."
+  },
+  {
+   "k": "L|message.ruins.flavor.3.middle.2",
+   "e": "Undying priests continue their eternal rituals."
+  },
+  {
+   "k": "L|message.ruins.flavor.3.middle.3",
+   "e": "Reality becomes more fluid as one descends."
+  },
+  {
+   "k": "L|message.ruins.flavor.3.middle.4",
+   "e": "The deeper chambers exist outside normal space."
+  },
+  {
+   "k": "L|message.ruins.flavor.3.middle.5",
+   "e": "Ancient magics preserve these timeless halls."
+  },
+  {
+   "k": "L|message.ruins.flavor.3.middle.6",
+   "e": "Shadows of what once was gather in forgotten corners."
+  },
+  {
+   "k": "L|message.ruins.flavor.3.middle.7",
+   "e": "Time-locked chambers hold impossible treasures."
+  },
+  {
+   "k": "L|message.ruins.flavor.3.middle.8",
+   "e": "The boundaries of reality grow thin here."
+  },
+  {
+   "k": "L|message.ruins.flavor.3.middle.9",
+   "e": "Something ancient slumbers in the deepest chambers."
+  }
+ ]
+}

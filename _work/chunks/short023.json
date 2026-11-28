@@ -1,0 +1,498 @@
+{
+ "id": "short023",
+ "cat": "short",
+ "units": [
+  {
+   "k": "PrefabPersons|person-special.json|special-pet-rock|flavorText",
+   "e": "A humble stone that never asked to be anyone’s companion. Someone with a lot of spare time carved a face on one side."
+  },
+  {
+   "k": "PrefabPersons|person-special.json|special-potato-master|name",
+   "e": "Master"
+  },
+  {
+   "k": "PrefabPersons|person-special.json|special-potato-master|profession",
+   "e": "Potato"
+  },
+  {
+   "k": "PrefabPersons|person-special.json|special-potato-master|flavorText",
+   "e": "A talking potato with delusions of grandeur and surprising self-awareness. Claims to be a former beta tester who somehow got digitized into vegetable form."
+  },
+  {
+   "k": "PrefabPersons|person-visitor.json|female-visitor-1|name",
+   "e": "Joan"
+  },
+  {
+   "k": "PrefabPersons|person-visitor.json|female-visitor-1|profession",
+   "e": "Unknown"
+  },
+  {
+   "k": "PrefabPersons|person-visitor.json|female-visitor-1|flavorText",
+   "e": "A mysterious woman who saved countless survivors from the mist but never speaks of what she saw in there. She unconsciously touches old scars when fog rolls in."
+  },
+  {
+   "k": "PrefabPersons|person-visitor.json|male-visitor-1|name",
+   "e": "Fenn"
+  },
+  {
+   "k": "PrefabPersons|person-visitor.json|male-visitor-1|profession",
+   "e": "Thief"
+  },
+  {
+   "k": "PrefabPersons|person-visitor.json|male-visitor-1|flavorText",
+   "e": "A reformed lockpick who counts his wages twice — old habits from dividing spoils. He keeps bent hairpins as \"retirement mementos\" and can appraise anything at a glance."
+  },
+  {
+   "k": "PrefabPersons|person-visitor.json|male-visitor-2|name",
+   "e": "Vorn"
+  },
+  {
+   "k": "PrefabPersons|person-visitor.json|male-visitor-2|profession",
+   "e": "Scoundrel"
+  },
+  {
+   "k": "PrefabPersons|person-visitor.json|male-visitor-2|flavorText",
+   "e": "A bitter scoundrel who mourns his own fate, not his victims. The people do not like him."
+  },
+  {
+   "k": "PrefabPersons|person-visitor.json|male-visitor-3|name",
+   "e": "Sorsaj"
+  },
+  {
+   "k": "PrefabPersons|person-visitor.json|male-visitor-3|profession",
+   "e": "Bailiff"
+  },
+  {
+   "k": "PrefabPersons|person-visitor.json|male-visitor-3|flavorText",
+   "e": "A displaced bailiff who sketches rapid drawings on scraps of parchment. He has dozens of these quick illustrations tucked into his sleeves for every occasion."
+  },
+  {
+   "k": "Resources|resource.json|money-florin|name",
+   "e": "Florin"
+  },
+  {
+   "k": "Resources|resource.json|money-florin|description",
+   "e": "1&nbsp;Florin = 30&nbsp;Albus"
+  },
+  {
+   "k": "Resources|resource.json|money-albus|name",
+   "e": "Albus"
+  },
+  {
+   "k": "Resources|resource.json|money-albus|description",
+   "e": "1&nbsp;Albus = 8&nbsp;Denar"
+  },
+  {
+   "k": "Resources|resource.json|money-denar|name",
+   "e": "Denar"
+  },
+  {
+   "k": "Resources|resource.json|money-denar|description",
+   "e": "1&nbsp;Denar is the smallest coin I know. It's what I pay my subjects at the end of each day. Underpaid subjects work slower but are motivated to forage better."
+  },
+  {
+   "k": "Resources|resource.json|bedsCapacity|name",
+   "e": "Beds usage"
+  },
+  {
+   "k": "Resources|resource.json|bedsCapacity|description",
+   "e": "Tired subjects, who don't have a bed to sleep in, work at half speed."
+  },
+  {
+   "k": "Resources|resource.json|bedsUsage|name",
+   "e": "Beds usage"
+  },
+  {
+   "k": "Resources|resource.json|bedsUsage|description",
+   "e": "Tired subjects, who don't have a bed to sleep in, work at half speed."
+  },
+  {
+   "k": "Resources|resource.json|food|name",
+   "e": "Food"
+  },
+  {
+   "k": "Resources|resource.json|food|description",
+   "e": "Subjects work gradually slower as their hunger increases. People eat throughout the day."
+  },
+  {
+   "k": "Resources|resource.json|stone|name",
+   "e": "Stone"
+  },
+  {
+   "k": "Resources|resource.json|stone|description",
+   "e": "Gained by digging. Used for constructions."
+  },
+  {
+   "k": "Resources|resource.json|wood|name",
+   "e": "Wood"
+  },
+  {
+   "k": "Resources|resource.json|wood|description",
+   "e": "Rare resource since the great burn. Has to be collected outside."
+  },
+  {
+   "k": "Resources|resource.json|textiles|name",
+   "e": "Textiles"
+  },
+  {
+   "k": "Resources|resource.json|textiles|description",
+   "e": "Mostly an intermediate product."
+  },
+  {
+   "k": "Resources|resource.json|travel-rations|name",
+   "e": "Travel Rations"
+  },
+  {
+   "k": "Resources|resource.json|travel-rations|description",
+   "e": "Speeds up adventure time by 50%. One ration per five minutes is issued at departure per adventurer."
+  },
+  {
+   "k": "Resources|resource.json|tools|name",
+   "e": "Tools"
+  },
+  {
+   "k": "Resources|resource.json|tools|description",
+   "e": "Unlocks better recipes for buildings next to a workshop."
+  },
+  {
+   "k": "Resources|resource.json|coal|name",
+   "e": "Coal"
+  },
+  {
+   "k": "Resources|resource.json|coal|description",
+   "e": "Gained by digging or by collecting it outside. Since the great burn there is lots of charcoal outside."
+  },
+  {
+   "k": "Resources|resource.json|iron-ore|name",
+   "e": "Iron Ore"
+  },
+  {
+   "k": "Resources|resource.json|iron-ore|description",
+   "e": "Gained by digging. Can be smelted into iron."
+  },
+  {
+   "k": "Resources|resource.json|silver-ore|name",
+   "e": "Silver Ore"
+  },
+  {
+   "k": "Resources|resource.json|silver-ore|description",
+   "e": "Gained by digging. Can be smelted into silver."
+  },
+  {
+   "k": "Resources|resource.json|gold-ore|name",
+   "e": "Gold Ore"
+  },
+  {
+   "k": "Resources|resource.json|gold-ore|description",
+   "e": "Gained by digging. Can be smelted into gold."
+  },
+  {
+   "k": "Resources|resource.json|iron|name",
+   "e": "Iron"
+  },
+  {
+   "k": "Resources|resource.json|iron|description",
+   "e": "Used to craft tools and equipment."
+  },
+  {
+   "k": "Resources|resource.json|silver|name",
+   "e": "Silver"
+  },
+  {
+   "k": "Resources|resource.json|silver|description",
+   "e": "Used to mint coins and for some buildings."
+  },
+  {
+   "k": "Resources|resource.json|gold|name",
+   "e": "Gold"
+  },
+  {
+   "k": "Resources|resource.json|gold|description",
+   "e": "Used to mint coins and for some buildings."
+  },
+  {
+   "k": "Resources|resource.json|sun-crystal|name",
+   "e": "Sun Crystal"
+  },
+  {
+   "k": "Resources|resource.json|sun-crystal|description",
+   "e": "A relict of the old world. Can be used to establish underground agriculture and specialized industry."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|neighbouringRooms|name",
+   "e": "Neighbouring Rooms"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|neighbouringRooms|description",
+   "e": "Any room to the top, left, right or bottom of this room - not diagonally."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|neighbouringRooms|aliases.0",
+   "e": "Neighbouring Room"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|artificialSunlight|name",
+   "e": "Artificial Sunlight"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|artificialSunlight|description",
+   "e": "Artificial sunlight is provided by special buildings like an artificial sun for all neighbouring rooms."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|forage|name",
+   "e": "Forage"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|forage|description",
+   "e": "Very helpful during adventures. Also helpful for workers that collect resources from the outside."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|forage|aliases.0",
+   "e": "Forage Skill"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|forage|aliases.1",
+   "e": "Forager"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|bonusRentInUpperFloors|name",
+   "e": "Bonus rent in upper floors"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|bonusRentInUpperFloors|description",
+   "e": "+3 denar at the very top. Reduced by -1 per 10 levels."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|money|name",
+   "e": "Money"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|money|description",
+   "e": "Florin, albus, and denar.<br/> 1 florin = 30 albus = 240 denar."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|money|aliases.0",
+   "e": "Coins"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|undeadBrain|name",
+   "e": "Undead Brain"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|undeadBrain|description",
+   "e": "This undead somehow regained their old face. Still undead inside, though! Immune to many buffs and debuffs. Never tires, never starves and is never wounded. May be healed by a mighty spell-caster."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|betterRecipes|name",
+   "e": "Better Recipes"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|betterRecipes|description",
+   "e": "You can change the recipe of many producing buildings by selecting them and pressing the \"change production\" button. Some recipes require specialized neighbouring rooms."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|innovations|name",
+   "e": "Innovations"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|innovations|description",
+   "e": "Permanent bonus that you will keep forever."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|innovations|aliases.0",
+   "e": "Innovation"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|rent|name",
+   "e": "Rent"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|rent|description",
+   "e": "You can charge your subjects money for certain commodities. They have very little, but you can deduct it from their wages. If you have more beds than required, they will be assigned to the most expensive ones first."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|wages|name",
+   "e": "Wages"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|wages|description",
+   "e": "This is what you pay your subjects at the start of each new day. It is paid in denar."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|subject|name",
+   "e": "Subject"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|subject|description",
+   "e": "As a ruler, all characters in your castle are considered your subjects. More often than not, your ruler can also fill in for subject assignments if need be."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|subject|aliases.0",
+   "e": "Subjects"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|greatBurn|name",
+   "e": "Great Burn"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|greatBurn|description",
+   "e": "The devastating cataclysm that destroyed this world. Or so they say..."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|workers|name",
+   "e": "Workers"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|workers|description",
+   "e": "Persons assigned to working at a building. Drag them on a slot to assign them."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|storageCapacity|name",
+   "e": "Storage Capacity"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|storageCapacity|description",
+   "e": "The bigger the storage capacity of a room, the less often you have to claim the resources."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|smelted|name",
+   "e": "Smelted"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|smelted|description",
+   "e": "To smelt ores, you need to construct a smelter building, assign workers and provide them with coal."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|build|name",
+   "e": "Build"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|build|description",
+   "e": "Improves construction, deconstruction and digging tunnels."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|build|aliases.0",
+   "e": "Build Skill"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|build|aliases.1",
+   "e": "Builder"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|digging|name",
+   "e": "Digging"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|digging|description",
+   "e": "A formidable recreational activity for all your loyal subjects, certainly. Simply drag a character onto rock and they will do the rest."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|metallurgyBuilding|name",
+   "e": "Metallurgy Buildings"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|metallurgyBuilding|description",
+   "e": "Mint, smelter, and toolsmithy"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|animalHeart|name",
+   "e": "Animal Heart"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|animalHeart|description",
+   "e": "This cursed animal somehow regained their old face. Still an animal on the inside, though! Cannot receive a few human buffs. May be healed by a mighty spell-caster."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|worker|name",
+   "e": "Worker"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|worker|description",
+   "e": "A person assigned to working at a building. Drag them on a slot to assign them."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|UndergroundAgriculture|name",
+   "e": "Underground Agriculture"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|UndergroundAgriculture|description",
+   "e": "Buildings like the farmstead or sheepfold are called agriculture buildings. They require artificial sunlight to operate."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|personSlot|name",
+   "e": "Worker Slot"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|personSlot|description",
+   "e": "You can assign one person per worker slot of that room."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|hospitalWoundRecovery|name",
+   "e": "Significantly speeds up wound recovery"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|hospitalWoundRecovery|description",
+   "e": "A Hospital speeds up the wound recovery process by +200% (10 seconds instead of 30 seconds per wound). It also doubles the healing chance from 25% to 50%, thereby further improving the overall recovery speed.<br/>Each healing attempt incurs a cost of 10 textiles."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|work|name",
+   "e": "Work"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|work|description",
+   "e": "Increases production efficiency of rooms."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|work|aliases.0",
+   "e": "Work Skill"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|hiddenCommandFeatures|name",
+   "e": "Hidden Command Features"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|hiddenCommandFeatures|description",
+   "e": "(1) You can type '!unassign all' in the Roster of the Realm search bar to try to immediately unassign ALL subjects. Be sure you want this before typing it. (2) To find subjects by amount of trait you can use 'traitcount=0' or 'traitcount>=2' etc. (also works with 'buffcount' and 'skillcount'). (3) More commands shall be added upon player request."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|beds|name",
+   "e": "Beds"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|beds|description",
+   "e": "Without beds your subjects will grow tired. Construct a bedroom or quarters, to increase the available amount. Depending on the room and your innovation progress, they might even pay you rent."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|bonusProductionIfPlacedInGreatDepths|name",
+   "e": "Bonus production if placed in great depths"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|bonusProductionIfPlacedInGreatDepths|description",
+   "e": "+1 item per 10 levels."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|travelRationsExplainedInDetail|name",
+   "e": "Travel Rations Usage"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|travelRationsExplainedInDetail|description",
+   "e": "Travel Rations are spend like this: If an adventure would take 50 minutes and required 3 subjects, you would pay 30 rations (50 / 5 * 3 = 30) to reduce the total adventure time by 50% (25 minutes in this case).<br/>Furthermore:<ul><li>If you use the \"search every nook and cranny\" option, it will still only provide 50% of the base time (25 minutes).</li><li>If you do not have enough rations, travel time will be reduced proportionate.</li><li>If you abort an adventure, the travel rations are not refunded.</li></ul>"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|travelRationsExplainedInDetail|aliases.0",
+   "e": "Issued at departure per adventurer"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|recipeTime|name",
+   "e": "Recipe Time"
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|recipeTime|description",
+   "e": "Shorter recipe times greatly improve the production efficiency."
+  },
+  {
+   "k": "TooltipEnrichments|tooltip-enrichments.json|reducedEffectiveness|name",
+   "e": "Reduced Effectiveness"
+  }
+ ]
+}

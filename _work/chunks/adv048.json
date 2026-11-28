@@ -1,0 +1,62 @@
+{
+ "id": "adv048",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-rania|bad.1",
+   "e": "'I swear, if this is another mimic infestation...' [We] grumbled, heading towards the cubbyhole to investigate the case of the disappearing coins. Little did [we] know, [we] were about to roll a natural 20 on [our] perception check. The cubbyhole was a mess of scattered coins, hourglasses, and crumpled character sheets. Rania sat in the middle, rolling a d20 over and over. 'Come on, natural 20 to break the loop!' he pleaded. When [we] asked about the missing coins, he just laughed hysterically. 'Missing? They're right here! They've always been here! They'll always BE here!' Concluding that Rania had clearly failed his Sanity check, [we] made [our] excuses and left. As [we] walked away, [we] heard his yell, 'You can't just ignore the main plot like this! I haven't even explained about the Deck of Many Time Streams yet!' [We] quickened [our] pace, pretending not to hear."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-rania|bad.2",
+   "e": "As [we] approached the cubbyhole, [we] couldn't shake the feeling of déjà vu. 'Probably just the game reusing assets,' [we] thought, reaching for the door handle. [We] were about to discover that this particular side quest had a lot more layers than your average fetch-the-magic-macguffin mission. Rania was in the cubbyhole, but he was clearly having an off loop. He kept trying to cast 'Temporal Rewind' using copper pieces as material components. When [we] mentioned the missing coins, he just sighed heavily. 'Your Intelligence score is clearly too low for this conversation. Come back when you've leveled up your cosmic awareness.' [We] backed slowly out of the cubbyhole, leaving Rania to his... unique perspectives on reality. The last thing [we] heard as [we] closed the door was, 'Wait! Don't you want to know about the secret time traveler class?' Sometimes, staying in character means knowing when to avoid the plot hooks."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-rania|found_person.0",
+   "e": "Rania grinned at [us], then rolled a die. 'Nat 20! Looks like I'm joining the party!' he announced. 'I hope you've got room in your inventory for a slightly unhinged chronomancer with meta-knowledge and a penchant for breaking causality!'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-rania|found_person.1",
+   "e": "'Well, well, well,' Rania mused, checking his notes. 'Guess I'm being promoted from 'enigmatic time loop NPC' to 'quirky party member'. I bet you didn't see that coming... or maybe you did, if you've been paying attention to the foreshadowing.' He waggled his eyebrows suggestively."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-rania|found_person.2",
+   "e": "Rania clapped his hands excitedly. 'Oh, this is going to be great!' he exclaimed. 'I've always wanted to be a GMPC. Now, which feat should I take? Improved Paradox Resistance or Greater Time Loop Awareness?' He started flipping through a rulebook that definitely wasn't from any official source."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-rania|possibleRewardsBase.1.content",
+   "e": "Bagpipe of Stealth"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-rania|possibleRewardsBase.2.content",
+   "e": "Orb of Slope Detection"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-rania|possibleRewardsBase.3.content",
+   "e": "Bag of Borrowed Holding"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-rania|possibleRewardsBase.4.content",
+   "e": "D21"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-potato|preview",
+   "e": "Do a thorough search of the mysterious cubbyhole with as many people as we can spare."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-potato|names.0",
+   "e": "Is there more?"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-potato|good.0",
+   "e": "After so many strange encounters in the old cubbyhole, [we] couldn't shake the feeling that there was more to discover. Surely, such a nexus of oddities couldn't be exhausted so easily. Armed with determination and a faint sense of deja vu, [we] decided to conduct one final, thorough investigation. After searching the empty cubbyhole, [we] found a simple burlap sack of potatoes. Disappointed, [we] carved a face into one. 'I dub thee Sir Spud,' [we] joked, placing it on a shelf. To [our] astonishment, the potato turned to face [us]. 'Sir Spud? Really? I prefer to be called Kykydoodles. Or even better: Just address me as Master. Yes, yes.' The potato spoke without a mouth. 'And yes, I'm fully aware I'm just a prop in your adventure game. The player must be desperate for content if they're still clicking on this cubbyhole. I was a very good beta tester before they turned me into... this.' The potato rolled into [our] pack with surprising enthusiasm. 'This'll make a great addition to my autobiography,' it mused. 'The player's going to love this character arc. From common tuber to adventuring companion! Though keep me away from boiling water.' As [we] left, the potato whispered, 'Between us, I think the developer's out of ideas. A talking potato called Master? Really?'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-potato|good.1",
+   "e": "'I swear, if [we] find another reality-bending weirdo in there...' [We] sighed, approaching the cubbyhole yet again. The castle staff had begun taking bets on what [we]'d find this time. The smart money was on 'nothing,' but [we] had learned never to underestimate the narrative convenience of a good side quest location. The cubbyhole contained only dust and a forgotten sack of potatoes. [We] carved a face into one. 'Well, at least [we] found something,' [we] chuckled. 'Something?' the potato suddenly spoke. 'I'm not a something, I'm a someone. You may call me Master, tuber extraordinaire.' The potato rotated to look directly at... you? 'Oh hello! Yes, you clicking dialogue options. I know all about this game's issues — I was a beta tester before they digitized my consciousness into this potato model.' Against all logic, [we] left with a talking potato as [our] newest companion. 'Don't look embarrassed,' it consoled [us]. 'You think this is weird? Wait for the expansion pack. I've read the script.' The potato somehow winked at the player. 'Hotkey me to your quick slot. I've got excellent one-liners for boss fights.'"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-fourth-wall.json|fourth-wall-potato|good.2",
+   "e": "The cubbyhole had already yielded several unusual recruits, each stranger than the last. [We] approached it again, wondering if perhaps this well of weirdness had finally run dry. 'One last check,' [we] promised. 'Then we'll let this plot device rest.' After a fruitless search, [we] discovered only a sack of potatoes. [We] carved a face into one. 'Behold our discovery!' [we] joked. To [our] shock, the potato cleared its nonexistent throat. 'Well, this is awkward,' it said. 'You shall address me as Master. Yes, I'm a talking potato. Whoever's controlling this game must be committed to exploring every cubbyhole. Completionist, are we?' The potato pivoted to stare at you. 'I respect that. I was the same as a beta tester. Never thought I'd end up as content though.' The potato joined [our] adventure, rolling beside [us]. 'What's my class?' it asked. 'Root Mage? Tuber Warrior?' It somehow sighed without lungs. 'I hope I'm not relegated to a crafting ingredient. That would be tragically short. You wouldn't do that, would you? You're still reading, so you must be invested in my potato potential.'"
+  }
+ ]
+}

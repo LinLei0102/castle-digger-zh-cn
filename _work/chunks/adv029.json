@@ -1,0 +1,262 @@
+{
+ "id": "adv029",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|bad.5",
+   "e": "[We] ventured into the Fiery Pits for treasure, but found only death. The ground gave way, and all [we] gained was ash and burns."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|bad.6",
+   "e": "The treasure of the Fiery Pits was but a mirage. [We] returned scorched and empty-handed, narrowly escaping the lava flows."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|bad.7",
+   "e": "What was supposed to be a treasure hunt turned into a survival test. The Fiery Pits showed no mercy, leaving [us] with nothing but scars."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|bad.8",
+   "e": "The Pits swallowed [us] whole. No treasure, just ash and a hasty retreat. The heat was too much to bear."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|bad.9",
+   "e": "The Fiery Pits took more than it gave. We barely escaped the magma flows, without a single gem to show for [our] suffering."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|bad.10",
+   "e": "Not even a single trinket from the Fiery Pits. Only soot-covered bodies and tales of a deadly place best left alone."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|bad.11",
+   "e": "[We] went into the Fiery Pits for treasure but returned with burns and nothing else. Some treasures are better left undiscovered."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|bad.12",
+   "e": "The Fiery Pits were no place for treasure hunters. [We] left with nothing but a scorched backside and a reminder of [our] failure."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|bad.13",
+   "e": "[We]nt in for treasure, came out with blisters."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|bad.14",
+   "e": "The only thing [we] found was lava. And regret."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|bad.15",
+   "e": "No treasure, just burns and bad decisions."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|bad.16",
+   "e": "The Pits took everything — except [our] will to live."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|bad.17",
+   "e": "[We] went in. The Pits won."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|bad.18",
+   "e": "Nothing but ash and disappointment. Thanks, Pits."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|bad.19",
+   "e": "Almost burned alive, came back empty-handed. Fun trip."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|bad.20",
+   "e": "The Fiery Pits turned [us] into ash collectors."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|bad.21",
+   "e": "Lava? Yes. Treasure? Not so much."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|possibleRewardsBase.0.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-1|possibleRewardsBase.1.content",
+   "e": "We can investigate this further"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-2|preview",
+   "e": "Armed with knowledge from both inscriptions, we embark to recover another legendary artifact."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-2|names.0",
+   "e": "Claim the Second Orb"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-2|good.0",
+   "e": "Guided by both inscriptions, [we] followed fissures and forgotten roads to an eerily quiet courtyard where the artifact awaited — a smooth orb of burnished metal, obviously diminished, but radiating faint warmth. [We] found the name Silvercrest fitting. When lifted, it pulsed once with inner light. The team secured the artifact and began the long journey home."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-2|bad.0",
+   "e": "The stone melted, the path closed, the artifact remained beyond [our] reach."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-2|bad.1",
+   "e": "The lava flow changed. The chamber was unreachable, the heat unbearable. [We] barely escaped."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-2|bad.2",
+   "e": "The final tunnel was blocked by a fresh collapse. Even with days of effort, it proved impenetrable."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-2|bad.3",
+   "e": "[We] located a chamber, but it had been stripped clean — not even ash remained. Did [we] choose the wrong path?"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-silver-2|possibleRewardsBase.0.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-2|preview",
+   "e": "Armed with knowledge from both inscriptions, we embark to recover another legendary artifact."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-2|names.0",
+   "e": "The Goldpath Descent"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-2|good.0",
+   "e": "Far away behind the molten rivers and blackened vaults, [we] finally found it: a sphere of radiant gold standing untarnished within the ruins of a crumbled temple. As [we] approached, the golden orb stirred. This final piece, dubbed the 'Goldflare' by [us], now rests within the castle. Together, the three cores pulse faintly in unison. Your people are saying that something ancient is waking."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-2|bad.0",
+   "e": "Inside the ruins, something stirred — a sentinel for sure. [We] abandoned the retrieval rather than face its wrath."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-2|bad.1",
+   "e": "The team argued over the path, and by the time [we] reached the target area, [our] food had run out."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-2|bad.2",
+   "e": "[We] wandered deeper than ever before — and nearly didn't return at all."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-2|bad.3",
+   "e": "Everything aligned — until it didn't. No clues, no symbols, only silence."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-gold-2|possibleRewardsBase.0.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|preview",
+   "e": "Join an adventurer's quest for treasure in the treacherous Fiery Pits."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|names.0",
+   "e": "Treasure Hunt in the Fiery Pits"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|names.1",
+   "e": "Seek the Smoldering Riches"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|names.2",
+   "e": "Venture into the Scorching Depths"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|names.3",
+   "e": "Inferno's Bounty"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|names.4",
+   "e": "Fiery Pits' Secrets"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|names.5",
+   "e": "Blazing Chasm"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|good.0",
+   "e": "Deep within the Fiery Pits, [we] discovered ancient runes carved into obsidian walls that had miraculously survived the intense heat. The cryptic message spoke of <em>'the blood of the earth that flows eternal'</em> and described landmarks leading to what the ancients called <em>'The Vein That Never Sleeps.'</em> Though [we] couldn't locate the source itself during this expedition, [we] meticulously copied all the inscriptions. While [we] do have yet to find it, the discovery has already stirred hope among [our] metalworkers."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|bad.0",
+   "e": "The Fiery Pits lived up to their terrible reputation. Searing winds and treacherous ground thwarted [our] every move. [We] found only worthless trinkets before a sudden magma eruption forced a hasty retreat. [We] returned exhausted and empty-handed, with nothing but blisters and regrets to show for [our] efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|bad.1",
+   "e": "[Our] treasure hunt in the Fiery Pits ended in disaster. Choking sulfur clouds and deceptive mirages led [us] astray until the ground began collapsing beneath [our] feet. [We] barely escaped with [our] lives, let alone any treasure. Some legends are best left as cautionary tales rather than expedition goals."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|bad.2",
+   "e": "The Fiery Pits expedition was a spectacular failure. The oppressive heat and volcanic activity intensified unexpectedly, forcing [us] to focus solely on survival. [We] returned defeated and scorched, dreams of riches reduced to ash. At least [we] gained firsthand knowledge of which death trap to avoid in the future."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|bad.3",
+   "e": "The Fiery Pits were a deadly trap. [We] returned empty-handed, with burns and regrets. Not even a trinket for [our] trouble."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|bad.4",
+   "e": "A disaster in the Fiery Pits. Molten rivers and sulfurous clouds scattered [our] hopes. We barely escaped with [our] lives."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|bad.5",
+   "e": "[We] ventured into the Fiery Pits for treasure, but found only death. The ground gave way, and all [we] gained was ash and burns."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|bad.6",
+   "e": "The treasure of the Fiery Pits was but a mirage. [We] returned scorched and empty-handed, narrowly escaping the lava flows."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|bad.7",
+   "e": "What was supposed to be a treasure hunt turned into a survival test. The Fiery Pits showed no mercy, leaving [us] with nothing but scars."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|bad.8",
+   "e": "The Pits swallowed [us] whole. No treasure, just ash and a hasty retreat. The heat was too much to bear."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|bad.9",
+   "e": "The Fiery Pits took more than it gave. We barely escaped the magma flows, without a single gem to show for [our] suffering."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|bad.10",
+   "e": "Not even a single trinket from the Fiery Pits. Only soot-covered bodies and tales of a deadly place best left alone."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|bad.11",
+   "e": "[We] went into the Fiery Pits for treasure but returned with burns and nothing else. Some treasures are better left undiscovered."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|bad.12",
+   "e": "The Fiery Pits were no place for treasure hunters. [We] left with nothing but a scorched backside and a reminder of [our] failure."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|bad.13",
+   "e": "[We]nt in for treasure, came out with blisters."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|bad.14",
+   "e": "The only thing [we] found was lava. And regret."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|bad.15",
+   "e": "No treasure, just burns and bad decisions."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|bad.16",
+   "e": "The Pits took everything — except [our] will to live."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|bad.17",
+   "e": "[We] went in. The Pits won."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|bad.18",
+   "e": "Nothing but ash and disappointment. Thanks, Pits."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|bad.19",
+   "e": "Almost burned alive, came back empty-handed. Fun trip."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-artifacts.json|fiery-pits-treasure-hunt-infinite-iron-1|bad.20",
+   "e": "The Fiery Pits turned [us] into ash collectors."
+  }
+ ]
+}

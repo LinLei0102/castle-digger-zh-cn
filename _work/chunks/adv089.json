@@ -1,0 +1,190 @@
+{
+ "id": "adv089",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|good.1",
+   "e": "[Our] journey into the scorching Fiery Pits paid off handsomely. Despite scalding winds and shifting ground, [we] unearthed a cache of fire-resistant equipment and rare minerals. The weathered explorer honored [our] agreement, providing resources that will strengthen [our] defenses against the wasteland's threats."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|good.2",
+   "e": "Braving the Fiery Pits proved worth every blister and burn. In a hidden temple at the heart of this hellish landscape, [we] discovered an untouched hoard of precious metals and mystical relics. Our triumphant return with these treasures will fuel significant advancements for [our] struggling kingdom."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|good.3",
+   "e": "The Fiery Pits yielded untold riches. [We] braved the molten rivers, and uncovered treasures forged in flame. These rewards will ensure [our] future prosperity."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|good.4",
+   "e": "A hidden vault in the Fiery Pits granted [us] gemstones and relics that shimmered with ancient power. These treasures will safeguard [us] for generations."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|good.5",
+   "e": "The Pits of fire offered more than heat. [We] found a buried temple, full of artifacts that will fortify [our] defences against the wasteland’s horrors."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|good.6",
+   "e": "Against all odds, [we] found the treasure. Precious metals and magical items from the Fiery Pits are now ours, a beacon of hope for the future."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|good.7",
+   "e": "[We] ventured through flames and fury, only to emerge with riches from the fiery depths. These spoils will shape the future of [our] people."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|good.8",
+   "e": "The Fiery Pits were harsh, but [we] uncovered valuable treasures deep within its heart, enough to change [our] fortunes forever."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|good.9",
+   "e": "Amidst molten rivers and swirling ash, [we] found rare gems and powerful artifacts, ready to reshape [our] destiny."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|good.10",
+   "e": "[We] uncovered ancient relics and rare gems in the Fiery Pits, treasures worth more than [we] could have imagined. Our quest has ended in glory."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|good.11",
+   "e": "What was thought impossible became reality. The Fiery Pits held untold riches, and [we] left victorious with [our] loot and knowledge."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|good.12",
+   "e": "The Fiery Pits proved their worth. Ancient treasures and powerful relics now belong to us, ready to protect and sustain [our] community."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|good.13",
+   "e": "Molten treasure? Found it!"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|good.14",
+   "e": "The Fiery Pits gave [us] ores, and [we] didn’t burn to a crisp! Success!"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|good.15",
+   "e": "Flame-forged riches and no singed eyebrows. A win!"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|good.16",
+   "e": "Cavern full of ores. No burns. Just bragging rights."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|good.17",
+   "e": "Scorched feet, but treasure in hand. We’ll take it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|good.18",
+   "e": "No sweat, except from the lava. We got the goods."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|good.19",
+   "e": "The Fiery Pits almost got us, but [we] got the treasure."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|regular.0",
+   "e": "[Our] Fiery Pits expedition yielded modest rewards. While the legendary treasure remained elusive, [we] salvaged valuable heat-resistant materials and curious artifacts from an ancient outpost. Not the fortune promised, but these items will still serve [our] community well. Sometimes you have to settle for embers instead of flames."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|regular.1",
+   "e": "The Fiery Pits tested [our] resolve with sulfurous fumes and unstable terrain. The fabled treasure eluded us, but [we] discovered a small cache of fire opals and peculiar, heat-forged tools. The adventure fell short of expectations, yet provided resources and insights that may aid future expeditions."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|regular.2",
+   "e": "[Our] treasure hunt in the Fiery Pits brought mixed results. Though the main prize escaped us, [we] uncovered a vein of rare, heat-resistant metal and some intriguing relics. The adventurer fairly split [our] modest findings. Not the windfall hoped for, but enough to make the scorched boots worthwhile."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|regular.3",
+   "e": "The treasure was elusive, but [we] recovered some valuable artifacts. Not the fortune hoped for, but certainly useful in the fight ahead."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|regular.4",
+   "e": "Though the great treasure slipped through [our] grasp, [we] found fire-resistant tools and some rare metals. It's not much, but it will serve [us] well."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|regular.5",
+   "e": "In the Fiery Pits, [we] unearthed some treasures — not the legendary kind, but useful enough to support future quests."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|regular.6",
+   "e": "While [we] didn’t find the fabled treasure, [we] did uncover valuable materials, enough to bolster [our] efforts for the days ahead."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|regular.7",
+   "e": "[We] didn’t strike gold in the Fiery Pits, but heat-resistant minerals and curious relics came with us. Not the windfall [we] hoped for, but a start."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|regular.8",
+   "e": "The Fiery Pits did not yield the legendary treasures, but [we] found enough to keep [our] efforts going — fire opals, metal, and a few mysteries."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|regular.9",
+   "e": "Not the fortune [we] sought, but the Fiery Pits provided valuable materials. It's something to build upon, for now."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|regular.10",
+   "e": "What [we] found in the Fiery Pits wasn’t wealth, but it wasn’t nothing. We salvaged some heat-resistant tools and a few interesting relics."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|regular.11",
+   "e": "The quest in the Fiery Pits didn’t yield treasure, but [we] did collect useful items and fire-resistant gear to prepare for future dangers."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|regular.12",
+   "e": "Though the treasure was just out of reach, the Fiery Pits gave [us] something of value: rare minerals, artifacts, and a few answers."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|regular.13",
+   "e": "Not rich, but [we] have a few singed souvenirs."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|regular.14",
+   "e": "Treasure? Not exactly. But [we] didn’t die, so there’s that."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|regular.15",
+   "e": "Some stuff, not the big stuff. [We] still have all [our] fingers."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|regular.16",
+   "e": "Found some ores, avoided magma. Could’ve been worse."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|regular.17",
+   "e": "No treasure, but [we] didn’t roast alive and brought back some ores. Progress?"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|regular.18",
+   "e": "The Pits weren’t generous, but [we] got a few bags of ores."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|regular.19",
+   "e": "Small haul, big heat. Not the best, but [we] survived."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|regular.20",
+   "e": "Scorched, but slightly richer. We’ll take it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|bad.0",
+   "e": "The Fiery Pits lived up to their terrible reputation. Searing winds and treacherous ground thwarted [our] every move. [We] found only worthless trinkets before a sudden magma eruption forced a hasty retreat. [We] returned exhausted and empty-handed, with nothing but blisters and regrets to show for [our] efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|bad.1",
+   "e": "[Our] treasure hunt in the Fiery Pits ended in disaster. Choking sulfur clouds and deceptive mirages led [us] astray until the ground began collapsing beneath [our] feet. [We] barely escaped with [our] lives, let alone any treasure. Some legends are best left as cautionary tales rather than expedition goals."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|bad.2",
+   "e": "The Fiery Pits expedition was a spectacular failure. The oppressive heat and volcanic activity intensified unexpectedly, forcing [us] to focus solely on survival. [We] returned defeated and scorched, dreams of riches reduced to ash. At least [we] gained firsthand knowledge of which death trap to avoid in the future."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|bad.3",
+   "e": "The Fiery Pits were a deadly trap. [We] returned empty-handed, with burns and regrets. Not even a trinket for [our] trouble."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|bad.4",
+   "e": "A disaster in the Fiery Pits. Molten rivers and sulfurous clouds scattered [our] hopes. We barely escaped with [our] lives."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|fiery-pits-treasure-hunt|bad.5",
+   "e": "[We] ventured into the Fiery Pits for treasure, but found only death. The ground gave way, and all [we] gained was ash and burns."
+  }
+ ]
+}

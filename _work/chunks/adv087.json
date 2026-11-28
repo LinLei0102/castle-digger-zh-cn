@@ -1,0 +1,158 @@
+{
+ "id": "adv087",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|regular.0",
+   "e": "[Our] return to the ancient library was driven by suspicion that we'd overlooked important sections during our first visit. Careful re-examination revealed several overlooked alcoves containing supplementary texts. Nothing revolutionary, but useful additions to our knowledge. These findings fill some gaps in our understanding and clarify ambiguities from earlier discoveries. A modest success, if not the breakthrough we'd hoped for."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|regular.1",
+   "e": "Rumors of deeper chambers lured [us] back to the library's haunted halls, seeking what [we] might have missed. Though no grand hidden sections materialized, methodical searching uncovered annotated margins and commentaries we'd overlooked before. These additions refine our existing knowledge rather than transforming it. The journey was worthwhile, even without dramatic new discoveries."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|regular.2",
+   "e": "Persistent questions from our first library expedition demanded answers that could only be found by returning to those dusty corridors. [Our] second search confirmed most of our existing knowledge while adding nuance and alternative perspectives from different texts. The additional context these findings provide makes our return worthwhile, though revolutionary breakthroughs remain elusive."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|regular.3",
+   "e": "A few corners resisted the chaos. Manuals survived, though most now smell like wet disappointment."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|regular.4",
+   "e": "Much was lost to mildew and mice. Still, [we] gathered what hadn’t yet turned to pulp."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|regular.5",
+   "e": "Some pages were half-burned, others half-legible. Together, they almost made a whole idea."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|regular.6",
+   "e": "Knowledge clung to the margins. Not revolutionary, but enough to improve a bad week."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|regular.7",
+   "e": "A few clever storage methods saved bits and pieces. They’re not much, but they’re better than memory."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|regular.8",
+   "e": "The shelves had mostly given up. Some drawers hadn’t. Their contents were... serviceable."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|regular.9",
+   "e": "A guide on thermal retention and a recipe for shelf-stable soup were among the highlights. It’ll do."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|regular.10",
+   "e": "Everything was water-damaged, but not everything was ruined. A patient scribe could make use of this."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|regular.11",
+   "e": "[We] found one intact shelf. It held a book on plumbing, a torn guide to composting, and a small win."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|regular.12",
+   "e": "The good stuff was gone. The okay stuff remained. [We] brought back the okay stuff."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|bad.0",
+   "e": "[We] returned to the library hoping to discover sections we'd overlooked during our first expedition. The intervening weeks had not been kind. Signs of recent looting and further collapse greeted us, with many previously intact sections now inaccessible. This second journey yielded little beyond confirmation that our initial visit had already claimed the library's remaining treasures."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|bad.1",
+   "e": "Promising leads from our first visit compelled [us] to return to the library's ruins in search of deeper knowledge. Disaster had struck in our absence. A portion of the roof had collapsed, crushing or exposing many texts we'd left for later retrieval. [We] salvaged only minor additions to our existing knowledge — barely worth the journey's risks. The library has truly given up its last secrets."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|bad.2",
+   "e": "The nagging sense that we'd missed something crucial during our first library expedition drove [us] to return despite the dangers. [Our] exhaustive search revealed only that [we] had been more thorough than remembered. No hidden chambers or overlooked sections awaited discovery. This return journey proved disappointing. The library's best offerings were already safely stored in our archives. Nothing of significance remained."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|bad.3",
+   "e": "The library was quiet — the kind of quiet that comes after everything useful is gone."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|bad.4",
+   "e": "Stacks had collapsed. Pages stuck to floors. [We] brought home a few, mostly out of spite."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|bad.5",
+   "e": "Whatever knowledge once lived here had long since evaporated. [We] walked the aisles of a very dusty grave."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|bad.6",
+   "e": "The best books were ash. The rest were mostly damp regrets."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|bad.7",
+   "e": "The shelves held nothing but empty bindings and hopeful memories. [We] took neither."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|bad.8",
+   "e": "Every drawer had been emptied. Every niche, scoured. [We] found a half-eaten bookmark."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|bad.9",
+   "e": "A squirrel had made a home in what might once have been a reference manual. It didn’t look happy either."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|bad.10",
+   "e": "The archive was hollowed out long ago. [We] found annotations — no pages to go with them."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|bad.11",
+   "e": "Most of what [we] found crackled to dust. The rest wasn’t worth saving, and yet [we] did anyway."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|bad.12",
+   "e": "The fog didn’t steal the knowledge. Time and rodents beat it to the punch."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|bad.13",
+   "e": "Looters had been thorough. Empty shelves and scattered bindings told the whole story before [we] even began searching."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|bad.14",
+   "e": "The sole undamaged text was a cookbook with every recipe requiring ingredients extinct for decades. [Our] stomachs growled in protest."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|bad.15",
+   "e": "The most intact book was 'Long-Term Document Preservation.' Apparently, no one had bothered to read it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|found_person.0",
+   "e": "Just as [we] [were] concluding [our] second exploration of the library, [we] discovered someone else studying there. [He] introduced [himself] as [NAME], a [PROFESSION] by trade, drawn by the same rumors that brought [us] back."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|explore-library-again|found_person_multiple.0",
+   "e": "Just as [we] [were] preparing to leave the library again, [we] encountered a small group of scholars who had followed [our] original trail here. After sharing discoveries, some expressed interest in joining [our] settlement."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|preview",
+   "e": "Search the old church in the hope for a godly sign. Or anything else of use."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|names.0",
+   "e": "Go to See the Church"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|good.0",
+   "e": "The church's magical fog hung thick as funeral shrouds, visibility reduced to arm's length. Despite unsettling whispers from unseen corners, [we] discovered a hidden chamber beneath the altar containing valuable artifacts and ancient relics. Sometimes the sacred places still protect their treasures, even after the world burns."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|good.1",
+   "e": "Dense, otherworldly mist filled the church interior, occasionally parting to reveal crumbling pews. Strange noises echoed from everywhere and nowhere. Yet persistence rewarded [us] with a concealed cache of preserved food and medical supplies behind a fallen statue. Divine providence still exists, it seems, even in these godless times."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|good.2",
+   "e": "The church's magical fog curled like spectral fingers, accompanied by eerie whispers that followed our every move. In a forgotten alcove, [we] uncovered an ornate chest filled with useful items and mysterious manuscripts. The unsettling atmosphere was worth enduring for such valuable finds. Perhaps the old gods still favor some."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|good.3",
+   "e": "Under the rubble, [we] uncovered a vault door etched with sun symbols. It opened with a whisper, revealing treasure undisturbed for generations."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-old-church|good.4",
+   "e": "The ruins sang — softly, like old stone remembering glory. Behind a collapsed colonnade, [we] found what the column hinted at. Gold. Sealed and waiting."
+  }
+ ]
+}

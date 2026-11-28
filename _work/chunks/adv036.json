@@ -1,0 +1,178 @@
+{
+ "id": "adv036",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|regular.1",
+   "e": "The lavender grew thicker than [we] expected, tangling boots and hiding uneven ground underfoot. [We] spotted the first hulls from a distance but didn't push further in — the crow colonies nesting in the rigging seemed too numerous to risk a closer look today. Location confirmed; that will have to do."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|regular.2",
+   "e": "Half a day spent picking through fog and bramble before the first ship's ribs broke the skyline. [We] noted the scale of the field — larger than the rumors suggested — but the birds grew agitated as [we] neared, so [we] pulled back rather than press our luck."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|regular.3",
+   "e": "The wrecks are real. That much [we] can confirm. Getting any closer than a distant look wasn't in the cards today — the crows made their opinion on visitors clear enough without needing to move a wing."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|regular.4",
+   "e": "[We] mapped the outer edge of the field and turned back before the fog thickened further. No injuries, no real progress beyond confirming the place exists — which, given the stories, might be enough for now."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|regular.5",
+   "e": "Found the ships. Left them alone. The crows seemed content with that arrangement, and so were [we]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|regular.6",
+   "e": "Confirmed the wrecks exist. That's about it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|regular.7",
+   "e": "Saw the ships, kept our distance, called it a day."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|regular.8",
+   "e": "Slow going, but the location's marked now."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|regular.9",
+   "e": "Nothing gained but confirmation — still worth something."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|bad.0",
+   "e": "The fog turned against [us] halfway to the site, swallowing landmarks and doubling back on itself until no one could say which direction the ships even lay in. [We] returned without having laid eyes on a single hull, exhausted and thoroughly lost for the better part of a day."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|bad.1",
+   "e": "The crows noticed [us] long before [we] noticed them, and made their displeasure known — a deafening wall of noise that sent [us] stumbling back the way [we] came before anyone got a good look at the wrecks. Nothing to show for the trip but ringing ears."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|bad.2",
+   "e": "[We] found the valley, or thought [we] did — the lavender fields all looked the same in the mist, and by the time [we] realized [we]'d circled back on [our] own tracks, the light was failing. No wrecks confirmed, no ground gained."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|bad.3",
+   "e": "One misstep on rotten planking hidden beneath the lavender was enough to end the scouting trip early. [We] limped back with a clearer sense of the danger and nothing else."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|bad.4",
+   "e": "The birds didn't attack, but they didn't need to — the sheer number of them wheeling low overhead was enough to spook the party into retreat before [we] confirmed anything."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|bad.5",
+   "e": "Wasted effort. The mist never lifted, the crows never quieted, and [we] came home with nothing but scratches from the bramble and a story no one back home will quite believe."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|bad.6",
+   "e": "Lost in the fog, found nothing, came back tired."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|bad.7",
+   "e": "The crows screamed us off before we got close."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|bad.8",
+   "e": "Wasted the day chasing rumors through the mist."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|bad.9",
+   "e": "Turned back empty-handed. The birds win this round."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|found_person.0",
+   "e": "Near the edge of the field, [we] found a [PROFESSION] named [NAME], half-lost in the lavender and unable to say how long [he]'d been wandering there. After a cautious conversation, [he] asked to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|found_person.1",
+   "e": "A [PROFESSION] called [NAME] emerged from the fog just as [we] turned to leave, claiming to have been drawn here by the crows themselves. [We] talked for a while, and [he] offered to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|found_person_multiple.0",
+   "e": "A small huddle of survivors was sheltering in the lee of a beached hull, none of them able to explain how they'd ended up among the wrecks. After some talking, a few asked to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|possibleRewardsBase.0.content",
+   "e": "Uncovered a route to the Blooming Hulks"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-discovery|possibleRewardsBase.1.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|preview",
+   "e": "The wreck field lies open for scavenging, its driftwood and cargo holds picked over by crows that don't take kindly to visitors."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|names.0",
+   "e": "Scavenge the Blooming Hulks"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|names.1",
+   "e": "Search the Ship Graveyard"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|names.2",
+   "e": "Comb the Wreck Field"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|good.0",
+   "e": "The driftwood here doesn't rot like normal wood — it just dries out, greys, and grows lavender straight through the grain. [We] picked through the smaller wrecks methodically, prying loose planking and salvaging what cargo hadn't gone to splinters. The crows watched from a distance, occasionally diving to snatch something shiny from [our] hands, but nothing worse than that. [We] came back with a solid haul."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|good.1",
+   "e": "Working in pairs to keep watch on the rookeries above, [we] cleared two beached hulls of anything worth carrying — coils of rope gone stiff with salt long since dried out, crates of goods no one alive could name, and a fair amount of scrap metal. The crows mobbed anyone who lingered too long near a nest, but a few thrown stones kept them at bay."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|good.2",
+   "e": "The lavender's roots have worked their way into everything — hulls, crates, even the bones scattered along a tideline that hasn't felt water in years. [We] pulled a small fortune in salvage from the wreckage regardless. The crows are more nuisance than threat, so long as you don't stand still long enough for them to get curious."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|good.3",
+   "e": "Found a cargo hold mostly intact, its contents preserved in some strange, dry way the lavender seems to cause. [We] cleared it out before the birds took much notice. A good day's work, and hardly a feather ruffled — ours or theirs."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|good.4",
+   "e": "The crows tried their usual tricks — diving at loose items, screaming from the rigging to rattle nerves — but [we]'d learned the pattern by now. Kept the group moving, kept the salvage coming. Solid haul, no real trouble."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|good.5",
+   "e": "Cleared a stretch of driftwood and one smaller wreck without a single serious problem. The birds squabbled over scraps [we] tossed them, which seemed to keep them occupied well enough."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|good.6",
+   "e": "Quick haul, quiet crows. Can't ask for more."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|good.7",
+   "e": "Driftwood cleared, pockets fuller, birds unbothered."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|good.8",
+   "e": "In, out, salvage secured. Easy day."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|good.9",
+   "e": "The crows squawked, we ignored them, we won."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|regular.0",
+   "e": "The salvage was there, but slow going — every plank had to be checked for rot, every crow-watched crate approached carefully. [We] came away with a modest haul and a few new scratches from birds that got bolder than expected."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|regular.1",
+   "e": "[We] picked through what [we] could reach before the crows' agitation made further searching not worth the risk. Salvage was middling — some usable wood, a bit of scrap, nothing remarkable."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|regular.2",
+   "e": "The wrecks gave up their goods reluctantly. Half the crates [we] found had already rotted through or been picked clean by scavengers — birds or otherwise — long before [we] arrived. Fair haul, nothing more."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|regular.3",
+   "e": "A few tense standoffs with nesting crows slowed [us] down more than expected. [We] still managed a decent haul by day's end, though nothing worth writing home about."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-blooming-hulks.json|blooming-hulks-explore-area|regular.4",
+   "e": "The lavender made everything smell better than it looked. Salvage was passable — some usable timber, a little scrap metal, and more crow feathers stuck to [our] boots than [we]'d like."
+  }
+ ]
+}

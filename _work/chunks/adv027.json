@@ -1,0 +1,766 @@
+{
+ "id": "adv027",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-crystal-shard-1|preview",
+   "e": "Faint, warm light pulses from somewhere deep inside."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-crystal-shard-1|names.0",
+   "e": "A Crystal That Hums When Touched"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-witchs-hut-1|preview",
+   "e": "Someone lived here, and left in a hurry. Or was taken."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-witchs-hut-1|names.0",
+   "e": "A Hut That Smells Faintly of Smoke and Worse"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-scrap-metal-1|preview",
+   "e": "Metal scraps from old contraptions."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-scrap-metal-1|names.0",
+   "e": "Scrap Iron"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-ash-wanderer-1|preview",
+   "e": "She hasn't said a word, but she followed you back anyway."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-ash-wanderer-1|names.0",
+   "e": "A Shivering Stranger in the Ash"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-storm-tossed-fittings-1|preview",
+   "e": "Sharp edges, still wet from the last tide."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-storm-tossed-fittings-1|names.0",
+   "e": "Storm-Tossed Ship Fittings"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-food-berries-1|preview",
+   "e": "Sweet, wild, and growing right up against the castle wall."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-food-berries-1|names.0",
+   "e": "A Handful of Ripe Berries"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-stone-cask-1|preview",
+   "e": "Stone cask, dried up."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-stone-cask-1|names.0",
+   "e": "Stone Cask"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-misaligned-circle-1|preview",
+   "e": "This one was built facing away from the sun."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-misaligned-circle-1|names.0",
+   "e": "A Circle Facing the Wrong Way"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-corrupted-shrine-1|preview",
+   "e": "A faint oily light leaks from its cracks."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-corrupted-shrine-1|names.0",
+   "e": "A Shrine Gone Crooked"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-derelict-cart-1|preview",
+   "e": "There isn't a mine anywhere nearby, is there?"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-derelict-cart-1|names.0",
+   "e": "Derelict Cart"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-cold-kiln-camp-1|preview",
+   "e": "The burner never came back to tend it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-cold-kiln-camp-1|names.0",
+   "e": "A Kiln Gone Permanently Cold"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-librarians-last-pages-1|preview",
+   "e": "Knowledge that curdles the mind, slowly."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-librarians-last-pages-1|names.0",
+   "e": "The Librarian's Last Pages"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-abandoned-bag-1|preview",
+   "e": "Abandoned backpack, still sealed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-abandoned-bag-1|names.0",
+   "e": "Abandoned Bag"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-plague-wagon-1|preview",
+   "e": "The crows know better than to linger here."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-plague-wagon-1|names.0",
+   "e": "A Wagon the Wolves Claimed First"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-sunwarded-cairn-ring-1|preview",
+   "e": "Whatever it warded off, it stopped working."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-sunwarded-cairn-ring-1|names.0",
+   "e": "A Ring Once Meant to Ward the Sun"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-scorched-spellwork-1|preview",
+   "e": "The magic here is only half-remembered."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-scorched-spellwork-1|names.0",
+   "e": "Scorched Spells on Scrap Parchment"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-plague-house-1|preview",
+   "e": "Boarded shut from the outside — for everyone else's protection."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-plague-house-1|names.0",
+   "e": "The House Nobody Reopened"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-surface-ruins-1|preview",
+   "e": "Not much left standing, but the rubble's still good for salvage."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-surface-ruins-1|names.0",
+   "e": "Bigly Ruins"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-oath-breaker-stone-1|preview",
+   "e": "It hums a little louder when you lie near it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-oath-breaker-stone-1|names.0",
+   "e": "The Oath-Breaker's Stone"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-old-map-1|preview",
+   "e": "Faded map with partial routes."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-old-map-1|names.0",
+   "e": "Old Map"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-apocrypha-fragment-1|preview",
+   "e": "What survived is somehow worse than what burned."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-apocrypha-fragment-1|names.0",
+   "e": "The Apocrypha, Half-Burned"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-tidal-scaffold-1|preview",
+   "e": "The waves haven't finished with it yet."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-tidal-scaffold-1|names.0",
+   "e": "A Scaffold Claimed by the Tide"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-second-omen-cairn-1|preview",
+   "e": "A different message from the same dead."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-second-omen-cairn-1|names.0",
+   "e": "A Second Omen Cairn"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-charcoal-camp-1|preview",
+   "e": "The kiln went cold long ago."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-charcoal-camp-1|names.0",
+   "e": "An Old Charcoal Burner's Camp"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-quarry-block-1|preview",
+   "e": "Everything else here has crumbled. This one's holding out."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-quarry-block-1|names.0",
+   "e": "The Quarry's Last Good Block"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-drowned-gibbet-1|preview",
+   "e": "Rusted iron and older bones, rocking gently with the tide."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-drowned-gibbet-1|names.0",
+   "e": "A Gibbet Half-Swallowed by the Sea"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-millers-sacks-1|preview",
+   "e": "Stacked neatly against a wheel that hasn't turned in years."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-millers-sacks-1|names.0",
+   "e": "The Miller's Abandoned Flour Sacks"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-stone-frame-1|preview",
+   "e": "Stone frame, portrait faded."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-stone-frame-1|names.0",
+   "e": "Stone Frame"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-drained-altar-1|preview",
+   "e": "Centuries of rain never washed it clean."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-drained-altar-1|names.0",
+   "e": "An Altar Drained to the Bone"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-tools-cache-1|preview",
+   "e": "Rusted but usable tools."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-tools-cache-1|names.0",
+   "e": "Scavenged Tool Pouch"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-keelplate-fasteners-1|preview",
+   "e": "Still sharp enough to bite through leather."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-keelplate-fasteners-1|names.0",
+   "e": "Fasteners from a Sunken Keel"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-widows-gibbet-tree-1|preview",
+   "e": "Three ropes hang here, none of them recent."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-widows-gibbet-tree-1|names.0",
+   "e": "The Widow's Gibbet Tree"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-glassed-riverbed-1|preview",
+   "e": "The firestorm boiled it dry, for a time."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-glassed-riverbed-1|names.0",
+   "e": "A Riverbed Baked to Glass"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-charred-covenstead-1|preview",
+   "e": "The circle of stones outside is still warm."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-charred-covenstead-1|names.0",
+   "e": "A Charred Covenstead"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-plague-pit-1|preview",
+   "e": "Lime was thrown over the bodies, but not enough."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-plague-pit-1|names.0",
+   "e": "A Plague Pit Gone Quiet"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-sealed-crypt-1|preview",
+   "e": "The seal's broken now."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-sealed-crypt-1|names.0",
+   "e": "A Crypt Sealed for a Reason"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-wrong-gods-pedestal-1|preview",
+   "e": "Something was offered here, often and willingly."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-wrong-gods-pedestal-1|names.0",
+   "e": "A Pedestal to a Nameless God"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-wooden-gear-1|preview",
+   "e": "Wooden gears frozen in time."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-wooden-gear-1|names.0",
+   "e": "Wooden Gear"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-mass-grave-1|preview",
+   "e": "Too many bones for one grave, and none of them buried deep."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-mass-grave-1|names.0",
+   "e": "A Mound Best Left Unwalked"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-old-world-planking-1|preview",
+   "e": "Timber from a ship that sank before the Burn."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-old-world-planking-1|names.0",
+   "e": "Salt-Stained Planks from the Old World"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-doomsayers-stand-1|preview",
+   "e": "The sermon never really ended here."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-doomsayers-stand-1|names.0",
+   "e": "The Doomsayer's Charred Stand"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-doomsayers-stand-1|possibleRewardsBase.1.content",
+   "e": "now speaks like a doomsday preacher"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-scattered-cinder-camp-1|preview",
+   "e": "Whoever worked here left mid-task."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-scattered-cinder-camp-1|names.0",
+   "e": "A Camp of Scattered Cinders"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-cursed-grimoire-fragment-1|preview",
+   "e": "The words rearrange themselves when you blink."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-cursed-grimoire-fragment-1|names.0",
+   "e": "A Cursed Grimoire Fragment"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-forgotten-harness-1|preview",
+   "e": "Hung up and never reclaimed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-forgotten-harness-1|names.0",
+   "e": "A Trapper's Forgotten Harness"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-frozen-ore-1|preview",
+   "e": "The ice was not here before the Great Burn. How strange."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-frozen-ore-1|names.0",
+   "e": "Ore Trapped in Ice"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-stone-deposit-1|preview",
+   "e": "Someone already did the hard work of piling these up."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-stone-deposit-1|names.0",
+   "e": "Stones, Practically Begging to Be Collected"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-old-coins-1|preview",
+   "e": "Forgotten treasury cache."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-old-coins-1|names.0",
+   "e": "Old Coins"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-broken-vase-1|preview",
+   "e": "Shards of ancient porcelain."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-broken-vase-1|names.0",
+   "e": "A Broken Vase"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-stubborn-slab-1|preview",
+   "e": "Every chisel mark just bounces off."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-stubborn-slab-1|names.0",
+   "e": "A Slab That Refuses to Split"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-hollow-log-1|preview",
+   "e": "Some creature's winter stockpile."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-hollow-log-1|names.0",
+   "e": "Hollow Log Packed with Nuts and Grain"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-ash-wood-1|preview",
+   "e": "A stubborn stand of timber that outlasted the ashfall."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-ash-wood-1|names.0",
+   "e": "Trees That Refused to Burn"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-driftwood-1|preview",
+   "e": "Washed ashore from who-knows-where, still good for burning."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-driftwood-1|names.0",
+   "e": "Driftwood with a Story to Tell"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-shifted-marker-cache-1|preview",
+   "e": "Someone moved the marker stone, but not far enough."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-shifted-marker-cache-1|names.0",
+   "e": "A Chest Beneath a Shifted Marker"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-stone-tablet-1|preview",
+   "e": "Stone tablet with partial text."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-stone-tablet-1|names.0",
+   "e": "Stone Tablet"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-crystal-tome-1|preview",
+   "e": "Crystal glowing inside burned pages."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-crystal-tome-1|names.0",
+   "e": "Crystal Tome"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-coastal-wreckage-1|preview",
+   "e": "The sea's recycling never really stops."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-coastal-wreckage-1|names.0",
+   "e": "Coastal Wreckage, Freshly Surfaced"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-wooden-shard-1|preview",
+   "e": "Wooden fragments shaped like vase."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-wooden-shard-1|names.0",
+   "e": "Wooden Shard"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-rusted-gibbet-cage-1|preview",
+   "e": "Whoever built this wanted the whole road to see."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-rusted-gibbet-cage-1|names.0",
+   "e": "A Rusted Gibbet, Still Swinging"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-scavenged-food-1|preview",
+   "e": "Preserved food, still edible."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-scavenged-food-1|names.0",
+   "e": "Scavenged Food Supplies"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-shifting-bone-marker-1|preview",
+   "e": "The warning reads differently on every visit."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-shifting-bone-marker-1|names.0",
+   "e": "A Bone Marker That Keeps Changing"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-sea-glass-1|preview",
+   "e": "Over here! I found a colorful rock!"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-sea-glass-1|names.0",
+   "e": "Sea Glass, Sharp Enough to Be Useful"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-blood-ditch-1|preview",
+   "e": "The stain here goes deeper than the stone."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-blood-ditch-1|names.0",
+   "e": "A Ditch That Never Ran Dry"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-iron-ore-nugget-1|preview",
+   "e": "Half-buried in ash, refusing to fully disappear."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-iron-ore-nugget-1|names.0",
+   "e": "A Stubborn Iron Nugget"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-veiled-refugee-1|preview",
+   "e": "She won't say what she's hiding from."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-veiled-refugee-1|names.0",
+   "e": "A Refugee Behind a Veil of Ash"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-warm-humming-shard-1|preview",
+   "e": "Warmth radiates from it with no visible cause."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-warm-humming-shard-1|names.0",
+   "e": "A Shard That Hums Without a Source"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-windmill-blade-1|preview",
+   "e": "Something pushed it all the way over here."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-windmill-blade-1|names.0",
+   "e": "The Last Standing Windmill Blade"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-bone-warning-1|preview",
+   "e": "Whoever arranged this wanted the next traveler to be careful."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-bone-warning-1|names.0",
+   "e": "Bones Rearranged Into a Warning"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-ashveiled-gold-seam-1|preview",
+   "e": "Just under the crust, waiting to be dug free."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-ashveiled-gold-seam-1|names.0",
+   "e": "A Gold Seam Veiled in Ash"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-wandering-expertise-1|preview",
+   "e": "Worn bandages with faint magic."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-wandering-expertise-1|names.0",
+   "e": "Wandering Expertise"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-weeping-stones-1|preview",
+   "e": "Stand in the middle long enough."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-weeping-stones-1|names.0",
+   "e": "The Weeping Stone Circle"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-verdant-herb-1|preview",
+   "e": "Probably cursed, but surprisingly tasty."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-verdant-herb-1|names.0",
+   "e": "Tasty Strawberries"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-rusty-shield-1|preview",
+   "e": "Rusty shield half-buried in soil."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-rusty-shield-1|names.0",
+   "e": "A Rusty Shield"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-cursed-well-1|preview",
+   "e": "It knows all of your secrets."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-cursed-well-1|names.0",
+   "e": "A Well That Answers If You Listen"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-forbidden-manuscript-1|preview",
+   "e": "Half the pages are missing. The remaining half explains why."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-forbidden-manuscript-1|names.0",
+   "e": "Scraps of a Forbidden Manuscript"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-hedgewitch-cottage-1|preview",
+   "e": "Herbs still hang drying from the rafters."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-hedgewitch-cottage-1|names.0",
+   "e": "The Hedge-Witch's Cottage"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-cracked-idol-1|preview",
+   "e": "It doesn't ask for anything."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-cracked-idol-1|names.0",
+   "e": "Whispers from a Cracked Idol"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-cracked-idol-1|possibleRewardsBase.0.content",
+   "e": "The idol's crack widens ever so slightly."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-milder-berry-patch-1|preview",
+   "e": "Noticeably less bitter than the last bush."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-milder-berry-patch-1|names.0",
+   "e": "A Berry Patch, Less Cursed Than Most"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-frost-bitten-traveler-1|preview",
+   "e": "He's been walking longer than seems possible."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-frost-bitten-traveler-1|names.0",
+   "e": "A Frost-Bitten Traveler"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-mossy-cache-log-1|preview",
+   "e": "Someone's careful hoarding, long abandoned."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-mossy-cache-log-1|names.0",
+   "e": "A Mossy Log Packed with Grain"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-trappers-toolbelt-1|preview",
+   "e": "Hung on a branch, never taken down."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-trappers-toolbelt-1|names.0",
+   "e": "A Trapper's Forgotten Toolbelt"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-crying-stone-cluster-1|preview",
+   "e": "The ground beneath is always soaked."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-crying-stone-cluster-1|names.0",
+   "e": "A Crying Stone Cluster"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-nameless-survivor-1|preview",
+   "e": "She answers to nothing you've tried yet."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-nameless-survivor-1|names.0",
+   "e": "A Survivor Who Forgot Her Name"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-scorched-lectern-1|preview",
+   "e": "Fire stopped the words, not the meaning."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-scorched-lectern-1|names.0",
+   "e": "A Scorched Roadside Lectern"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-scorched-lectern-1|possibleRewardsBase.1.content",
+   "e": "now speaks with apocalyptic fervor"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-whispering-vault-1|preview",
+   "e": "Dust sifts down whenever something shifts inside."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-whispering-vault-1|names.0",
+   "e": "A Vault That Whispers Through Cracks"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-wood-cache-1|preview",
+   "e": "Neatly stacked logs — and scribbled notes tucked between them."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-wood-cache-1|names.0",
+   "e": "A Woodpile with Secrets"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-shipwreck-nail-1|preview",
+   "e": "Rusty and bent, but still good iron underneath."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-shipwreck-nail-1|names.0",
+   "e": "Nails Pried from a Wrecked Hull"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-burned-pulpit-1|preview",
+   "e": "Whatever sermon was interrupted here, someone's about to finish it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-burned-pulpit-1|names.0",
+   "e": "The Preacher's Burned Pulpit"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-burned-pulpit-1|possibleRewardsBase.1.content",
+   "e": "has gone full doomsayer"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-interrogation-pit-1|preview",
+   "e": "The hooks still hold old, dark stains."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-interrogation-pit-1|names.0",
+   "e": "The Interrogation Pit"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-gravel-pit-1|preview",
+   "e": "More loose stone here than anyone reasonably needs."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-gravel-pit-1|names.0",
+   "e": "A Gravel Pit, Practically Overflowing"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-forsaken-kiln-1|preview",
+   "e": "The charcoal inside is somehow still good."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-forsaken-kiln-1|names.0",
+   "e": "A Forsaken Charcoal Kiln"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-ironclast-boulder-1|preview",
+   "e": "Poking through the ash-slag like a clenched fist."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-ironclast-boulder-1|names.0",
+   "e": "The Fist-Sized Ironclast"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-glazed-streambed-1|preview",
+   "e": "Sharp enough underfoot to cut through boots."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-glazed-streambed-1|names.0",
+   "e": "A Streambed Glazed by Firestorm"
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-torture-chamber-1|preview",
+   "e": "Whoever built this wasn't interested in comfort. Or mercy."
+  },
+  {
+   "k": "PrefabAdventures|adventures-minor-pois.json|minor-poi-torture-chamber-1|names.0",
+   "e": "A Room With Too Many Hooks"
+  }
+ ]
+}

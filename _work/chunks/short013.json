@@ -1,0 +1,1046 @@
+{
+ "id": "short013",
+ "cat": "short",
+ "units": [
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|29|item",
+   "e": " builds walls so sound that sieges are called off after a single glance."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|30|item",
+   "e": " lays out cities so well that no one has ever gotten lost in them."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|31|item",
+   "e": " builds libraries so vast that scholars pack lunches for the trip to the back shelves."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|32|item",
+   "e": " shapes stone so finely that sculptors apply to become their apprentices."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|33|item",
+   "e": " builds harbors so safe that storms turn back at the breakwater."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|34|item",
+   "e": " constructs temples so beautiful that gods move in without being asked."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|35|item",
+   "e": " raises castles so imposing that dragons rethink their flight routes."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|36|item",
+   "e": " builds houses so cozy that travelers forget where they were headed."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|37|item",
+   "e": " constructs aqueducts so elegant that the water arrives in a better mood."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|38|item",
+   "e": " builds with such care that every beam knows its place and sits up straight."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|39|item",
+   "e": " raises towers so tall that eagles use them as landmarks."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|40|item",
+   "e": " builds monuments that outlast the empires that commissioned them."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|41|item",
+   "e": " constructs cities that are still admired long after the kingdom is forgotten."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|42|item",
+   "e": " builds halls so grand that kings rehearse their entrances for weeks."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|43|item",
+   "e": " builds so beautifully that poets abandon their verses to simply stare."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|44|item",
+   "e": " constructs fortresses so mighty that legends say no army ever dared to knock."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|45|item",
+   "e": " raises citadels that the gods point to when asked what mortals can achieve."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|46|item",
+   "e": " builds so magnificently that master masons travel across the realm just to touch the walls."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|47|item",
+   "e": " constructs a palace so perfect that the gods ask for the architect's name."
+  },
+  {
+   "k": "BUILDING_SKILL_LABELS|flavor-building-skill.json|48|item",
+   "e": " raises structures so fine that the gods consider a career change into masonry."
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|0|item",
+   "e": "Camelot"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|1|item",
+   "e": "Avalon"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|2|item",
+   "e": "Dragonhold Citadel"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|3|item",
+   "e": "Crystalspire Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|4|item",
+   "e": "Valhalla"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|5|item",
+   "e": "Asgard's Fortress"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|6|item",
+   "e": "Thornwall Stronghold"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|7|item",
+   "e": "Whitestone Retreat"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|8|item",
+   "e": "Shadowmere Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|9|item",
+   "e": "Seaside Bastion"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|10|item",
+   "e": "Spellweaver's Asylum"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|11|item",
+   "e": "Ironspire Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|12|item",
+   "e": "Tintagel"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|13|item",
+   "e": "Grailhaven Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|14|item",
+   "e": "Saintstone Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|15|item",
+   "e": "Darkwood Fortress"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|16|item",
+   "e": "Brighthelm Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|17|item",
+   "e": "Grimwall Stronghold"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|18|item",
+   "e": "Skywatch Tower"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|19|item",
+   "e": "Starfall Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|20|item",
+   "e": "Silverleaf Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|21|item",
+   "e": "Bloodmoon Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|22|item",
+   "e": "Ironwall Fortress"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|23|item",
+   "e": "Flameheart Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|24|item",
+   "e": "Frosthold Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|25|item",
+   "e": "Crimson Asylum"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|26|item",
+   "e": "Goldstone Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|27|item",
+   "e": "Windspear Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|28|item",
+   "e": "Moonhaven Tower"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|29|item",
+   "e": "Shadowkeep Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|30|item",
+   "e": "Brightwater Stronghold"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|31|item",
+   "e": "Blackthorn Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|32|item",
+   "e": "Rosehaven Refuge"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|33|item",
+   "e": "Sunspear Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|34|item",
+   "e": "Stormwall Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|35|item",
+   "e": "Ironhold"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|36|item",
+   "e": "Swiftwind Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|37|item",
+   "e": "Crystal Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|38|item",
+   "e": "Frostcrown Citadel"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|39|item",
+   "e": "Stormwatch Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|40|item",
+   "e": "Hammerfell Tower"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|41|item",
+   "e": "Shadowhaven Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|42|item",
+   "e": "Skyfall Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|43|item",
+   "e": "Moonbeam Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|44|item",
+   "e": "Starlight Asylum"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|45|item",
+   "e": "Dragonreach Stronghold"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|46|item",
+   "e": "Thornspire Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|47|item",
+   "e": "Ironbark Refuge"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|48|item",
+   "e": "Goldenhall Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|49|item",
+   "e": "Mournhold Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|50|item",
+   "e": "Thornwall Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|51|item",
+   "e": "Drakemoor Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|52|item",
+   "e": "Vampyre's Retreat"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|53|item",
+   "e": "Monster's Manor"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|54|item",
+   "e": "Madman's Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|55|item",
+   "e": "Ravenspire Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|56|item",
+   "e": "Starweaver's Tower"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|57|item",
+   "e": "Elsinore"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|58|item",
+   "e": "Dunsinane"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|59|item",
+   "e": "Thane's Stronghold"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|60|item",
+   "e": "Sorcerer's Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|61|item",
+   "e": "Enchanted Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|62|item",
+   "e": "Thornweave Refuge"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|63|item",
+   "e": "Sleepy Hollow Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|64|item",
+   "e": "Fairytale Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|65|item",
+   "e": "Snowfall Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|66|item",
+   "e": "Frostqueen's Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|67|item",
+   "e": "Jotunheim Fortress"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|68|item",
+   "e": "Alfheim Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|69|item",
+   "e": "Midgard Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|70|item",
+   "e": "Utgard"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|71|item",
+   "e": "Gladsheim"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|72|item",
+   "e": "Fensalir"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|73|item",
+   "e": "Sessrúmnir"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|74|item",
+   "e": "Vingólf"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|75|item",
+   "e": "Idavoll"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|76|item",
+   "e": "Lower Olympus"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|77|item",
+   "e": "Mount Pentelicus Fortress"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|78|item",
+   "e": "Acropolis Citadel"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|79|item",
+   "e": "Parthenon"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|80|item",
+   "e": "Sun Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|81|item",
+   "e": "Moon Asylum"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|82|item",
+   "e": "Hephaestus' Forge"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|83|item",
+   "e": "Rose Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|84|item",
+   "e": "Ares' Citadel"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|85|item",
+   "e": "Hermes' Swift Stronghold"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|86|item",
+   "e": "Dionysus' Vine Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|87|item",
+   "e": "Hestia's Hearth Hold"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|88|item",
+   "e": "Annwn"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|89|item",
+   "e": "Tír na nÓg"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|90|item",
+   "e": "Mag Mell"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|91|item",
+   "e": "Emain Ablach"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|92|item",
+   "e": "Tech Duinn"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|93|item",
+   "e": "Brú na Bóinne"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|94|item",
+   "e": "Dún Dúchathair"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|95|item",
+   "e": "Shambhala"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|96|item",
+   "e": "El Dorado Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|97|item",
+   "e": "Atlantis Citadel"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|98|item",
+   "e": "Lemuria Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|99|item",
+   "e": "Castle of Shadows"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|100|item",
+   "e": "Moonstone Citadel"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|101|item",
+   "e": "Dragonspire Tower"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|102|item",
+   "e": "Phoenix Gate Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|103|item",
+   "e": "Serpent's Crown"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|104|item",
+   "e": "Lion's Mane Fortress"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|105|item",
+   "e": "Eagle's Peak Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|106|item",
+   "e": "Wolf's Den Cavern"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|107|item",
+   "e": "Bear's Claw Citadel"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|108|item",
+   "e": "Raven's Roost"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|109|item",
+   "e": "Falcon's Rest"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|110|item",
+   "e": "Stag's Horn Hollow"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|111|item",
+   "e": "Boar's Tusk Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|112|item",
+   "e": "Fox's Hollow Warren"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|113|item",
+   "e": "Badger's Burrow Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|114|item",
+   "e": "Otter's Creek Den"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|115|item",
+   "e": "Heron's Nest Citadel"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|116|item",
+   "e": "Swan's Grace Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|117|item",
+   "e": "Crane's Flight Refuge"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|118|item",
+   "e": "Turtle's Shell Refuge"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|119|item",
+   "e": "Spider's Web Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|120|item",
+   "e": "Scorpion's Sting Grotto"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|121|item",
+   "e": "Mantis Prayer Nook"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|122|item",
+   "e": "Butterfly Wing Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|123|item",
+   "e": "Dragonfly Haven"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|124|item",
+   "e": "Firefly Glow Alcove"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|125|item",
+   "e": "Thunder's Roar Stronghold"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|126|item",
+   "e": "Lightning's Strike Tower"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|127|item",
+   "e": "Storm's Eye Citadel"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|128|item",
+   "e": "Wind's Whisper Cavern"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|129|item",
+   "e": "Earth's Embrace Sanctum"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|130|item",
+   "e": "Fire's Heart Fortress"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|131|item",
+   "e": "Water's Flow Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|132|item",
+   "e": "Ice's Touch Crevice"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|133|item",
+   "e": "Snow's Blanket Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|134|item",
+   "e": "Sun's Ray Citadel"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|135|item",
+   "e": "Moon's Silver Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|136|item",
+   "e": "Star's Light Tower"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|137|item",
+   "e": "Comet's Tail Shaft"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|138|item",
+   "e": "Galaxy's Edge Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|139|item",
+   "e": "Void's Embrace Crypt"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|140|item",
+   "e": "Time's Passage Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|141|item",
+   "e": "Eternity's Gate"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|142|item",
+   "e": "Infinity's Spiral Chasm"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|143|item",
+   "e": "Poltergeist's Play"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|144|item",
+   "e": "Demon's Gate Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|145|item",
+   "e": "Devil's Throne Crypt"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|146|item",
+   "e": "Prophet's Vision"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|147|item",
+   "e": "Saint's Rest Citadel"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|148|item",
+   "e": "Apostle's Walk Tunnel"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|149|item",
+   "e": "Martyr's Crown Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|150|item",
+   "e": "Miracle's Touch Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|151|item",
+   "e": "Divine Grace Sanctuary"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|152|item",
+   "e": "Sacred Heart Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|153|item",
+   "e": "Temple of Winds"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|154|item",
+   "e": "Shrine of Elements"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|155|item",
+   "e": "Seraph's Song Retreat"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|156|item",
+   "e": "Cathedral of Light"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|157|item",
+   "e": "Monastery of Silence"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|158|item",
+   "e": "Abbey of Peace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|159|item",
+   "e": "Convent of Mercy"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|160|item",
+   "e": "Basilica of Hope"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|161|item",
+   "e": "Chapel of Love"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|162|item",
+   "e": "Sanctuary of Truth"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|163|item",
+   "e": "Oracle's Cave"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|164|item",
+   "e": "Seer's Vision"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|165|item",
+   "e": "Dream Retreat"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|166|item",
+   "e": "Crystal Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|167|item",
+   "e": "Refuge Citadel"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|168|item",
+   "e": "Academy Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|169|item",
+   "e": "Warlock's Dark Asylum"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|170|item",
+   "e": "Witch's Cauldron"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|171|item",
+   "e": "Bone Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|172|item",
+   "e": "Alchemist's Laboratory Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|173|item",
+   "e": "Druid's Grove Fortress"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|174|item",
+   "e": "Shaman's Spirit Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|175|item",
+   "e": "Cleric's Sacred Stronghold"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|176|item",
+   "e": "Paladin's Honor"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|177|item",
+   "e": "Ranger's Wild Gorge"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|178|item",
+   "e": "Rogue's Shadow"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|179|item",
+   "e": "Bard's Song"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|180|item",
+   "e": "Monk's Peaceful Refuge"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|181|item",
+   "e": "Barbarian's Rage Pit"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|182|item",
+   "e": "Fighter's Steel Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|183|item",
+   "e": "Knight's Valor Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|184|item",
+   "e": "Squire's Training Tower"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|185|item",
+   "e": "Page's Service Alcove"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|186|item",
+   "e": "Herald's Message Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|187|item",
+   "e": "Scholar's Study Den"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|188|item",
+   "e": "Scribe's Quill Asylum"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|189|item",
+   "e": "Pirate's Treasure Cave"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|190|item",
+   "e": "Jester's Last Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|191|item",
+   "e": "Brewer's Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|192|item",
+   "e": "Smith's Forge Tower"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|193|item",
+   "e": "Carpenter's Wood Retreat"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|194|item",
+   "e": "Mason's Stone Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|195|item",
+   "e": "Mole Manor"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|196|item",
+   "e": "Cobbler's Shoe Niche"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|197|item",
+   "e": "Earthworm Den"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|198|item",
+   "e": "Chiseled Citadel"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|199|item",
+   "e": "Lowest Lair"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|200|item",
+   "e": "Iron Retreat"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|201|item",
+   "e": "Deep Forge"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|202|item",
+   "e": "Trickle Tower"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|203|item",
+   "e": "Mycelium Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|204|item",
+   "e": "Murmuring Manor"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|205|item",
+   "e": "Fletcher's Arrow Shaft"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|206|item",
+   "e": "Humidity Hold"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|207|item",
+   "e": "Keep of the Scary Aquifer"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|208|item",
+   "e": "The Sediment"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|209|item",
+   "e": "Clay Hollow"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|210|item",
+   "e": "Candlemaker's Light"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|211|item",
+   "e": "Surface-Lost"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|212|item",
+   "e": "Remedy Den"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|213|item",
+   "e": "Wyrmlair"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|214|item",
+   "e": "Echohall"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|215|item",
+   "e": "Roothold"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|216|item",
+   "e": "Ember Halls"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|217|item",
+   "e": "Twilight Tunnels"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|218|item",
+   "e": "The Underworld"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|219|item",
+   "e": "A Very Nice Sanctuary"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|220|item",
+   "e": "Netherhold"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|221|item",
+   "e": "Artist's Canvas Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|222|item",
+   "e": "Sculptor's Stone Asylum"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|223|item",
+   "e": "Painter's Brush Haven"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|224|item",
+   "e": "Musician's Note Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|225|item",
+   "e": "Singer's Voice Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|226|item",
+   "e": "Dancer's Grace Tower"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|227|item",
+   "e": "Actor's Stage Cavern"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|228|item",
+   "e": "Poet's Verse Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|229|item",
+   "e": "Writer's Word Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|230|item",
+   "e": "Storyteller's Tale Asylum"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|231|item",
+   "e": "Historian's Record Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|232|item",
+   "e": "Chronicler's Time Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|233|item",
+   "e": "Judge's Scale Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|234|item",
+   "e": "Lawyer's Plea Refuge"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|235|item",
+   "e": "Witness's Truth Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|236|item",
+   "e": "Jury's Decision Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|237|item",
+   "e": "Executioner's Blade Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|238|item",
+   "e": "Jailer's Key Tower"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|239|item",
+   "e": "Guard's Watch Castle"
+  }
+ ]
+}

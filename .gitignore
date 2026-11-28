@@ -1,0 +1,5 @@
+_upstream/
+_shots/
+node_modules/
+*.log
+dist/build-report.json

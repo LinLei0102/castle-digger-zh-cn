@@ -1,0 +1,1046 @@
+{
+ "id": "short014",
+ "cat": "short",
+ "units": [
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|240|item",
+   "e": "Sentry's Eye Stronghold"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|241|item",
+   "e": "Scout's Path Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|242|item",
+   "e": "Spy's Secret Retreat"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|243|item",
+   "e": "Assassin's Shadow Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|244|item",
+   "e": "Stealthy Stealthy Keep (Keep out!)"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|245|item",
+   "e": "Burglar's Prize Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|246|item",
+   "e": "Pickpocket's Touch Asylum"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|247|item",
+   "e": "Smuggler's Route Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|248|item",
+   "e": "Slaver's Deep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|249|item",
+   "e": "Bandit's Hideout"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|250|item",
+   "e": "Outlaw's Last Stand"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|251|item",
+   "e": "Troy's Citadel"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|252|item",
+   "e": "Ilium's Walls"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|253|item",
+   "e": "Mycenae's Gate"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|254|item",
+   "e": "Tiryns Fortress"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|255|item",
+   "e": "Knossos Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|256|item",
+   "e": "Phaistos Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|257|item",
+   "e": "Persepolis Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|258|item",
+   "e": "Babylon"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|259|item",
+   "e": "Nineveh Citadel"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|260|item",
+   "e": "Ur's Ziggurat"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|261|item",
+   "e": "Memphis Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|262|item",
+   "e": "Thebes Fortress"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|263|item",
+   "e": "Karnak Temple"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|264|item",
+   "e": "Luxor Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|265|item",
+   "e": "Abu Simbel Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|266|item",
+   "e": "Hattusa Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|267|item",
+   "e": "Gordium Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|268|item",
+   "e": "Sardis Fortress"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|269|item",
+   "e": "Forgotten Floors"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|270|item",
+   "e": "Ephesus Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|271|item",
+   "e": "Rhodes Colossus"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|272|item",
+   "e": "Crete's Labyrinth"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|273|item",
+   "e": "Delphi Oracle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|274|item",
+   "e": "Dodona's Grove"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|275|item",
+   "e": "Eleusis Mystery"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|276|item",
+   "e": "Samothrace Refuge"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|277|item",
+   "e": "Lemnos Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|278|item",
+   "e": "Lesbos Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|279|item",
+   "e": "Chios Fortress"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|280|item",
+   "e": "Samos Temple"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|281|item",
+   "e": "Aegina Stronghold"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|282|item",
+   "e": "Corinth Acropolis"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|283|item",
+   "e": "Argos Citadel"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|284|item",
+   "e": "Sparta's Well"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|285|item",
+   "e": "Pylos Palace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|286|item",
+   "e": "Ithaca Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|287|item",
+   "e": "Cephalonia Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|288|item",
+   "e": "Zakynthos Asylum"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|289|item",
+   "e": "Corcyra Fortress"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|290|item",
+   "e": "Segesta Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|291|item",
+   "e": "Selinus Fortress"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|292|item",
+   "e": "Vanished Vault"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|293|item",
+   "e": "Taormina Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|294|item",
+   "e": "Etna's Fire Castle"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|295|item",
+   "e": "Vesuvius Tower"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|296|item",
+   "e": "Pompeii's Last Gate"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|297|item",
+   "e": "Herculaneum Stronghold"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|298|item",
+   "e": "Very Very Deep Grotto"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|299|item",
+   "e": "Low town"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|300|item",
+   "e": "Hattusa"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|301|item",
+   "e": "Gordium"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|302|item",
+   "e": "Time-Worn Tunnels"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|303|item",
+   "e": "Veiled Vault"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|304|item",
+   "e": "Ephesus"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|305|item",
+   "e": "Rhodes"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|306|item",
+   "e": "Dodona"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|307|item",
+   "e": "Eleusis"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|308|item",
+   "e": "Samothrace"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|309|item",
+   "e": "Corinth"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|310|item",
+   "e": "Argos"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|311|item",
+   "e": "Lost Levels"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|312|item",
+   "e": "Silver Sanctum"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|313|item",
+   "e": "Pylos"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|314|item",
+   "e": "Ithaca"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|315|item",
+   "e": "Segesta"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|316|item",
+   "e": "Selinus"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|317|item",
+   "e": "Taormina"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|318|item",
+   "e": "Herculaneum"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|319|item",
+   "e": "Unreachable Deeps"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|320|item",
+   "e": "Erosion's End"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|321|item",
+   "e": "Ostia"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|322|item",
+   "e": "Tarquinia"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|323|item",
+   "e": "Cerveteri"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|324|item",
+   "e": "Vulci"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|325|item",
+   "e": "Veii"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|326|item",
+   "e": "Lavinium"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|327|item",
+   "e": "Ardea"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|328|item",
+   "e": "Tusculum"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|329|item",
+   "e": "The Sinkhole"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|330|item",
+   "e": "Praeneste"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|331|item",
+   "e": "Tibur"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|332|item",
+   "e": "Antium"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|333|item",
+   "e": "Circei"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|334|item",
+   "e": "Cold-Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|335|item",
+   "e": "Ice-Never"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|336|item",
+   "e": "Isolation Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|337|item",
+   "e": "Crater Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|338|item",
+   "e": "Terracina"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|339|item",
+   "e": "Gaeta"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|340|item",
+   "e": "Cumae"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|341|item",
+   "e": "Puteoli"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|342|item",
+   "e": "Baiae"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|343|item",
+   "e": "Misenum"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|344|item",
+   "e": "Paestum"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|345|item",
+   "e": "Velia"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|346|item",
+   "e": "Croton"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|347|item",
+   "e": "Sybaris"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|348|item",
+   "e": "Metapontum"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|349|item",
+   "e": "Tarentum"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|350|item",
+   "e": "Brundisium"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|351|item",
+   "e": "Erebus"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|352|item",
+   "e": "Tartaros"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|353|item",
+   "e": "Avernus"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|354|item",
+   "e": "Gehenna"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|355|item",
+   "e": "Irondeep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|356|item",
+   "e": "Stonehold"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|357|item",
+   "e": "Deeprock"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|358|item",
+   "e": "Darkholm"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|359|item",
+   "e": "Shadowmere"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|360|item",
+   "e": "Undermount"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|361|item",
+   "e": "Lowdeep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|362|item",
+   "e": "Blackpit"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|363|item",
+   "e": "Grimhollow"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|364|item",
+   "e": "Ironhall"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|365|item",
+   "e": "Stonepit"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|366|item",
+   "e": "Darkwell"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|367|item",
+   "e": "Deepholm"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|368|item",
+   "e": "Shadowpit"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|369|item",
+   "e": "Ironhollow"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|370|item",
+   "e": "Stoneheart"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|371|item",
+   "e": "Blackdeep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|372|item",
+   "e": "Grimrock"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|373|item",
+   "e": "Darkstone"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|374|item",
+   "e": "Ironpit"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|375|item",
+   "e": "Deepstone"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|376|item",
+   "e": "Shadowrock"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|377|item",
+   "e": "Blackholm"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|378|item",
+   "e": "Grimdeep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|379|item",
+   "e": "Ironstone"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|380|item",
+   "e": "Darkpit"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|381|item",
+   "e": "Stonedeep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|382|item",
+   "e": "Shadowholm"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|383|item",
+   "e": "Blackstone"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|384|item",
+   "e": "Grimpit"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|385|item",
+   "e": "Irondeep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|386|item",
+   "e": "Darkholm"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|387|item",
+   "e": "Stonehollow"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|388|item",
+   "e": "Shadowdeep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|389|item",
+   "e": "Blackrock"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|390|item",
+   "e": "Grimholm"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|391|item",
+   "e": "Ironwell"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|392|item",
+   "e": "Darkdeep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|393|item",
+   "e": "Stonepit"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|394|item",
+   "e": "Shadowheart"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|395|item",
+   "e": "Blackhollow"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|396|item",
+   "e": "Grimwell"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|397|item",
+   "e": "Ironheart"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|398|item",
+   "e": "Darkrock"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|399|item",
+   "e": "Stoneheart"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|400|item",
+   "e": "Shadowwell"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|401|item",
+   "e": "Blackheart"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|402|item",
+   "e": "Grimheart"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|403|item",
+   "e": "Ironrock"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|404|item",
+   "e": "Darkheart"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|405|item",
+   "e": "Stonewell"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|406|item",
+   "e": "Shadowstone"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|407|item",
+   "e": "Blackwell"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|408|item",
+   "e": "Grimstone"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|409|item",
+   "e": "Caverna"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|410|item",
+   "e": "Spelunca"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|411|item",
+   "e": "Grotto"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|412|item",
+   "e": "Abyss"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|413|item",
+   "e": "Chasm"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|414|item",
+   "e": "Gorge"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|415|item",
+   "e": "Ravine"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|416|item",
+   "e": "Depths"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|417|item",
+   "e": "Nadir"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|418|item",
+   "e": "Fundus"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|419|item",
+   "e": "Profundis"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|420|item",
+   "e": "Imum"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|421|item",
+   "e": "Subterra"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|422|item",
+   "e": "Infernum"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|423|item",
+   "e": "Subterrane"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|424|item",
+   "e": "Crypta"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|425|item",
+   "e": "Hypogeum"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|426|item",
+   "e": "Antrum"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|427|item",
+   "e": "Specus"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|428|item",
+   "e": "Lacuna"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|429|item",
+   "e": "Barathrum"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|430|item",
+   "e": "Vorago"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|431|item",
+   "e": "Hiatus"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|432|item",
+   "e": "Abysm"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|433|item",
+   "e": "Pluton"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|434|item",
+   "e": "Orcus"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|435|item",
+   "e": "Dis"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|436|item",
+   "e": "Sheol"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|437|item",
+   "e": "Xibalba"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|438|item",
+   "e": "Kur"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|439|item",
+   "e": "Duat"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|440|item",
+   "e": "Yomi"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|441|item",
+   "e": "Naraka"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|442|item",
+   "e": "Patala"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|443|item",
+   "e": "Tuonela"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|444|item",
+   "e": "Helheim"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|445|item",
+   "e": "Niflheim"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|446|item",
+   "e": "Mictlan"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|447|item",
+   "e": "Irkalla"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|448|item",
+   "e": "Aralu"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|449|item",
+   "e": "Castle McCastleface"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|450|item",
+   "e": "Barely Standing Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|451|item",
+   "e": "Ye Olde Tax Haven"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|452|item",
+   "e": "Adamant Tower"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|453|item",
+   "e": "Emerald Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|454|item",
+   "e": "Ruby Refuge"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|455|item",
+   "e": "Diamond Deep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|456|item",
+   "e": "Rare Earth Retreat"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|457|item",
+   "e": "Scorch-Shelter"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|458|item",
+   "e": "Last Haven"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|459|item",
+   "e": "Salvation's Seat"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|460|item",
+   "e": "Survival's End"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|461|item",
+   "e": "Life's Last Lodge"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|462|item",
+   "e": "Hope's Hollow"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|463|item",
+   "e": "Remnant's Rest"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|464|item",
+   "e": "Iron-Cold Citadel"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|465|item",
+   "e": "The Undermanse"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|466|item",
+   "e": "Netherhall Manor"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|467|item",
+   "e": "Deepvault Abbey"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|468|item",
+   "e": "Hollowkeep Monastery"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|469|item",
+   "e": "Caveheart Cathedral"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|470|item",
+   "e": "The Great Underhold"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|471|item",
+   "e": "Lower-Realm Citadel"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|472|item",
+   "e": "The Vaulted Kingdom"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|473|item",
+   "e": "Deep-Throne Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|474|item",
+   "e": "Warmth-Warded Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|475|item",
+   "e": "Time-Proof Tunnels"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|476|item",
+   "e": "The Great Excavation"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|477|item",
+   "e": "Royal Ravine"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|478|item",
+   "e": "Inverse Tower"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|479|item",
+   "e": "Rebirth Keep"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|480|item",
+   "e": "Arcadia"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|481|item",
+   "e": "Land of Manu"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|482|item",
+   "e": "Elysium"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|483|item",
+   "e": "La città del Sole"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|484|item",
+   "e": "Pruitt-Igoe"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|485|item",
+   "e": "Cockaigne"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|486|item",
+   "e": "Schlaraffenland"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|487|item",
+   "e": "Datong"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|488|item",
+   "e": "Ketumati"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|489|item",
+   "e": "Wolfaria"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|490|item",
+   "e": "Suiqila"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|491|item",
+   "e": "Gargantua"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|492|item",
+   "e": "Bifrost"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|493|item",
+   "e": "Brobdingnag"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|494|item",
+   "e": "Laputa"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|495|item",
+   "e": "Balnibarbi"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|496|item",
+   "e": "Luggnagg"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|497|item",
+   "e": "Glubbdubdrib"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|498|item",
+   "e": "Metropolis"
+  },
+  {
+   "k": "RANDOM_CASTLE_NAMES|flavor-castle-names.json|499|item",
+   "e": "Mizora"
+  }
+ ]
+}

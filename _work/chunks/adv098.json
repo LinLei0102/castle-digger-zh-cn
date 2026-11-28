@@ -1,0 +1,134 @@
+{
+ "id": "adv098",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-west|preview",
+   "e": "Pierce the swirling mists of the south-west, where reality itself seems to bend and shift."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-west|names.0",
+   "e": "Explore the South-Western Fogs"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-west|good.0",
+   "e": "[We] ventured into the south-western mists and discovered a valley untouched by devastation — trees still green, grass still alive, as though time itself passed this place by. Scattered stone formations jut from the earth in impossible arrangements, and the air carries a strange resonance. [We] confirmed this region exists in some kind of temporal pocket, protected from the world beyond."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-west|good.1",
+   "e": "The fog banks of the south-west proved both obstacle and revelation. Beyond the mist, [we] found a valley defying explanation — lush greenery where ash should reign, flowing water where rivers ran dry. Scattered rock formations and ancient stonework peek through, their surfaces unmarked by time. [We] confirmed this region exists outside normal temporal flow."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-west|good.2",
+   "e": "The valley defies explanation — trees bloom in colors [we] have never seen, their leaves shimmering with an otherworldly hue. Scattered stone formations rise in impossible spirals, untouched by the erosion that has scoured the rest of the world. [We] confirmed this region exists in a pocket outside normal temporal flow, protected by forces beyond [our] understanding."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-west|regular.0",
+   "e": "The expedition into the south-western fog made slow progress, revealing a landscape caught between what was and what is. Patches of unnaturally green vegetation cling to life amid twisted stone formations that seem to shift when unobserved. [We] confirmed the region holds anomalies worth investigating."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-west|regular.1",
+   "e": "South-westward, the mist grew thicker and the landscape stranger. [We] found scattered clearings with green grass and standing trees seemingly untouched by the Great Burn. Jagged stone formations rise in arrangements defying explanation. [We] confirmed something remarkable lies beyond the veil."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-west|regular.2",
+   "e": "[We] pushed through the fog to glimpsed patches of unnaturally verdant growth among scattered stone formations. The fog itself seemed to pulse and shift, as if alive. [We] confirmed the area holds anomalies but couldn't approach the formations closely enough for proper study."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-west|bad.0",
+   "e": "The fog swallowed everything. [We] were lost within minutes, [our] own thoughts turning against [us]. The valley remained a rumor, nothing more."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-west|bad.1",
+   "e": "Mist consumed [us] entirely. [We] stumbled blindly through shifting shadows, unable to distinguish forward from backward."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-west|bad.2",
+   "e": "The swirling fog was an enemy [we] could not fight. Confused and hollow, [we] retreated before [we] could even begin to understand it."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-west|possibleRewardsBase.0.content",
+   "e": "Unlocked a new region"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-west|possibleRewardsBase.1.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-west|disallowedAdventureOptions.extra-long",
+   "e": "This is an expedition into the unknown! Not a loot quest. Saving you the trouble here, because there simply is no reward that could be multiplied. :-)"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north|preview",
+   "e": "Venture into the north, where ash-choked forests and unnatural mists conceal hidden dangers."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north|names.0",
+   "e": "Send Your Local Subjects Into the Unknown"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north|good.0",
+   "e": "[We] entered the northern forest — a graveyard of blackened, twisted trees standing sentinel beneath an ashen sky. The unnatural fog clings to every surface, muffling all sound. Deep within, [we] discovered a swamp fed by murky waters, centered around warped ruins of ancient stone. [We] collected samples and confirmed this region holds mysteries worth investigating."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north|good.1",
+   "e": "The expedition pushed through the haunted forest, where twisted trees and unnatural fog obscure the path. [We] found a small swamp at the heart of the woods, its murky waters surrounding the crumbling remains of an ancient temple. The architecture is warped beyond recognition, as if reality itself bends here. [We] confirmed the region holds deep mysteries."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north|good.2",
+   "e": "The northern woods revealed their secrets grudgingly. Twisted trees bow beneath ash-laden skies, and unnatural fog muffles every sound. At the forest's heart, murky swamp waters pool around warped stone ruins. [We] collected fungi samples that glow faintly in the dim light — evidence that this place defies natural law."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north|regular.0",
+   "e": "The northern expedition reached the ash-choked forest but couldn't penetrate the unnatural fog. [We] glimpsed twisted tree trunks and heard the distant sound of running water — possibly a swamp. [We] marked the area and confirmed the route is passable, though deeper exploration awaits better preparation."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north|regular.1",
+   "e": "Through thick fog, [we] discerned the outlines of a forest transformed — once-green trees now skeletal and blackened. [We] found signs of a swamp deeper within but the mist was too dense to investigate. [We] returned with basic observations and a respect for this region's hostility."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north|regular.2",
+   "e": "[We] entered the forest but the unnatural fog grew impenetrable after only a short distance. [We] could hear water sloshing somewhere beyond — perhaps the swamp locals spoke of. [We] marked the general area and retreated before the fog could disorient [us] further."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north|bad.0",
+   "e": "Thick fog blinded [us] from the start. [We] wandered aimlessly before retreat became [our] only choice. The forest kept its secrets."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north|bad.1",
+   "e": "The fog consumed [our] expedition, leaving [us] lost and disoriented. [We] stumbled back hours later, no wiser than when [we] left."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north|bad.2",
+   "e": "[We] were defeated by nothing but mist. Empty-handed and hollow, [we] found only a few traces of swamp and some ruins."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north|possibleRewardsBase.0.content",
+   "e": "Unlocked a new region"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north|possibleRewardsBase.1.content",
+   "e": "</em>was <em>wounded"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-north|disallowedAdventureOptions.extra-long",
+   "e": "This is an expedition into the unknown! Not a loot quest. Saving you the trouble here, because there simply is no reward that could be multiplied. :-)"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-east|preview",
+   "e": "Explore the south-east, where frozen peaks and coastal wildernesses hold icy ruins and strange wrecks."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-east|names.0",
+   "e": "Discover the South-East of Your Domain"
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-east|good.0",
+   "e": "The expedition reached the south-east, discovering towering mountain peaks with ice-encrusted slopes and a coastal plain where shipwrecks lie half-buried in earth. [We] found a frozen citadel clinging to the mountainside, its architecture encased in thick ice. Crows circle the coastal wrecks in silent columns. [We] confirmed both sites hold mysteries worth investigating."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-regions.json|region-unlock-south-east|good.1",
+   "e": "The south-east revealed a land of stark contrasts — frozen mountains rising into permanent snow and a coastal plain scattered with shipwrecks. [We] approached the ice-encrusted citadel, its spires barely visible through the frost. The coastal wrecks sit in lavender-drenched earth, watched by silent crows. [We] mapped the key landmarks and confirmed the region's potential."
+  }
+ ]
+}

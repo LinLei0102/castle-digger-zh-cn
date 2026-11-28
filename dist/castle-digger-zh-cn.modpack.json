@@ -1,0 +1,20 @@
+{
+ "type": "ModPack",
+ "items": [
+  "https://raw.githubusercontent.com/LinLei0102/castle-digger-zh-cn/main/dist/castle-digger-zh-cn-ui.json",
+  "https://raw.githubusercontent.com/LinLei0102/castle-digger-zh-cn/main/dist/castle-digger-zh-cn-adv-minor-pois.json",
+  "https://raw.githubusercontent.com/LinLei0102/castle-digger-zh-cn/main/dist/castle-digger-zh-cn-adv-quest-artifacts.json",
+  "https://raw.githubusercontent.com/LinLei0102/castle-digger-zh-cn/main/dist/castle-digger-zh-cn-adv-quest-blooming-hulks.json",
+  "https://raw.githubusercontent.com/LinLei0102/castle-digger-zh-cn/main/dist/castle-digger-zh-cn-adv-quest-fourth-wall.json",
+  "https://raw.githubusercontent.com/LinLei0102/castle-digger-zh-cn/main/dist/castle-digger-zh-cn-adv-quest-general.json",
+  "https://raw.githubusercontent.com/LinLei0102/castle-digger-zh-cn/main/dist/castle-digger-zh-cn-adv-quest-main-story.json",
+  "https://raw.githubusercontent.com/LinLei0102/castle-digger-zh-cn/main/dist/castle-digger-zh-cn-adv-quest-regions.json",
+  "https://raw.githubusercontent.com/LinLei0102/castle-digger-zh-cn/main/dist/castle-digger-zh-cn-adv-quest-strange-phenomena.json",
+  "https://raw.githubusercontent.com/LinLei0102/castle-digger-zh-cn/main/dist/castle-digger-zh-cn-content.json",
+  "https://raw.githubusercontent.com/LinLei0102/castle-digger-zh-cn/main/dist/castle-digger-zh-cn-flavor.json",
+  "https://raw.githubusercontent.com/LinLei0102/castle-digger-zh-cn/main/dist/castle-digger-zh-cn-persons.json"
+ ],
+ "name": "Castle Digger 简体中文",
+ "author": "汉化社区",
+ "description": "简体中文语言包：界面、提示、建筑、角色、冒险与风味文本。安装后在 设置 → 语言 中切换为「简体中文」。"
+}

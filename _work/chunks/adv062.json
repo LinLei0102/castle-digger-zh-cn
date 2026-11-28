@@ -1,0 +1,166 @@
+{
+ "id": "adv062",
+ "cat": "adv",
+ "units": [
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|regular.2",
+   "e": "The persistent fog turned the search into a test of endurance. When [we] finally found the survivors, fatigue had left its mark on their bodies and spirits. Still, they mustered smiles as [we] led them to safety. They shared what little they had — enough to acknowledge [our] efforts, if not reward them properly. At least they lived to see another dawn."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|regular.3",
+   "e": "Navigating by sound alone in the blinding fog, [we] persisted until [we] found the survivors. Their weariness couldn’t completely mask their relief at being found. They trudged alongside [us] homeward, offering modest thanks for [our] trouble. They promised to visit once they regained their strength — small comfort, but better than none."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|regular.4",
+   "e": "The fog muffled [our] calls as [we] searched the desolate landscape. After considerable effort, [we] located the survivors — dirty and tired but largely unharmed. Relief tempered by exhaustion showed on their faces as they followed [us] {home}. Their meager offerings weren’t impressive, but reflected all they could spare from their diminished lives."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|regular.5",
+   "e": "Dense fog made every step treacherous as [we] hunted for signs of the survivors. [We] found them eventually — hungry and frightened but alive. They accompanied [us] back with grateful murmurs, though their ordeal had clearly taken its toll. A simple meal shared in safety sealed our tentative alliance. Small beginnings often yield the greatest results."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|regular.6",
+   "e": "The rescued were tired, polite, and poor. Bread and buttons changed hands."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|regular.7",
+   "e": "They came quietly, grateful but worn. Their gifts were humble, but sincere."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|regular.8",
+   "e": "The living huddled in corners. [We] gave direction, they gave crumbs."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|regular.9",
+   "e": "They followed [us] without words. A nod, a sigh, a bent trinket."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|regular.10",
+   "e": "The fog was kind. The people were kind. The gifts... less so."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|regular.11",
+   "e": "Few words were spoken. A meal was shared. A bond, of sorts, was formed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|bad.0",
+   "e": "The oppressive fog seemed alive, deliberately confounding [our] search. By the time [we] located the survivors, some had succumbed to injuries and despair. Those still standing regarded [us] with hollow eyes. Their perfunctory thanks rang empty as old bells. Most spoke only of fleeing these lands entirely. The sparse rewards they offered felt more like payment to hasten [our] departure than genuine gratitude."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|bad.1",
+   "e": "The fog conspired against [us], leading [us] astray at every turn. Hours wasted meant suffering for those [we] sought to save. The survivors [we] finally discovered were more phantoms than people, some nursing wounds while others nursed broken spirits. Their token appreciation couldn’t hide their desire to leave these cursed lands forever."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|bad.2",
+   "e": "Dawn brought thicker fog instead of clarity to [our] grim task. [We] wandered in circles before finding the survivors — many injured during their ordeal. They acknowledged [our] help with vacant nods, too traumatized for proper gratitude. Their meager offerings came with whispered plans to seek fortune elsewhere, seeing nothing but ghosts in this kingdom now."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|bad.3",
+   "e": "The ruins played hide-and-seek through the impenetrable fog. The survivors [we] eventually located had suffered greatly during [our] delayed arrival. Injuries and frostbite had claimed their toll. Their lukewarm gratitude felt hollow against the backdrop of their suffering. Most had already decided to abandon these lands at first opportunity."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|bad.4",
+   "e": "Each step through the fog felt like wading through cold soup. [Our] frustration mounted as the search dragged on. When [we] finally found the survivors, their condition was dire — exposure and fear had marked them deeply. They barely registered [our] presence, lost in their own misery. The few trinkets offered seemed more obligation than thanks."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|bad.5",
+   "e": "The mocking fog turned familiar paths into bewildering mazes. [We] located the survivors eventually, though too late to prevent their suffering. Their distant stares and minimal interaction spoke volumes about their broken spirits. They followed [us] back in silence, offering little in return. The journey ended not in triumph but shared disillusionment."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|bad.6",
+   "e": "Survivors limped forward, eyes dull. Their gifts were apologies in disguise."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|bad.7",
+   "e": "The fog had broken them. [We] received little but silence and sorrow."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|bad.8",
+   "e": "They barely spoke, barely stood. Their offerings were fragments of a broken past."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|bad.9",
+   "e": "Hope had already fled. They followed, but looked only backwards."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|bad.10",
+   "e": "Their wounds spoke louder than thanks. [We] took what little they could spare."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|bad.11",
+   "e": "Found not hope, but ruin in human form. Their hands shook as they gave."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|found_person.0",
+   "e": "After the search, a lone survivor emerged from the fog. Introducing [himself] as [NAME], a [PROFESSION], [he] asked to join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|found_person.1",
+   "e": "Amidst the ruins, a person named [NAME] approached [us]. After a conversation, [we] persuaded [him] to join [our group]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|found_person.2",
+   "e": "A [PROFESSION] named [NAME] had been observing [us]. As [we] were about to leave, [he] approached and offered to join [our] cause."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|found_person.3",
+   "e": "While exploring the ruins, [we] encountered [NAME], a [PROFESSION]. After speaking with [him], [he] expressed a desire to join [our] mission."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|found_person.4",
+   "e": "In the midst of the fog, [NAME], a [PROFESSION], approached [us]. After a discussion, [he] asked to join [our] efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|found_person.5",
+   "e": "As [we] wrapped up [our] search, [NAME], a [PROFESSION], emerged from the fog and requested to join [our] team after learning about [our] mission."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|found_person.6",
+   "e": "[NAME], a lone [PROFESSION], emerged from the mist and offered [his] service."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|found_person.7",
+   "e": "[NAME], a [PROFESSION], stepped forth and swore loyalty without hesitation."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|found_person.8",
+   "e": "Silent until the end, [NAME] approached and asked to join [our] cause."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|found_person.9",
+   "e": "As the fog cleared, [NAME] stood waiting. A [PROFESSION] seeking purpose."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|found_person.10",
+   "e": "[NAME], hardened by solitude, requested a place among [us]. [We] agreed."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|found_person.11",
+   "e": "[NAME], a watchful [PROFESSION], emerged with quiet resolve and joined [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|found_person_multiple.0",
+   "e": "As [we] were about to leave, another small group of survivors emerged from the fog. After talking for a while, some asked if they could join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|found_person_multiple.1",
+   "e": "Just as [we] [were] preparing to depart, a group of survivors approached [us]. After some discussion, several expressed interest in joining [our] efforts."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|found_person_multiple.2",
+   "e": "Near the end of [our] search, a group of individuals appeared through the fog. After a conversation, some of them asked if they could join [us]."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|found_person_multiple.3",
+   "e": "As [we] were finishing up, a group of people emerged from the fog and expressed a desire to join [us] after hearing about [our] mission."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|found_person_multiple.4",
+   "e": "While concluding the search, a group of survivors approached [us]. After talking, a few of them requested to join [our] cause."
+  },
+  {
+   "k": "PrefabAdventures|adventures-quest-general.json|search-survivors-2|found_person_multiple.5",
+   "e": "Just as [we] were about to leave, a small group of people came forward from the fog and asked to join [us] after learning about [our] efforts."
+  }
+ ]
+}

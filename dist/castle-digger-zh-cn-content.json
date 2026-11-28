@@ -1,0 +1,1363 @@
+{
+ "type": "LOCALES",
+ "items": {
+  "zh": {
+   "data": {
+    "Buffs": {
+     "beds-deficiency": {
+      "name": "疲惫（无床位）",
+      "description": "所有技能降低50%"
+     },
+     "traveling-expertise-4": {
+      "name": "老练的旅人（4阶）",
+      "description": "所有技能提升1.5级"
+     },
+     "traveling-expertise-5": {
+      "name": "狡黠的寻路人（5阶）",
+      "description": "所有技能提升2级"
+     },
+     "party-champion-11": {
+      "name": "宿醉不醒",
+      "description": "所有技能降低5%"
+     },
+     "party-champion-10": {
+      "name": "首席倒桶官",
+      "description": "所有技能提升5%"
+     },
+     "traveling-expertise-1": {
+      "name": "迷途浪客（1阶）",
+      "description": "所有技能提升0.1级"
+     },
+     "building-buff-chapel": {
+      "name": "受鼓舞（礼拜堂）",
+      "description": "工作技能提升0.5级"
+     },
+     "traveling-expertise-3": {
+      "name": "精明的探险家（3阶）",
+      "description": "所有技能提升1级"
+     },
+     "great-builder": {
+      "name": "建筑师洞见",
+      "description": "建造技能提升3级"
+     },
+     "underpaid": {
+      "name": "报酬过低",
+      "description": "建造与工作技能降低1级。采集技能提升1级。"
+     },
+     "building-buff-tavern": {
+      "name": "受鼓舞（酒馆）",
+      "description": "工作技能提升0.5级"
+     },
+     "food-deficiency-1": {
+      "name": "饥饿（有点饿）",
+      "description": "所有技能降低0.1级"
+     },
+     "food-deficiency-2": {
+      "name": "饥饿（肚子叫了）",
+      "description": "所有技能降低0.2级"
+     },
+     "food-deficiency-3": {
+      "name": "饥饿（饥肠辘辘）",
+      "description": "所有技能降低0.5级"
+     },
+     "food-deficiency-4": {
+      "name": "饥饿（濒临饿死）",
+      "description": "所有技能降低2级"
+     },
+     "food-deficiency-5": {
+      "name": "营养不良",
+      "description": "所有技能降低10级"
+     },
+     "shaman-buff-8": {
+      "name": "神秘肉干",
+      "description": "饥饿降低50%"
+     },
+     "party-champion-6": {
+      "name": "圆凳之王",
+      "description": "所有技能提升5%"
+     },
+     "shaman-buff-6": {
+      "name": "寻物树枝",
+      "description": "采集技能提升0.5级"
+     },
+     "shaman-buff-7": {
+      "name": "半只马蹄铁",
+      "description": "工作技能提升0.5级"
+     },
+     "shaman-buff-4": {
+      "name": "不倦护符",
+      "description": "工作技能提升0.3级"
+     },
+     "shaman-buff-5": {
+      "name": "第一座脚手架的碎木",
+      "description": "建造技能提升0.5级"
+     },
+     "shaman-buff-2": {
+      "name": "锯末袋",
+      "description": "建造技能提升0.3级"
+     },
+     "shaman-buff-3": {
+      "name": "神秘松果",
+      "description": "采集技能提升0.3级"
+     },
+     "shaman-buff-1": {
+      "name": "蛇油",
+      "description": "所有技能提升0.1级"
+     },
+     "faced-their-fears-1": {
+      "name": "初触恐惧（1阶）",
+      "description": "所有技能提升0.1级"
+     },
+     "faced-their-fears-2": {
+      "name": "恐惧淬炼（2阶）",
+      "description": "所有技能提升0.5级"
+     },
+     "faced-their-fears-3": {
+      "name": "恐惧磨砺（3阶）",
+      "description": "所有技能提升1级"
+     },
+     "faced-their-fears-4": {
+      "name": "恐惧大师（4阶）",
+      "description": "所有技能提升1.5级"
+     },
+     "faced-their-fears-5": {
+      "name": "超越恐惧（5阶）",
+      "description": "所有技能提升2级"
+     },
+     "party-champion-8": {
+      "name": "清醒终结者",
+      "description": "所有技能提升5%"
+     },
+     "wounded-x": {
+      "name": "受伤",
+      "description": "技能随减益阶段下降。需要休息，否则会恶化。"
+     },
+     "party-champion-2": {
+      "name": "无底酒桶之王",
+      "description": "所有技能提升5%"
+     },
+     "great-forager": {
+      "name": "采集者的幸运",
+      "description": "采集技能提升3级"
+     },
+     "party-champion-1": {
+      "name": "迷醉狂欢之王",
+      "description": "所有技能提升5%"
+     },
+     "ruin-champion-6": {
+      "name": "回响墓穴之王",
+      "description": "所有技能提升25%"
+     },
+     "ruin-champion-4": {
+      "name": "掩埋堡垒之王",
+      "description": "所有技能提升25%"
+     },
+     "ruin-champion-5": {
+      "name": "焦黑圣物匣之王",
+      "description": "所有技能提升25%"
+     },
+     "ruin-champion-2": {
+      "name": "遗忘空谷之王",
+      "description": "所有技能提升25%"
+     },
+     "ruin-champion-3": {
+      "name": "深境之王",
+      "description": "所有技能提升25%"
+     },
+     "great-worker": {
+      "name": "勤劳之魂",
+      "description": "工作技能提升3级"
+     },
+     "ruin-champion-1": {
+      "name": "沉没宝库之王",
+      "description": "所有技能提升25%"
+     },
+     "mist-apprehension-1": {
+      "name": "迷雾轻抚（1阶）",
+      "description": "所有技能提升0.1级"
+     },
+     "mist-apprehension-2": {
+      "name": "警觉迷雾（2阶）",
+      "description": "所有技能提升0.5级"
+     },
+     "mist-apprehension-3": {
+      "name": "迷雾追迹者（3阶）",
+      "description": "所有技能提升1级"
+     },
+     "mist-apprehension-4": {
+      "name": "迷雾先知（4阶）",
+      "description": "所有技能提升1.5级"
+     },
+     "mist-apprehension-5": {
+      "name": "迷雾缠身（5阶）",
+      "description": "所有技能提升2级"
+     },
+     "traveling-expertise-x": {
+      "name": "旅行专精",
+      "description": "技能提升幅度随增益阶数变化"
+     },
+     "building-buff-stonemasons-guild": {
+      "name": "受督导（公会）",
+      "description": "建造技能提升0.5级"
+     },
+     "imprisoned": {
+      "name": "被囚禁",
+      "description": "所有技能降低10%。拿不到任何工钱，也逃不掉。"
+     },
+     "food-deficiency-x": {
+      "name": "饥饿",
+      "description": "技能随减益阶数下降"
+     },
+     "fiery-pits-buff-2": {
+      "name": "烧痕",
+      "description": "看着不太好看，此外没有别的影响。"
+     },
+     "fiery-pits-buff-1": {
+      "name": "铁肺",
+      "description": "所有技能提升0.5级，但需要更多食物"
+     },
+     "party-champion-7": {
+      "name": "酒旗手",
+      "description": "所有技能提升5%"
+     },
+     "building-buff-adventurers-guild": {
+      "name": "装备齐全（公会）",
+      "description": "采集技能提升0.5级"
+     },
+     "party-champion-5": {
+      "name": "客栈加冕的无用英雄",
+      "description": "所有技能提升5%"
+     },
+     "party-champion-4": {
+      "name": "美酒与悔恨总管",
+      "description": "所有技能提升5%"
+     },
+     "party-champion-3": {
+      "name": "一杯倒传奇",
+      "description": "所有技能降低5%"
+     },
+     "wounded-2": {
+      "name": "重伤（阶段2/3）",
+      "description": "所有技能降低50%。需要休息。"
+     },
+     "traveling-expertise-2": {
+      "name": "机敏的流浪者（2阶）",
+      "description": "所有技能提升0.5级"
+     },
+     "faced-their-fears-x": {
+      "name": "直面恐惧",
+      "description": "技能提升幅度随增益阶数变化"
+     },
+     "party-champion-9": {
+      "name": "遗忘职责之王",
+      "description": "所有技能提升5%"
+     },
+     "wounded-3": {
+      "name": "失去行动力（阶段3/3）",
+      "description": "什么都做不了。需要休息。"
+     },
+     "wounded-1": {
+      "name": "受伤（阶段1/3）",
+      "description": "所有技能降低1级。需要休息。"
+     },
+     "mist-apprehension-x": {
+      "name": "迷雾领悟",
+      "description": "技能提升幅度随增益阶数变化"
+     },
+     "ascetic": {
+      "name": "苦修者",
+      "description": "不需要食物"
+     },
+     "building-buff-chapel-blessed": {
+      "name": "受祝福（礼拜堂）",
+      "description": "所有技能再提升0.5级"
+     }
+    },
+    "PrefabBuildings": {
+     "building-rationers-workshop": {
+      "name": "口粮工坊",
+      "description": "把食物打包成旅行口粮，让冒险更快推进。需要织物。"
+     },
+     "rock-addon-iron-ore": {
+      "name": "铁矿石矿脉",
+      "description": "这块岩石里有铁矿石。挖开它。"
+     },
+     "building-quarry-a": {
+      "name": "时空裂隙采石场",
+      "description": "撕开现实的经纬，从遥远的时间线里拖来原石。"
+     },
+     "rock-addon-silver-ore": {
+      "name": "银矿石矿脉",
+      "description": "上好的银矿石。挖开它。"
+     },
+     "building-quarry-b": {
+      "name": "时空裂隙采石场",
+      "description": "撕开现实的经纬，从遥远的时间线里拖来原石。"
+     },
+     "rock-addon-gold-ore": {
+      "name": "金矿石矿脉",
+      "description": "金子！金子！"
+     },
+     "building-sunforge-smelter": {
+      "name": "日铸熔炉",
+      "description": "以极高效率把大量矿石熔成铸锭，但必须建在人工太阳旁。还能让附近冶金建筑的生产时间缩短20%。"
+     },
+     "building-stonemasons-guild": {
+      "name": "石匠公会",
+      "description": "独特建筑。在你的督导下，所有臣民建造效率更高，相当于技能提升0.5级。"
+     },
+     "building-collector-food": {
+      "name": "狩猎小屋",
+      "description": "工人会离开城堡，去猎取地表世界灰烬中仅存的野味。制作陷阱和装备需要木材。采集技能可提高产量。"
+     },
+     "building-hospital": {
+      "name": "医院",
+      "description": "大幅加快伤口愈合。运作时需要持续供应织物来做绷带。"
+     },
+     "building-bedroom-servants": {
+      "name": "宿舍",
+      "description": "供四名臣民睡觉的地方。可避免疲劳。挤是挤了点，而且没人向你交房租。"
+     },
+     "rock-addon-coal": {
+      "name": "煤炭矿藏",
+      "description": "这块岩石里有煤炭。挖开它。"
+     },
+     "empty-3x2": {
+      "name": "空厅"
+     },
+     "empty-3x3": {
+      "name": "空厅"
+     },
+     "empty-3x1": {
+      "name": "空厅"
+     },
+     "building-mint": {
+      "name": "铸币厂",
+      "description": "铸造崭新的钱币。速度100%时，你的臣民每天产出1&nbsp;德纳尔。若提供银铸锭或金铸锭，还能铸造贵重的阿尔布斯或弗罗林。"
+     },
+     "building-debug6": {
+      "name": "测试1x2",
+      "description": "调试测试"
+     },
+     "empty-2x3": {
+      "name": "空厅"
+     },
+     "empty-2x2": {
+      "name": "空厅"
+     },
+     "empty-2x1": {
+      "name": "空厅"
+     },
+     "clutter-ruins": {
+      "name": "小隔间",
+      "description": "一个塞满废破烂的旧小隔间。我该把它拆了……真拆吗？"
+     },
+     "building-infinite-silver-ore": {
+      "name": "银冠宝珠",
+      "description": "古老而永不枯竭的银矿石来源。无需工人，但必须放在人工太阳旁。置于极深处时产量更高。"
+     },
+     "cave": {
+      "name": "洞穴",
+      "description": "空荡的洞穴。白送的房产。"
+     },
+     "building-nexus": {
+      "name": "枢纽",
+      "description": "独特神器。一切的起点就是它。如今它就在这里。它脉动着。要动手吗？要斗胆启动它吗？ <br/><br/> 提高可同时进行的冒险数量上限。 <br/><br/> 启动它，看看它还能做什么。<br/><br/><span style='color:yellowgreen; font-family: mono'> 你赢了！\n这里本该解锁「新游戏+」，我给它安排了许多令人激动的新功能，前提是它已经完整做出来。（可惜并没有！）\n我很想听听你的反馈！玩到现在还开心吗？想让我继续做下去，就告诉我一声。<br/><br/><b>如果你现在就启动它，你会保留全部创新，还能解锁更多创新。你也可能发现尚未揭开的新角色或房间。这会很有意思。</b></span>\""
+     },
+     "clutter-wine-cellar": {
+      "name": "酒窖",
+      "description": "所有酒桶都空了。该把它拆了。"
+     },
+     "building-collector-wood": {
+      "name": "木材拾荒场",
+      "description": "工人会离开城堡，去地表世界的灰烬间搜寻木料。大焚毁之后，树木已十分稀少。采集技能可提高产量。"
+     },
+     "building-artificial-sun-2x2": {
+      "name": "袖珍太阳",
+      "description": "价格翻倍，体积只有三分之二。这是您（稍微小一点）之伟大的恢弘明证！紧邻此房间的地下农场就能种植植物了。<br/><br/>此外，灼热的核心还能让一名胆大的工人把普通石头分解成矿石的微量元素。这个过程非常缓慢。"
+     },
+     "building-workshop-lifter": {
+      "name": "工坊枢纽",
+      "description": "使所有相邻房间的生产时间缩短10%。并为这些房间解锁消耗工具的更高效率配方。每天两次，在此工作的人会各自收取一个相邻房间的全部资源。"
+     },
+     "building-toolsmithy": {
+      "name": "工具作坊",
+      "description": "用木材和铁生产工具。"
+     },
+     "rock-addon-hardrock-2x2": {
+      "name": "巨石群",
+      "description": "这片巨石群很碍事，清理起来相当花时间。"
+     },
+     "building-chapel": {
+      "name": "礼拜堂",
+      "description": "独特建筑。所有臣民受到鼓舞，干活更快，相当于技能提升0.5级。"
+     },
+     "building-storage-lifter": {
+      "name": "仓储枢纽",
+      "description": "相邻房间的仓储上限提高300%。同一建筑每多一个相同加成，效果都会递减。每天两次，在此工作的人会各自收取一个相邻房间的全部资源。"
+     },
+     "empty": {
+      "name": "空厅",
+      "description": "空荡的大厅。可以在这里建造建筑。"
+     },
+     "tunnel-2x2": {
+      "name": "隧道",
+      "description": "空荡的隧道。可以在这里建造建筑。"
+     },
+     "entrance": {
+      "name": "入口",
+      "description": "想去冒险，就到地表世界建一座营地。"
+     },
+     "building-visitors-hall": {
+      "name": "访客大厅",
+      "description": "迎接宾客的大厅，商人与旅人都会来。建成后，访客会陆续随机到来。"
+     },
+     "building-school-forage": {
+      "name": "采集者学校",
+      "description": "独特建筑。指派一名师傅和若干学生来训练采集技能。学生永远超不过师傅。<br/><br/>技能差距越大，授课越快。"
+     },
+     "building-school-work": {
+      "name": "工人学校",
+      "description": "独特建筑。指派一名师傅和若干学生来训练工作技能。学生永远超不过师傅。<br/><br/>技能差距越大，授课越快。"
+     },
+     "building-smelter": {
+      "name": "熔炉",
+      "description": "把矿石熔成铸锭。可熔炼铁、银和金。需要煤炭。还能让附近冶金建筑的生产时间缩短10%。"
+     },
+     "building-mushroom-farm": {
+      "name": "蘑菇农场",
+      "description": "产出可食用蘑菇。算不上美味，但很有营养。"
+     },
+     "building-bedroom": {
+      "name": "卧室",
+      "description": "可以称之为家的地方。可避免疲劳。住在这里的臣民会从工钱中扣除1德纳尔房租。"
+     },
+     "rock-addon-ruins-1": {
+      "name": "废墟",
+      "description": "你发现了沉没宝库。敢进去吗？"
+     },
+     "rock-addon-ruins-3": {
+      "name": "废墟",
+      "description": "你发现了深渊废墟。敢进去吗？"
+     },
+     "rock-addon-ruins-2": {
+      "name": "废墟",
+      "description": "你发现了遗忘空谷。敢进去吗？"
+     },
+     "rock-addon-ruins-5": {
+      "name": "废墟",
+      "description": "你发现了焦黑圣物匣。敢进去吗？"
+     },
+     "rock-addon-ruins-4": {
+      "name": "废墟",
+      "description": "你发现了掩埋堡垒。敢进去吗？"
+     },
+     "rock-addon-mushroom": {
+      "name": "野生蘑菇",
+      "description": "野生蘑菇。大概能吃。快采下来。"
+     },
+     "rock-addon-ruins-6": {
+      "name": "废墟",
+      "description": "你发现了回响墓穴。敢进去吗？"
+     },
+     "building-debug5": {
+      "name": "测试3x2",
+      "description": "调试测试"
+     },
+     "building-storage": {
+      "name": "储藏室",
+      "description": "相邻房间的仓储上限提高300%。同一建筑每多一个相同加成，效果都会递减。"
+     },
+     "building-infinite-iron-ore": {
+      "name": "铁心宝珠",
+      "description": "古老而永不枯竭的铁矿石来源。无需工人，但必须放在人工太阳旁。置于极深处时产量更高。"
+     },
+     "building-debug1": {
+      "name": "测试3x3",
+      "description": "调试测试"
+     },
+     "building-farmstead": {
+      "name": "农庄",
+      "description": "产出食物。需要人工日照。"
+     },
+     "building-debug3": {
+      "name": "测试1x3",
+      "description": "调试测试"
+     },
+     "building-debug2": {
+      "name": "测试2x3",
+      "description": "调试测试"
+     },
+     "rock-addon-hardrock": {
+      "name": "巨石",
+      "description": "这块巨石很碍事，清理起来相当花时间。"
+     },
+     "building-debug4": {
+      "name": "测试2x2",
+      "description": "调试测试"
+     },
+     "building-infinite-gold-ore": {
+      "name": "金光宝珠",
+      "description": "古老而永不枯竭的金矿石来源。无需工人，但必须放在人工太阳旁。置于极深处时产量更高。"
+     },
+     "tunnel": {
+      "name": "隧道",
+      "description": "空荡的隧道。可以在这里建造建筑。"
+     },
+     "building-collector-coal": {
+      "name": "煤炭采集场",
+      "description": "工人会离开城堡，去地表世界采集煤炭。我的王国烧成灰之后，煤炭多得用不完。采集技能可提高产量。"
+     },
+     "building-school-build": {
+      "name": "建造者学校",
+      "description": "独特建筑。指派一名师傅和若干学生来训练建造技能。学生永远超不过师傅。<br/><br/>技能差距越大，授课越快。"
+     },
+     "building-adventurers-guild": {
+      "name": "探险家公会",
+      "description": "独特建筑。所有臣民装备齐全，采集效率更高，相当于技能提升0.5级。同时提高可同时进行的冒险数量上限。"
+     },
+     "building-lifter": {
+      "name": "搬运间",
+      "description": "每天两次，在此工作的人会各自收取一个相邻房间的全部资源。"
+     },
+     "building-workshop": {
+      "name": "工坊",
+      "description": "使所有相邻房间的生产时间缩短10%。并为这些房间解锁消耗工具的更高效率配方。"
+     },
+     "building-sheepfold": {
+      "name": "羊圈",
+      "description": "产出织物。需要食物和人工日照。"
+     },
+     "rock": {
+      "name": "岩石",
+      "description": "在这里挖掘，扩展你的城堡。"
+     },
+     "building-tavern": {
+      "name": "酒馆",
+      "description": "独特建筑。所有臣民受到鼓舞，干活更快，相当于技能提升0.5级。另有三间可出租的房间供臣民居住。"
+     },
+     "building-artificial-sun": {
+      "name": "人工太阳",
+      "description": "您之伟大的恢弘明证！紧邻此房间的地下农场就能种植植物了。<br/><br/>此外，灼热的核心还能让一名胆大的工人把普通石头分解成矿石的微量元素。这个过程非常缓慢。"
+     },
+     "empty-1x2": {
+      "name": "空厅"
+     },
+     "empty-1x3": {
+      "name": "空厅"
+     }
+    },
+    "Innovations": {
+     "recipe-value-building-artificial-sun": {
+      "name": "+1 额外矿石"
+     },
+     "double-storage-building-sheepfold": {
+      "name": "仓储翻倍"
+     },
+     "extra-slot-building-smelter": {
+      "name": "+1 工人槽位"
+     },
+     "extra-slot-building-school-forage": {
+      "name": "+1 学生槽位"
+     },
+     "extra-slot-building-collector-wood": {
+      "name": "+1 工人槽位"
+     },
+     "recipe-time-building-mint": {
+      "name": "-25% 配方时间"
+     },
+     "extra-slot-building-lifter": {
+      "name": "+1 工人槽位"
+     },
+     "extra-slot-building-collector-food": {
+      "name": "+1 工人槽位"
+     },
+     "double-storage-building-smelter": {
+      "name": "仓储翻倍"
+     },
+     "extra-rent-building-bedroom-servants": {
+      "name": "+1 租金"
+     },
+     "recipe-value-building-toolsmithy": {
+      "name": "+2 额外工具"
+     },
+     "recipe-time-building-sheepfold": {
+      "name": "-25% 配方时间"
+     },
+     "recipe-time-building-farmstead": {
+      "name": "-25% 配方时间"
+     },
+     "double-storage-building-farmstead": {
+      "name": "仓储翻倍"
+     },
+     "slot-aura-building-workshop": {
+      "name": "所有相邻房间 +1 工人槽位（最多 +2）"
+     },
+     "bonus-rent-in-upper-floors-building-bedroom-servants": {
+      "name": "上层租金加成"
+     },
+     "bonus-rent-next-to-nonbedrooms-building-bedroom": {
+      "name": "紧邻非卧室时 +1 租金"
+     },
+     "recipe-time-building-rationers-workshop": {
+      "name": "-25% 配方时间"
+     },
+     "double-storage-building-collector-coal": {
+      "name": "仓储翻倍"
+     },
+     "recipe-time-building-artificial-sun": {
+      "name": "-25% 配方时间"
+     },
+     "recipe-time-building-collector-coal": {
+      "name": "-25% 配方时间"
+     },
+     "extra-slot-building-toolsmithy": {
+      "name": "+1 工人槽位"
+     },
+     "recipe-time-building-smelter": {
+      "name": "-25% 配方时间"
+     },
+     "double-storage-building-toolsmithy": {
+      "name": "仓储翻倍"
+     },
+     "recipe-time-building-toolsmithy": {
+      "name": "-25% 配方时间"
+     },
+     "extra-slot-building-artificial-sun": {
+      "name": "+1 工人槽位"
+     },
+     "extra-slot-building-collector-coal": {
+      "name": "+1 工人槽位"
+     },
+     "double-storage-building-mint": {
+      "name": "仓储翻倍"
+     },
+     "double-storage-building-collector-food": {
+      "name": "仓储翻倍"
+     },
+     "recipe-time-building-collector-food": {
+      "name": "-25% 配方时间"
+     },
+     "double-storage-building-artificial-sun": {
+      "name": "仓储翻倍"
+     },
+     "slot-aura-building-storage": {
+      "name": "所有相邻房间 +1 工人槽位（最多 +2）"
+     },
+     "recipe-time-building-collector-wood": {
+      "name": "-25% 配方时间"
+     },
+     "bunk-beds-building-tavern": {
+      "name": "双层床"
+     },
+     "double-storage-building-rationers-workshop": {
+      "name": "仓储翻倍"
+     },
+     "extra-slot-building-sheepfold": {
+      "name": "+1 工人槽位"
+     },
+     "double-storage-building-collector-wood": {
+      "name": "仓储翻倍"
+     },
+     "extra-slot-building-school-build": {
+      "name": "+1 学生槽位"
+     },
+     "extra-slot-building-farmstead": {
+      "name": "+1 工人槽位"
+     },
+     "extra-slot-building-school-work": {
+      "name": "+1 学生槽位"
+     },
+     "extra-slot-building-rationers-workshop": {
+      "name": "+1 工人槽位"
+     },
+     "extra-slot-building-mint": {
+      "name": "+1 工人槽位"
+     },
+     "extra-rent-building-chapel": {
+      "name": "什一税（+5 德纳尔）"
+     },
+     "minor-adventures-per-region-1": {
+      "name": "每个地区 +1 小型冒险",
+      "category": {
+       "0": "冒险强化"
+      }
+     },
+     "clairvoyance-1": {
+      "name": "+1 千里眼（详见后文）",
+      "category": {
+       "0": "知识强化"
+      }
+     },
+     "person-traits-max-1": {
+      "name": "特质上限 +1",
+      "category": {
+       "0": "知识强化"
+      }
+     },
+     "minor-adventures-per-region-2": {
+      "name": "每个地区 +1 小型冒险",
+      "category": {
+       "0": "冒险强化"
+      }
+     },
+     "person-skill-max-1": {
+      "name": "技能上限 +1",
+      "category": {
+       "0": "知识强化"
+      }
+     },
+     "clairvoyance-3": {
+      "name": "+1 千里眼（详见后文）",
+      "category": {
+       "0": "知识强化"
+      }
+     },
+     "clairvoyance-2": {
+      "name": "+1 千里眼（详见后文）",
+      "category": {
+       "0": "知识强化"
+      }
+     },
+     "max-concurrent-adventures-1": {
+      "name": "+1 冒险选项",
+      "category": {
+       "0": "冒险强化"
+      }
+     },
+     "camp-upgrade-additional-adventure-choice-1": {
+      "name": "+1 冒险选项",
+      "category": {
+       "0": "冒险强化"
+      }
+     },
+     "camp-upgrade-additional-adventure-choice-2": {
+      "name": "+1 冒险选项",
+      "category": {
+       "0": "冒险强化"
+      }
+     },
+     "camp-upgrade-additional-minor-adventures-1": {
+      "name": "每个地区 +1 小型冒险",
+      "category": {
+       "0": "冒险强化"
+      }
+     },
+     "person-skill-max-2": {
+      "name": "技能上限 +1",
+      "category": {
+       "0": "知识强化"
+      }
+     },
+     "adventure-choices-amount-1": {
+      "name": "+1 冒险选项",
+      "category": {
+       "0": "冒险强化"
+      }
+     },
+     "ultimate-building-rationers-workshop": {
+      "name": "树皮面包",
+      "effectDescription": "新配方：加点辅料，让食物更经吃。",
+      "recipes": {
+       "0": {
+        "requirementVerbal": "需要紧邻工坊"
+       }
+      }
+     },
+     "ultimate-building-sunforge-smelter": {
+      "name": "日铸炉延伸（+1 范围，含斜向）",
+      "effectDescription": "扩大此建筑相邻加成的范围。"
+     },
+     "ultimate-building-collector-food": {
+      "name": "狩猎所得",
+      "effectDescription": "每完成一次冒险，该建筑额外产出5份食物。"
+     },
+     "ultimate-building-mint": {
+      "name": "金本位",
+      "effectDescription": "新配方：把黄金和太阳水晶铸成弗罗林。"
+     },
+     "ultimate-building-collector-wood": {
+      "name": "拾荒木材",
+      "effectDescription": "每完成一次冒险，该建筑额外产出5份木材。"
+     },
+     "ultimate-building-toolsmithy": {
+      "name": "石制工具",
+      "effectDescription": "新配方：把木材和石头打制成工具。"
+     },
+     "ultimate-building-smelter": {
+      "name": "远及之热（+1 范围，含斜向）",
+      "effectDescription": "扩大此建筑相邻加成的范围。"
+     },
+     "ultimate-building-mushroom-farm": {
+      "name": "菌类燃料",
+      "effectDescription": "新配方：多余食物发酵成类似煤炭的浆料。"
+     },
+     "ultimate-building-farmstead": {
+      "name": "畜牧",
+      "effectDescription": "新配方：羊圈与农庄协同。",
+      "recipes": {
+       "0": {
+        "requirementVerbal": "需要工坊、人造太阳与羊圈"
+       }
+      }
+     },
+     "ultimate-building-sheepfold": {
+      "name": "独牧",
+      "effectDescription": "羊圈只由一名工人照看时，效率提升至三倍。"
+     },
+     "ultimate-building-artificial-sun": {
+      "name": "日光延伸（+1 范围，含斜向）",
+      "effectDescription": "扩大此建筑相邻加成的范围。"
+     },
+     "ultimate-building-quarry-a": {
+      "name": "活矿场",
+      "effectDescription": "矿场可直接产出石头。随深度提升。"
+     },
+     "ultimate-building-stonemasons-guild": {
+      "name": "行会委托",
+      "effectDescription": "行会接委托：石头和工具能换成钱。"
+     },
+     "ultimate-building-school-work": {
+      "name": "启发教学",
+      "effectDescription": "每堂课让教师技能提升0.1级。"
+     },
+     "ultimate-building-storage": {
+      "name": "高效仓储（相邻效率 +10%）",
+      "effectDescription": "所有相邻房间生产速度 +10%。"
+     },
+     "ultimate-building-workshop": {
+      "name": "高效工坊（相邻效率 +10%）",
+      "effectDescription": "所有相邻房间生产速度 +10%。"
+     },
+     "ultimate-building-tavern": {
+      "name": "酒馆厨房",
+      "effectDescription": "酒馆厨房把蘑菇蒸馏成旅行口粮。",
+      "recipes": {
+       "0": {
+        "requirementVerbal": "需要蘑菇农场"
+       }
+      }
+     },
+     "ultimate-building-infinite-silver-ore": {
+      "name": "共鸣之银",
+      "effectDescription": "银矿产量现在随工人的采集技能提升。"
+     },
+     "ultimate-building-infinite-iron-ore": {
+      "name": "铁心共鸣",
+      "effectDescription": "铁矿产量现在随工人的采集技能提升。"
+     },
+     "ultimate-building-infinite-gold-ore": {
+      "name": "金焰共鸣",
+      "effectDescription": "金矿产量现在随工人的采集技能提升。"
+     },
+     "ultimate-building-collector-coal": {
+      "name": "拾荒煤炭",
+      "effectDescription": "每完成一次冒险，该建筑额外产出5份煤炭。"
+     },
+     "ultimate-building-hospital": {
+      "name": "例行体检",
+      "effectDescription": "每完成一次冒险，例行体检带来5德纳尔。"
+     },
+     "ultimate-building-bedroom-servants": {
+      "name": "侍从安居",
+      "effectDescription": "仆役房只需5石头和1木材。"
+     },
+     "ultimate-building-chapel": {
+      "name": "礼拜堂祝福",
+      "effectDescription": "永久祝福使所有技能再提升0.5级。"
+     },
+     "ultimate-building-school-build": {
+      "name": "启发教学",
+      "effectDescription": "每堂课让教师技能提升0.1级。"
+     },
+     "ultimate-building-visitors-hall": {
+      "name": "谣言集散地",
+      "effectDescription": "访客带来传闻：每个地区再多一次小型冒险。"
+     },
+     "ultimate-building-school-forage": {
+      "name": "启发教学",
+      "effectDescription": "每堂课让教师技能提升0.1级。"
+     },
+     "ultimate-building-bedroom": {
+      "name": "室友",
+      "effectDescription": "多一张床位。"
+     },
+     "ultimate-building-adventurers-guild": {
+      "name": "行会远征",
+      "effectDescription": "解锁探险者行会后立即获得十二次小型冒险。"
+     },
+     "ultimate-building-lifter": {
+      "name": "采集量 +1",
+      "effectDescription": "起重器采集的每种资源 +1。"
+     }
+    },
+    "PrefabOverworldStructures": {
+     "overworld-structure-flag": {
+      "description": "歪杆上挂着一面破旗，标记着如今名副其实的王国中心。",
+      "maxedTooltip": "更换你的旗帜",
+      "stageNames": {
+       "0": "高山",
+       "1": "高山"
+      },
+      "stageDescription": {
+       "0": "在最高峰上立起旗帜，昭示这片土地归谁统治。"
+      },
+      "stageActions": {
+       "0": "立起旗帜"
+      }
+     },
+     "overworld-structure-gate": {
+      "description": "进入你王国的唯一通道。每个人都得从这里过。",
+      "maxedTooltip": "迎接新来者",
+      "stageNames": {
+       "0": "废墟",
+       "1": "工地",
+       "2": "门楼",
+       "3": "门楼",
+       "4": "门楼"
+      },
+      "stageDescription": {
+       "0": "回收资源",
+       "1": "建一座门楼，新来者须在此获批入内",
+       "2": "升级门楼：<br/><br/><em>解锁功能：王国名册</em>",
+       "3": "升级门楼：<br/><br/><em>管理已结识的访客</em><br/>并<br/><em>可囚禁逃跑的臣民</em>"
+      },
+      "stageActions": {
+       "0": "领取资源",
+       "1": "建造门楼",
+       "2": "升级",
+       "3": "升级"
+      }
+     },
+     "overworld-structure-camp": {
+      "description": "冒险者出发前聚集的地方。",
+      "maxedTooltip": "规划你的冒险",
+      "stageNames": {
+       "0": "废墟",
+       "1": "工地",
+       "2": "营地",
+       "3": "营地",
+       "4": "营地",
+       "5": "营地",
+       "6": "营地",
+       "7": "营地"
+      },
+      "stageDescription": {
+       "0": "回收资源",
+       "1": "建一处营地，在这里规划冒险",
+       "2": "升级营地：<br/><br/><em>+1 冒险选项</em><br/>并<br/><em>解锁功能：详细预览</em>",
+       "3": "升级营地：<br/><br/><em>+1 冒险选项</em><br/>并<br/><em>解锁功能：小型冒险</em>",
+       "4": "升级营地：<br/><br/><em>+1 小型冒险</em><br/>并<br/><em>解锁功能：重抽</em>",
+       "5": "升级营地：<br/><br/><em>解锁功能：战利品知识学习</em>",
+       "6": "升级营地：<br/><br/><em>解锁功能：冒险队预设</em>"
+      },
+      "stageActions": {
+       "0": "领取资源",
+       "1": "建造营地",
+       "2": "升级",
+       "3": "升级",
+       "4": "升级",
+       "5": "升级",
+       "6": "升级"
+      }
+     },
+     "overworld-structure-archive": {
+      "description": "你的书记员在这里保存新秩序的王国档案。",
+      "maxedTooltip": "进度报告",
+      "stageNames": {
+       "0": "废墟",
+       "1": "工地",
+       "2": "档案馆",
+       "3": "档案馆",
+       "4": "档案馆"
+      },
+      "stageDescription": {
+       "0": "回收资源",
+       "1": "建造档案馆",
+       "2": "为档案馆扩建一间侧厅，招待一位古怪的客人<br/><br/><em>解锁访客：流浪者</em>",
+       "3": "扩建档案馆，以存放<b>终极</b>知识"
+      },
+      "stageActions": {
+       "0": "领取资源",
+       "1": "建造档案馆",
+       "2": "升级",
+       "3": "升级"
+      }
+     },
+     "overworld-structure-unused-e": {
+      "description": "一片空地，精心布置过。专家管这叫「极简主义」。",
+      "maxedTooltip": "废墟已全部回收，无事可做",
+      "stageNames": {
+       "0": "废墟",
+       "1": "空无一物"
+      },
+      "stageDescription": {
+       "0": "回收资源"
+      },
+      "stageActions": {
+       "0": "领取资源"
+      }
+     },
+     "overworld-structure-unused-f": {
+      "description": "这儿没什么可看的。相信我，我们到处都找过了。",
+      "maxedTooltip": "废墟已全部回收，无事可做",
+      "stageNames": {
+       "0": "废墟",
+       "1": "空无一物"
+      },
+      "stageDescription": {
+       "0": "回收资源"
+      },
+      "stageActions": {
+       "0": "领取资源"
+      }
+     },
+     "overworld-structure-unused-g": {
+      "description": "这处遗址已被彻底回收。请别再戳它了。",
+      "maxedTooltip": "废墟已全部回收，无事可做",
+      "stageNames": {
+       "0": "废墟",
+       "1": "空无一物"
+      },
+      "stageDescription": {
+       "0": "回收资源"
+      },
+      "stageActions": {
+       "0": "领取资源"
+      }
+     },
+     "overworld-structure-unused-h": {
+      "description": "一尊严肃的石像，默默评判你的人生选择。主要是那些糟的。",
+      "maxedTooltip": "一座旧石像，无事可做",
+      "stageNames": {
+       "0": "审判石像"
+      }
+     },
+     "overworld-structure-garden": {
+      "description": "一座拜什么的都算不上的神龛。上座率始终为零。",
+      "maxedTooltip": "古老神龛，无事可做",
+      "stageNames": {
+       "0": "古老神龛"
+      }
+     }
+    },
+    "Resources": {
+     "money-florin": {
+      "name": "弗罗林",
+      "description": "1&nbsp;弗罗林 = 30&nbsp;阿尔布斯"
+     },
+     "money-albus": {
+      "name": "阿尔布斯",
+      "description": "1&nbsp;阿尔布斯 = 8&nbsp;德纳尔"
+     },
+     "money-denar": {
+      "name": "德纳尔",
+      "description": "1&nbsp;德纳尔是我见过最小的硬币。我每天结束时就用它给臣民发钱。工钱给得少，臣民干活会慢些，但采集起来更有干劲。"
+     },
+     "bedsCapacity": {
+      "name": "床位占用",
+      "description": "疲惫的臣民若没有床可睡，干活速度只有一半。"
+     },
+     "bedsUsage": {
+      "name": "床位占用",
+      "description": "疲惫的臣民若没有床可睡，干活速度只有一半。"
+     },
+     "food": {
+      "name": "食物",
+      "description": "臣民越饿，干活越慢。人一天到晚都在吃东西。"
+     },
+     "stone": {
+      "name": "石头",
+      "description": "挖掘获得，用于建造。"
+     },
+     "wood": {
+      "name": "木材",
+      "description": "自大焚毁之后就成了稀缺资源，只能去外面采集。"
+     },
+     "textiles": {
+      "name": "织物",
+      "description": "多半是中间产物。"
+     },
+     "travel-rations": {
+      "name": "旅行口粮",
+      "description": "使冒险时间缩短50%。出发时按每名冒险者每五分钟一份口粮发放。"
+     },
+     "tools": {
+      "name": "工具",
+      "description": "解锁工坊旁建筑的更好配方。"
+     },
+     "coal": {
+      "name": "煤炭",
+      "description": "挖掘或外出采集获得。大焚毁之后，外面到处是木炭。"
+     },
+     "iron-ore": {
+      "name": "铁矿石",
+      "description": "挖掘获得，可熔炼成铁。"
+     },
+     "silver-ore": {
+      "name": "银矿石",
+      "description": "挖掘获得，可熔炼成银。"
+     },
+     "gold-ore": {
+      "name": "金矿石",
+      "description": "挖掘获得，可熔炼成金。"
+     },
+     "iron": {
+      "name": "铁",
+      "description": "用于制作工具和装备。"
+     },
+     "silver": {
+      "name": "银",
+      "description": "用于铸币，也用于部分建筑。"
+     },
+     "gold": {
+      "name": "金",
+      "description": "用于铸币，也用于部分建筑。"
+     },
+     "sun-crystal": {
+      "name": "太阳水晶",
+      "description": "旧世界留下的遗物。可用来建立地下农业和专门产业。"
+     }
+    },
+    "TooltipEnrichments": {
+     "neighbouringRooms": {
+      "name": "相邻房间",
+      "description": "本房间上、下、左、右四个方向的任意房间，不包括斜角。",
+      "aliases": {
+       "0": "相邻房间"
+      }
+     },
+     "artificialSunlight": {
+      "name": "人造阳光",
+      "description": "人造阳光由人工太阳之类的特殊建筑提供，覆盖所有相邻房间。"
+     },
+     "forage": {
+      "name": "采集",
+      "description": "冒险时非常有用，对在外采集资源的工人也有帮助。",
+      "aliases": {
+       "0": "采集技能",
+       "1": "采集者"
+      }
+     },
+     "bonusRentInUpperFloors": {
+      "name": "高层的额外租金",
+      "description": "顶层 +3德纳尔；每往下10层，加成减1。"
+     },
+     "money": {
+      "name": "钱",
+      "description": "弗罗林、阿尔布斯和德纳尔。<br/> 1弗罗林 = 30阿尔布斯 = 240德纳尔。",
+      "aliases": {
+       "0": "硬币"
+      }
+     },
+     "undeadBrain": {
+      "name": "亡灵大脑",
+      "description": "这个亡灵不知怎么恢复了生前的脸。不过内里还是亡灵！免疫许多增益和减益，从不疲惫、从不饥饿，也不会受伤。强大的施法者或许能治好它。"
+     },
+     "betterRecipes": {
+      "name": "更好的配方",
+      "description": "选中许多生产类建筑后，按「改变生产」按钮即可更换配方。有些配方需要专门的相邻房间。"
+     },
+     "innovations": {
+      "name": "创新",
+      "description": "永久保留的加成。",
+      "aliases": {
+       "0": "创新"
+      }
+     },
+     "rent": {
+      "name": "租金",
+      "description": "你可以就某些商品向臣民收费。他们钱很少，但你能直接从工钱里扣。床位数超过需求时，他们会优先被安排到最贵的床位。"
+     },
+     "wages": {
+      "name": "工钱",
+      "description": "每个新的一天开始时付给臣民的钱，以德纳尔支付。"
+     },
+     "subject": {
+      "name": "臣民",
+      "description": "身为统治者，城堡里的所有角色都算你的臣民。多数时候，必要时统治者本人也能顶上臣民的岗位。",
+      "aliases": {
+       "0": "臣民"
+      }
+     },
+     "greatBurn": {
+      "name": "大焚毁",
+      "description": "摧毁这个世界的毁灭性灾变。至少他们是这么说的……"
+     },
+     "workers": {
+      "name": "工人",
+      "description": "被派到建筑里干活的角色。把他们拖到槽位上即可安排。"
+     },
+     "storageCapacity": {
+      "name": "仓储容量",
+      "description": "房间的仓储容量越大，你收取资源的频率就越低。"
+     },
+     "smelted": {
+      "name": "熔炼",
+      "description": "要熔炼矿石，需建造熔炉建筑，安排工人并为他们提供煤炭。"
+     },
+     "build": {
+      "name": "建造",
+      "description": "提升建造、拆除和挖掘隧道的效率。",
+      "aliases": {
+       "0": "建造技能",
+       "1": "建造者"
+      }
+     },
+     "digging": {
+      "name": "挖掘",
+      "description": "对你所有忠诚的臣民来说，这当然是极好的消遣。把角色拖到岩石上，剩下的交给他们就行。"
+     },
+     "metallurgyBuilding": {
+      "name": "冶金建筑",
+      "description": "铸币厂、熔炉和工具坊"
+     },
+     "animalHeart": {
+      "name": "动物之心",
+      "description": "这只受诅咒的动物不知怎么恢复了原本的模样。不过内里还是动物！无法获得某些人类增益。强大的施法者或许能治好它。"
+     },
+     "worker": {
+      "name": "工人",
+      "description": "被派到建筑里干活的角色。把他拖到槽位上即可安排。"
+     },
+     "UndergroundAgriculture": {
+      "name": "地下农业",
+      "description": "农庄、羊圈这类建筑称为农业建筑。它们需要人造阳光才能运作。"
+     },
+     "personSlot": {
+      "name": "工人槽位",
+      "description": "该房间每个工人槽位可安排一名角色。"
+     },
+     "hospitalWoundRecovery": {
+      "name": "大幅加快伤口恢复",
+      "description": "医院使伤口恢复速度提高+200%（每个伤口从30秒缩短到10秒），还把治愈几率从25%翻倍到50%，从而进一步提升整体恢复速度。<br/>每次治疗尝试消耗10织物。"
+     },
+     "work": {
+      "name": "工作",
+      "description": "提升房间的生产效率。",
+      "aliases": {
+       "0": "工作技能"
+      }
+     },
+     "hiddenCommandFeatures": {
+      "name": "隐藏指令功能",
+      "description": "（1）在王国名册的搜索栏输入 {!unassign all}，会尝试立刻解除所有臣民的岗位安排，输入前请先想清楚。（2）想按特质数量筛选臣民，可用 {traitcount=0} 或 {traitcount>=2} 之类的写法（{buffcount=x} 和 {skillcount=x} 同样可用）。（3）更多指令会应玩家要求陆续加入。"
+     },
+     "beds": {
+      "name": "床位",
+      "description": "没有床位，臣民会渐渐疲惫。建造卧室或营房可增加可用床位。视房间与你的创新进度而定，他们甚至会付你租金。"
+     },
+     "bonusProductionIfPlacedInGreatDepths": {
+      "name": "置于极深处时的额外产出",
+      "description": "每10层 +1件物品。"
+     },
+     "travelRationsExplainedInDetail": {
+      "name": "旅行口粮的用法",
+      "description": "旅行口粮这样消耗：若一次冒险原本要50分钟、需派3名臣民，你就要付30份口粮（50 / 5 * 3 = 30），把总冒险时间缩短50%（本例为25分钟）。<br/>此外：<ul><li>即使选择「翻遍每个角落」，时间仍只按基础的50%计算（25分钟）。</li><li>口粮不足时，旅行时间会按比例缩减。</li><li>中途放弃冒险，口粮不予退还。</li></ul>",
+      "aliases": {
+       "0": "出发时按每名冒险者发放"
+      }
+     },
+     "recipeTime": {
+      "name": "配方时间",
+      "description": "配方时间越短，生产效率提升越大。"
+     },
+     "reducedEffectiveness": {
+      "name": "效果衰减",
+      "description": "加成数值会除以影响该房间的同类加成数量。"
+     }
+    },
+    "Traits": {
+     "stubborn": {
+      "name": "固执",
+      "description": "用途很挑场合，只在少数冒险中有用。"
+     },
+     "quantum-uncertainty": {
+      "name": "量子不确定性",
+      "description": "这可不是什么有助于活命的特质。"
+     },
+     "undead": {
+      "name": "亡灵",
+      "description": "用途很挑场合，只在少数冒险中有用。免疫许多增益和减益，从不疲惫、从不饥饿，也不会受伤。强大的施法者或许能治好它。"
+     },
+     "trope-awareness": {
+      "name": "套路敏感",
+      "description": "如果你本身就是模拟的一部分，这可不是有用的特质。"
+     },
+     "negotiator": {
+      "name": "谈判专家",
+      "description": "在多种冒险中都有用。"
+     },
+     "tasty": {
+      "name": "美味",
+      "description": "对别人来说好吃，可不是什么有助于活命的特质。"
+     },
+     "scavenger": {
+      "name": "拾荒者",
+      "description": "在多种冒险中都有用。"
+     },
+     "musician": {
+      "name": "乐师",
+      "description": "用途很挑场合，只在少数冒险中有用。"
+     },
+     "storyteller": {
+      "name": "说书人",
+      "description": "专门讲述英雄们的冒险，自己却很少能活着讲完。"
+     },
+     "thrall": {
+      "name": "奴隶",
+      "description": "用途很挑场合，只在少数冒险中有用。这是个不自由的角色。"
+     },
+     "creative": {
+      "name": "有创意",
+      "description": "用途很挑场合，只在少数冒险中有用。"
+     },
+     "animal": {
+      "name": "动物",
+      "description": "用途很挑场合，只在少数冒险中有用。无法获得某些人类增益。"
+     },
+     "drunkard": {
+      "name": "酒鬼",
+      "description": "用途很挑场合，只在少数冒险中有用。嗜酒成性。"
+     },
+     "gardener": {
+      "name": "园丁",
+      "description": "用途很挑场合，只在少数冒险中有用。"
+     },
+     "warrior": {
+      "name": "战士",
+      "description": "在多种冒险中都有用。"
+     },
+     "educated": {
+      "name": "受过教育",
+      "description": "在多种冒险中都有用。"
+     },
+     "survivalist": {
+      "name": "生存专家",
+      "description": "在多种冒险中都有用，而且不会被烧伤。"
+     },
+     "undergrounder": {
+      "name": "地下居民",
+      "description": "用途很挑场合，只在少数冒险中有用。"
+     },
+     "caravaner": {
+      "name": "商队客",
+      "description": "在多种冒险中都有用。"
+     },
+     "underground-navigation": {
+      "name": "地下辨识方向",
+      "description": "这可不是什么有助于活命的特质。"
+     },
+     "cheese-connoisseur": {
+      "name": "奶酪品鉴家",
+      "description": "这可不是什么有助于活命的特质。"
+     },
+     "popular": {
+      "name": "受欢迎",
+      "description": "城堡里几乎人人都喜欢他。这算有用吗？"
+     }
+    }
+   }
+  }
+ }
+}

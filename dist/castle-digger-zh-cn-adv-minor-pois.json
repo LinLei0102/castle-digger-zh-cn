@@ -1,0 +1,898 @@
+{
+ "type": "LOCALES",
+ "items": {
+  "zh": {
+   "data": {
+    "PrefabAdventures": {
+     "minor-poi-crystal-shard-1": {
+      "preview": "深处有什么东西在隐隐发出温暖的光。",
+      "names": {
+       "0": "一碰就嗡嗡作响的水晶"
+      }
+     },
+     "minor-poi-witchs-hut-1": {
+      "preview": "有人在这里住过，然后匆匆离开。也可能是被带走了。",
+      "names": {
+       "0": "隐约飘着烟味和更糟气味的小屋"
+      }
+     },
+     "minor-poi-scrap-metal-1": {
+      "preview": "旧装置拆下来的金属碎块。",
+      "names": {
+       "0": "废铁"
+      }
+     },
+     "minor-poi-ash-wanderer-1": {
+      "preview": "她一句话也没说，却还是跟着你回来了。",
+      "names": {
+       "0": "灰烬中瑟瑟发抖的陌生人"
+      }
+     },
+     "minor-poi-storm-tossed-fittings-1": {
+      "preview": "锋利的边缘，还挂着上次涨潮留下的水。",
+      "names": {
+       "0": "风暴抛上岸的船用配件"
+      }
+     },
+     "minor-poi-food-berries-1": {
+      "preview": "又甜又野，就长在城堡墙根下。",
+      "names": {
+       "0": "一把熟透的浆果"
+      }
+     },
+     "minor-poi-stone-cask-1": {
+      "preview": "石制酒桶，早已干涸。",
+      "names": {
+       "0": "石桶"
+      }
+     },
+     "minor-poi-misaligned-circle-1": {
+      "preview": "这一座是背对着太阳建的。",
+      "names": {
+       "0": "朝向错误的石圈"
+      }
+     },
+     "minor-poi-corrupted-shrine-1": {
+      "preview": "裂缝里渗出一线油腻的微光。",
+      "names": {
+       "0": "歪斜的神龛"
+      }
+     },
+     "minor-poi-derelict-cart-1": {
+      "preview": "附近根本没有矿，对吧？",
+      "names": {
+       "0": "废弃矿车"
+      }
+     },
+     "minor-poi-cold-kiln-camp-1": {
+      "preview": "烧炭人再没回来照看它。",
+      "names": {
+       "0": "彻底冷透的窑"
+      }
+     },
+     "minor-poi-librarians-last-pages-1": {
+      "preview": "会慢慢让头脑发馊的知识。",
+      "names": {
+       "0": "图书管理员的最后几页"
+      }
+     },
+     "minor-poi-abandoned-bag-1": {
+      "preview": "被遗弃的背包，封口还完好。",
+      "names": {
+       "0": "遗弃的背包"
+      }
+     },
+     "minor-poi-plague-wagon-1": {
+      "preview": "乌鸦都知道不该在这里逗留。",
+      "names": {
+       "0": "先被狼群占了的马车"
+      }
+     },
+     "minor-poi-sunwarded-cairn-ring-1": {
+      "preview": "不管它原本挡的是什么，现在都失效了。",
+      "names": {
+       "0": "曾用来驱避太阳的石环"
+      }
+     },
+     "minor-poi-scorched-spellwork-1": {
+      "preview": "这里的魔法只剩残缺的记忆。",
+      "names": {
+       "0": "废羊皮纸上的焦黑咒文"
+      }
+     },
+     "minor-poi-plague-house-1": {
+      "preview": "从外面钉死的，为了保护其他人。",
+      "names": {
+       "0": "无人再打开的屋子"
+      }
+     },
+     "minor-poi-surface-ruins-1": {
+      "preview": "没剩几堵墙，不过碎砖还能回收。",
+      "names": {
+       "0": "好大一片废墟"
+      }
+     },
+     "minor-poi-oath-breaker-stone-1": {
+      "preview": "你在它旁边撒谎时，它嗡鸣得会更响些。",
+      "names": {
+       "0": "背誓者之石"
+      }
+     },
+     "minor-poi-old-map-1": {
+      "preview": "褪色的地图，只有残缺的路线。",
+      "names": {
+       "0": "旧地图"
+      }
+     },
+     "minor-poi-apocrypha-fragment-1": {
+      "preview": "留存下来的部分，反而比烧掉的那些更糟。",
+      "names": {
+       "0": "烧掉一半的伪经"
+      }
+     },
+     "minor-poi-tidal-scaffold-1": {
+      "preview": "海浪还没把它折腾完。",
+      "names": {
+       "0": "被潮水吞占的脚手架"
+      }
+     },
+     "minor-poi-second-omen-cairn-1": {
+      "preview": "同一批死者留下的另一条讯息。",
+      "names": {
+       "0": "第二座预兆石冢"
+      }
+     },
+     "minor-poi-charcoal-camp-1": {
+      "preview": "窑早已冷透了。",
+      "names": {
+       "0": "老烧炭人的营地"
+      }
+     },
+     "minor-poi-quarry-block-1": {
+      "preview": "这里别的都塌了，只有这一块还撑着。",
+      "names": {
+       "0": "采石场最后一块好石料"
+      }
+     },
+     "minor-poi-drowned-gibbet-1": {
+      "preview": "锈铁和更古老的骨头，随着潮水轻轻摇晃。",
+      "names": {
+       "0": "被海水吞掉一半的绞架"
+      }
+     },
+     "minor-poi-millers-sacks-1": {
+      "preview": "整齐地堆在一个多年没转过的轮子边。",
+      "names": {
+       "0": "磨坊主遗弃的面粉袋"
+      }
+     },
+     "minor-poi-stone-frame-1": {
+      "preview": "石框，画像已经褪色。",
+      "names": {
+       "0": "石框"
+      }
+     },
+     "minor-poi-drained-altar-1": {
+      "preview": "几百年的雨也没把它冲干净。",
+      "names": {
+       "0": "被抽干到骨头的祭坛"
+      }
+     },
+     "minor-poi-tools-cache-1": {
+      "preview": "生锈但还能用的工具。",
+      "names": {
+       "0": "捡来的工具袋"
+      }
+     },
+     "minor-poi-keelplate-fasteners-1": {
+      "preview": "还够锋利，能咬穿皮革。",
+      "names": {
+       "0": "沉船龙骨上的紧固件"
+      }
+     },
+     "minor-poi-widows-gibbet-tree-1": {
+      "preview": "这里挂着三根绳子，没有一根是新的。",
+      "names": {
+       "0": "寡妇的绞架树"
+      }
+     },
+     "minor-poi-glassed-riverbed-1": {
+      "preview": "火风暴曾把它煮沸到干涸。",
+      "names": {
+       "0": "烤成玻璃的河床"
+      }
+     },
+     "minor-poi-charred-covenstead-1": {
+      "preview": "外面的石圈还是温的。",
+      "names": {
+       "0": "烧焦的巫团集会地"
+      }
+     },
+     "minor-poi-plague-pit-1": {
+      "preview": "往尸体上撒过石灰，但撒得不够。",
+      "names": {
+       "0": "安静下来的瘟疫坑"
+      }
+     },
+     "minor-poi-sealed-crypt-1": {
+      "preview": "封印已经破了。",
+      "names": {
+       "0": "当初封死是有道理的墓穴"
+      }
+     },
+     "minor-poi-wrong-gods-pedestal-1": {
+      "preview": "这里常有心甘情愿的献祭。",
+      "names": {
+       "0": "献给无名之神的基座"
+      }
+     },
+     "minor-poi-wooden-gear-1": {
+      "preview": "凝固在时间里的木齿轮。",
+      "names": {
+       "0": "木齿轮"
+      }
+     },
+     "minor-poi-mass-grave-1": {
+      "preview": "一个坑里骨头太多，还都埋得很浅。",
+      "names": {
+       "0": "最好别踩上去的土丘"
+      }
+     },
+     "minor-poi-old-world-planking-1": {
+      "preview": "大焚毁之前沉没的船木。",
+      "names": {
+       "0": "旧世界来的盐渍船板"
+      }
+     },
+     "minor-poi-doomsayers-stand-1": {
+      "preview": "这里的布道其实从未结束。",
+      "names": {
+       "0": "末日预言者烧焦的讲台"
+      },
+      "possibleRewardsBase": {
+       "1": {
+        "content": "如今说话像末日布道者"
+       }
+      }
+     },
+     "minor-poi-scattered-cinder-camp-1": {
+      "preview": "在这里干活的人半途就走了。",
+      "names": {
+       "0": "余烬四散的营地"
+      }
+     },
+     "minor-poi-cursed-grimoire-fragment-1": {
+      "preview": "你一眨眼，字就自己挪了位置。",
+      "names": {
+       "0": "被诅咒的魔法书残页"
+      }
+     },
+     "minor-poi-forgotten-harness-1": {
+      "preview": "挂上去就再没人取回。",
+      "names": {
+       "0": "捕兽人遗落的挽具"
+      }
+     },
+     "minor-poi-frozen-ore-1": {
+      "preview": "大焚毁之前这里没有冰。真奇怪。",
+      "names": {
+       "0": "封在冰里的矿石"
+      }
+     },
+     "minor-poi-stone-deposit-1": {
+      "preview": "已经有人费力把它们堆好了。",
+      "names": {
+       "0": "几乎在求人捡走的石头"
+      }
+     },
+     "minor-poi-old-coins-1": {
+      "preview": "被遗忘的宝库藏品。",
+      "names": {
+       "0": "旧钱币"
+      }
+     },
+     "minor-poi-broken-vase-1": {
+      "preview": "古瓷的碎片。",
+      "names": {
+       "0": "破碎的花瓶"
+      }
+     },
+     "minor-poi-stubborn-slab-1": {
+      "preview": "每一下凿子打上去都被弹开。",
+      "names": {
+       "0": "死活裂不开的石板"
+      }
+     },
+     "minor-poi-hollow-log-1": {
+      "preview": "某只动物过冬的储粮。",
+      "names": {
+       "0": "塞满坚果和谷物的空心木"
+      }
+     },
+     "minor-poi-ash-wood-1": {
+      "preview": "一片熬过落灰的顽固树林。",
+      "names": {
+       "0": "拒绝燃烧的树"
+      }
+     },
+     "minor-poi-driftwood-1": {
+      "preview": "不知从哪儿冲上岸，拿来烧还是好的。",
+      "names": {
+       "0": "有故事的浮木"
+      }
+     },
+     "minor-poi-shifted-marker-cache-1": {
+      "preview": "有人挪过界石，但没挪够远。",
+      "names": {
+       "0": "挪动过的界石下的箱子"
+      }
+     },
+     "minor-poi-stone-tablet-1": {
+      "preview": "石碑，文字只剩一部分。",
+      "names": {
+       "0": "石碑"
+      }
+     },
+     "minor-poi-crystal-tome-1": {
+      "preview": "烧焦书页里发着光的水晶。",
+      "names": {
+       "0": "水晶书典"
+      }
+     },
+     "minor-poi-coastal-wreckage-1": {
+      "preview": "大海的回收从不停歇。",
+      "names": {
+       "0": "刚浮出海面的海边残骸"
+      }
+     },
+     "minor-poi-wooden-shard-1": {
+      "preview": "形状像花瓶的木片。",
+      "names": {
+       "0": "木片"
+      }
+     },
+     "minor-poi-rusted-gibbet-cage-1": {
+      "preview": "造这个的人想让整条路都看见。",
+      "names": {
+       "0": "还在摇晃的锈绞架"
+      }
+     },
+     "minor-poi-scavenged-food-1": {
+      "preview": "腌存的食物，还能吃。",
+      "names": {
+       "0": "捡来的口粮"
+      }
+     },
+     "minor-poi-shifting-bone-marker-1": {
+      "preview": "每次来看，这警告的意思都不一样。",
+      "names": {
+       "0": "不断变化的骨制路标"
+      }
+     },
+     "minor-poi-sea-glass-1": {
+      "preview": "这边！我找到一块花花绿绿的石头！",
+      "names": {
+       "0": "锋利得能派上用场的海玻璃"
+      }
+     },
+     "minor-poi-blood-ditch-1": {
+      "preview": "这里的渍比石头还深。",
+      "names": {
+       "0": "从未干过的沟"
+      }
+     },
+     "minor-poi-iron-ore-nugget-1": {
+      "preview": "半埋在灰里，就是不肯彻底消失。",
+      "names": {
+       "0": "一颗顽固的铁粒"
+      }
+     },
+     "minor-poi-veiled-refugee-1": {
+      "preview": "她不肯说自己在躲什么。",
+      "names": {
+       "0": "灰幕后的难民"
+      }
+     },
+     "minor-poi-warm-humming-shard-1": {
+      "preview": "看不见来由地散发着暖意。",
+      "names": {
+       "0": "无源而鸣的碎片"
+      }
+     },
+     "minor-poi-windmill-blade-1": {
+      "preview": "有什么把它一路推到了这里。",
+      "names": {
+       "0": "最后一片还立着的风车叶"
+      }
+     },
+     "minor-poi-bone-warning-1": {
+      "preview": "摆出这个的人，是想让下一个旅人当心。",
+      "names": {
+       "0": "摆成警告的骨头"
+      }
+     },
+     "minor-poi-ashveiled-gold-seam-1": {
+      "preview": "就在硬壳下面，等着被挖出来。",
+      "names": {
+       "0": "被灰遮住的金矿脉"
+      }
+     },
+     "minor-poi-wandering-expertise-1": {
+      "preview": "带着微弱魔力的旧绷带。",
+      "names": {
+       "0": "流浪的见识"
+      }
+     },
+     "minor-poi-weeping-stones-1": {
+      "preview": "在中间站得够久就知道。",
+      "names": {
+       "0": "哭泣石圈"
+      }
+     },
+     "minor-poi-verdant-herb-1": {
+      "preview": "大概被诅咒了，但意外地好吃。",
+      "names": {
+       "0": "好吃的草莓"
+      }
+     },
+     "minor-poi-rusty-shield-1": {
+      "preview": "半埋在土里的锈盾。",
+      "names": {
+       "0": "锈盾"
+      }
+     },
+     "minor-poi-cursed-well-1": {
+      "preview": "它知道你所有的秘密。",
+      "names": {
+       "0": "侧耳倾听就会有回应的井"
+      }
+     },
+     "minor-poi-forbidden-manuscript-1": {
+      "preview": "一半的页面没了，剩下一半解释了原因。",
+      "names": {
+       "0": "禁书残页"
+      }
+     },
+     "minor-poi-hedgewitch-cottage-1": {
+      "preview": "草药还挂在梁上晾着。",
+      "names": {
+       "0": "篱笆女巫的小屋"
+      }
+     },
+     "minor-poi-cracked-idol-1": {
+      "preview": "它什么也不要。",
+      "names": {
+       "0": "裂开神像的低语"
+      },
+      "possibleRewardsBase": {
+       "0": {
+        "content": "神像的裂缝微微扩大了一点。"
+       }
+      }
+     },
+     "minor-poi-milder-berry-patch-1": {
+      "preview": "明显比上一丛没那么苦。",
+      "names": {
+       "0": "没那么多诅咒的浆果丛"
+      }
+     },
+     "minor-poi-frost-bitten-traveler-1": {
+      "preview": "他走的时间长得不合常理。",
+      "names": {
+       "0": "冻伤的旅人"
+      }
+     },
+     "minor-poi-mossy-cache-log-1": {
+      "preview": "有人小心攒下的，早已被丢下。",
+      "names": {
+       "0": "塞满谷物的苔木"
+      }
+     },
+     "minor-poi-trappers-toolbelt-1": {
+      "preview": "挂在树枝上，从没人取走。",
+      "names": {
+       "0": "捕兽人遗落的工具带"
+      }
+     },
+     "minor-poi-crying-stone-cluster-1": {
+      "preview": "底下的地面总是湿的。",
+      "names": {
+       "0": "哭泣石群"
+      }
+     },
+     "minor-poi-nameless-survivor-1": {
+      "preview": "你试过的名字她都不应。",
+      "names": {
+       "0": "忘了自己名字的幸存者"
+      }
+     },
+     "minor-poi-scorched-lectern-1": {
+      "preview": "火只烧断了字句，没烧掉意思。",
+      "names": {
+       "0": "路边烧焦的经台"
+      },
+      "possibleRewardsBase": {
+       "1": {
+        "content": "如今开口就是末世狂热"
+       }
+      }
+     },
+     "minor-poi-whispering-vault-1": {
+      "preview": "里面一有动静，灰就簌簌落下来。",
+      "names": {
+       "0": "从裂缝里低语的墓室"
+      }
+     },
+     "minor-poi-wood-cache-1": {
+      "preview": "码得整齐的木柴，缝里还塞着涂写的字条。",
+      "names": {
+       "0": "藏着秘密的柴堆"
+      }
+     },
+     "minor-poi-shipwreck-nail-1": {
+      "preview": "锈了弯了，里头还是好铁。",
+      "names": {
+       "0": "从破船壳上撬下的钉子"
+      }
+     },
+     "minor-poi-burned-pulpit-1": {
+      "preview": "不管这里被打断的是哪场布道，总有人要把它讲完。",
+      "names": {
+       "0": "传教士烧毁的讲坛"
+      },
+      "possibleRewardsBase": {
+       "1": {
+        "content": "已经彻底变成末日预言者"
+       }
+      }
+     },
+     "minor-poi-interrogation-pit-1": {
+      "preview": "挂钩上还留着陈年暗渍。",
+      "names": {
+       "0": "刑讯坑"
+      }
+     },
+     "minor-poi-gravel-pit-1": {
+      "preview": "这里的碎石多到没人用得上。",
+      "names": {
+       "0": "几乎要溢出来的碎石坑"
+      }
+     },
+     "minor-poi-forsaken-kiln-1": {
+      "preview": "里面的木炭竟然还是好的。",
+      "names": {
+       "0": "被弃置的炭窑"
+      }
+     },
+     "minor-poi-ironclast-boulder-1": {
+      "preview": "像握紧的拳头一样从灰渣里探出来。",
+      "names": {
+       "0": "拳头大的铁块"
+      }
+     },
+     "minor-poi-glazed-streambed-1": {
+      "preview": "踩上去能割穿靴子。",
+      "names": {
+       "0": "被火风暴烧出釉面的河床"
+      }
+     },
+     "minor-poi-torture-chamber-1": {
+      "preview": "造这里的人不在乎舒适，也不在乎仁慈。",
+      "names": {
+       "0": "挂满钩子的房间"
+      }
+     },
+     "minor-poi-glacier-splinter-1": {
+      "preview": "本不该存在的冰，裹着上好的矿石。",
+      "names": {
+       "0": "摸着发暖的冰川碎片"
+      }
+     },
+     "minor-poi-fused-riverbank-1": {
+      "preview": "高温把这里的水煮得一干二净。",
+      "names": {
+       "0": "熔成玻璃的河岸"
+      }
+     },
+     "minor-poi-screaming-altar-1": {
+      "preview": "只有等它终于停了，你才会注意到。",
+      "names": {
+       "0": "尖叫祭坛"
+      }
+     },
+     "minor-poi-shattered-vanguard-1": {
+      "preview": "盾被劈成两半，却还没散架。",
+      "names": {
+       "0": "先锋折断之处"
+      }
+     },
+     "minor-poi-tideline-scrap-1": {
+      "preview": "大海拿走什么，就会还回什么。",
+      "names": {
+       "0": "潮水留下的铁屑"
+      }
+     },
+     "minor-poi-coral-shard-1": {
+      "preview": "商人就爱这东西，谁也说不清为什么。",
+      "names": {
+       "0": "值真金白银的珊瑚碎片"
+      }
+     },
+     "minor-poi-whispering-stone-idol-1": {
+      "preview": "它开始知道你的名字了。",
+      "names": {
+       "0": "第二尊低语神像"
+      },
+      "possibleRewardsBase": {
+       "0": {
+        "content": "神像的裂缝微微扩大了一点。"
+       }
+      }
+     },
+     "minor-poi-permafrost-seam-1": {
+      "preview": "寒气几秒就咬穿手套。",
+      "names": {
+       "0": "冻土封死的矿脉"
+      }
+     },
+     "minor-poi-hymning-megaliths-1": {
+      "preview": "底下的地面总是湿的。",
+      "names": {
+       "0": "齐声嗡鸣的巨石"
+      }
+     },
+     "minor-poi-carved-tablet-1": {
+      "preview": "仔细刻下的古老符号，值得细看。",
+      "names": {
+       "0": "古老石碑"
+      }
+     },
+     "minor-poi-gallows-tree-1": {
+      "preview": "旧绳还挂在枝头。",
+      "names": {
+       "0": "绞刑树"
+      }
+     },
+     "minor-poi-emberless-hearth-1": {
+      "preview": "有人从这里匆匆离开。",
+      "names": {
+       "0": "早已空了的炉膛"
+      }
+     },
+     "minor-poi-fungus-cluster-1": {
+      "preview": "看着能吃。大概真能吃。大概。",
+      "names": {
+       "0": "来历可疑的蘑菇"
+      }
+     },
+     "minor-poi-unbroken-keystone-1": {
+      "preview": "别的都在塌，只有它还稳着。",
+      "names": {
+       "0": "采石场未断的拱心石"
+      }
+     },
+     "minor-poi-profaned-offering-table-1": {
+      "preview": "祭品还在腐烂，只是慢得不对劲。",
+      "names": {
+       "0": "被亵渎的供桌"
+      }
+     },
+     "minor-poi-sickhouse-1": {
+      "preview": "从外面钉死是有道理的。",
+      "names": {
+       "0": "没人清理的病舍"
+      }
+     },
+     "minor-poi-icebound-hollow-1": {
+      "preview": "下面有什么东西让霜一直不化。",
+      "names": {
+       "0": "冰封的洞穴"
+      }
+     },
+     "minor-poi-brinewashed-iron-1": {
+      "preview": "大海总在归还它拿走的东西。",
+      "names": {
+       "0": "盐水冲刷的铁屑"
+      }
+     },
+     "minor-poi-abandoned-burn-pit-1": {
+      "preview": "深处还有余烬在亮。",
+      "names": {
+       "0": "废弃的烧炭坑"
+      }
+     },
+     "minor-poi-reclaimed-hoard-1": {
+      "preview": "已经少了一半。",
+      "names": {
+       "0": "有人回来取过的藏宝"
+      }
+     },
+     "minor-poi-lost-peoples-tablet-1": {
+      "preview": "刻给早已不在的人听的警告。",
+      "names": {
+       "0": "失落族群的石碑"
+      }
+     },
+     "minor-poi-squirrel-larder-1": {
+      "preview": "塞的坚果一只动物根本吃不完。",
+      "names": {
+       "0": "被遗忘的松鼠粮仓"
+      }
+     },
+     "minor-poi-splintered-vane-1": {
+      "preview": "风好几年没转动过它了。",
+      "names": {
+       "0": "裂了的风车叶"
+      }
+     },
+     "minor-poi-slagheap-shard-1": {
+      "preview": "半熔成渣，还是值得敲下来。",
+      "names": {
+       "0": "熔进旧矿渣的碎片"
+      }
+     },
+     "minor-poi-sunken-gallows-1": {
+      "preview": "绳子如今随水流轻轻摇。",
+      "names": {
+       "0": "沉到水线的绞架"
+      }
+     },
+     "minor-poi-burrow-stockpile-1": {
+      "preview": "挖出这个的家伙再没回来取。",
+      "names": {
+       "0": "洞穴里的过冬储粮"
+      }
+     },
+     "minor-poi-toppled-sailarm-1": {
+      "preview": "有东西把它推得比风能推的更远。",
+      "names": {
+       "0": "倒下的帆臂"
+      }
+     },
+     "minor-poi-idols-echo-1": {
+      "preview": "每次来，裂缝都又宽了一点。",
+      "names": {
+       "0": "裂开神像的回响"
+      },
+      "possibleRewardsBase": {
+       "0": {
+        "content": "神像的裂缝微微扩大了一点。"
+       }
+      }
+     },
+     "minor-poi-soot-streaked-child-1": {
+      "preview": "太小了，不该没有大人陪着待在外面。",
+      "names": {
+       "0": "满脸烟灰的孤单孩子"
+      }
+     },
+     "minor-poi-hanging-cage-1": {
+      "preview": "锁在这里的东西匆匆走了。",
+      "names": {
+       "0": "有人忘了收走的笼子"
+      }
+     },
+     "minor-poi-corpse-cart-1": {
+      "preview": "没人来收里面的东西。",
+      "names": {
+       "0": "乌鸦从没离开的马车"
+      }
+     },
+     "minor-poi-tidepolished-shard-1": {
+      "preview": "边缘还够锋利，仍派得上用场。",
+      "names": {
+       "0": "被潮水磨圆的玻璃"
+      }
+     },
+     "minor-poi-glittering-cave-wall-1": {
+      "preview": "挖到这里的人显然打算再回来。",
+      "names": {
+       "0": "闪着矿光的洞壁"
+      }
+     },
+     "minor-poi-goldstreaked-cavern-1": {
+      "preview": "这里的闪光比上一处更深。",
+      "names": {
+       "0": "带金纹的洞穴"
+      }
+     },
+     "minor-poi-priced-coral-fragment-1": {
+      "preview": "谁也说不清商人为什么肯出这么高价。",
+      "names": {
+       "0": "商人仍想要的珊瑚碎片"
+      }
+     },
+     "minor-poi-mineral-vein-1": {
+      "preview": "就在表层下面闪着光，等肯挖的人。",
+      "names": {
+       "0": "几乎藏不住的金矿脉"
+      }
+     },
+     "minor-poi-rusted-snareline-1": {
+      "preview": "卡扣锈死了，但还能用。",
+      "names": {
+       "0": "生锈的套索工具包"
+      }
+     },
+     "minor-poi-wrongness-altar-1": {
+      "preview": "想知道就摸一下。反正最后人人都会摸。",
+      "names": {
+       "0": "散发不祥的祭坛"
+      }
+     },
+     "minor-poi-ash-pile-1": {
+      "preview": "早先火风暴留下的灰。",
+      "names": {
+       "0": "灰堆"
+      }
+     },
+     "minor-poi-hollow-eyed-drifter-1": {
+      "preview": "从你发现他起，他一次都没眨眼。",
+      "names": {
+       "0": "眼窝空空的流浪者"
+      }
+     },
+     "minor-poi-hullbolt-cache-1": {
+      "preview": "弯了但没断，费了点劲才撬下来。",
+      "names": {
+       "0": "一窝锈船钉"
+      }
+     },
+     "minor-poi-sacrificial-stone-1": {
+      "preview": "有人仔细地在上面刻了槽。",
+      "names": {
+       "0": "染成怪色的石头"
+      }
+     },
+     "minor-poi-mute-pilgrim-1": {
+      "preview": "她的手讲着她嘴不肯讲的故事。",
+      "names": {
+       "0": "打手势说话的朝圣者"
+      }
+     },
+     "minor-poi-heat-cracked-boulder-1": {
+      "preview": "高温把它整个裂开了。",
+      "names": {
+       "0": "被火风暴劈开的巨石"
+      }
+     },
+     "minor-poi-namesake-idol-1": {
+      "preview": "它开始认得回头客了。",
+      "names": {
+       "0": "记得面孔的神像"
+      },
+      "possibleRewardsBase": {
+       "0": {
+        "content": "神像的裂缝微微扩大了一点。"
+       }
+      }
+     },
+     "minor-poi-battlefield-bones-1": {
+      "preview": "断刃和更古老的骨头，半被灰埋。",
+      "names": {
+       "0": "一支军队止步之处"
+      }
+     },
+     "minor-poi-smugglers-chest-1": {
+      "preview": "只靠一块颜色不太对的石头做记号。",
+      "names": {
+       "0": "走私者埋下的箱子"
+      }
+     },
+     "minor-poi-heretics-scrawl-1": {
+      "preview": "过了这么多年，墨迹看着还没干。",
+      "names": {
+       "0": "异端匆匆的涂写"
+      }
+     },
+     "minor-poi-damp-standing-circle-1": {
+      "preview": "又一个石圈，同样古怪的潮气。",
+      "names": {
+       "0": "潮湿的立石圈"
+      }
+     }
+    }
+   }
+  }
+ }
+}
