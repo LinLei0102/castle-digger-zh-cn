@@ -1,0 +1,86 @@
+{
+ "id": "ui011",
+ "cat": "ui",
+ "units": [
+  {
+   "k": "L|tooltip.enrichment.startDigging",
+   "e": "Start digging"
+  },
+  {
+   "k": "L|tooltip.enrichment.digTime",
+   "e": "Dig time"
+  },
+  {
+   "k": "L|tooltip.enrichment.cannotAssignHere",
+   "e": "Cannot assign here"
+  },
+  {
+   "k": "L|tooltip.enrichment.cost",
+   "e": "Cost"
+  },
+  {
+   "k": "L|tooltip.enrichment.free",
+   "e": "free"
+  },
+  {
+   "k": "L|tooltip.enrichment.size",
+   "e": "Size"
+  },
+  {
+   "k": "L|tooltip.enrichment.buildTime",
+   "e": "Build time"
+  },
+  {
+   "k": "L|tooltip.enrichment.invalidLocation",
+   "e": "Invalid location"
+  },
+  {
+   "k": "L|tooltip.enrichment.hoverFreeTile",
+   "e": "Hover a free tile to construct this."
+  },
+  {
+   "k": "L|tooltip.enrichment.replacesWorker",
+   "e": "Replaces {name}."
+  },
+  {
+   "k": "L|tooltip.enrichment.replacesAdventurer",
+   "e": "Replaces {name}."
+  },
+  {
+   "k": "L|tooltip.enrichment.currentWorker",
+   "e": "the current worker"
+  },
+  {
+   "k": "L|tooltip.enrichment.currentAdventurer",
+   "e": "the current adventurer"
+  },
+  {
+   "k": "L|tooltip.enrichment.buildSpeed",
+   "e": "Build speed"
+  },
+  {
+   "k": "L|tooltip.enrichment.speed",
+   "e": "Speed"
+  },
+  {
+   "k": "L|tooltip.enrichment.amount",
+   "e": "Amount"
+  },
+  {
+   "k": "L|tooltip.enrichment.skillWithName",
+   "e": "{skill} skill"
+  },
+  {
+   "k": "L|tooltip.enrichment.teacher",
+   "e": "Teacher: {name} ({skill})"
+  },
+  {
+   "k": "L|tooltip.enrichment.unknown",
+   "e": "unknown"
+  },
+  {
+   "k": "L|tooltip.enrichment.adventureParty",
+   "e": "Adventure party"
+  }
+ ]
+}

@@ -29,10 +29,10 @@
 
 | 项 | 数值 |
 |---|---|
-| 翻译单元（唯一键） | **6580** |
+| 翻译单元（唯一键） | **6600** |
 | 原文合计 | **650,627 字符** |
-| 已译 | **6580 / 6580 = 100%** |
-| 界面文案键（`t()` 用） | **1129 / 1129 = 100%** |
+| 已译 | **6600 / 6600 = 100%** |
+| 界面文案键（`t()` 用） | **1149 / 1149 = 100%** |
 | 发布文件 | 12 个 JSON（1 个 pack + 11 个内容文件） |
 
 分文件明细见 [COVERAGE.md](COVERAGE.md)。
@@ -58,9 +58,9 @@
 modules ok; LOCALES before: en,de
 pack status: [{"t":"ModPack","n":12,"ok":true,"m":"Mod pack "Castle Digger 简体中文" by 汉化社区: 12 of 12 mod(s) loaded."}]
 LOCALES after: en,de,zh
-zh strings from loader: 1129
+zh strings from loader: 1149
 setLocale -> zh
-coverage 1129/1129 (100%) missing 0
+coverage 1149/1149 (100%) missing 0
 building: 铸币厂 | 铸造崭新的钱币。速度100%时，你的臣民每天产出1&nbsp;德纳尔。…
 person: 卡里西玛 / 草药师 / 博学的草药师，从毒土里采出疗伤的药草。
 adventure: 一碰就嗡嗡作响的水晶
@@ -88,7 +88,7 @@ locked? en still intact: Royal Handbook
 
 ```bash
 bash tools/mirror.sh                 # 抓上游快照
-node tools/extract-units.mjs         # 6580 units
+node tools/extract-units.mjs         # 6600 units
 node tools/chunk.mjs                 # 105 chunks
 for f in _work/zh/*.json; do node tools/check-chunk.mjs $(basename $f .json); done
 node tools/build-mod.mjs             # -> dist/，missing 必须为 0

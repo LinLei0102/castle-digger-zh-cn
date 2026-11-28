@@ -1,0 +1,52 @@
+{
+    "type": "LOCALES",
+    "items": {
+        "en": {
+            "name": "English",
+            "direction": "ltr",
+            "strings": {
+                "tooltip.reward.loot": "Loot",
+                "tooltip.reward.resource.few": "Few {resource}",
+                "tooltip.reward.resource.some": "Some {resource}",
+                "tooltip.reward.resource.several": "Several {resource}",
+                "tooltip.reward.resource.aLotOf": "A Lot of {resource}",
+                "tooltip.reward.resource.heapsOf": "Heaps of {resource}",
+                "tooltip.reward.resource.countless": "Countless {resource}",
+                "tooltip.reward.skill": "Skill improvement possible",
+                "tooltip.reward.trait": "New trait possible",
+                "tooltip.reward.traitLoss": "Trait loss possible",
+                "tooltip.reward.companion": "Chance of finding a companion",
+                "tooltip.reward.blueprint": "Chance of a blueprint",
+                "tooltip.reward.region": "New region discovered",
+                "tooltip.reward.buff": "Status effect possible",
+                "tooltip.reward.buffRemove": "Status effect removal possible",
+                "tooltip.reward.visitor": "New visitor possible",
+                "tooltip.reward.innovation": "New discovery possible",
+                "tooltip.reward.text": "Story element",
+                "tooltip.reward.reportStyle": "Report style changed",
+                "tooltip.reward.portrait": "Portrait changed",
+                "tooltip.reward.other": "Other reward",
+                "tooltip.producer.notEnough": "There is not enough {resource} for this recipe.",
+                "tooltip.producer.missingBuilding": "A building this recipe needs is not nearby.",
+                "tooltip.producer.fullStorage": "The storage is full. Collect the produced resources.",
+                "tooltip.producer.noWorker": "No worker assigned. Production is paused.",
+                "tooltip.building.progress": "Progress: {progress}/{total} s",
+                "tooltip.building.storage": "Storage: {current}/{max}",
+                "tooltip.building.beds": "Beds: {beds}",
+                "tooltip.building.rent": "Rent: {rent}",
+                "tooltip.building.lifter": "Lifter: next collection in {seconds} s",
+                "tooltip.building.activation": "Activation in: {seconds} s",
+                "tooltip.building.demolish": "Demolish: {name}",
+                "tooltip.personSearch.html": "You may search for names, buffs, traits, skills, profession, and the current assignment. You can use many operators. <br/>Here are some examples: <ul><li>Reginald</li><li>negotiator</li><li>build > 5</li><li>forage >= 5</li><li>work < 3.5</li><li>work = 5 AND educated</li><li>NOT 'Mist-Bound (Tier 5)'</li><li>(work > 5 OR build > 5 OR forage > 5) AND lifter</li><li>(work > 3 AND work <= 8) AND (undead OR sovereign) AND NOT wounded</li><li>There might also be some hidden command features. Make sure to remove focus from the search bar and then undock this tooltip to reveal.</li></ul>",
+                "tooltip.currentTime.heading": "Day {day}, {time}",
+                "tooltip.currentTime.presumably": "Presumably. There has only been mist since the great burn. Keeping count wasn't exactly the first priority.<br/><br/>Click here to pause time.<br/><br/>",
+                "tooltip.currentTime.dayLength": "Each day lasts {seconds} seconds.<br>",
+                "tooltip.currentTime.untilTomorrow": "Time until tomorrow: {seconds}s {paused}.",
+                "tooltip.currentTime.paused": "(paused)",
+                "tooltip.adventure.lootKnowledge": "Loot Knowledge:",
+                "tooltip.adventure.returned": "Your subjects returned with a report.",
+                "tooltip.healing.remaining": "Healing attempt in: {seconds}s"
+            }
+        }
+    }
+}

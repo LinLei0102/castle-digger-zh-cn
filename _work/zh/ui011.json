@@ -1,0 +1,22 @@
+{
+ "L|tooltip.enrichment.startDigging": "开始挖掘",
+ "L|tooltip.enrichment.digTime": "挖掘时间",
+ "L|tooltip.enrichment.cannotAssignHere": "不能指派到这里",
+ "L|tooltip.enrichment.cost": "花费",
+ "L|tooltip.enrichment.free": "免费",
+ "L|tooltip.enrichment.size": "尺寸",
+ "L|tooltip.enrichment.buildTime": "建造时间",
+ "L|tooltip.enrichment.invalidLocation": "位置无效",
+ "L|tooltip.enrichment.hoverFreeTile": "把图纸悬停在空格子上即可建造。",
+ "L|tooltip.enrichment.replacesWorker": "替换 {name}。",
+ "L|tooltip.enrichment.replacesAdventurer": "替换 {name}。",
+ "L|tooltip.enrichment.currentWorker": "当前工人",
+ "L|tooltip.enrichment.currentAdventurer": "当前冒险者",
+ "L|tooltip.enrichment.buildSpeed": "建造速度",
+ "L|tooltip.enrichment.speed": "速度",
+ "L|tooltip.enrichment.amount": "数量",
+ "L|tooltip.enrichment.skillWithName": "{skill}技能",
+ "L|tooltip.enrichment.teacher": "师傅：{name}（{skill}）",
+ "L|tooltip.enrichment.unknown": "未知",
+ "L|tooltip.enrichment.adventureParty": "冒险队"
+}

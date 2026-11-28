@@ -25,5 +25,20 @@ grep -oE 'href="[^"]+\.json"' _upstream/game-data/index.html | sed 's/href="//;s
   while [ "$(jobs -r | wc -l)" -ge 12 ]; do wait -n || true; done
 done
 wait
+# 删掉上一版残留的指纹文件，否则脚本目录里会同时存在新旧两个 hash
+python - <<'PY'
+import json, os
+m = json.load(open('_upstream/manifest.json'))
+keep = set(m['files'].values())
+removed = 0
+for d in ('_upstream/scripts', '_upstream/styles'):
+    for f in os.listdir(d):
+        rel = d.replace('_upstream/', '') + '/' + f
+        if rel not in keep:
+            os.remove(os.path.join(d, f))
+            removed += 1
+print('removed stale files: %d' % removed)
+PY
+
 echo "=== files ==="
 find _upstream -type f | wc -l

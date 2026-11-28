@@ -1,0 +1,8 @@
+{
+  "type": "SKILL_NAMES",
+  "items": {
+    "skillBuilder": "Builder skill",
+    "skillForager": "Forager skill",
+    "skillWorker": "Worker skill"
+  }
+}

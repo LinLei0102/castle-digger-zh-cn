@@ -26,7 +26,7 @@
  "L|game.reward.visitor": "解锁新访客 <em>{visitor}</em>（{profession}）。今后会随机来访。",
  "L|game.reward.innovationBuilding": "发现新创新 <em>{innovation}</em>，适用于 <em>{building}</em>",
  "L|game.reward.innovation": "发现新创新 <em>{innovation}</em>（{category}）",
- "L|game.resource.accounting.payday": "<div class='accounting'><span class=\"heading\">上次发薪：</span><span class='accounting-item negative'>{total} 德纳尔工钱</span><span class='accounting-item positive'>-{rent} 抵扣房租</span><span class='accounting-item total'>=${wage} 德纳尔需支付</span><span class='note'>{note}</span></div>",
+ "L|game.resource.accounting.payday": "<div class='accounting'><span class=\"heading\">上次发薪：</span><span class='accounting-item negative'>{total} 德纳尔工钱</span><span class='accounting-item positive'>-{rent} 抵扣房租</span><span class='accounting-item total'>={wage} 德纳尔需支付</span><span class='note'>{note}</span></div>",
  "L|game.resource.accounting.paid": "（工钱已全额支付）",
  "L|game.resource.accounting.unpaid": "（工钱未支付）",
  "L|game.resource.food.consumption.one": "<div class='accounting'><span class=\"heading\">每日食物消耗：</span><span class='accounting-item negative'>{count} 份口粮</span><span class='note'>{note}</span></div>",

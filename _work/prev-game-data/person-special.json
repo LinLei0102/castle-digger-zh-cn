@@ -1,0 +1,172 @@
+{
+  "type": "PrefabPersons",
+  "items": {
+    "ruler-0": {
+      "name": "Reginald",
+      "profession": "Sovereign",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 1,
+      "specialTraits": [
+        "warrior",
+        "educated"
+      ],
+      "allowRandomUnlock": false,
+      "reportStyle": "first-person",
+      "hunger": 2,
+      "wageMultiplier": 0,
+      "flavorText": "That’s you, Your Majesty.",
+      "bgColor": "#191919",
+      "imageName": "portraits/webp/ruler-1.webp"
+    },
+    "special-archdame": {
+      "name": "Lazy Zyren",
+      "profession": "Archdame",
+      "skillBuilder": 0.5,
+      "skillForager": 0.5,
+      "skillWorker": 0.5,
+      "specialTraits": [
+        "undead"
+      ],
+      "allowRandomUnlock": false,
+      "reportStyle": "archon",
+      "hunger": 0,
+      "wageMultiplier": 0,
+      "flavorText": "An undead noble too weary to work or die properly.",
+      "bgColor": "#191919",
+      "imageName": "portraits/webp/special-archdame.webp",
+      "invisibleTags": [
+        "canNotLevel",
+        "canNotBeBuffed"
+      ]
+    },
+    "special-archmagus": {
+      "name": "Hungry Zeb",
+      "profession": "Archmagus",
+      "skillBuilder": 5,
+      "skillForager": 5,
+      "skillWorker": 5,
+      "specialTraits": [
+        "undead",
+        "educated"
+      ],
+      "allowRandomUnlock": false,
+      "reportStyle": "archon",
+      "hunger": 5,
+      "wageMultiplier": 0,
+      "flavorText": "An undead archmage whose appetite transcends death itself. Their vast knowledge comes at the price of endless, gnawing hunger.",
+      "bgColor": "#191919",
+      "imageName": "portraits/webp/special-archmagus.webp",
+      "invisibleTags": [
+        "canNotBeBuffed"
+      ]
+    },
+    "special-archpriestess": {
+      "name": "Greedy Zora",
+      "profession": "Archpriestess",
+      "skillBuilder": 5,
+      "skillForager": 5,
+      "skillWorker": 5,
+      "specialTraits": [
+        "undead"
+      ],
+      "allowRandomUnlock": false,
+      "reportStyle": "archon",
+      "hunger": 0,
+      "wageMultiplier": 1.5,
+      "flavorText": "A priestess who hoarded temple gold while her faithful burned. Even undeath cannot break her obsession with coin and earthly wealth.",
+      "bgColor": "#191919",
+      "imageName": "portraits/webp/special-archpriestess.webp",
+      "invisibleTags": [
+        "canNotBeBuffed"
+      ]
+    },
+    "special-companion-rock": {
+      "name": "Companion Rock",
+      "profession": "Uncarved Rock",
+      "skillBuilder": 0.1,
+      "skillForager": 0.1,
+      "skillWorker": 0.1,
+      "specialTraits": [
+        "stubborn"
+      ],
+      "allowRandomUnlock": false,
+      "reportStyle": "stone",
+      "hunger": 0,
+      "wageMultiplier": 0,
+      "flavorText": "A silent stone that witnessed empires rise and fall. It offers no counsel but someone carved a heart on it. How nice.",
+      "bgColor": "#96855a",
+      "imageName": "portraits/webp/special-companion-rock.webp",
+      "invisibleTags": [
+        "canNotLevel",
+        "canNotBeBuffed",
+        "canNotAdventureAlone"
+      ]
+    },
+    "special-golem": {
+      "name": "Golem",
+      "profession": "Clay",
+      "skillBuilder": 5,
+      "skillForager": 5,
+      "skillWorker": 5,
+      "specialTraits": [
+        "stubborn"
+      ],
+      "allowRandomUnlock": false,
+      "reportStyle": "default",
+      "hunger": 0,
+      "wageMultiplier": 0,
+      "flavorText": "A towering construct of mud and will, animated by desperate prayers. It labors tirelessly while flesh and spirit crumble around it.",
+      "bgColor": "#e19d47",
+      "imageName": "portraits/webp/special-golem.webp",
+      "invisibleTags": [
+        "canNotLevel",
+        "canNotBeBuffed"
+      ]
+    },
+    "special-pet-rock": {
+      "name": "Pet Rock",
+      "profession": "Uncarved Rock",
+      "skillBuilder": 0.1,
+      "skillForager": 0.1,
+      "skillWorker": 0.1,
+      "specialTraits": [
+        "stubborn"
+      ],
+      "allowRandomUnlock": false,
+      "reportStyle": "stone",
+      "hunger": 0,
+      "wageMultiplier": 0,
+      "flavorText": "A humble stone that never asked to be anyone’s companion. Someone with a lot of spare time carved a face on one side.",
+      "bgColor": "#c9b69c",
+      "imageName": "portraits/webp/special-pet-rock.webp",
+      "invisibleTags": [
+        "canNotLevel",
+        "canNotBeBuffed",
+        "canNotAdventureAlone"
+      ]
+    },
+    "special-potato-master": {
+      "name": "Master",
+      "profession": "Potato",
+      "skillBuilder": 0.1,
+      "skillForager": 0.1,
+      "skillWorker": 0.1,
+      "specialTraits": [
+        "tasty"
+      ],
+      "allowRandomUnlock": false,
+      "reportStyle": "tater",
+      "hunger": 0,
+      "wageMultiplier": 0,
+      "flavorText": "A talking potato with delusions of grandeur and surprising self-awareness. Claims to be a former beta tester who somehow got digitized into vegetable form.",
+      "bgColor": "#96855a",
+      "imageName": "portraits/webp/special-potato-master.webp",
+      "invisibleTags": [
+        "canNotLevel",
+        "canNotBeBuffed",
+        "canNotAdventureAlone"
+      ]
+    }
+  }
+}

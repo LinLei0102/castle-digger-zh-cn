@@ -1,0 +1,1371 @@
+{
+  "type": "Buffs",
+  "items": {
+    "beds-deficiency": {
+      "priceInDenar": 0,
+      "name": "Tired (no bed)",
+      "positive": false,
+      "description": "All skills reduced by 50%",
+      "notApplicable": [
+        "undead"
+      ],
+      "additions": [
+        0,
+        0,
+        0
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        -0.5,
+        -0.5,
+        -0.5
+      ]
+    },
+    "traveling-expertise-4": {
+      "priceInDenar": 240,
+      "name": "Savvy Wayfarer (Tier 4)",
+      "positive": true,
+      "description": "All skills increased by 1.5 levels",
+      "notApplicable": [],
+      "additions": [
+        1.5,
+        1.5,
+        1.5
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0,
+        0,
+        0
+      ]
+    },
+    "traveling-expertise-5": {
+      "priceInDenar": 480,
+      "name": "Wily Pathfinder (Tier 5)",
+      "positive": true,
+      "description": "All skills increased by 2 levels",
+      "notApplicable": [],
+      "additions": [
+        2,
+        2,
+        2
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0,
+        0,
+        0
+      ]
+    },
+    "party-champion-11": {
+      "priceInDenar": 0,
+      "name": "Everlasting Hangover",
+      "positive": false,
+      "description": "All skills decreased by -5%",
+      "notApplicable": [],
+      "additions": [
+        0,
+        0,
+        0
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        -0.05,
+        -0.05,
+        -0.05
+      ]
+    },
+    "party-champion-10": {
+      "priceInDenar": 0,
+      "name": "Chief Barrel-Emptier",
+      "positive": true,
+      "description": "All skills increased by +5%",
+      "notApplicable": [],
+      "additions": [
+        0,
+        0,
+        0
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0.05,
+        0.05,
+        0.05
+      ]
+    },
+    "traveling-expertise-1": {
+      "priceInDenar": 8,
+      "name": "Wayward Wanderer (Tier 1)",
+      "positive": true,
+      "description": "All skills increased by 0.1 levels",
+      "notApplicable": [],
+      "additions": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0,
+        0,
+        0
+      ]
+    },
+    "building-buff-chapel": {
+      "priceInDenar": 0,
+      "name": "Motivated (chapel)",
+      "positive": true,
+      "description": "Work skill increased by 0.5 levels",
+      "notApplicable": [
+        "animal",
+        "undead"
+      ],
+      "globalBuff": true,
+      "additions": [
+        0.5
+      ],
+      "properties": [
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "traveling-expertise-3": {
+      "priceInDenar": 120,
+      "name": "Shrewd Explorer (Tier 3)",
+      "positive": true,
+      "description": "All skills increased by 1 level",
+      "notApplicable": [],
+      "additions": [
+        1,
+        1,
+        1
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0,
+        0,
+        0
+      ]
+    },
+    "great-builder": {
+      "priceInDenar": 720,
+      "name": "Architect’s Insight",
+      "positive": true,
+      "description": "Build skill increased by 3 levels",
+      "notApplicable": [],
+      "additions": [
+        3
+      ],
+      "properties": [
+        "skillBuilder"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "underpaid": {
+      "priceInDenar": 0,
+      "name": "Underpaid",
+      "positive": false,
+      "description": "Build and Work skills reduced by 1 level. Forage skill increased by 1 level.",
+      "notApplicable": [],
+      "additions": [
+        -1,
+        1,
+        -1
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0,
+        0,
+        0
+      ]
+    },
+    "building-buff-tavern": {
+      "priceInDenar": 0,
+      "name": "Motivated (tavern)",
+      "positive": true,
+      "description": "Work skill increased by 0.5 levels",
+      "notApplicable": [
+        "undead"
+      ],
+      "globalBuff": true,
+      "additions": [
+        0.5
+      ],
+      "properties": [
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "food-deficiency-1": {
+      "priceInDenar": 0,
+      "name": "Hunger (peckish)",
+      "positive": false,
+      "description": "All skills reduced by 0.1 levels",
+      "notApplicable": [
+        "undead"
+      ],
+      "additions": [
+        -0.1,
+        -0.1,
+        -0.1
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0,
+        0,
+        0
+      ]
+    },
+    "food-deficiency-2": {
+      "priceInDenar": 0,
+      "name": "Hunger (hungry)",
+      "positive": false,
+      "description": "All skills reduced by 0.2 levels",
+      "notApplicable": [
+        "undead"
+      ],
+      "additions": [
+        -0.2,
+        -0.2,
+        -0.2
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0,
+        0,
+        0
+      ]
+    },
+    "food-deficiency-3": {
+      "priceInDenar": 0,
+      "name": "Hunger (ravenous)",
+      "positive": false,
+      "description": "All skills reduced by 0.5 levels",
+      "notApplicable": [
+        "undead"
+      ],
+      "additions": [
+        -0.5,
+        -0.5,
+        -0.5
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0,
+        0,
+        0
+      ]
+    },
+    "food-deficiency-4": {
+      "priceInDenar": 0,
+      "name": "Hunger (starving)",
+      "positive": false,
+      "description": "All skills reduced by 2 levels",
+      "notApplicable": [
+        "undead"
+      ],
+      "additions": [
+        -2,
+        -2,
+        -2
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0,
+        0,
+        0
+      ]
+    },
+    "food-deficiency-5": {
+      "priceInDenar": 0,
+      "name": "Malnourished",
+      "positive": false,
+      "description": "All skills reduced by 10 levels",
+      "notApplicable": [
+        "undead"
+      ],
+      "additions": [
+        -10,
+        -10,
+        -10
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0,
+        0,
+        0
+      ]
+    },
+    "shaman-buff-8": {
+      "priceInDenar": 120,
+      "name": "Mystery Jerky",
+      "positive": true,
+      "description": "Hunger reduced by 50%",
+      "notApplicable": [],
+      "additions": [
+        0
+      ],
+      "properties": [
+        "hunger"
+      ],
+      "multiplierBonuses": [
+        -0.5
+      ]
+    },
+    "party-champion-6": {
+      "priceInDenar": 0,
+      "name": "Champion of the Round Barstool",
+      "positive": true,
+      "description": "All skills increased by +5%",
+      "notApplicable": [],
+      "additions": [
+        0,
+        0,
+        0
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0.05,
+        0.05,
+        0.05
+      ]
+    },
+    "shaman-buff-6": {
+      "priceInDenar": 120,
+      "name": "Finder’s Twig",
+      "positive": true,
+      "description": "Forage skill increased by 0.5 levels",
+      "notApplicable": [],
+      "additions": [
+        0.5
+      ],
+      "properties": [
+        "skillForager"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "shaman-buff-7": {
+      "priceInDenar": 120,
+      "name": "Half a Horseshoe",
+      "positive": true,
+      "description": "Work skill increased by 0.5 levels",
+      "notApplicable": [],
+      "additions": [
+        0.5
+      ],
+      "properties": [
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "shaman-buff-4": {
+      "priceInDenar": 80,
+      "name": "Tireless Talisman",
+      "positive": true,
+      "description": "Work skill increased by 0.3 levels",
+      "notApplicable": [],
+      "additions": [
+        0.3
+      ],
+      "properties": [
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "shaman-buff-5": {
+      "priceInDenar": 120,
+      "name": "Splinter of the First Scaffold",
+      "positive": true,
+      "description": "Build skill increased by 0.5 levels",
+      "notApplicable": [],
+      "additions": [
+        0.5
+      ],
+      "properties": [
+        "skillBuilder"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "shaman-buff-2": {
+      "priceInDenar": 80,
+      "name": "Sawdust Pouch",
+      "positive": true,
+      "description": "Build skill increased by 0.3 levels",
+      "notApplicable": [],
+      "additions": [
+        0.3
+      ],
+      "properties": [
+        "skillBuilder"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "shaman-buff-3": {
+      "priceInDenar": 80,
+      "name": "Mystic Pinecone",
+      "positive": true,
+      "description": "Forage skill increased by 0.3 levels",
+      "notApplicable": [],
+      "additions": [
+        0.3
+      ],
+      "properties": [
+        "skillForager"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "shaman-buff-1": {
+      "priceInDenar": 80,
+      "name": "Snake Oil",
+      "positive": true,
+      "description": "All skills increased by 0.1 levels",
+      "notApplicable": [],
+      "additions": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0,
+        0,
+        0
+      ]
+    },
+    "faced-their-fears-1": {
+      "priceInDenar": 8,
+      "name": "Fear Touched (Tier 1)",
+      "positive": true,
+      "description": "All skills increased by 0.1 levels",
+      "notApplicable": [],
+      "additions": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0,
+        0,
+        0
+      ]
+    },
+    "faced-their-fears-2": {
+      "priceInDenar": 32,
+      "name": "Fear Seasoned (Tier 2)",
+      "positive": true,
+      "description": "All skills increased by 0.5 levels",
+      "notApplicable": [],
+      "additions": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0,
+        0,
+        0
+      ]
+    },
+    "faced-their-fears-3": {
+      "priceInDenar": 120,
+      "name": "Fear Hardened (Tier 3)",
+      "positive": true,
+      "description": "All skills increased by 1 level",
+      "notApplicable": [],
+      "additions": [
+        1,
+        1,
+        1
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0,
+        0,
+        0
+      ]
+    },
+    "faced-their-fears-4": {
+      "priceInDenar": 240,
+      "name": "Fear Master (Tier 4)",
+      "positive": true,
+      "description": "All skills increased by 1.5 levels",
+      "notApplicable": [],
+      "additions": [
+        1.5,
+        1.5,
+        1.5
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0,
+        0,
+        0
+      ]
+    },
+    "faced-their-fears-5": {
+      "priceInDenar": 480,
+      "name": "Beyond Fear (Tier 5)",
+      "positive": true,
+      "description": "All skills increased by 2 levels",
+      "notApplicable": [],
+      "additions": [
+        2,
+        2,
+        2
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0,
+        0,
+        0
+      ]
+    },
+    "party-champion-8": {
+      "priceInDenar": 0,
+      "name": "Slayer of Sobriety",
+      "positive": true,
+      "description": "All skills increased by +5%",
+      "notApplicable": [],
+      "additions": [
+        0,
+        0,
+        0
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0.05,
+        0.05,
+        0.05
+      ]
+    },
+    "wounded-x": {
+      "priceInDenar": 0,
+      "name": "Wounded",
+      "positive": false,
+      "description": "Decreases skills depending on debuff stage. Needs rest or this could worsen.",
+      "notApplicable": [
+        "undead"
+      ],
+      "additions": [],
+      "maxLevel": 3,
+      "properties": [],
+      "multiplierBonuses": []
+    },
+    "party-champion-2": {
+      "priceInDenar": 0,
+      "name": "Champion of the Bottomless Tankard",
+      "positive": true,
+      "description": "All skills increased by +5%",
+      "notApplicable": [],
+      "additions": [
+        0,
+        0,
+        0
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0.05,
+        0.05,
+        0.05
+      ]
+    },
+    "great-forager": {
+      "priceInDenar": 720,
+      "name": "Gatherer’s Fortune",
+      "positive": true,
+      "description": "Forage skill increased by 3 levels",
+      "notApplicable": [],
+      "additions": [
+        3
+      ],
+      "properties": [
+        "skillForager"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "party-champion-1": {
+      "priceInDenar": 0,
+      "name": "Champion of Misguided Merriment",
+      "positive": true,
+      "description": "All skills increased by +5%",
+      "notApplicable": [],
+      "additions": [
+        0,
+        0,
+        0
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0.05,
+        0.05,
+        0.05
+      ]
+    },
+    "ruin-champion-6": {
+      "priceInDenar": 1200,
+      "name": "Champion of the Echoing Crypts",
+      "positive": true,
+      "description": "All skills increased by +25%",
+      "notApplicable": [],
+      "additions": [
+        0,
+        0,
+        0
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "ruin-champion-4": {
+      "priceInDenar": 1200,
+      "name": "Champion of the Buried Bastion",
+      "positive": true,
+      "description": "All skills increased by +25%",
+      "notApplicable": [],
+      "additions": [
+        0,
+        0,
+        0
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "ruin-champion-5": {
+      "priceInDenar": 1200,
+      "name": "Champion of the Blackened Reliquary",
+      "positive": true,
+      "description": "All skills increased by +25%",
+      "notApplicable": [],
+      "additions": [
+        0,
+        0,
+        0
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "ruin-champion-2": {
+      "priceInDenar": 1200,
+      "name": "Champion of the Forgotten Hollow",
+      "positive": true,
+      "description": "All skills increased by +25%",
+      "notApplicable": [],
+      "additions": [
+        0,
+        0,
+        0
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "ruin-champion-3": {
+      "priceInDenar": 1200,
+      "name": "Champion of the Deep",
+      "positive": true,
+      "description": "All skills increased by +25%",
+      "notApplicable": [],
+      "additions": [
+        0,
+        0,
+        0
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "great-worker": {
+      "priceInDenar": 720,
+      "name": "Industrious Spirit",
+      "positive": true,
+      "description": "Work skill increased by 3 levels",
+      "notApplicable": [],
+      "additions": [
+        3
+      ],
+      "properties": [
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "ruin-champion-1": {
+      "priceInDenar": 1200,
+      "name": "Champion of the Sunken Vault",
+      "positive": true,
+      "description": "All skills increased by +25%",
+      "notApplicable": [],
+      "additions": [
+        0,
+        0,
+        0
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "mist-apprehension-1": {
+      "priceInDenar": 8,
+      "name": "Mist-Touched (Tier 1)",
+      "positive": true,
+      "description": "All skills increased by 0.1 levels",
+      "notApplicable": [],
+      "additions": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0,
+        0,
+        0
+      ]
+    },
+    "mist-apprehension-2": {
+      "priceInDenar": 32,
+      "name": "Mist-Wary (Tier 2)",
+      "positive": true,
+      "description": "All skills increased by 0.5 levels",
+      "notApplicable": [],
+      "additions": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0,
+        0,
+        0
+      ]
+    },
+    "mist-apprehension-3": {
+      "priceInDenar": 120,
+      "name": "Mist-Tracker  (Tier 3)",
+      "positive": true,
+      "description": "All skills increased by 1 level",
+      "notApplicable": [],
+      "additions": [
+        1,
+        1,
+        1
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0,
+        0,
+        0
+      ]
+    },
+    "mist-apprehension-4": {
+      "priceInDenar": 240,
+      "name": "Mist-Seer (Tier 4)",
+      "positive": true,
+      "description": "All skills increased by 1.5 levels",
+      "notApplicable": [],
+      "additions": [
+        1.5,
+        1.5,
+        1.5
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0,
+        0,
+        0
+      ]
+    },
+    "mist-apprehension-5": {
+      "priceInDenar": 480,
+      "name": "Mist-Bound (Tier 5)",
+      "positive": true,
+      "description": "All skills increased by 2 levels",
+      "notApplicable": [],
+      "additions": [
+        2,
+        2,
+        2
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0,
+        0,
+        0
+      ]
+    },
+    "traveling-expertise-x": {
+      "priceInDenar": 480,
+      "name": "Traveling Expertise",
+      "positive": true,
+      "description": "Increases skills depending on buff tier",
+      "notApplicable": [],
+      "additions": [],
+      "maxLevel": 5,
+      "properties": [],
+      "multiplierBonuses": []
+    },
+    "building-buff-stonemasons-guild": {
+      "priceInDenar": 0,
+      "name": "Supervised (guild)",
+      "positive": true,
+      "description": "Build skill increased by 0.5 levels",
+      "notApplicable": [],
+      "globalBuff": true,
+      "additions": [
+        0.5
+      ],
+      "properties": [
+        "skillBuilder"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "imprisoned": {
+      "priceInDenar": 0,
+      "name": "Imprisoned",
+      "positive": false,
+      "description": "All skills reduced by 10%. Is not paid any wages. Cannot flee.",
+      "notApplicable": [],
+      "additions": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker",
+        "wageMultiplier"
+      ],
+      "multiplierBonuses": [
+        -0.1,
+        -0.1,
+        -0.1,
+        -1
+      ]
+    },
+    "food-deficiency-x": {
+      "priceInDenar": 480,
+      "name": "Hunger",
+      "positive": false,
+      "description": "Reduces skills depending on debuff tier",
+      "notApplicable": [],
+      "additions": [],
+      "maxLevel": 5,
+      "properties": [],
+      "multiplierBonuses": []
+    },
+    "fiery-pits-buff-2": {
+      "priceInDenar": 0,
+      "name": "Burnmark",
+      "positive": true,
+      "description": "Not pretty to look at, but doesn't change anything.",
+      "notApplicable": [
+        "survivalist"
+      ],
+      "additions": [
+        0
+      ],
+      "properties": [
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "fiery-pits-buff-1": {
+      "priceInDenar": 120,
+      "name": "Iron Lung",
+      "positive": true,
+      "description": "All skills increased by 0.5 levels, but needs more food",
+      "notApplicable": [
+        "undead"
+      ],
+      "additions": [
+        0.5,
+        0.5,
+        0.5,
+        1
+      ],
+      "properties": [
+        "skillWorker",
+        "skillBuilder",
+        "skillForager",
+        "hunger"
+      ],
+      "multiplierBonuses": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "party-champion-7": {
+      "priceInDenar": 0,
+      "name": "The Bannerbearer of Booze",
+      "positive": true,
+      "description": "All skills increased by +5%",
+      "notApplicable": [],
+      "additions": [
+        0,
+        0,
+        0
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0.05,
+        0.05,
+        0.05
+      ]
+    },
+    "building-buff-adventurers-guild": {
+      "priceInDenar": 0,
+      "name": "Outfitted (guild)",
+      "positive": true,
+      "description": "Forage skill increased by 0.5 levels",
+      "notApplicable": [],
+      "globalBuff": true,
+      "additions": [
+        0.5
+      ],
+      "properties": [
+        "skillForager"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "party-champion-5": {
+      "priceInDenar": 0,
+      "name": "The Inn-Crowned Hero of Naught",
+      "positive": true,
+      "description": "All skills increased by +5%",
+      "notApplicable": [],
+      "additions": [
+        0,
+        0,
+        0
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0.05,
+        0.05,
+        0.05
+      ]
+    },
+    "party-champion-4": {
+      "priceInDenar": 0,
+      "name": "High Steward of Wine and Regret",
+      "positive": true,
+      "description": "All skills increased by +5%",
+      "notApplicable": [],
+      "additions": [
+        0,
+        0,
+        0
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0.05,
+        0.05,
+        0.05
+      ]
+    },
+    "party-champion-3": {
+      "priceInDenar": 0,
+      "name": "The Lightweight Legend",
+      "positive": true,
+      "description": "All skills decreased by -5%",
+      "notApplicable": [],
+      "additions": [
+        0,
+        0,
+        0
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        -0.05,
+        -0.05,
+        -0.05
+      ]
+    },
+    "wounded-2": {
+      "priceInDenar": 0,
+      "name": "Critically Wounded (Stage 2 of 3)",
+      "positive": false,
+      "description": "All skills decreased by -50%. Needs rest.",
+      "notApplicable": [
+        "undead"
+      ],
+      "additions": [
+        -1,
+        -1,
+        -1
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        -0.5,
+        -0.5,
+        -0.5
+      ]
+    },
+    "traveling-expertise-2": {
+      "priceInDenar": 32,
+      "name": "Clever Drifter (Tier 2)",
+      "positive": true,
+      "description": "All skills increased by 0.5 levels",
+      "notApplicable": [],
+      "additions": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0,
+        0,
+        0
+      ]
+    },
+    "faced-their-fears-x": {
+      "priceInDenar": 480,
+      "name": "Faced their fears",
+      "positive": true,
+      "description": "Increases skills depending on buff tier",
+      "notApplicable": [],
+      "additions": [],
+      "maxLevel": 5,
+      "properties": [],
+      "multiplierBonuses": []
+    },
+    "party-champion-9": {
+      "priceInDenar": 0,
+      "name": "Champion of Forgotten Duties",
+      "positive": true,
+      "description": "All skills increased by +5%",
+      "notApplicable": [],
+      "additions": [
+        0,
+        0,
+        0
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0.05,
+        0.05,
+        0.05
+      ]
+    },
+    "wounded-3": {
+      "priceInDenar": 0,
+      "name": "Incapacitated (Stage 3 of 3)",
+      "positive": false,
+      "description": "Cannot do anything. Needs rest.",
+      "notApplicable": [
+        "undead"
+      ],
+      "additions": [
+        0,
+        0,
+        0
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "wounded-1": {
+      "priceInDenar": 0,
+      "name": "Wounded (Stage 1 of 3)",
+      "positive": false,
+      "description": "All skills decreased by 1 level. Needs rest.",
+      "notApplicable": [
+        "undead"
+      ],
+      "additions": [
+        -1,
+        -1,
+        -1
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0,
+        0,
+        0
+      ]
+    },
+    "mist-apprehension-x": {
+      "priceInDenar": 480,
+      "name": "Mist Apprehension",
+      "positive": true,
+      "description": "Increases skills depending on buff tier",
+      "notApplicable": [],
+      "additions": [],
+      "maxLevel": 5,
+      "properties": [],
+      "multiplierBonuses": []
+    },
+    "ascetic": {
+      "priceInDenar": 480,
+      "name": "Ascetic",
+      "positive": true,
+      "description": "Does not require food",
+      "notApplicable": [],
+      "additions": [
+        0
+      ],
+      "properties": [
+        "hunger"
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "building-buff-chapel-blessed": {
+      "priceInDenar": 0,
+      "name": "Blessed (chapel)",
+      "positive": true,
+      "description": "All skills increased by another 0.5 levels",
+      "notApplicable": [
+        "animal",
+        "undead"
+      ],
+      "globalBuff": true,
+      "additions": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "properties": [
+        "skillBuilder",
+        "skillForager",
+        "skillWorker"
+      ],
+      "multiplierBonuses": [
+        0,
+        0,
+        0
+      ]
+    }
+  }
+}

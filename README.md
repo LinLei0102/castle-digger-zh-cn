@@ -23,14 +23,14 @@
 
 | 文件 | 内容 |
 |---|---|
-| `dist/castle-digger-zh-cn-ui.json` | 1129 条界面文案：选项、名册、角色档案、帮助手册（御用手册全文）、提示气泡、消息框、冒险报告抬头/落款 |
+| `dist/castle-digger-zh-cn-ui.json` | 1149 条界面文案：选项、名册、角色档案、帮助手册（御用手册全文）、提示气泡、消息框、冒险报告抬头/落款 |
 | `dist/castle-digger-zh-cn-content.json` | 建筑、资源、增益/减益、特质、创新、地表建筑、提示富集（tooltip enrichment）的名称与说明 |
 | `dist/castle-digger-zh-cn-persons.json` | 全部角色与访客：姓名、职业、风味文本、交易项 |
 | `dist/castle-digger-zh-cn-adv-*.json` | 8 个冒险数据文件的名称、预览、成功/一般/失败叙述、发现角色、奖励标签 |
 | `dist/castle-digger-zh-cn-flavor.json` | 随机城堡名、技能评价短语、新手问候、僵尸拟声、报告心情插入、圣物库/墓穴氛围文本、语法占位符（`[we]`→我们/我 等） |
 | `dist/castle-digger-zh-cn.modpack.json` | mod pack：上面 11 个文件的清单，一条 URL 装全部 |
 
-规模：**6580 条译文 / 65 万字符原文，100% 覆盖**（界面文案 1129 条全中）。验收过程与证据见 [docs/VERIFICATION.md](docs/VERIFICATION.md)，分文件明细见 [docs/COVERAGE.md](docs/COVERAGE.md)。
+规模：**6600 条译文 / 65 万字符原文，100% 覆盖**（界面文案 1149 条全中）。验收过程与证据见 [docs/VERIFICATION.md](docs/VERIFICATION.md)，分文件明细见 [docs/COVERAGE.md](docs/COVERAGE.md)。
 
 ## 自己托管（必要步骤：MOD 必须能被跨域读取）
 
@@ -92,9 +92,9 @@ node tools/build-mod.mjs && node tools/verify-merge.mjs
 - **角色名音译**：人物名多是双关（Phteven、Mist-Bound 之类），统一按音译处理，风味文本里的梗改成中文等效梗而非直译。
 - **逻辑字符串没动**：`build/forage/work`、`AND/OR/NOT` 是名册搜索解析器认的关键字，仍保留英文（角色搜索示例里已注明）。同理 `{name}` `[we]` 之类占位符原样保留。
 - **mod 只能覆盖文本**：图片里的文字（如部分建筑图）不在 JSON 里，无法翻译。
-- **一小撮文案仍是硬编码**：作者没把它们搬进 JSON，所以数据 mod 碰不到 —— 典型是拖拽角色到冒险上时那条提示条的 `Adventure party / Build / Forage / Work`（`scripts/cursor-enrichment-providers.js:348` 与 `:13-17`），还有城堡命名窗标题、mod 面板的几条报错。完整清单与行号见 [docs/HARDCODED.md](docs/HARDCODED.md)。
-  - 临时补法：装 `extras/castle-digger-zh-extras.user.js`（Tampermonkey/Violentmonkey，只在 castle-digger.com 生效）。它用 MutationObserver 在提示条重绘后立刻改字，作用域限定在提示条与 mod 面板，不碰正文。
-  - 根治办法：请作者把这几条搬进 `locales-en-*.json`，之后补几个 key 就能删掉用户脚本。
+- **还剩几处硬编码**：2026-11-28 的上游更新已经把拖拽提示条那一整组（`Adventure party / Build / Forage / Work / Start digging / Build speed / Speed / Amount / Replaces …`）改成 `tooltip.enrichment.*` 与 `ui.adventure.skillName.*` 键，本汉化已跟进这 20 条。**仍未进 JSON** 的是：城堡命名窗标题、`tooltips.js` 里 `Missing required building / Full storage / No worker`、生产建筑的 `Storage occupied by different recipe`、访客大厅的 `Talk to`、时间显示的 `Invalid time`，以及 mod 面板的几条报错。清单、行号与「怎么催上游」见 [docs/HARDCODED.md](docs/HARDCODED.md)。
+  - 临时补法：装 `extras/castle-digger-zh-extras.user.js`（Tampermonkey/Violentmonkey，只在 castle-digger.com 生效），MutationObserver 在重绘后立刻改字，作用域限定在提示条与 mod 面板。
+  - 根治办法：继续请作者把这些搬进 `locales-en-*.json`；他一合并，我这边补 key 就完事。
 
 ## 许可与致谢
 

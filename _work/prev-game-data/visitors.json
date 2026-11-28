@@ -1,0 +1,898 @@
+{
+  "type": "Visitors",
+  "items": {
+    "trader-mad-builder-1": {
+      "name": "Edouard",
+      "profession": "Architect?",
+      "moneyDenarBase": 4800,
+      "trade": [
+        {
+          "priceMultiplier": 3.0,
+          "amountBase": 3,
+          "label": "Take architecture lesson",
+          "type": "person-skill",
+          "maxBuy": 0,
+          "id": "skillBuilder",
+          "description": "Edouard will teach you 1 level of building skill."
+        },
+        {
+          "maxBuy": 5000,
+          "amountBase": 0,
+          "type": "resource",
+          "id": "stone",
+          "priceMultiplier": 0.5
+        },
+        {
+          "maxBuy": 5000,
+          "amountBase": 0,
+          "type": "resource",
+          "id": "wood",
+          "priceMultiplier": 0.5
+        },
+        {
+          "maxBuy": 1000,
+          "amountBase": 0,
+          "type": "resource",
+          "id": "tools",
+          "priceMultiplier": 0.5
+        }
+      ],
+      "introFirst": "Your Highness, the madness is spreading among the remaining people. An old man named Edouard — who now styles himself <em>The Architect</em> — is awaiting your audience. In his delusion, he has begun constructing a castle for himself — yes, you heard that correctly — and he expects us to supply the materials.",
+      "imageName": [
+        "visitors/webp/trader-mad-builder-1.webp"
+      ],
+      "introRepeat": [
+        "Your Highness, the deranged architect Edouard has returned, seeking more building materials.",
+        "The mad builder awaits your audience, ranting about his imaginary castle and demanding supplies.",
+        "Edouard the Architect has arrived at our gates again, Your Highness, his plans ever more grandiose.",
+        "Your Highness, that obsessed old man Edouard has returned, still fixated on his impossible construction.",
+        "The self-proclaimed Architect stands before your castle once more, eager to share his building expertise."
+      ]
+    },
+    "trader-mad-worker-1": {
+      "name": "Grint",
+      "profession": "Former Steward",
+      "moneyDenarBase": 2400,
+      "trade": [
+        {
+          "priceMultiplier": 3.0,
+          "amountBase": 3,
+          "label": "Take stewardship lesson",
+          "type": "person-skill",
+          "maxBuy": 0,
+          "id": "skillWorker",
+          "description": "Grint will teach you 1 level of working skill."
+        },
+        {
+          "maxBuy": 5000,
+          "amountBase": 0,
+          "type": "resource",
+          "id": "food",
+          "priceMultiplier": 0.5
+        },
+        {
+          "maxBuy": 5000,
+          "amountBase": 0,
+          "type": "resource",
+          "id": "wood",
+          "priceMultiplier": 0.5
+        },
+        {
+          "maxBuy": 1000,
+          "amountBase": 0,
+          "type": "resource",
+          "id": "tools",
+          "priceMultiplier": 0.5
+        }
+      ],
+      "introFirst": "Your Highness, your old Steward has somehow survived among the ruins of the old overworld castle — how we managed to overlook him until now is beyond me. He refuses to join us in your new stronghold but insists on speaking with you about something he calls stockpiling.",
+      "imageName": [
+        "visitors/webp/trader-mad-worker-1.webp"
+      ],
+      "introRepeat": [
+        "Your Highness, your former steward Grint has returned from the ruins, still refusing to join us.",
+        "The mad steward awaits your audience, eager to share more of his peculiar stockpiling wisdom.",
+        "Grint has appeared at our gates again, Your Highness, clinging to his memories of the old castle.",
+        "Your Highness, that stubborn old steward has returned, offering more lessons in exchange for supplies.",
+        "Your former castle’s steward stands before you once more, his mind fixed on the past yet his knowledge potentially useful."
+      ]
+    },
+    "trader-textiles-1": {
+      "name": "Gisela",
+      "profession": "Shepherdess",
+      "moneyDenarBase": 100,
+      "trade": [
+        {
+          "maxBuy": 0,
+          "amountBase": 500,
+          "type": "resource",
+          "id": "textiles",
+          "priceMultiplier": 1.0
+        },
+        {
+          "maxBuy": 2000,
+          "amountBase": 0,
+          "type": "resource",
+          "id": "food",
+          "priceMultiplier": 0.75
+        },
+        {
+          "maxBuy": 1000,
+          "amountBase": 0,
+          "type": "resource",
+          "id": "travel-rations",
+          "priceMultiplier": 0.75
+        }
+      ],
+      "introFirst": "Your Highness, our scouts came across a Shepherdess named Gisela in the mists. At least, that’s what she claims to be — but we couldn’t find a single sheep anywhere.",
+      "imageName": [
+        "visitors/webp/trader-textiles-1.webp"
+      ],
+      "introRepeat": [
+        "Your Highness, the shepherdess Gisela has returned with her textiles. Still no sheep in sight.",
+        "That mysterious shepherdess is back at the gates, offering more of her fine textiles.",
+        "Gisela the shepherdess awaits your audience, Your Highness. Her wool appears from nowhere, yet her textiles are exceptional.",
+        "The shepherdess from the mists has returned. Gisela claims her flock is just \"elsewhere\" this time too.",
+        "Your Highness, Gisela has emerged from the mists again with her cart of textiles. We continue to wonder where she keeps her alleged sheep."
+      ]
+    },
+    "trader-mad-forager-1": {
+      "name": "Marn",
+      "profession": "Hoarder",
+      "moneyDenarBase": 9600,
+      "trade": [
+        {
+          "priceMultiplier": 3.0,
+          "amountBase": 3,
+          "label": "Take hoarding lesson",
+          "type": "person-skill",
+          "maxBuy": 0,
+          "id": "skillForager",
+          "description": "Marn will teach you 1 level of foraging skill."
+        },
+        {
+          "maxBuy": 5000,
+          "amountBase": 0,
+          "type": "resource",
+          "id": "food",
+          "priceMultiplier": 0.4
+        },
+        {
+          "maxBuy": 5000,
+          "amountBase": 0,
+          "type": "resource",
+          "id": "coal",
+          "priceMultiplier": 0.4
+        },
+        {
+          "maxBuy": 100,
+          "amountBase": 0,
+          "type": "resource",
+          "id": "gold",
+          "priceMultiplier": 0.5
+        }
+      ],
+      "introFirst": "Your Highness, Marn, a madwoman has appeared at your castle gate. She was carrying a great deal of money, which — naturally — is why we saw fit to grant her the safety of your walls.",
+      "imageName": [
+        "visitors/webp/trader-mad-forager-1.webp"
+      ],
+      "introRepeat": [
+        "Your Highness, the unhinged Marn has returned, her pockets jingling with coins and her eyes wild.",
+        "The mad hoarder awaits your audience, clutching her purse and mumbling about precious resources.",
+        "Marn has appeared at our gates again, Your Highness, her wealth matched only by her madness.",
+        "Your Highness, that unstable woman Marn has returned, eager to trade coin for more things to hoard.",
+        "The crazed collector stands before your castle once more, offering to teach others her compulsive gathering skills."
+      ]
+    },
+    "trader-coal-1": {
+      "name": "Hecate",
+      "profession": "Warden",
+      "moneyDenarBase": 100,
+      "trade": [
+        {
+          "maxBuy": 0,
+          "amountBase": 500,
+          "type": "resource",
+          "id": "coal",
+          "priceMultiplier": 1.0
+        },
+        {
+          "maxBuy": 1000,
+          "amountBase": 0,
+          "type": "resource",
+          "id": "wood",
+          "priceMultiplier": 0.75
+        }
+      ],
+      "introFirst": "Your Highness, a woman in simple, clean clothes appeared near the charcoal pits. She calls herself Hecate, the Warden, though she looks no different than a common villager.",
+      "imageName": [
+        "visitors/webp/trader-coal-1.webp"
+      ],
+      "introRepeat": [
+        "Your Highness, the woman called Hecate has come again, humble in her dress but with a quiet strength in her eyes.",
+        "Hecate returns, dressed in plain homespun and spotless, offering aid without fanfare or demands.",
+        "The Warden appeared once more, a commoner by garb but carrying the weight of ember and ash in her gaze.",
+        "Your Highness, Hecate the Warden visits again, her simple, clean clothes and silent presence unsettling yet comforting.",
+        "The woman named Hecate stands at the gates again, humble in appearance, appreciated as the coal she guards."
+      ]
+    },
+    "trader-drifter-1": {
+      "name": "Havren",
+      "profession": "Drifter",
+      "moneyDenarBase": 480,
+      "trade": [
+        {
+          "maxBuy": 0,
+          "amountBase": 1,
+          "type": "building",
+          "id": "next",
+          "priceMultiplier": 1.0
+        },
+        {
+          "maxBuy": 0,
+          "amountBase": 1,
+          "type": "innovation",
+          "id": "next",
+          "priceMultiplier": 1.0
+        },
+        {
+          "maxBuy": 2000,
+          "amountBase": 100,
+          "type": "resource",
+          "id": "textiles",
+          "priceMultiplier": 0.2
+        },
+        {
+          "maxBuy": 1000,
+          "amountBase": 100,
+          "type": "resource",
+          "id": "travel-rations",
+          "priceMultiplier": 0.5
+        }
+      ],
+      "introFirst": "Your Highness, a most peculiar individual has appeared in our castle. We have no idea how he got in, nor do we know his name. He simply claims to have brought an offer.",
+      "imageName": [
+        "visitors/webp/trader-drifter-1.webp"
+      ],
+      "introRepeat": [
+        "Your Highness, the mysterious Havren has appeared again, offering new blueprints.",
+        "That enigmatic drifter has somehow entered our castle again. Havren awaits your audience.",
+        "Havren has returned, Your Highness, bearing strange knowledge that he claims will benefit us.",
+        "Your Highness, the drifter who calls himself Havren stands within our walls once more, uninvited yet present.",
+        "The bizarre stranger Havren has appeared again, offering mysterious plans for your consideration."
+      ]
+    },
+    "trader-shaman-1": {
+      "name": "Druven",
+      "profession": "Shaman",
+      "moneyDenarBase": 1200,
+      "trade": [
+        {
+          "priceMultiplier": 1.0,
+          "amountBase": 3,
+          "label": "Buy Talisman",
+          "type": "person-buff",
+          "maxBuy": 0,
+          "id": [
+            "shaman-buff-1",
+            "shaman-buff-2",
+            "shaman-buff-3",
+            "shaman-buff-4",
+            "shaman-buff-5",
+            "shaman-buff-6",
+            "shaman-buff-7",
+            "shaman-buff-8"
+          ],
+          "description": "Druven insists this <em>[BUFF]</em> is a mighty trinket, but we have no way to prove it."
+        },
+        {
+          "priceMultiplier": 1.0,
+          "amountBase": 1,
+          "label": "Occult Teaching",
+          "type": "person-buff",
+          "maxBuy": 0,
+          "id": [
+            "mist-apprehension-x",
+            "traveling-expertise-x"
+          ],
+          "description": "Druven offers to improve your <em>[BUFF]</em>, though it seems suspiciously simple."
+        },
+        {
+          "maxBuy": 10,
+          "amountBase": 0,
+          "type": "resource",
+          "id": "sun-crystal",
+          "priceMultiplier": 0.5
+        }
+      ],
+      "introFirst": "Your Highness, a strange man that goes by the name of Druven requests an audience. He claims to be a seller of mighty charms.",
+      "imageName": [
+        "visitors/webp/trader-shaman-1.webp"
+      ],
+      "introRepeat": [
+        "Your Highness, the enigmatic shaman Druven has returned to offer his mysterious charms and trinkets.",
+        "The strange man who calls himself Druven awaits your audience again, Your Highness. He claims to bring you mighty artifacts.",
+        "Druven the shaman has appeared at our gates once more, his eyes gleaming with unnatural knowledge, his backpack full of mysterious items.",
+        "Your Highness, that unsettling shaman has returned. Druven wishes to speak with you about matters arcane.",
+        "The shaman Druven stands at your threshold again, offering his peculiar items for your consideration."
+      ]
+    },
+    "visitor-1": {
+      "name": "Fenn",
+      "profession": "Thief",
+      "moneyDenarBase": 0,
+      "trade": [
+        {
+          "callbackIdentifiers": [
+            "SendJoinMsg"
+          ],
+          "priceMultiplier": 0.1,
+          "amountBase": 1,
+          "id": [
+            "male-visitor-1"
+          ],
+          "type": "person",
+          "label": "Take into your service",
+          "maxBuy": 0,
+          "options": {
+            "confirmRemovesVisitorPermanently": true
+          },
+          "description": "Fenn will become a member of your castle. He will require food and wages. Wages are very important to him."
+        },
+        {
+          "priceMultiplier": 0.0,
+          "amountBase": 1,
+          "id": "send-visitor-1-away",
+          "type": "unique-decision",
+          "label": "Banish",
+          "maxBuy": 0,
+          "options": {
+            "confirmRemovesVisitorPermanently": true
+          },
+          "description": "Fenn will leave and never return."
+        }
+      ],
+      "introFirst": "Your Highness, a poor man named Fenn has requested entry to your castle. He admits to having committed crimes in the past, but says he is reformed.",
+      "imageName": [
+        "visitors/webp/visitor-1.webp"
+      ],
+      "introRepeat": [
+        "Your Highness, a poor man named Fenn has requested entry to your castle. He admits to having committed crimes in the past, but says he is reformed."
+      ]
+    },
+    "trader-survivor-1": {
+      "name": "Joan",
+      "profession": "Stranger",
+      "moneyDenarBase": 0,
+      "trade": [
+        {
+          "priceMultiplier": 0.0,
+          "amountBase": 1,
+          "label": "Take in the survivor",
+          "type": "person",
+          "maxBuy": 0,
+          "id": "any",
+          "description": "<em>[NAME]</em> will join you. They will require food and wages."
+        },
+        {
+          "priceMultiplier": 0.0,
+          "amountBase": 1,
+          "options": {
+            "miscCost": 2000
+          },
+          "type": "person",
+          "label": "Take in the survivor",
+          "maxBuy": 0,
+          "id": "any",
+          "description": "Joan has also rescued <em>[NAME]</em>. She is thankful for your previous support."
+        },
+        {
+          "priceMultiplier": 0.0,
+          "amountBase": 1,
+          "options": {
+            "miscCost": 4000
+          },
+          "type": "person",
+          "label": "Take in the survivor",
+          "maxBuy": 0,
+          "id": "any",
+          "description": "Joan has also rescued <em>[NAME]</em>. She is thankful for your previous support."
+        },
+        {
+          "description": "Joan cannot pay for your resources. But if you support her, she might have an easier time rescuing more lost survivors.",
+          "type": "label",
+          "id": "label-1",
+          "label": ""
+        },
+        {
+          "callbackIdentifiers": [
+            "AddResourceBaseWorthChangeToMisc"
+          ],
+          "priceMultiplier": 0.0,
+          "amountBase": 0,
+          "type": "resource",
+          "maxBuy": 1000,
+          "id": "food"
+        },
+        {
+          "callbackIdentifiers": [
+            "AddResourceBaseWorthChangeToMisc"
+          ],
+          "priceMultiplier": 0.0,
+          "amountBase": 0,
+          "type": "resource",
+          "maxBuy": 200,
+          "id": "travel-rations"
+        },
+        {
+          "callbackIdentifiers": [
+            "AddResourceBaseWorthChangeToMisc"
+          ],
+          "priceMultiplier": 0.0,
+          "amountBase": 0,
+          "type": "resource",
+          "maxBuy": 100,
+          "id": "textiles"
+        }
+      ],
+      "introFirst": "Your Highness, a weary damsel by the name of Joan has arrived at your castle. She seeks shelter for a survivor she rescued from the mists and begs you for supplies — so she may venture out once more.",
+      "imageName": [
+        "visitors/webp/trader-survivor-1.webp"
+      ],
+      "introRepeat": [
+        "Your Highness, Joan has returned with another survivor rescued from the mists.",
+        "The tireless Joan awaits your audience, having found one more soul lost in the wilderness.",
+        "Joan has arrived at our gates again, Your Highness, exhausted but with another rescued survivor.",
+        "Your Highness, that brave woman Joan has returned from the mists with someone she saved.",
+        "Joan stands wearily at your threshold once more, having guided another lost soul to safety."
+      ]
+    },
+    "trader-peasant-1": {
+      "name": "Colette",
+      "profession": "Farmer",
+      "moneyDenarBase": 100,
+      "trade": [
+        {
+          "maxBuy": 0,
+          "amountBase": 500,
+          "type": "resource",
+          "id": "food",
+          "priceMultiplier": 1.0
+        },
+        {
+          "maxBuy": 250,
+          "amountBase": 0,
+          "type": "resource",
+          "id": "coal",
+          "priceMultiplier": 0.75
+        },
+        {
+          "maxBuy": 250,
+          "amountBase": 0,
+          "type": "resource",
+          "id": "wood",
+          "priceMultiplier": 0.75
+        },
+        {
+          "maxBuy": 500,
+          "amountBase": 0,
+          "type": "resource",
+          "id": "stone",
+          "priceMultiplier": 0.5
+        },
+        {
+          "maxBuy": 200,
+          "amountBase": 0,
+          "type": "resource",
+          "id": "tools",
+          "priceMultiplier": 0.75
+        }
+      ],
+      "introFirst": "Your Highness, a farmer from the village we assisted is visiting us. She offers to sell us affordable food in exchange for construction materials.",
+      "imageName": [
+        "visitors/webp/trader-peasant-1.webp"
+      ],
+      "introRepeat": [
+        "Your Highness, Colette from the neighboring village has returned with more food to trade.",
+        "The farmer from the village we helped is back, seeking to exchange food for building materials once more.",
+        "Colette has arrived with a fresh cart of provisions, hoping to trade for tools and materials as before.",
+        "Your Highness, the grateful farmer Colette is here again, offering the bounty of her fields in exchange for supplies.",
+        "That resourceful farmer from the neighboring village has returned. Colette still seeks construction materials for her food."
+      ]
+    },
+    "trader-hunter-1": {
+      "name": "Wulfram",
+      "profession": "Mist Hunter",
+      "moneyDenarBase": 480,
+      "trade": [
+        {
+          "maxBuy": 0,
+          "amountBase": 500,
+          "type": "resource",
+          "id": "food",
+          "priceMultiplier": 1.5
+        },
+        {
+          "maxBuy": 0,
+          "amountBase": 50,
+          "type": "resource",
+          "id": "textiles",
+          "priceMultiplier": 1.5
+        },
+        {
+          "maxBuy": 250,
+          "amountBase": 0,
+          "type": "resource",
+          "id": "wood",
+          "priceMultiplier": 0.5
+        },
+        {
+          "maxBuy": 100,
+          "amountBase": 0,
+          "type": "resource",
+          "id": "tools",
+          "priceMultiplier": 0.5
+        }
+      ],
+      "introFirst": "Your Highness, the hunter we met during our adventures has arrived. He goes by the name Wulfram and would like to trade food and furs with us.",
+      "imageName": [
+        "visitors/webp/trader-hunter-1.webp"
+      ],
+      "introRepeat": [
+        "Wulfram the hunter has returned, Your Highness. He brings fresh game and fine furs for trade.",
+        "Your Highness, Wulfram is here once more. He has pelts and provisions to offer, if you’re interested.",
+        "Wulfram approaches, laden with the spoils of the hunt. He wishes to speak with you, Your Highness.",
+        "The hunter Wulfram stands at our gates again, Your Highness. He hopes to barter his latest catch.",
+        "Wulfram has come back from the wilds, Your Highness. He seeks an audience to discuss trade."
+      ]
+    },
+    "trader-mercenary-1": {
+      "name": "Federico",
+      "profession": "Mercenary Captain",
+      "moneyDenarBase": 2400,
+      "trade": [
+        {
+          "priceMultiplier": 1.25,
+          "amountBase": 1,
+          "label": "Hire a mercenary",
+          "type": "person",
+          "maxBuy": 0,
+          "id": [
+            "male-38",
+            "male-46",
+            "male-48",
+            "male-49",
+            "male-50",
+            "male-51",
+            "male-52",
+            "male-53",
+            "male-54",
+            "male-70",
+            "male-99",
+            "female-4",
+            "female-13",
+            "female-14",
+            "female-15",
+            "female-16",
+            "female-17",
+            "female-18",
+            "female-26",
+            "female-27",
+            "female-28",
+            "female-29",
+            "female-42",
+            "female-88",
+            "female-89"
+          ],
+          "description": "<em>[NAME]</em> will join you. They will require wages and food."
+        },
+        {
+          "priceMultiplier": 1.25,
+          "amountBase": 1,
+          "label": "Hire a mercenary",
+          "type": "person",
+          "maxBuy": 0,
+          "id": [
+            "male-38",
+            "male-46",
+            "male-48",
+            "male-49",
+            "male-50",
+            "male-51",
+            "male-52",
+            "male-53",
+            "male-54",
+            "male-70",
+            "male-99",
+            "female-4",
+            "female-13",
+            "female-14",
+            "female-15",
+            "female-16",
+            "female-17",
+            "female-18",
+            "female-26",
+            "female-27",
+            "female-28",
+            "female-29",
+            "female-42",
+            "female-88",
+            "female-89"
+          ],
+          "description": "<em>[NAME]</em> will join you. They will require wages and food."
+        },
+        {
+          "maxBuy": 1000,
+          "amountBase": 0,
+          "type": "resource",
+          "id": "food",
+          "priceMultiplier": 0.4
+        },
+        {
+          "maxBuy": 1000,
+          "amountBase": 0,
+          "type": "resource",
+          "id": "travel-rations",
+          "priceMultiplier": 0.4
+        }
+      ],
+      "introFirst": "Your Highness, a lowborn who arrogates to himself the title of captain, is waiting for you. Federico is his name and he seems to be leading some sort of mercenary band.",
+      "imageName": [
+        "visitors/webp/trader-mercenary-1.webp"
+      ],
+      "introRepeat": [
+        "Your Highness, Federico and his band of sellswords have returned, seeking employment.",
+        "The self-styled mercenary captain Federico awaits your audience, offering his men’s services once more.",
+        "Federico has arrived with more fighters for hire, Your Highness. His band grows with each visit.",
+        "Your Highness, that lowborn captain and his mercenaries have returned, looking for work.",
+        "The mercenary Federico stands at your gates again, eager to sell you the loyalty of his armed followers."
+      ]
+    },
+    "visitor-2": {
+      "name": "Joan",
+      "profession": "Nobody cares. She is a hero.",
+      "moneyDenarBase": 0,
+      "trade": [
+        {
+          "callbackIdentifiers": [
+            "SendJoinMsg"
+          ],
+          "priceMultiplier": 0,
+          "amountBase": 1,
+          "id": [
+            "female-visitor-1"
+          ],
+          "type": "person",
+          "label": "Take into your service",
+          "maxBuy": 0,
+          "options": {
+            "confirmRemovesVisitorPermanently": true
+          },
+          "description": "Joan will become a member of your castle. She is a true savioress and will be loved by everyone."
+        },
+        {
+          "priceMultiplier": 0.0,
+          "amountBase": 1,
+          "id": "send-visitor-2-away",
+          "type": "unique-decision",
+          "label": "Send away",
+          "maxBuy": 0,
+          "options": {
+            "confirmRemovesVisitorPermanently": true
+          },
+          "description": "Joan will leave and never return."
+        }
+      ],
+      "introFirst": "Your Highness, Joan returned! It seems like she has found all the survivors in the proximity. She offers her services to help with your rebuilding efforts.",
+      "imageName": [
+        "visitors/webp/visitor-2.webp"
+      ],
+      "introRepeat": [
+        "Your Highness, Joan returned! It seems like she has found all the survivors in the proximity. She offers her services to help with your rebuilding efforts."
+      ]
+    },
+    "trader-slaver-1": {
+      "name": "Vorn",
+      "profession": "Slaver",
+      "moneyDenarBase": 5000,
+      "trade": [
+        {
+          "callbackIdentifiers": [
+            "TurnPersonIntoThrall",
+            "PurchasedSlave"
+          ],
+          "priceMultiplier": 1.0,
+          "amountBase": 1,
+          "label": "Purchase as thrall",
+          "type": "person",
+          "maxBuy": 0,
+          "id": "any",
+          "description": "[NAME] will work for free, but is not thrilled about it."
+        },
+        {
+          "callbackIdentifiers": [
+            "SoldSubjectIntoSlavery"
+          ],
+          "priceMultiplier": -0.75,
+          "amountBase": 0,
+          "label": "Sell into slavery",
+          "type": "person-remove",
+          "maxBuy": 3,
+          "id": "input-slot-1",
+          "description": "Swap your loyal subjects for a handful of gold. Surely, they’ll appreciate your grand vision for the realm! <br/><em>They will be gone forever.<br/>Subjects with a moral compass might find this alarming, too.</em>"
+        },
+        {
+          "maxBuy": 1000,
+          "amountBase": 0,
+          "type": "resource",
+          "id": "food",
+          "priceMultiplier": 0.4
+        },
+        {
+          "callbackIdentifiers": [
+            "TurnPersonIntoThrall",
+            "SendJoinMsg"
+          ],
+          "priceMultiplier": 0.0,
+          "amountBase": 1,
+          "id": [
+            "male-visitor-2"
+          ],
+          "type": "person",
+          "label": "Imprison Vorn",
+          "maxBuy": 0,
+          "options": {
+            "confirmRemovesVisitorPermanently": true
+          },
+          "description": "Imprison the slaver himself. He will no longer enslave others."
+        }
+      ],
+      "introFirst": "Your Highness, this man requested entry. The poor souls that accompany him refered to him as Vorn. He would not take no for an answer.",
+      "imageName": [
+        "visitors/webp/trader-slaver-1.webp"
+      ],
+      "introRepeat": [
+        "Your Highness, the slaver Vorn has returned with more unfortunate souls in chains.",
+        "That detestable man Vorn is at our gates again, with fresh captives seeking your audience.",
+        "Vorn and his chained followers have returned, Your Highness. He demanded entrance as before.",
+        "Your Highness, the slaver has appeared once more. Vorn’s scowl is as unpleasant as his trade.",
+        "The slaver Vorn awaits your judgment at the gates, new prisoners shuffling behind him in misery."
+      ]
+    },
+    "trader-ores-1": {
+      "name": "Ferris",
+      "profession": "Prospector",
+      "moneyDenarBase": 200,
+      "trade": [
+        {
+          "maxBuy": 0,
+          "amountBase": 100,
+          "type": "resource",
+          "id": "iron-ore",
+          "priceMultiplier": 1.0
+        },
+        {
+          "maxBuy": 0,
+          "amountBase": 50,
+          "type": "resource",
+          "id": "silver-ore",
+          "priceMultiplier": 1.0
+        },
+        {
+          "maxBuy": 0,
+          "amountBase": 25,
+          "type": "resource",
+          "id": "gold-ore",
+          "priceMultiplier": 1.0
+        },
+        {
+          "maxBuy": 2000,
+          "amountBase": 0,
+          "type": "resource",
+          "id": "tools",
+          "priceMultiplier": 0.75
+        }
+      ],
+      "introFirst": "Your Highness, a prospector with the name Ferris is awaiting you. He has been searching for us for many days and comes bearing precious metals to offer.",
+      "imageName": [
+        "visitors/webp/trader-ores-1.webp"
+      ],
+      "introRepeat": [
+        "Your Highness, Ferris the prospector has returned with more ore from his excavations.",
+        "The prospector Ferris awaits you at the gate with his cart full of stones and precious metals.",
+        "Ferris has emerged from the depths again, Your Highness. His packs are heavy with ores and minerals.",
+        "Your Highness, the prospector Ferris has returned, dust-covered but bearing valuable resources from the earth.",
+        "Ferris stands at your gates once more, his cart laden with the fruits of his mining expeditions."
+      ]
+    },
+    "trader-woodseeker-1": {
+      "name": "Cassius",
+      "profession": "Woodseeker",
+      "moneyDenarBase": 200,
+      "trade": [
+        {
+          "maxBuy": 0,
+          "amountBase": 500,
+          "type": "resource",
+          "id": "wood",
+          "priceMultiplier": 1.0
+        },
+        {
+          "maxBuy": 250,
+          "amountBase": 0,
+          "type": "resource",
+          "id": "food",
+          "priceMultiplier": 0.75
+        },
+        {
+          "maxBuy": 250,
+          "amountBase": 0,
+          "type": "resource",
+          "id": "travel-rations",
+          "priceMultiplier": 0.75
+        },
+        {
+          "maxBuy": 100,
+          "amountBase": 0,
+          "type": "resource",
+          "id": "tools",
+          "priceMultiplier": 0.75
+        }
+      ],
+      "introFirst": "Your Highness, A woodseeker named Cassius is waiting for you. He says his men are scouring the countryside for deadwood and snag trees — and he’s willing to trade their haul for a bite to eat.",
+      "imageName": [
+        "visitors/webp/trader-woodseeker-1.webp"
+      ],
+      "introRepeat": [
+        "Your Highness, Cassius and his woodseekers have returned with more timber to trade.",
+        "The woodseeker Cassius awaits your audience. His men have gathered more deadwood from the countryside.",
+        "Cassius has arrived with fresh timber, Your Highness. His stomach growls as loudly as his cart wheels.",
+        "Your Highness, the woodseeker and his band have returned, their carts heavy with lumber and their bellies empty.",
+        "Cassius stands at your gates again, offering the deadwood his men have salvaged in exchange for provisions."
+      ]
+    },
+    "visitor-3": {
+      "name": "Sorsaj",
+      "profession": "Bailiff",
+      "moneyDenarBase": 5,
+      "trade": [
+        {
+          "callbackIdentifiers": [
+            "SendJoinMsg"
+          ],
+          "priceMultiplier": 0,
+          "amountBase": 1,
+          "id": [
+            "male-visitor-3"
+          ],
+          "type": "person",
+          "label": "Take into your service",
+          "maxBuy": 0,
+          "options": {
+            "confirmRemovesVisitorPermanently": true
+          },
+          "description": "Sorsaj will become a member of your castle. He does not ask for any wage, but looks a bit suspicious."
+        },
+        {
+          "priceMultiplier": 0.0,
+          "amountBase": 1,
+          "id": "send-visitor-3-away",
+          "type": "unique-decision",
+          "label": "Send away",
+          "maxBuy": 0,
+          "options": {
+            "confirmRemovesVisitorPermanently": true
+          },
+          "description": "Sorsaj will leave and never return."
+        }
+      ],
+      "introFirst": "Your Highness, a weary traveler with only a fistful of coins approaches the gates. He introduces himself as Sorsaj, a bailiff who became lost in the mists. He offers his unique skills in service to your realm for free. Mighty suspicious.",
+      "imageName": [
+        "visitors/webp/visitor-3.webp"
+      ],
+      "introRepeat": [
+        "Your Highness, Sorsaj the bailiff has returned, still seeking purpose after his ordeal in the mists. He once again offers his services to help manage your domain."
+      ]
+    }
+  }
+}
