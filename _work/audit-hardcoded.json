@@ -1,0 +1,4468 @@
+[
+ {
+  "file": "adventure-calculate-rewards",
+  "line": 220,
+  "text": "Unknown reward type in adventure",
+  "tier": "LOW",
+  "context": "console.log(\"Unknown reward type in adventure \" + (adventureId ?? 'unknown'));"
+ },
+ {
+  "file": "adventure-calculate-rewards",
+  "line": 283,
+  "text": "Base",
+  "tier": "LOW",
+  "context": "return Persons[personId][skillName + 'Base'] < PersonSkillMax &&"
+ },
+ {
+  "file": "adventure-calculate-rewards",
+  "line": 351,
+  "text": "Tried to provide random building reward, but couldn't find a viable one.",
+  "tier": "LOW",
+  "context": "console.log(\"Tried to provide random building reward, but couldn't find a viable one.\");"
+ },
+ {
+  "file": "adventure-calculate-rewards",
+  "line": 382,
+  "text": "Tried to provide random person reward, but couldn't find a viable one.",
+  "tier": "LOW",
+  "context": "console.log(\"Tried to provide random person reward, but couldn't find a viable one.\");"
+ },
+ {
+  "file": "adventure-calculate-rewards",
+  "line": 389,
+  "text": "Tried to provide a specific person reward, but couldn't find a viable one.",
+  "tier": "LOW",
+  "context": "console.log(\"Tried to provide a specific person reward, but couldn't find a viable one.\");"
+ },
+ {
+  "file": "adventure-extra-long",
+  "line": 110,
+  "text": "Lady",
+  "tier": "LOW",
+  "context": ": (Persons['ruler-0'].profession === 'Lady' ? ' ' + t('ui.general.queen') : '');"
+ },
+ {
+  "file": "adventure-extra-rations",
+  "line": 201,
+  "text": "Lady",
+  "tier": "LOW",
+  "context": ": (Persons['ruler-0'].profession === 'Lady' ? ' ' + t('ui.general.queen') : '');"
+ },
+ {
+  "file": "adventure-outcome-state",
+  "line": 50,
+  "text": "Mission report without an adventure id. The outcome is not created, because it would not b",
+  "tier": "LOW",
+  "context": "console.error('Mission report without an adventure id. The outcome is not created, because"
+ },
+ {
+  "file": "adventure-outcome-state",
+  "line": 120,
+  "text": "Claiming the adventure report failed; the rewards were only partly granted.",
+  "tier": "MEDIUM",
+  "context": "console.error('Claiming the adventure report failed; the rewards were only partly granted."
+ },
+ {
+  "file": "adventure-outcome-state",
+  "line": 135,
+  "text": "Discarding an adventure whose report could not be produced.",
+  "tier": "LOW",
+  "context": "console.error('Discarding an adventure whose report could not be produced.', adventureId);"
+ },
+ {
+  "file": "adventure-outcome-state",
+  "line": 235,
+  "text": "[NAME]",
+  "tier": "LOW",
+  "context": "personFoundText = personFoundText.replaceAll('[NAME]', PrefabPersons[foundPersonLastId].na"
+ },
+ {
+  "file": "adventure-outcome-state",
+  "line": 236,
+  "text": "[PROFESSION]",
+  "tier": "LOW",
+  "context": "personFoundText = personFoundText.replaceAll('[PROFESSION]', PrefabPersons[foundPersonLast"
+ },
+ {
+  "file": "adventure-outcome-state",
+  "line": 342,
+  "text": "Queueing the report of a finished adventure failed; it has no notification and can still b",
+  "tier": "LOW",
+  "context": "console.error('Queueing the report of a finished adventure failed; it has no notification "
+ },
+ {
+  "file": "adventure-outcome-state",
+  "line": 476,
+  "text": "Unknown winCount situation.",
+  "tier": "LOW",
+  "context": "console.log('Unknown winCount situation.');"
+ },
+ {
+  "file": "adventure-system",
+  "line": 58,
+  "text": "Tried to stage an adventure that is not available:",
+  "tier": "LOW",
+  "context": "console.error('Tried to stage an adventure that is not available:', adventureId);"
+ },
+ {
+  "file": "adventure-system",
+  "line": 62,
+  "text": "Tried to stage an adventure that is not unstaged:",
+  "tier": "LOW",
+  "context": "console.error('Tried to stage an adventure that is not unstaged:', adventureId);"
+ },
+ {
+  "file": "adventure-system",
+  "line": 128,
+  "text": "This should never happen. Please report it: Adventure starting was requested for an unstag",
+  "tier": "LOW",
+  "context": "console.error('This should never happen. Please report it: Adventure starting was requeste"
+ },
+ {
+  "file": "adventure-system",
+  "line": 135,
+  "text": "This should never happen. Please report it: Adventure start was requested for an already s",
+  "tier": "LOW",
+  "context": "console.error('This should never happen. Please report it: Adventure start was requested f"
+ },
+ {
+  "file": "adventure-system",
+  "line": 138,
+  "text": "This should never happen. Please report it: Adventure start was requested for an already c",
+  "tier": "LOW",
+  "context": "console.error('This should never happen. Please report it: Adventure start was requested f"
+ },
+ {
+  "file": "adventure-system",
+  "line": 141,
+  "text": "Unknown adventure state",
+  "tier": "LOW",
+  "context": "console.error('Unknown adventure state');"
+ },
+ {
+  "file": "adventure-system",
+  "line": 154,
+  "text": "This should never happen. Please report it: Adventure was aborted while still unstaged.",
+  "tier": "LOW",
+  "context": "console.error('This should never happen. Please report it: Adventure was aborted while sti"
+ },
+ {
+  "file": "adventure-system",
+  "line": 163,
+  "text": "This should never happen. Please report it: Tried to abort adventure that was already comp",
+  "tier": "LOW",
+  "context": "console.error('This should never happen. Please report it: Tried to abort adventure that w"
+ },
+ {
+  "file": "adventure-system",
+  "line": 166,
+  "text": "Unknown adventure state",
+  "tier": "LOW",
+  "context": "console.error('Unknown adventure state');"
+ },
+ {
+  "file": "adventure-system",
+  "line": 582,
+  "text": "Preparing the adventure report failed.",
+  "tier": "LOW",
+  "context": "console.error('Preparing the adventure report failed.', error);"
+ },
+ {
+  "file": "adventure-system",
+  "line": 598,
+  "text": "Array cannot be empty",
+  "tier": "MEDIUM",
+  "context": "throw new Error(\"Array cannot be empty\");"
+ },
+ {
+  "file": "atlas-lookup",
+  "line": 31,
+  "text": "Failed to load atlas index:",
+  "tier": "LOW",
+  "context": "console.warn('Failed to load atlas index:', error);"
+ },
+ {
+  "file": "atlas-lookup",
+  "line": 88,
+  "text": "Atlas index not loaded. Call loadAtlasMap() first.",
+  "tier": "LOW",
+  "context": "console.warn('Atlas index not loaded. Call loadAtlasMap() first.');"
+ },
+ {
+  "file": "bonus-system",
+  "line": 41,
+  "text": "A bonus   needs a non-empty id.",
+  "tier": "LOW",
+  "context": "throw new TypeError(`A bonus ${kind} needs a non-empty id.`);"
+ },
+ {
+  "file": "bonus-system",
+  "line": 43,
+  "text": "Duplicate bonus   id:",
+  "tier": "LOW",
+  "context": "throw new Error(`Duplicate bonus ${kind} id: ${id}`);"
+ },
+ {
+  "file": "bonus-system",
+  "line": 50,
+  "text": "Bonus target   needs base, read and write functions.",
+  "tier": "LOW",
+  "context": "throw new TypeError(`Bonus target ${definition.id} needs base, read and write functions.`)"
+ },
+ {
+  "file": "bonus-system",
+  "line": 52,
+  "text": "Bonus target   has an unknown scope.",
+  "tier": "LOW",
+  "context": "throw new TypeError(`Bonus target ${definition.id} has an unknown scope.`);"
+ },
+ {
+  "file": "bonus-system",
+  "line": 64,
+  "text": "Bonus   references unknown target",
+  "tier": "LOW",
+  "context": "throw new Error(`Bonus ${definition.id} references unknown target ${definition.target}`);"
+ },
+ {
+  "file": "bonus-system",
+  "line": 66,
+  "text": "Bonus   needs an apply function.",
+  "tier": "LOW",
+  "context": "throw new TypeError(`Bonus ${definition.id} needs an apply function.`);"
+ },
+ {
+  "file": "bonus-system",
+  "line": 77,
+  "text": "Bonus provider   references unknown target",
+  "tier": "LOW",
+  "context": "throw new Error(`Bonus provider ${definition.id} references unknown target ${definition.ta"
+ },
+ {
+  "file": "bonus-system",
+  "line": 79,
+  "text": "Bonus provider   needs a getBonuses function.",
+  "tier": "LOW",
+  "context": "throw new TypeError(`Bonus provider ${definition.id} needs a getBonuses function.`);"
+ },
+ {
+  "file": "bonus-system",
+  "line": 89,
+  "text": "Cannot override unknown bonus target",
+  "tier": "LOW",
+  "context": "throw new Error(`Cannot override unknown bonus target ${targetId}`);"
+ },
+ {
+  "file": "build-tools",
+  "line": 38,
+  "text": "[data-build-tool]",
+  "tier": "LOW",
+  "context": "document.querySelectorAll('[data-build-tool]').forEach(button => {"
+ },
+ {
+  "file": "build-tools",
+  "line": 78,
+  "text": "reachable-reclaim-value demolish-reclaim-value",
+  "tier": "LOW",
+  "context": "reclaimValue.className = 'reachable-reclaim-value demolish-reclaim-value';"
+ },
+ {
+  "file": "build-tools",
+  "line": 88,
+  "text": "[data-build-tool]",
+  "tier": "LOW",
+  "context": "const button = event.target.closest('[data-build-tool]');"
+ },
+ {
+  "file": "build-tools",
+  "line": 115,
+  "text": "Shift",
+  "tier": "LOW",
+  "context": "if (activeBuildTool && event.key === 'Shift') {"
+ },
+ {
+  "file": "build-tools",
+  "line": 121,
+  "text": "Escape",
+  "tier": "LOW",
+  "context": "if (activeBuildTool && event.key === 'Escape')"
+ },
+ {
+  "file": "building-construction-system",
+  "line": 71,
+  "text": "trying to place a building with unknown width/height.",
+  "tier": "LOW",
+  "context": "console.error(\"trying to place a building with unknown width/height.\");"
+ },
+ {
+  "file": "building-person-slot-renderer",
+  "line": 7,
+  "text": "person-slot-group person-slot-group--building person-slot-group__tokens",
+  "tier": "LOW",
+  "context": "tokenLayer.className = 'person-slot-group person-slot-group--building person-slot-group__t"
+ },
+ {
+  "file": "building-rules-grid",
+  "line": 46,
+  "text": "Trying to set building with invalid dimensions. Only dimensions of 1, 2 or 3 are currently",
+  "tier": "LOW",
+  "context": "console.error(\"Trying to set building with invalid dimensions. Only dimensions of 1, 2 or "
+ },
+ {
+  "file": "building-rules-grid",
+  "line": 252,
+  "text": "Trying to set building with dimensions other than 1, 2 or 3.",
+  "tier": "LOW",
+  "context": "console.error(\"Trying to set building with dimensions other than 1, 2 or 3.\");"
+ },
+ {
+  "file": "building-rules-grid",
+  "line": 289,
+  "text": "Trying to set building with dimensions other than 1, 2 or 3.",
+  "tier": "LOW",
+  "context": "console.error(\"Trying to set building with dimensions other than 1, 2 or 3.\");"
+ },
+ {
+  "file": "building-special-production",
+  "line": 29,
+  "text": "Building Element not found - this is weird.",
+  "tier": "LOW",
+  "context": "console.warn('Building Element not found - this is weird.');"
+ },
+ {
+  "file": "building-special-production",
+  "line": 225,
+  "text": "Tried to update status description for building without element.",
+  "tier": "LOW",
+  "context": "console.warn('Tried to update status description for building without element.', building)"
+ },
+ {
+  "file": "building-special-production",
+  "line": 302,
+  "text": "li>a",
+  "tier": "LOW",
+  "context": "const selectionDropdownOptions = selectionDropdown.querySelectorAll('li>a');"
+ },
+ {
+  "file": "building-special-school",
+  "line": 32,
+  "text": "Base",
+  "tier": "LOW",
+  "context": "const skillLevelStudent = Persons[schoolBuilding.assignedWorkers[slot]][skill + 'Base'];"
+ },
+ {
+  "file": "building-special-school",
+  "line": 107,
+  "text": "Base",
+  "tier": "LOW",
+  "context": "let studentSkill = Persons[studentKey][building.special.school.subject + 'Base'] || 0;"
+ },
+ {
+  "file": "building-special-school",
+  "line": 155,
+  "text": "Base",
+  "tier": "LOW",
+  "context": "const skillLevelStudentBase = Persons[building.assignedWorkers[i]][skill + 'Base'];"
+ },
+ {
+  "file": "building-special-school",
+  "line": 169,
+  "text": "Base",
+  "tier": "LOW",
+  "context": "const skillLevelStudentBase = Persons[building.assignedWorkers[i]][skill + 'Base'];"
+ },
+ {
+  "file": "building-special-teacher-skill-gain",
+  "line": 11,
+  "text": "Base",
+  "tier": "LOW",
+  "context": "const teacherSkillBase = Persons[teacherId][subject + 'Base'] ?? 0;"
+ },
+ {
+  "file": "building-special-visitors-hall",
+  "line": 24,
+  "text": "Talk to",
+  "tier": "HIGH",
+  "context": "buttonSpan.innerText = 'Talk to ' + CurrentVisitor.name;"
+ },
+ {
+  "file": "camera",
+  "line": 136,
+  "text": "translate3d( px,  px, 0) scale( )",
+  "tier": "LOW",
+  "context": "`translate3d(${-cameraX * cameraZoom}px, ${-cameraY * cameraZoom}px, 0) scale(${cameraZoom"
+ },
+ {
+  "file": "countdown",
+  "line": 23,
+  "text": "linear-gradient(90deg,",
+  "tier": "LOW",
+  "context": "timer.style.backgroundImage = 'linear-gradient(90deg,' + backColor + ' 50%,transparent 50%"
+ },
+ {
+  "file": "countdown",
+  "line": 26,
+  "text": "linear-gradient(",
+  "tier": "LOW",
+  "context": "timer.style.backgroundImage = 'linear-gradient(' + nextdeg + ',' + barColor + ' 49.5%,tran"
+ },
+ {
+  "file": "cursor-enrichment-providers",
+  "line": 295,
+  "text": "Base",
+  "tier": "LOW",
+  "context": "const baseKey = skillKey + 'Base';"
+ },
+ {
+  "file": "cursor-enrichment-providers",
+  "line": 473,
+  "text": "']/g, character => ({",
+  "tier": "LOW",
+  "context": "return String(value ?? '').replace(/[&<>\"']/g, character => ({"
+ },
+ {
+  "file": "cursor-enrichment",
+  "line": 26,
+  "text": "Invalid cursor enrichment provider:",
+  "tier": "MEDIUM",
+  "context": "console.error('Invalid cursor enrichment provider:', provider);"
+ },
+ {
+  "file": "cursor-enrichment",
+  "line": 60,
+  "text": "Cursor enrichment context key \" \" failed:",
+  "tier": "LOW",
+  "context": "console.error(`Cursor enrichment context key \"${provider.id}\" failed:`, error);"
+ },
+ {
+  "file": "cursor-enrichment",
+  "line": 100,
+  "text": "Cursor enrichment provider \" \" failed:",
+  "tier": "LOW",
+  "context": "console.error(`Cursor enrichment provider \"${provider.id}\" failed:`, error);"
+ },
+ {
+  "file": "dom-animation",
+  "line": 4,
+  "text": "translate( px,  px)",
+  "tier": "LOW",
+  "context": "{ transform: `translate(${startX}px, ${startY}px)` },"
+ },
+ {
+  "file": "dom-animation",
+  "line": 5,
+  "text": "translate( px,  px)",
+  "tier": "LOW",
+  "context": "{ transform: `translate(${endX}px, ${endY}px)` }"
+ },
+ {
+  "file": "dom-visual-effect-claim-resource-animation",
+  "line": 48,
+  "text": "translate(-10000px, -10000px)",
+  "tier": "LOW",
+  "context": "newDiv.style.transform = 'translate(-10000px, -10000px)';"
+ },
+ {
+  "file": "dom-visual-effects",
+  "line": 99,
+  "text": "hue-rotate( deg)",
+  "tier": "LOW",
+  "context": "effect.style.filter = `hue-rotate(${Math.random() * 90 - 45}deg)`;"
+ },
+ {
+  "file": "dynamic-document-title",
+  "line": 1,
+  "text": "Castle Digger",
+  "tier": "HIGH",
+  "context": "const title = 'Castle Digger';"
+ },
+ {
+  "file": "fog-of-war",
+  "line": 35,
+  "text": ":root",
+  "tier": "LOW",
+  "context": "let r = document.querySelector(':root');"
+ },
+ {
+  "file": "game-start",
+  "line": 58,
+  "text": "Area of loaded game is smaller than default. Populating new area starting at depth",
+  "tier": "LOW",
+  "context": "console.log('Area of loaded game is smaller than default. Populating new area starting at "
+ },
+ {
+  "file": "game-start",
+  "line": 69,
+  "text": "Timer",
+  "tier": "LOW",
+  "context": "setState('Timer', setInterval(scheduleTickEvents, 1000));"
+ },
+ {
+  "file": "game-start",
+  "line": 110,
+  "text": ":root",
+  "tier": "LOW",
+  "context": "let r = document.querySelector(':root');"
+ },
+ {
+  "file": "grid-building",
+  "line": 161,
+  "text": "@building",
+  "tier": "LOW",
+  "context": "Buildings[coords].Element.dataset.tooltipKeys = '@building';"
+ },
+ {
+  "file": "grid-populate-tiles",
+  "line": 130,
+  "text": "Could not find enough space when trying to place",
+  "tier": "LOW",
+  "context": "console.warn('Could not find enough space when trying to place ' + prefabId + ' at a fixed"
+ },
+ {
+  "file": "grid-populate-tiles",
+  "line": 148,
+  "text": "Game area size changed. Populating new area starting at depth",
+  "tier": "LOW",
+  "context": "console.log('Game area size changed. Populating new area starting at depth ' + event.detai"
+ },
+ {
+  "file": "grid",
+  "line": 150,
+  "text": "[data-action]",
+  "tier": "LOW",
+  "context": "const element = event.target.closest('[data-action]');"
+ },
+ {
+  "file": "grid",
+  "line": 154,
+  "text": "button, summary, a, input, select, textarea, .person-assignment-token",
+  "tier": "LOW",
+  "context": "const interactive = event.target.closest('button, summary, a, input, select, textarea, .pe"
+ },
+ {
+  "file": "grid",
+  "line": 199,
+  "text": "[data-prefab-id]",
+  "tier": "LOW",
+  "context": "const closestPrefab = buildingElement.closest('[data-prefab-id]');"
+ },
+ {
+  "file": "i18n",
+  "line": 261,
+  "text": "i18n: locale \"",
+  "tier": "LOW",
+  "context": "}"
+ },
+ {
+  "file": "i18n",
+  "line": 344,
+  "text": "[data-tooltip-key]",
+  "tier": "LOW",
+  "context": "});"
+ },
+ {
+  "file": "innovations-system",
+  "line": 42,
+  "text": ": :addition",
+  "tier": "LOW",
+  "context": "id: `${innovationId}:${property}:addition`,"
+ },
+ {
+  "file": "innovations-system",
+  "line": 50,
+  "text": ": :multiplier",
+  "tier": "LOW",
+  "context": "id: `${innovationId}:${property}:multiplier`,"
+ },
+ {
+  "file": "innovations-system",
+  "line": 75,
+  "text": ": :addition",
+  "tier": "LOW",
+  "context": "id: `${innovationId}:${property}:addition`,"
+ },
+ {
+  "file": "innovations-system",
+  "line": 83,
+  "text": ": :multiplier",
+  "tier": "LOW",
+  "context": "id: `${innovationId}:${property}:multiplier`,"
+ },
+ {
+  "file": "innovations-system",
+  "line": 245,
+  "text": "Innovation [",
+  "tier": "LOW",
+  "context": "console.warn('Innovation [' + innovationId + '] targets [' + name + '], which is not a gam"
+ },
+ {
+  "file": "innovations-system",
+  "line": 257,
+  "text": "The save file contains an innovation called [",
+  "tier": "LOW",
+  "context": "console.log(\"The save file contains an innovation called [\" + oldInnovation + \"] that does"
+ },
+ {
+  "file": "innovations-system",
+  "line": 263,
+  "text": "Could not reward any new and useful innovation.",
+  "tier": "LOW",
+  "context": "console.log('Could not reward any new and useful innovation.');"
+ },
+ {
+  "file": "innovations-system",
+  "line": 357,
+  "text": "Innovation   tried to add new special but has no properties for that special defined",
+  "tier": "LOW",
+  "context": "console.error(`Innovation ${innovation.name} tried to add new special but has no propertie"
+ },
+ {
+  "file": "innovations-system",
+  "line": 367,
+  "text": "Innovation   has a special without a name",
+  "tier": "LOW",
+  "context": "console.error(`Innovation ${innovation.name} has a special without a name`);"
+ },
+ {
+  "file": "innovations-system",
+  "line": 422,
+  "text": "Innovation   tried to add recipes but has none defined",
+  "tier": "LOW",
+  "context": "console.error(`Innovation ${innovation.name} tried to add recipes but has none defined`);"
+ },
+ {
+  "file": "input-device",
+  "line": 8,
+  "text": "(pointer: coarse) and (hover: none)",
+  "tier": "LOW",
+  "context": "let touchDetected = window.matchMedia('(pointer: coarse) and (hover: none)').matches;"
+ },
+ {
+  "file": "input-drag-and-drop",
+  "line": 48,
+  "text": "translate( px,  px)",
+  "tier": "LOW",
+  "context": "? `translate(${x}px, ${y}px)`"
+ },
+ {
+  "file": "input-drag-and-drop",
+  "line": 49,
+  "text": "translate( px,  px) scale( )",
+  "tier": "LOW",
+  "context": ": `translate(${x}px, ${y}px) scale(${dragScale})`;"
+ },
+ {
+  "file": "input-drag-and-drop",
+  "line": 181,
+  "text": "[data-drop-zone-id]",
+  "tier": "LOW",
+  "context": "const validDropZone = event.target?.closest('[data-drop-zone-id]');"
+ },
+ {
+  "file": "input-hints",
+  "line": 12,
+  "text": "Ctrl",
+  "tier": "LOW",
+  "context": ": {Mod: 'Ctrl', Shift: 'Shift', Alt: 'Alt', Enter: 'Enter', Escape: 'Escape', Tab: 'Tab', "
+ },
+ {
+  "file": "input-hints",
+  "line": 29,
+  "text": "Tab",
+  "tier": "LOW",
+  "context": "keys: ['H', 'Tab'],"
+ },
+ {
+  "file": "input-hints",
+  "line": 66,
+  "text": "Mod",
+  "tier": "LOW",
+  "context": "keys: ['Mod', 'Left click'],"
+ },
+ {
+  "file": "input-hints",
+  "line": 71,
+  "text": "Mod",
+  "tier": "LOW",
+  "context": "keys: ['Mod', 'Left click'],"
+ },
+ {
+  "file": "input-hints",
+  "line": 75,
+  "text": "Enter",
+  "tier": "LOW",
+  "context": "keys: ['Enter'],"
+ },
+ {
+  "file": "input-hints",
+  "line": 80,
+  "text": "Escape",
+  "tier": "LOW",
+  "context": "keys: ['Escape'],"
+ },
+ {
+  "file": "input-hints",
+  "line": 95,
+  "text": "Shift",
+  "tier": "LOW",
+  "context": "keys: ['Shift', 'Left click'],"
+ },
+ {
+  "file": "input-hints",
+  "line": 101,
+  "text": "Mod",
+  "tier": "LOW",
+  "context": "keys: ['Mod'],"
+ },
+ {
+  "file": "input-hints",
+  "line": 106,
+  "text": "Mod",
+  "tier": "LOW",
+  "context": "keys: ['Mod', '0'],"
+ },
+ {
+  "file": "input-hints",
+  "line": 123,
+  "text": "']/g, character => ({",
+  "tier": "LOW",
+  "context": "return String(value).replace(/[&<>\"']/g, character => ({"
+ },
+ {
+  "file": "input-inventory-placement",
+  "line": 70,
+  "text": "Unknown prefabId received when defining dragover behaviour for",
+  "tier": "LOW",
+  "context": "console.warn(\"Unknown prefabId received when defining dragover behaviour for \" + draggingP"
+ },
+ {
+  "file": "input-person-assignment",
+  "line": 59,
+  "text": "button, summary, a, input, select, textarea, .person-assignment-token",
+  "tier": "LOW",
+  "context": "if (!buildingElement || event.target.closest('button, summary, a, input, select, textarea,"
+ },
+ {
+  "file": "input-person-assignment",
+  "line": 88,
+  "text": "button, summary, a, input, select, textarea, .person-assignment-token",
+  "tier": "LOW",
+  "context": "if (event.target.closest('button, summary, a, input, select, textarea, .person-assignment-"
+ },
+ {
+  "file": "input-prevent-default",
+  "line": 2,
+  "text": "Enter",
+  "tier": "LOW",
+  "context": "if (event.key === 'Enter') {"
+ },
+ {
+  "file": "interactables",
+  "line": 259,
+  "text": "url(\" \")",
+  "tier": "LOW",
+  "context": "sprite.style.backgroundImage = `url(\"${type.sheet.src}\")`;"
+ },
+ {
+  "file": "interactables",
+  "line": 261,
+  "text": "px  px",
+  "tier": "LOW",
+  "context": "`${type.sheet.columns * size}px ${type.sheet.rows * size}px`;"
+ },
+ {
+  "file": "interactables",
+  "line": 381,
+  "text": "px  px",
+  "tier": "LOW",
+  "context": "`${-frame * size}px ${-item.type.row * size}px`;"
+ },
+ {
+  "file": "interactables",
+  "line": 402,
+  "text": "scaleX(-1)",
+  "tier": "LOW",
+  "context": "item.sprite.style.transform = 'scaleX(-1)';"
+ },
+ {
+  "file": "interactables",
+  "line": 432,
+  "text": "rotate( rad) scaleX( )",
+  "tier": "LOW",
+  "context": "item.sprite.style.transform = `rotate(${angle}rad) scaleX(${item.direction})`;"
+ },
+ {
+  "file": "interactables",
+  "line": 454,
+  "text": "translate3d( px,  px, 0)",
+  "tier": "LOW",
+  "context": "item.element.style.transform = `translate3d(${item.x}px, ${item.y}px, 0)`;"
+ },
+ {
+  "file": "inventory",
+  "line": 16,
+  "text": "Tried to add non-existing building with the id",
+  "tier": "LOW",
+  "context": "console.log(\"Tried to add non-existing building with the id \" + prefabId);"
+ },
+ {
+  "file": "inventory",
+  "line": 22,
+  "text": "Tried to add a unique building that was already unlocked.",
+  "tier": "LOW",
+  "context": "console.log(\"Tried to add a unique building that was already unlocked.\");"
+ },
+ {
+  "file": "inventory",
+  "line": 92,
+  "text": "@building @cost",
+  "tier": "LOW",
+  "context": "newItemDOM.dataset.tooltipKeys = '@building @cost';"
+ },
+ {
+  "file": "message-random-construction-reward",
+  "line": 35,
+  "text": "message-person-portrait image",
+  "tier": "LOW",
+  "context": "const personImg = createImage(person.imageName, \"message-person-portrait image\", '', {bgCo"
+ },
+ {
+  "file": "message-random-digging-reward",
+  "line": 56,
+  "text": "message-person-portrait image",
+  "tier": "LOW",
+  "context": "const personImg = createImage(person.imageName, \"message-person-portrait image\", '', {bgCo"
+ },
+ {
+  "file": "message-ruins-claimed",
+  "line": 57,
+  "text": "\"`, {bgColor: person.bgColor})}  )}",
+  "tier": "HIGH",
+  "context": "text += `<div class=\"rewards-adventurers\"><figure class=\"person-ui-token\" data-tooltip-key"
+ },
+ {
+  "file": "message-ruins-claimed",
+  "line": 69,
+  "text": "Could not reward any new and useful innovation.",
+  "tier": "LOW",
+  "context": "console.log('Could not reward any new and useful innovation.');"
+ },
+ {
+  "file": "message-system",
+  "line": 28,
+  "text": "Container element with id ' ' not found",
+  "tier": "LOW",
+  "context": "throw new Error(`Container element with id '${this.containerId}' not found`);"
+ },
+ {
+  "file": "message-system",
+  "line": 35,
+  "text": "MessageQueue initialization failed:",
+  "tier": "MEDIUM",
+  "context": "console.error('MessageQueue initialization failed:', error);"
+ },
+ {
+  "file": "message-system",
+  "line": 42,
+  "text": "Message heading is required",
+  "tier": "MEDIUM",
+  "context": "throw new Error('Message heading is required');"
+ },
+ {
+  "file": "message-system",
+  "line": 50,
+  "text": "Tried to add a message, that already exists with the exact same content. There is no valid",
+  "tier": "LOW",
+  "context": "console.log('Tried to add a message, that already exists with the exact same content. Ther"
+ },
+ {
+  "file": "message-system",
+  "line": 86,
+  "text": "Failed to add message:",
+  "tier": "LOW",
+  "context": "console.error('Failed to add message:', error);"
+ },
+ {
+  "file": "message-system",
+  "line": 94,
+  "text": "message unread",
+  "tier": "LOW",
+  "context": "messageElement.className = message.initiallyRead ? 'message' : 'message unread';"
+ },
+ {
+  "file": "message-system",
+  "line": 126,
+  "text": "Failed to render message:",
+  "tier": "LOW",
+  "context": "console.error('Failed to render message:', error);"
+ },
+ {
+  "file": "message-system",
+  "line": 145,
+  "text": "message unread",
+  "tier": "LOW",
+  "context": "claimAllRewardsBtn.className = 'message unread';"
+ },
+ {
+  "file": "message-system",
+  "line": 189,
+  "text": "Popup for message   is already open",
+  "tier": "LOW",
+  "context": "console.log(`Popup for message ${message.id} is already open`);"
+ },
+ {
+  "file": "message-system",
+  "line": 195,
+  "text": "Failed to show message:",
+  "tier": "LOW",
+  "context": "console.error('Failed to show message:', error);"
+ },
+ {
+  "file": "message-tips",
+  "line": 20,
+  "text": "Mod",
+  "tier": "LOW",
+  "context": "MessageQueue.addMessage(t('message.tips.heading.didYouKnow'), t('message.tips.camera.body'"
+ },
+ {
+  "file": "message-tutorial-alternative",
+  "line": 25,
+  "text": "blink-until-read wide-message tutorial-message tutorial-message-alternative",
+  "tier": "LOW",
+  "context": "MessageQueue.addMessage(decodeGameDataText(greeting.title), `<img src=\"images/webp/tutoria"
+ },
+ {
+  "file": "message-tutorial",
+  "line": 88,
+  "text": "blink-until-read wide-message tutorial-message",
+  "tier": "LOW",
+  "context": "MessageQueue.addMessage(t('message.tutorial.heading', {current: CurrentTutorialStage + 1, "
+ },
+ {
+  "file": "message-tutorial",
+  "line": 92,
+  "text": "No tutorial check defined.",
+  "tier": "MEDIUM",
+  "context": "console.error(\"No tutorial check defined.\")"
+ },
+ {
+  "file": "message-tutorial",
+  "line": 219,
+  "text": "Unknown tutorialStage.",
+  "tier": "LOW",
+  "context": "console.error(\"Unknown tutorialStage.\", tutorialStage, messageTutorial[tutorialStage]);"
+ },
+ {
+  "file": "move-tool",
+  "line": 155,
+  "text": "move-plan-building   move-plan-color-",
+  "tier": "LOW",
+  "context": "element.className = `move-plan-building ${kind} move-plan-color-${color}`;"
+ },
+ {
+  "file": "move-tool",
+  "line": 230,
+  "text": "/ span",
+  "tier": "LOW",
+  "context": "entry.element.style.gridColumn = `${entry.x + 1} / span ${entry.width}`;"
+ },
+ {
+  "file": "move-tool",
+  "line": 231,
+  "text": "/ span",
+  "tier": "LOW",
+  "context": "entry.element.style.gridRow = `${entry.y + 1} / span ${entry.height}`;"
+ },
+ {
+  "file": "overworld-animated-banner",
+  "line": 189,
+  "text": "Castle flag animation is off, no canvas context is available",
+  "tier": "LOW",
+  "context": "console.warn('Castle flag animation is off, no canvas context is available');"
+ },
+ {
+  "file": "overworld-animated-banner",
+  "line": 210,
+  "text": "Castle flag shader failed:",
+  "tier": "LOW",
+  "context": "console.error('Castle flag shader failed:', gl.getProgramInfoLog(program));"
+ },
+ {
+  "file": "overworld-animated-banner",
+  "line": 259,
+  "text": "Castle flag shader failed:",
+  "tier": "LOW",
+  "context": "console.error('Castle flag shader failed:', gl.getShaderInfoLog(shader));"
+ },
+ {
+  "file": "overworld-clouds",
+  "line": 267,
+  "text": "Shader compile error:",
+  "tier": "LOW",
+  "context": "console.error('Shader compile error:', gl.getShaderInfoLog(s));"
+ },
+ {
+  "file": "overworld-clouds",
+  "line": 278,
+  "text": "Program link error:",
+  "tier": "LOW",
+  "context": "console.error('Program link error:', gl.getProgramInfoLog(this.program));"
+ },
+ {
+  "file": "overworld-clouds",
+  "line": 292,
+  "text": "u_baseScale",
+  "tier": "LOW",
+  "context": "u_baseScale:  gl.getUniformLocation(this.program, 'u_baseScale'),"
+ },
+ {
+  "file": "overworld-clouds",
+  "line": 488,
+  "text": "rgb( , , )",
+  "tier": "LOW",
+  "context": "const toCSS = ([r, g, b]) => `rgb(${Math.round(r*255)},${Math.round(g*255)},${Math.round(b"
+ },
+ {
+  "file": "overworld-clouds",
+  "line": 621,
+  "text": "rgb( , , )",
+  "tier": "LOW",
+  "context": "ctx.fillStyle = `rgb(${toByte(mid[0])},${toByte(mid[1])},${toByte(mid[2])})`;"
+ },
+ {
+  "file": "overworld-connectors-system",
+  "line": 25,
+  "text": "Overworld connector \" \":",
+  "tier": "LOW",
+  "context": "};"
+ },
+ {
+  "file": "overworld-connectors-system",
+  "line": 29,
+  "text": "Overworld connector \" \": entry is not an object; skipping.",
+  "tier": "LOW",
+  "context": "invalidConnectorIds.add(key);"
+ },
+ {
+  "file": "overworld-connectors-system",
+  "line": 35,
+  "text": "id must be a string equal to its key.",
+  "tier": "LOW",
+  "context": "if (typeof connector.image !== 'string' || connector.image === '')"
+ },
+ {
+  "file": "overworld-connectors-system",
+  "line": 37,
+  "text": "image must be a non-empty string.",
+  "tier": "LOW",
+  "context": "if (typeof connector.width !== 'number' || !Number.isFinite(connector.width) || connector."
+ },
+ {
+  "file": "overworld-connectors-system",
+  "line": 39,
+  "text": "width must be a positive number.",
+  "tier": "LOW",
+  "context": "if (!Number.isInteger(connector.fromStage) || connector.fromStage < 0)"
+ },
+ {
+  "file": "overworld-connectors-system",
+  "line": 41,
+  "text": "fromStage must be a non-negative integer.",
+  "tier": "LOW",
+  "context": "if (!Number.isInteger(connector.toStage) || connector.toStage < 0)"
+ },
+ {
+  "file": "overworld-connectors-system",
+  "line": 43,
+  "text": "toStage must be a non-negative integer.",
+  "tier": "LOW",
+  "context": ""
+ },
+ {
+  "file": "overworld-connectors-system",
+  "line": 48,
+  "text": "from must reference an overworld structure, got \" \".",
+  "tier": "LOW",
+  "context": "else if (!PrefabOverworldStructures?.[connector.to])"
+ },
+ {
+  "file": "overworld-connectors-system",
+  "line": 50,
+  "text": "to must reference an overworld structure, got \" \".",
+  "tier": "LOW",
+  "context": "else if (connector.from === connector.to)"
+ },
+ {
+  "file": "overworld-connectors-system",
+  "line": 52,
+  "text": "from and to must be different structures.",
+  "tier": "LOW",
+  "context": "else if (fromIndex === undefined || toIndex !== fromIndex + 1)"
+ },
+ {
+  "file": "overworld-connectors-system",
+  "line": 54,
+  "text": "from and to must be neighbouring structures in slot order.",
+  "tier": "LOW",
+  "context": ""
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 90,
+  "text": "Overworld structure \" \": entry is not an object; skipping.",
+  "tier": "LOW",
+  "context": "console.warn(`Overworld structure \"${key}\": entry is not an object; skipping.`);"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 97,
+  "text": "Overworld structure \" \":",
+  "tier": "LOW",
+  "context": "console.warn(`Overworld structure \"${key}\": ${message}`);"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 104,
+  "text": "id must be a string equal to its key.",
+  "tier": "LOW",
+  "context": "problem('id must be a string equal to its key.');"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 106,
+  "text": "slotWidth must be a positive number.",
+  "tier": "LOW",
+  "context": "problem('slotWidth must be a positive number.');"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 108,
+  "text": "image must be a non-empty string.",
+  "tier": "LOW",
+  "context": "problem('image must be a non-empty string.');"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 112,
+  "text": "stageMax must be a non-negative integer.",
+  "tier": "LOW",
+  "context": "problem('stageMax must be a non-negative integer.');"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 116,
+  "text": "upgradeCosts must be an array with one entry per stage.",
+  "tier": "LOW",
+  "context": "problem('upgradeCosts must be an array with one entry per stage.');"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 120,
+  "text": "upgradeCosts[ ] must be an array.",
+  "tier": "LOW",
+  "context": "problem(`upgradeCosts[${index}] must be an array.`);"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 127,
+  "text": "upgradeCosts[ ] has an unknown resource or an invalid value.",
+  "tier": "LOW",
+  "context": "problem(`upgradeCosts[${index}] has an unknown resource or an invalid value.`);"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 133,
+  "text": "upgradeDurations must be an array with one entry per stage.",
+  "tier": "LOW",
+  "context": "problem('upgradeDurations must be an array with one entry per stage.');"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 137,
+  "text": "upgradeDurations[ ] must be a non-negative number of seconds.",
+  "tier": "LOW",
+  "context": "problem(`upgradeDurations[${index}] must be a non-negative number of seconds.`);"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 144,
+  "text": "stageImages must have at least one entry per stage.",
+  "tier": "LOW",
+  "context": "problem('stageImages must have at least one entry per stage.');"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 148,
+  "text": "stageImages[ ] must be a non-empty string.",
+  "tier": "LOW",
+  "context": "problem(`stageImages[${index}] must be a non-empty string.`);"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 153,
+  "text": "stageNames must be an array with one entry per stage, including stage 0.",
+  "tier": "LOW",
+  "context": "problem('stageNames must be an array with one entry per stage, including stage 0.');"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 157,
+  "text": "stageNames[ ] must be a non-empty string.",
+  "tier": "LOW",
+  "context": "problem(`stageNames[${index}] must be a non-empty string.`);"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 162,
+  "text": "stageActions must be an array with one entry per upgrade.",
+  "tier": "LOW",
+  "context": "problem('stageActions must be an array with one entry per upgrade.');"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 166,
+  "text": "stageActions[ ] must be a non-empty string.",
+  "tier": "LOW",
+  "context": "problem(`stageActions[${index}] must be a non-empty string.`);"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 171,
+  "text": "stageDescription must be an array with one entry per upgrade.",
+  "tier": "LOW",
+  "context": "problem('stageDescription must be an array with one entry per upgrade.');"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 175,
+  "text": "stageDescription[ ] must be a non-empty string.",
+  "tier": "LOW",
+  "context": "problem(`stageDescription[${index}] must be a non-empty string.`);"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 181,
+  "text": "stageInnovations must be an array with one entry per upgrade when present.",
+  "tier": "LOW",
+  "context": "problem('stageInnovations must be an array with one entry per upgrade when present.');"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 189,
+  "text": "stageInnovations[ ] must be an innovation id, an array of ids, or empty.",
+  "tier": "LOW",
+  "context": "problem(`stageInnovations[${index}] must be an innovation id, an array of ids, or empty.`)"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 194,
+  "text": "stageInnovations[ ] references unknown innovation \" \".",
+  "tier": "LOW",
+  "context": "problem(`stageInnovations[${index}] references unknown innovation \"${innovationId}\".`);"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 202,
+  "text": "stageUnlockedFeatures must be an array with one entry per upgrade when present.",
+  "tier": "LOW",
+  "context": "problem('stageUnlockedFeatures must be an array with one entry per upgrade when present.')"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 210,
+  "text": "stageUnlockedFeatures[ ] must be a feature id, an array of ids, or empty.",
+  "tier": "LOW",
+  "context": "problem(`stageUnlockedFeatures[${index}] must be a feature id, an array of ids, or empty.`"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 215,
+  "text": "stageUnlockedFeatures[ ] contains an invalid feature id.",
+  "tier": "LOW",
+  "context": "problem(`stageUnlockedFeatures[${index}] contains an invalid feature id.`);"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 223,
+  "text": "stageRequirements must be an array with one entry per upgrade when present.",
+  "tier": "LOW",
+  "context": "problem('stageRequirements must be an array with one entry per upgrade when present.');"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 229,
+  "text": "stageRequirements[ ] must be an object or null.",
+  "tier": "LOW",
+  "context": "problem(`stageRequirements[${index}] must be an object or null.`);"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 234,
+  "text": "stageRequirements[ ].requiredPersons must be a non-negative integer.",
+  "tier": "LOW",
+  "context": "problem(`stageRequirements[${index}].requiredPersons must be a non-negative integer.`);"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 236,
+  "text": "stageRequirements[ ].requiredInnovations must be a non-negative integer.",
+  "tier": "LOW",
+  "context": "problem(`stageRequirements[${index}].requiredInnovations must be a non-negative integer.`)"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 239,
+  "text": "stageRequirements[ ].requiredStructures must be an array.",
+  "tier": "LOW",
+  "context": "problem(`stageRequirements[${index}].requiredStructures must be an array.`);"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 245,
+  "text": "stageRequirements[ ].requiredStructures[ ] needs a structureId.",
+  "tier": "LOW",
+  "context": "problem(`stageRequirements[${index}].requiredStructures[${requirementIndex}] needs a struc"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 247,
+  "text": "stageRequirements[ ].requiredStructures[ ] cannot require the structure itself.",
+  "tier": "LOW",
+  "context": "problem(`stageRequirements[${index}].requiredStructures[${requirementIndex}] cannot requir"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 249,
+  "text": "stageRequirements[ ].requiredStructures[ ] references unknown structure \" \".",
+  "tier": "LOW",
+  "context": "problem(`stageRequirements[${index}].requiredStructures[${requirementIndex}] references un"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 251,
+  "text": "stageRequirements[ ].requiredStructures[ ].stage must be a non-negative integer.",
+  "tier": "LOW",
+  "context": "problem(`stageRequirements[${index}].requiredStructures[${requirementIndex}].stage must be"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 255,
+  "text": "stageRequirements[ ].requiredStructures[ ].stage exceeds the stageMax of \" \".",
+  "tier": "LOW",
+  "context": "problem(`stageRequirements[${index}].requiredStructures[${requirementIndex}].stage exceeds"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 262,
+  "text": "stageRequirements[ ].requiredBuildings must be an array.",
+  "tier": "LOW",
+  "context": "problem(`stageRequirements[${index}].requiredBuildings must be an array.`);"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 266,
+  "text": "stageRequirements[ ].requiredBuildings[ ] references unknown building \" \".",
+  "tier": "LOW",
+  "context": "problem(`stageRequirements[${index}].requiredBuildings[${requirementIndex}] references unk"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 272,
+  "text": "stageRequirements[ ].requiredInnovationIds references unknown innovation \" \".",
+  "tier": "LOW",
+  "context": "problem(`stageRequirements[${index}].requiredInnovationIds references unknown innovation \""
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 278,
+  "text": "stageRequirements[ ].requiredInnovationIds must be an innovation id or an array of ids.",
+  "tier": "LOW",
+  "context": "problem(`stageRequirements[${index}].requiredInnovationIds must be an innovation id or an "
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 283,
+  "text": "stageRequirements[ ].requiredFeatures must be a feature id or an array of ids.",
+  "tier": "LOW",
+  "context": "problem(`stageRequirements[${index}].requiredFeatures must be a feature id or an array of "
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 290,
+  "text": "ui must be one of   when present.",
+  "tier": "LOW",
+  "context": "problem(`ui must be one of ${VALID_UI.join(', ')} when present.`);"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 300,
+  "text": "Overworld structure \" \": slot \" \" is already used by \" \"; skipping.",
+  "tier": "LOW",
+  "context": "console.warn(`Overworld structure \"${key}\": slot \"${structure.slot}\" is already used by \"$"
+ },
+ {
+  "file": "overworld-structures-system",
+  "line": 307,
+  "text": "Overworld structures: slot widths total  px, expected 3360px.",
+  "tier": "LOW",
+  "context": "console.warn(`Overworld structures: slot widths total ${widthSum}px, expected 3360px.`);"
+ },
+ {
+  "file": "pause",
+  "line": 26,
+  "text": "Ticking",
+  "tier": "LOW",
+  "context": "setState('Ticking', !Ticking);"
+ },
+ {
+  "file": "person-assignment-work",
+  "line": 10,
+  "text": "This is not a building:",
+  "tier": "LOW",
+  "context": "console.error('This is not a building:' + prefabId);"
+ },
+ {
+  "file": "person-assignment-work",
+  "line": 19,
+  "text": "Cannot assign person to school during a lesson.",
+  "tier": "LOW",
+  "context": "console.log(\"Cannot assign person to school during a lesson.\");"
+ },
+ {
+  "file": "person-assignment-work",
+  "line": 23,
+  "text": "Cannot assign character with Tag canNotLevel to school.",
+  "tier": "LOW",
+  "context": "console.log(\"Cannot assign character with Tag canNotLevel to school.\");"
+ },
+ {
+  "file": "person-assignment-work",
+  "line": 30,
+  "text": "Cannot assign character with Tag canNotBeBuffed to dungeon ruins.",
+  "tier": "LOW",
+  "context": "console.log(\"Cannot assign character with Tag canNotBeBuffed to dungeon ruins.\");"
+ },
+ {
+  "file": "person-assignment-work",
+  "line": 79,
+  "text": "Dropped person onto building that has no empty slots.",
+  "tier": "LOW",
+  "context": "console.warn(\"Dropped person onto building that has no empty slots.\")"
+ },
+ {
+  "file": "person-assignment",
+  "line": 19,
+  "text": "Tried to unassign a person that was removed from the game.",
+  "tier": "LOW",
+  "context": "console.log('Tried to unassign a person that was removed from the game.');"
+ },
+ {
+  "file": "person-assignment",
+  "line": 23,
+  "text": "Tried to unassign a person that is still waiting for acceptance.",
+  "tier": "LOW",
+  "context": "console.log('Tried to unassign a person that is still waiting for acceptance.');"
+ },
+ {
+  "file": "person-assignment",
+  "line": 33,
+  "text": "Cannot unassign person from school during a lesson.",
+  "tier": "LOW",
+  "context": "console.log(\"Cannot unassign person from school during a lesson.\");"
+ },
+ {
+  "file": "person-assignment",
+  "line": 46,
+  "text": "Cannot unassign a person from an adventure that is underway or whose report has not been c",
+  "tier": "LOW",
+  "context": "console.log(\"Cannot unassign a person from an adventure that is underway or whose report h"
+ },
+ {
+  "file": "person-assignment",
+  "line": 58,
+  "text": "Something went wrong. Unassigning a person from unknown assignment",
+  "tier": "LOW",
+  "context": "console.warn('Something went wrong. Unassigning a person from unknown assignment');"
+ },
+ {
+  "file": "person-assignment",
+  "line": 74,
+  "text": "Cannot reassign a person from an adventure whose report has not been claimed.",
+  "tier": "LOW",
+  "context": "console.log(\"Cannot reassign a person from an adventure whose report has not been claimed."
+ },
+ {
+  "file": "person-assignment",
+  "line": 176,
+  "text": "Base",
+  "tier": "LOW",
+  "context": "if (Persons[personId][CurrentVisitor.trade[i].id + 'Base'] >= PersonSkillMax)"
+ },
+ {
+  "file": "person-buff-system",
+  "line": 13,
+  "text": "Buff does not exist:",
+  "tier": "LOW",
+  "context": "console.error('Buff does not exist: ' + buffName);"
+ },
+ {
+  "file": "person-buff-system",
+  "line": 46,
+  "text": "Buff does not exist:",
+  "tier": "LOW",
+  "context": "console.error('Buff does not exist: ' + buffName);"
+ },
+ {
+  "file": "person-buff-system",
+  "line": 125,
+  "text": "Buff not found:",
+  "tier": "LOW",
+  "context": "console.error('Buff not found:', person.buffs[i]);"
+ },
+ {
+  "file": "person-buff-system",
+  "line": 129,
+  "text": "Buff properties not found:",
+  "tier": "LOW",
+  "context": "console.error('Buff properties not found:', person.buffs[i]);"
+ },
+ {
+  "file": "person-buff-system",
+  "line": 141,
+  "text": "Buff not found:",
+  "tier": "LOW",
+  "context": "console.warn('Buff not found:', person.buffs[i]);"
+ },
+ {
+  "file": "person-leaves-with-reason",
+  "line": 91,
+  "text": "is still awaiting the report; the departure is deferred.",
+  "tier": "LOW",
+  "context": "console.log(person.name + ' is still awaiting the report; the departure is deferred.');"
+ },
+ {
+  "file": "person-leaves-with-reason",
+  "line": 100,
+  "text": "[NAME]",
+  "tier": "LOW",
+  "context": "msg = msg.replace('[NAME]', '<em>' + person.name + '</em>')"
+ },
+ {
+  "file": "person-system",
+  "line": 48,
+  "text": "Person does not exist:",
+  "tier": "LOW",
+  "context": "console.error(\"Person does not exist: \" + prefabId);"
+ },
+ {
+  "file": "person-system",
+  "line": 52,
+  "text": "Tried to add new person that already existed.",
+  "tier": "LOW",
+  "context": "console.error(\"Tried to add new person that already existed.\");"
+ },
+ {
+  "file": "person-system",
+  "line": 68,
+  "text": "Person does not exist:",
+  "tier": "LOW",
+  "context": "console.error(\"Person does not exist: \" + prefabId);"
+ },
+ {
+  "file": "person-system",
+  "line": 72,
+  "text": "Tried to add new person that already existed.",
+  "tier": "LOW",
+  "context": "console.error(\"Tried to add new person that already existed.\");"
+ },
+ {
+  "file": "person-system",
+  "line": 128,
+  "text": "Base",
+  "tier": "LOW",
+  "context": "Persons[prefabId][skill + 'Base'] = Math.round(newValue * 10) / 10;"
+ },
+ {
+  "file": "person-system",
+  "line": 220,
+  "text": "@person",
+  "tier": "LOW",
+  "context": "personElement.dataset.tooltipKeys = '@person';"
+ },
+ {
+  "file": "person-token-representation",
+  "line": 150,
+  "text": "Unknown person assignment:",
+  "tier": "LOW",
+  "context": "console.error(\"Unknown person assignment: \" + person.assignment + \" (\" + personId + \")\");"
+ },
+ {
+  "file": "resource-display",
+  "line": 40,
+  "text": "@resource @resource-value",
+  "tier": "LOW",
+  "context": "resourceDiv.dataset.tooltipKeys = '@resource @resource-value';"
+ },
+ {
+  "file": "resource-need-wage",
+  "line": 113,
+  "text": "Tried to payout   but there was not enough money. Aborting.",
+  "tier": "LOW",
+  "context": "console.log(`Tried to payout ${person.name} but there was not enough money. Aborting.`);"
+ },
+ {
+  "file": "resource-system",
+  "line": 21,
+  "text": "Invalid amount for resource \" \":",
+  "tier": "MEDIUM",
+  "context": "console.error(`Invalid amount for resource \"${resourceId}\":`, amount);"
+ },
+ {
+  "file": "resource-system",
+  "line": 26,
+  "text": "Negative resources are not possible. Set to 0.",
+  "tier": "LOW",
+  "context": "console.log('Negative resources are not possible. Set to 0.');"
+ },
+ {
+  "file": "resource-system",
+  "line": 84,
+  "text": "There was not enough money to properly balance the account.",
+  "tier": "LOW",
+  "context": "console.log(\"There was not enough money to properly balance the account.\")"
+ },
+ {
+  "file": "reward-application",
+  "line": 25,
+  "text": "Base",
+  "tier": "LOW",
+  "context": "const oldBaseValue = Persons[reward.recipient][reward.id + 'Base'];"
+ },
+ {
+  "file": "reward-application",
+  "line": 93,
+  "text": "Unknown reward type",
+  "tier": "LOW",
+  "context": "console.log(\"Unknown reward type \" + reward.type);"
+ },
+ {
+  "file": "reward-system",
+  "line": 44,
+  "text": "Reward of type ' ' is missing required fields:",
+  "tier": "LOW",
+  "context": "console.error(`Reward of type '${this.type}' is missing required fields: ${missing.join(',"
+ },
+ {
+  "file": "reward-system",
+  "line": 146,
+  "text": ") : t('game.reward.buffGained', {person: buffRecipientName, buff: buffName})}",
+  "tier": "HIGH",
+  "context": "rewardDisplay += `"
+ },
+ {
+  "file": "reward-system",
+  "line": 157,
+  "text": ") : t('game.reward.buffRemoved', {person: buffRemovalRecipientName, buff: buffRemovalName}",
+  "tier": "HIGH",
+  "context": "rewardDisplay += `"
+ },
+ {
+  "file": "reward-system",
+  "line": 246,
+  "text": "Unknown reward type",
+  "tier": "LOW",
+  "context": "console.log(\"Unknown reward type \" + reward.type);"
+ },
+ {
+  "file": "reward-system",
+  "line": 265,
+  "text": "Trait reward skipped because no recipient available:",
+  "tier": "LOW",
+  "context": "console.warn('Trait reward skipped because no recipient available:', rewardDef.id);"
+ },
+ {
+  "file": "reward-system",
+  "line": 437,
+  "text": "Trait reward skipped because no recipient available:",
+  "tier": "LOW",
+  "context": "console.warn('Trait reward skipped because no recipient available:', def.id);"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 43,
+  "text": "Persons",
+  "tier": "LOW",
+  "context": "const CORE_COLLECTIONS = ['Persons', 'Buildings', 'Adventures'];"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 97,
+  "text": "This save game has no version number and predates version",
+  "tier": "LOW",
+  "context": "console.log('This save game has no version number and predates version ' + CURRENT_SAVE_VE"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 102,
+  "text": "The save game has format version",
+  "tier": "LOW",
+  "context": "console.warn('The save game has format version ' + saveVersion + ', but this build of the "
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 121,
+  "text": "The save game could not be converted (",
+  "tier": "LOW",
+  "context": "throw new SaveConversionError('The save game could not be converted (' + step.name + '): '"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 302,
+  "text": "Moved the id of the current visitor into CurrentVisitorId.",
+  "tier": "LOW",
+  "context": "repair(report, 'CurrentVisitor.id', 'Moved the id of the current visitor into CurrentVisit"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 312,
+  "text": "Converted an inventory that was saved as an object back into an array.",
+  "tier": "LOW",
+  "context": "repair(report, 'InventoryItems', 'Converted an inventory that was saved as an object back "
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 328,
+  "text": "Adventure '",
+  "tier": "MEDIUM",
+  "context": "console.warn(\"Adventure '\" + adventureId + \"' was saved under a different id ('\" + adventu"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 341,
+  "text": "Adventures.",
+  "tier": "MEDIUM",
+  "context": "repair(report, 'Adventures.' + adventureId + '.state', 'Replaced the unknown adventure sta"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 346,
+  "text": "Adventure had no type. Setting the type to quest.",
+  "tier": "MEDIUM",
+  "context": "console.log(\"Adventure had no type. Setting the type to quest.\");"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 365,
+  "text": "Converted the legacy .jpeg portrait of the ruler to .png.",
+  "tier": "LOW",
+  "context": "repair(report, 'SelectedRulerPortrait', 'Converted the legacy .jpeg portrait of the ruler "
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 396,
+  "text": "Unlocked the castle region, which has to be unlocked in every save.",
+  "tier": "LOW",
+  "context": "repair(report, 'UnlockedRegions', 'Unlocked the castle region, which has to be unlocked in"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 413,
+  "text": "Removed",
+  "tier": "LOW",
+  "context": "repair(report, 'Resources', 'Removed ' + removed + ' resource(s) that the game does not kn"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 442,
+  "text": "Removed",
+  "tier": "LOW",
+  "context": "repair(report, 'CurrentResources', 'Removed ' + removed + ' resource(s) that the game does"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 450,
+  "text": "Removed",
+  "tier": "LOW",
+  "context": "repair(report, 'InventoryItems', 'Removed ' + (items.length - known.length) + ' unknown it"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 462,
+  "text": "Missing prefab for person",
+  "tier": "MEDIUM",
+  "context": "console.error('Missing prefab for person ' + personId);"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 473,
+  "text": "Detected an error with the person",
+  "tier": "LOW",
+  "context": "console.warn('Detected an error with the person ' + personId + '. The person will now be r"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 481,
+  "text": "Persons.",
+  "tier": "LOW",
+  "context": "repair(report, 'Persons.' + personId, 'Reset a broken person back to the values of its pre"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 492,
+  "text": "Persons.",
+  "tier": "LOW",
+  "context": "repair(report, 'Persons.' + personId + '.buffs', 'Removed ' + (person.buffs.length - known"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 505,
+  "text": "Buildings.",
+  "tier": "LOW",
+  "context": "repair(report, 'Buildings.' + buildingKey, 'Removed a building entry without any data.');"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 513,
+  "text": "Missing buildingPrefabId at  , . Replacing with tunnel. If you are reading this, please re",
+  "tier": "MEDIUM",
+  "context": "console.error(`Missing buildingPrefabId at ${x},${y}. Replacing with tunnel. If you are re"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 515,
+  "text": "Buildings.",
+  "tier": "LOW",
+  "context": "repair(report, 'Buildings.' + buildingKey, 'Replaced a building without a known prefab wit"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 550,
+  "text": "webp/",
+  "tier": "LOW",
+  "context": "if (typeof name !== 'string' || name.startsWith('webp/') || name.includes('://'))"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 560,
+  "text": "Renamed the image \"",
+  "tier": "LOW",
+  "context": "repair(report, field, 'Renamed the image \"' + value + '\" to the deployed WebP file \"' + co"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 577,
+  "text": "Persons.",
+  "tier": "LOW",
+  "context": "person.imageName = convert('Persons.' + personId + '.imageName', person.imageName);"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 584,
+  "text": "Adventures.",
+  "tier": "MEDIUM",
+  "context": "adventure.currentPreviewImage = convert('Adventures.' + adventureId + '.currentPreviewImag"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 585,
+  "text": "Adventures.",
+  "tier": "MEDIUM",
+  "context": "convertPortraitRewards(adventure.outcome?.rewards, 'Adventures.' + adventureId + '.outcome"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 604,
+  "text": "/webp/",
+  "tier": "LOW",
+  "context": "if (typeof name !== 'string' || name.includes('://') || name.startsWith(folder + '/webp/')"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 617,
+  "text": "The image \"",
+  "tier": "LOW",
+  "context": "repair(report, field, 'The image \"' + value + '\" now carries its folder, so it is \"' + con"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 637,
+  "text": "Persons.",
+  "tier": "LOW",
+  "context": "person.imageName = convert('Persons.' + personId + '.imageName', 'portraits', person.image"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 644,
+  "text": "Adventures.",
+  "tier": "MEDIUM",
+  "context": "adventure.currentPreviewImage = convert('Adventures.' + adventureId + '.currentPreviewImag"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 646,
+  "text": "Adventures.",
+  "tier": "MEDIUM",
+  "context": "adventure.outcome.report.imageName = convert('Adventures.' + adventureId + '.outcome.repor"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 647,
+  "text": "Adventures.",
+  "tier": "MEDIUM",
+  "context": "convertPortraitRewards(adventure.outcome?.rewards, 'Adventures.' + adventureId + '.outcome"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 675,
+  "text": "Dropped the size suffix from the image \"",
+  "tier": "LOW",
+  "context": "repair(report, field, 'Dropped the size suffix from the image \"' + value + '\": \"' + conver"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 692,
+  "text": "Persons.",
+  "tier": "LOW",
+  "context": "person.imageName = convert('Persons.' + personId + '.imageName', person.imageName);"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 699,
+  "text": "Adventures.",
+  "tier": "MEDIUM",
+  "context": "adventure.currentPreviewImage = convert('Adventures.' + adventureId + '.currentPreviewImag"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 700,
+  "text": "Adventures.",
+  "tier": "MEDIUM",
+  "context": "convertPortraitRewards(adventure.outcome?.rewards, 'Adventures.' + adventureId + '.outcome"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 725,
+  "text": "Adventures.",
+  "tier": "MEDIUM",
+  "context": "repair(report, 'Adventures.' + adventureId + '.outcome.report.imageName', 'Dropped the siz"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 760,
+  "text": "Persons.",
+  "tier": "LOW",
+  "context": "repair(report, 'Persons.' + personId + '.personSlot', 'Moved the legacy slot fields to per"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 906,
+  "text": "MessageQueueMessages[",
+  "tier": "MEDIUM",
+  "context": "repair(report, 'MessageQueueMessages[' + index + '].rewards',"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 907,
+  "text": "Removed rewards whose person and effect had been swapped, because claiming them crashed.",
+  "tier": "LOW",
+  "context": "'Removed rewards whose person and effect had been swapped, because claiming them crashed.'"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 943,
+  "text": "adventures/",
+  "tier": "LOW",
+  "context": "if (typeof replacement !== 'string' || !replacement.startsWith('adventures/') || replaceme"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 959,
+  "text": "The adventure images moved into per-adventure folders, so \"",
+  "tier": "LOW",
+  "context": "repair(report, field, 'The adventure images moved into per-adventure folders, so \"' + valu"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 963,
+  "text": "Adventures.",
+  "tier": "MEDIUM",
+  "context": "adventure.currentPreviewImage = rewrite('Adventures.' + adventureId + '.currentPreviewImag"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 968,
+  "text": "Adventures.",
+  "tier": "MEDIUM",
+  "context": "outcomeReport.imageName = rewrite('Adventures.' + adventureId + '.outcome.report.imageName"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1055,
+  "text": "Replaced the unusable portrait of the ruler with \"",
+  "tier": "LOW",
+  "context": "repair(report, 'Persons.ruler-0.imageName', 'Replaced the unusable portrait of the ruler w"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1066,
+  "text": "Restored the portrait of the ruler from its current image, so a reset keeps \"",
+  "tier": "LOW",
+  "context": "repair(report, 'SelectedRulerPortrait', 'Restored the portrait of the ruler from its curre"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1093,
+  "text": "Building part not found. Skipping.",
+  "tier": "LOW",
+  "context": "console.warn('Building part not found. Skipping.');"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1104,
+  "text": "Buildings",
+  "tier": "LOW",
+  "context": "repair(report, 'Buildings', 'Rebuilt the position of ' + changed + ' building part(s).');"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1121,
+  "text": "Buildings.",
+  "tier": "LOW",
+  "context": "repair(report, 'Buildings.' + buildingKey + '.special.production', 'Added production recip"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1128,
+  "text": "Buildings.",
+  "tier": "LOW",
+  "context": "repair(report, 'Buildings.' + buildingKey + '.special.production', 'Removed production rec"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1138,
+  "text": "Ignoring defective null adventure",
+  "tier": "LOW",
+  "context": "console.log(\"Ignoring defective null adventure \" + adventureId);"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1140,
+  "text": "Couldn't find adventure",
+  "tier": "LOW",
+  "context": "console.log(\"Couldn't find adventure \" + adventureId);"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1142,
+  "text": "Adventures.",
+  "tier": "MEDIUM",
+  "context": "repair(report, 'Adventures.' + adventureId, 'Removed an adventure that the game does not k"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1149,
+  "text": "Removing defective adventure without assigned persons",
+  "tier": "LOW",
+  "context": "console.log(\"Removing defective adventure without assigned persons \" + adventureId);"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1151,
+  "text": "Adventures.",
+  "tier": "MEDIUM",
+  "context": "repair(report, 'Adventures.' + adventureId, 'Removed an adventure that was underway withou"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1196,
+  "text": "Adventures.",
+  "tier": "MEDIUM",
+  "context": "repair(report, 'Adventures.' + adventureId,"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1197,
+  "text": "Recovered an adventure report that was interrupted before it could be shown.",
+  "tier": "LOW",
+  "context": "'Recovered an adventure report that was interrupted before it could be shown.');"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1222,
+  "text": "MessageQueueMessages[",
+  "tier": "MEDIUM",
+  "context": "repair(report, 'MessageQueueMessages[' + index + '].additionalClass',"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1223,
+  "text": "Converted an old in-flight adventure report into a regular reward message.",
+  "tier": "LOW",
+  "context": "'Converted an old in-flight adventure report into a regular reward message.');"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1256,
+  "text": "The loaded data is not a save game.",
+  "tier": "LOW",
+  "context": "throw new SaveConversionError('The loaded data is not a save game.');"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1260,
+  "text": "The save game has no usable \"",
+  "tier": "LOW",
+  "context": "throw new SaveConversionError('The save game has no usable \"' + collection + '\" collection"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1264,
+  "text": "The \"",
+  "tier": "LOW",
+  "context": "throw new SaveConversionError('The \"' + collection + '\" collection of the save game is a f"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1269,
+  "text": "The save game has no usable resource values.",
+  "tier": "LOW",
+  "context": "throw new SaveConversionError('The save game has no usable resource values.');"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1271,
+  "text": "The resource values of the save game are a filled list instead of a map.",
+  "tier": "LOW",
+  "context": "throw new SaveConversionError('The resource values of the save game are a filled list inst"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1284,
+  "text": "Turned the empty \"",
+  "tier": "LOW",
+  "context": "repair(report, field, 'Turned the empty \"' + field + '\" list back into a map.');"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1300,
+  "text": "Replaced a value that is not a map with an empty map.",
+  "tier": "LOW",
+  "context": "repair(report, 'OverworldStructures', 'Replaced a value that is not a map with an empty ma"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1308,
+  "text": "OverworldStructures.",
+  "tier": "LOW",
+  "context": "repair(report, 'OverworldStructures.' + structureId, 'Removed an entry for an unknown stru"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1315,
+  "text": "OverworldStructures.",
+  "tier": "LOW",
+  "context": "repair(report, 'OverworldStructures.' + structureId, 'Removed a stage that is not an integ"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1323,
+  "text": "OverworldStructures.",
+  "tier": "LOW",
+  "context": "repair(report, 'OverworldStructures.' + structureId, 'Clamped the stage from ' + stage + '"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1342,
+  "text": "Replaced a value that is not a list with an empty list.",
+  "tier": "LOW",
+  "context": "repair(report, 'UnlockedFeatures', 'Replaced a value that is not a list with an empty list"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1348,
+  "text": "Replaced a value that is not a list with an empty list.",
+  "tier": "LOW",
+  "context": "repair(report, 'UnlockedInnovations', 'Replaced a value that is not a list with an empty l"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1361,
+  "text": "Restored feature \"",
+  "tier": "LOW",
+  "context": "repair(report, 'UnlockedFeatures', 'Restored feature \"' + featureId + '\" from ' + structur"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1367,
+  "text": "Restored innovation \"",
+  "tier": "LOW",
+  "context": "repair(report, 'UnlockedInnovations', 'Restored innovation \"' + innovationId + '\" from ' +"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1428,
+  "text": "Mapped trait '",
+  "tier": "LOW",
+  "context": "repair(report, path, \"Mapped trait '\" + value + \"' to '\" + caseInsensitive + \"' by case-in"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1432,
+  "text": "Left unknown trait '",
+  "tier": "LOW",
+  "context": "repair(report, path, \"Left unknown trait '\" + value + \"' unchanged.\");"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1483,
+  "text": "Persons.",
+  "tier": "LOW",
+  "context": "convertPersonLike(person, 'Persons.' + personId);"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1488,
+  "text": "Adventures.",
+  "tier": "MEDIUM",
+  "context": "walkSavedTree(adventure, 'Adventures.' + adventureId);"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1492,
+  "text": "MessageQueueMessages[",
+  "tier": "MEDIUM",
+  "context": "walkSavedTree(data.MessageQueueMessages[index], 'MessageQueueMessages[' + index + ']');"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1495,
+  "text": "Traits:",
+  "tier": "LOW",
+  "context": "const summary = 'Traits: ' + stats.traitsConverted + ' converted, ' + stats.traitsAlreadyI"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1552,
+  "text": "Seeded",
+  "tier": "LOW",
+  "context": "repair(report, 'GlobalTrackers', 'Seeded ' + seeded + ' lifetime counter(s) from the build"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1563,
+  "text": "Save conversion problems:",
+  "tier": "MEDIUM",
+  "context": "console.error('Save conversion problems:', report.errors);"
+ },
+ {
+  "file": "state-convert-to-newest",
+  "line": 1566,
+  "text": "The save game was converted (",
+  "tier": "LOW",
+  "context": "console.log('The save game was converted (' + report.repairs.length + ' repair(s)):');"
+ },
+ {
+  "file": "state-defaults",
+  "line": 135,
+  "text": "Language",
+  "tier": "LOW",
+  "context": "'Language'"
+ },
+ {
+  "file": "state-defaults",
+  "line": 139,
+  "text": "Persons",
+  "tier": "LOW",
+  "context": "'Persons',"
+ },
+ {
+  "file": "state-defaults",
+  "line": 177,
+  "text": "Language",
+  "tier": "LOW",
+  "context": "'Language',"
+ },
+ {
+  "file": "state-load",
+  "line": 22,
+  "text": "The save game could not be loaded:",
+  "tier": "LOW",
+  "context": "console.error('The save game could not be loaded:', error);"
+ },
+ {
+  "file": "state-load",
+  "line": 69,
+  "text": "Missing prefab for person",
+  "tier": "MEDIUM",
+  "context": "console.error(`Missing prefab for person ${key}`);"
+ },
+ {
+  "file": "state-load",
+  "line": 119,
+  "text": "Couldn't find resource",
+  "tier": "LOW",
+  "context": "console.log(\"Couldn't find resource \" + resourceKey);"
+ },
+ {
+  "file": "state-load",
+  "line": 131,
+  "text": "Couldn't find adventure",
+  "tier": "LOW",
+  "context": "console.log(\"Couldn't find adventure \" + adventureKey);"
+ },
+ {
+  "file": "state-load",
+  "line": 189,
+  "text": "Couldn't find building",
+  "tier": "LOW",
+  "context": "console.log(\"Couldn't find building \" + savedBuilding.prefabId + ' at ' + buildingKey);"
+ },
+ {
+  "file": "state-load",
+  "line": 322,
+  "text": "Am I the first?",
+  "tier": "LOW",
+  "context": "bc.postMessage(`Am I the first?`);"
+ },
+ {
+  "file": "state-load",
+  "line": 363,
+  "text": "Am I the first?",
+  "tier": "LOW",
+  "context": "if (event.data === `Am I the first?`) {"
+ },
+ {
+  "file": "state-load",
+  "line": 374,
+  "text": "No file found",
+  "tier": "MEDIUM",
+  "context": "console.error('No file found', file);"
+ },
+ {
+  "file": "state-load",
+  "line": 387,
+  "text": "Ticking",
+  "tier": "LOW",
+  "context": "setState('Ticking', false);"
+ },
+ {
+  "file": "state-load",
+  "line": 395,
+  "text": "Ticking",
+  "tier": "LOW",
+  "context": "setState('Ticking', true); // SavingActive stays off, so that nothing can be overwritten"
+ },
+ {
+  "file": "state-load",
+  "line": 413,
+  "text": "Import error:",
+  "tier": "LOW",
+  "context": "console.error('Import error:', error);"
+ },
+ {
+  "file": "state-load",
+  "line": 416,
+  "text": "Ticking",
+  "tier": "LOW",
+  "context": "setState('Ticking', true);"
+ },
+ {
+  "file": "state-reset",
+  "line": 30,
+  "text": "Resetting everything",
+  "tier": "LOW",
+  "context": "console.log(\"Resetting everything\");"
+ },
+ {
+  "file": "state-reset",
+  "line": 31,
+  "text": "Forgot-their-name",
+  "tier": "LOW",
+  "context": "let rulerName = 'Forgot-their-name';"
+ },
+ {
+  "file": "state-reset",
+  "line": 32,
+  "text": "Vestige",
+  "tier": "LOW",
+  "context": "let rulerProfession = 'Vestige';"
+ },
+ {
+  "file": "state-reset",
+  "line": 42,
+  "text": "Tried to reset, but the castle has no ruler. Creating a default ruler so reset can proceed",
+  "tier": "LOW",
+  "context": "console.warn(\"Tried to reset, but the castle has no ruler. Creating a default ruler so res"
+ },
+ {
+  "file": "state-reset",
+  "line": 48,
+  "text": "Ticking",
+  "tier": "LOW",
+  "context": "setState('Ticking', false);"
+ },
+ {
+  "file": "state-reset",
+  "line": 71,
+  "text": "This save was marked for a full reset, but when trying to create a new game, the old game ",
+  "tier": "LOW",
+  "context": "console.error('This save was marked for a full reset, but when trying to create a new game"
+ },
+ {
+  "file": "state-reset",
+  "line": 79,
+  "text": "Vestige",
+  "tier": "LOW",
+  "context": "Persons['ruler-0'].profession = storedRulerProfession ?? 'Vestige';"
+ },
+ {
+  "file": "state-save",
+  "line": 55,
+  "text": "Element",
+  "tier": "LOW",
+  "context": "...filterProperties(value, 'Element', 'name', 'isEmpty', 'isRock', 'isUnique', 'width', 'h"
+ },
+ {
+  "file": "state-save",
+  "line": 57,
+  "text": "buildingOriginX",
+  "tier": "LOW",
+  "context": "'special', 'selectedRecipe', 'priceInDenar', 'time', 'buildingOriginX', 'buildingOriginY',"
+ },
+ {
+  "file": "state-save",
+  "line": 71,
+  "text": "Element",
+  "tier": "LOW",
+  "context": "const savedAdventure = filterProperties(value, 'Element', 'id', 'names', 'currentName', 'i"
+ },
+ {
+  "file": "state-save",
+  "line": 84,
+  "text": "Element",
+  "tier": "LOW",
+  "context": "const filteredValue = filterProperties(value, 'Element', 'skillBuilder', 'skillForager', '"
+ },
+ {
+  "file": "state-save",
+  "line": 238,
+  "text": "Nothing changed. Not saving anything.",
+  "tier": "LOW",
+  "context": "console.log('Nothing changed. Not saving anything.');"
+ },
+ {
+  "file": "state-save",
+  "line": 269,
+  "text": "Content-Type",
+  "tier": "LOW",
+  "context": "'Content-Type': 'application/json',"
+ },
+ {
+  "file": "state-save",
+  "line": 276,
+  "text": "Save failed with status",
+  "tier": "MEDIUM",
+  "context": "throw new Error('Save failed with status ' + response.status);"
+ },
+ {
+  "file": "state-save",
+  "line": 280,
+  "text": "Saved successfully.",
+  "tier": "MEDIUM",
+  "context": "console.log('Saved successfully.', new Date().toLocaleString());"
+ },
+ {
+  "file": "state-save",
+  "line": 292,
+  "text": "Save aborted due to reload.",
+  "tier": "MEDIUM",
+  "context": "console.debug('Save aborted due to reload.');"
+ },
+ {
+  "file": "state-save",
+  "line": 297,
+  "text": "Non-fatal save error (likely keepalive size limit or offline).",
+  "tier": "LOW",
+  "context": "console.debug('Non-fatal save error (likely keepalive size limit or offline).', { canUseKe"
+ },
+ {
+  "file": "state-save",
+  "line": 301,
+  "text": "Error:",
+  "tier": "LOW",
+  "context": "console.error('Error:', error);"
+ },
+ {
+  "file": "state-save",
+  "line": 366,
+  "text": "reloading to prevent loss of save progress.",
+  "tier": "LOW",
+  "context": "console.log(\"reloading to prevent loss of save progress.\");"
+ },
+ {
+  "file": "state-save",
+  "line": 429,
+  "text": "application/json",
+  "tier": "LOW",
+  "context": "const blob = new Blob([jsonString], { type: 'application/json' });"
+ },
+ {
+  "file": "state-save",
+  "line": 450,
+  "text": "Game exported successfully as",
+  "tier": "LOW",
+  "context": "console.log(`Game exported successfully as ${filename}`);"
+ },
+ {
+  "file": "state",
+  "line": 321,
+  "text": "state.js: unknown state key \"",
+  "tier": "LOW",
+  "context": "throw new Error('state.js: unknown state key \"' + key + '\"');"
+ },
+ {
+  "file": "state",
+  "line": 328,
+  "text": "state.js: unknown state key \"",
+  "tier": "LOW",
+  "context": "throw new Error('state.js: unknown state key \"' + key + '\"');"
+ },
+ {
+  "file": "text-manufactory",
+  "line": 89,
+  "text": "{name}",
+  "tier": "LOW",
+  "context": ".replaceAll('{name}', name)"
+ },
+ {
+  "file": "text-manufactory",
+  "line": 90,
+  "text": "{NAME}",
+  "tier": "LOW",
+  "context": ".replaceAll('{NAME}', name.toUpperCase())"
+ },
+ {
+  "file": "text-manufactory",
+  "line": 91,
+  "text": "{nameLower}",
+  "tier": "LOW",
+  "context": ".replaceAll('{nameLower}', name.toLowerCase())"
+ },
+ {
+  "file": "text-manufactory",
+  "line": 236,
+  "text": "Unknown skill name:",
+  "tier": "LOW",
+  "context": "console.log(\"Unknown skill name: \" + id);"
+ },
+ {
+  "file": "thirdparty-interact",
+  "line": 9,
+  "text": "thirdparty-interact.js: interact.min.js has not globalThis.interact - not an ES6 module!",
+  "tier": "LOW",
+  "context": "throw new Error('thirdparty-interact.js: interact.min.js has not globalThis.interact - not"
+ },
+ {
+  "file": "time-display",
+  "line": 62,
+  "text": "Midnight",
+  "tier": "LOW",
+  "context": "return \"Midnight\";"
+ },
+ {
+  "file": "time-display",
+  "line": 64,
+  "text": "Predawn",
+  "tier": "LOW",
+  "context": "return \"Predawn\";"
+ },
+ {
+  "file": "time-display",
+  "line": 66,
+  "text": "Dawn",
+  "tier": "LOW",
+  "context": "return \"Dawn\";"
+ },
+ {
+  "file": "time-display",
+  "line": 68,
+  "text": "Aurora",
+  "tier": "LOW",
+  "context": "return \"Aurora\";"
+ },
+ {
+  "file": "time-display",
+  "line": 70,
+  "text": "Sunup",
+  "tier": "LOW",
+  "context": "return \"Sunup\";"
+ },
+ {
+  "file": "time-display",
+  "line": 72,
+  "text": "Morning",
+  "tier": "LOW",
+  "context": "return \"Morning\";"
+ },
+ {
+  "file": "time-display",
+  "line": 74,
+  "text": "Midday",
+  "tier": "LOW",
+  "context": "return \"Midday\";"
+ },
+ {
+  "file": "time-display",
+  "line": 76,
+  "text": "Afternoon",
+  "tier": "LOW",
+  "context": "return \"Afternoon\";"
+ },
+ {
+  "file": "time-display",
+  "line": 78,
+  "text": "Sunset",
+  "tier": "LOW",
+  "context": "return \"Sunset\";"
+ },
+ {
+  "file": "time-display",
+  "line": 80,
+  "text": "Eventide",
+  "tier": "LOW",
+  "context": "return \"Eventide\";"
+ },
+ {
+  "file": "time-display",
+  "line": 82,
+  "text": "Twilight",
+  "tier": "LOW",
+  "context": "return \"Twilight\";"
+ },
+ {
+  "file": "time-display",
+  "line": 84,
+  "text": "Gloaming",
+  "tier": "LOW",
+  "context": "return \"Gloaming\";"
+ },
+ {
+  "file": "time-display",
+  "line": 86,
+  "text": "Dusk",
+  "tier": "LOW",
+  "context": "return \"Dusk\";"
+ },
+ {
+  "file": "time-display",
+  "line": 88,
+  "text": "Nightfall",
+  "tier": "LOW",
+  "context": "return \"Nightfall\";"
+ },
+ {
+  "file": "time-display",
+  "line": 90,
+  "text": "Night",
+  "tier": "LOW",
+  "context": "return \"Night\";"
+ },
+ {
+  "file": "time-display",
+  "line": 92,
+  "text": "Invalid time",
+  "tier": "MEDIUM",
+  "context": "return \"Invalid time\";"
+ },
+ {
+  "file": "tooltips",
+  "line": 18,
+  "text": "ui.difficulty.",
+  "tier": "LOW",
+  "context": "return t(`ui.difficulty.${difficulty}`, null, difficulty.charAt(0).toUpperCase() + difficu"
+ },
+ {
+  "file": "tooltips",
+  "line": 36,
+  "text": "[data-tooltip], [data-tooltip-keys]",
+  "tier": "LOW",
+  "context": "const cssSelector = '[data-tooltip], [data-tooltip-keys]';"
+ },
+ {
+  "file": "tooltips",
+  "line": 87,
+  "text": "[data-prefab-id]",
+  "tier": "LOW",
+  "context": "const closestPrefab = target.closest('[data-prefab-id]');"
+ },
+ {
+  "file": "tooltips",
+  "line": 143,
+  "text": "@adventure-poi",
+  "tier": "LOW",
+  "context": "tooltip.classList.toggle('is-adventure-poi', Boolean(adventure && tooltipKeys?.includes('@"
+ },
+ {
+  "file": "tooltips",
+  "line": 408,
+  "text": "@person",
+  "tier": "LOW",
+  "context": "if (tooltipKeys.includes('@person')) {"
+ },
+ {
+  "file": "tooltips",
+  "line": 420,
+  "text": "@building",
+  "tier": "LOW",
+  "context": "if (tooltipKeys.includes('@building')) {"
+ },
+ {
+  "file": "tooltips",
+  "line": 434,
+  "text": "@resource",
+  "tier": "LOW",
+  "context": "if (tooltipKeys.includes('@resource')) {"
+ },
+ {
+  "file": "tooltips",
+  "line": 438,
+  "text": "@resource-value",
+  "tier": "LOW",
+  "context": "if (tooltipKeys.includes('@resource-value'))"
+ },
+ {
+  "file": "tooltips",
+  "line": 441,
+  "text": "@cost",
+  "tier": "LOW",
+  "context": "if (tooltipKeys.includes('@cost')) {"
+ },
+ {
+  "file": "tooltips",
+  "line": 444,
+  "text": "@person-search",
+  "tier": "LOW",
+  "context": "if (tooltipKeys.includes('@person-search')) {"
+ },
+ {
+  "file": "tooltips",
+  "line": 447,
+  "text": "@current-time",
+  "tier": "LOW",
+  "context": "if (tooltipKeys.includes('@current-time')) {"
+ },
+ {
+  "file": "tooltips",
+  "line": 455,
+  "text": "@adventure-poi",
+  "tier": "LOW",
+  "context": "if (tooltipKeys.includes('@adventure-poi')) {"
+ },
+ {
+  "file": "tooltips",
+  "line": 564,
+  "text": "@adventure-minor-poi",
+  "tier": "LOW",
+  "context": "if (tooltipKeys.includes('@adventure-minor-poi')) {"
+ },
+ {
+  "file": "tooltips",
+  "line": 737,
+  "text": "[data-tooltip-title]",
+  "tier": "LOW",
+  "context": "const enriched = event.target.closest('[data-tooltip-title]');"
+ },
+ {
+  "file": "tooltips",
+  "line": 742,
+  "text": "button, a, summary, input, select, textarea",
+  "tier": "LOW",
+  "context": "if (enriched.closest('button, a, summary, input, select, textarea'))"
+ },
+ {
+  "file": "tooltips",
+  "line": 749,
+  "text": "[data-tooltip-keys], [data-tooltip]",
+  "tier": "LOW",
+  "context": "const target = enriched.closest('[data-tooltip-keys], [data-tooltip]') ?? enriched;"
+ },
+ {
+  "file": "tooltips",
+  "line": 754,
+  "text": "[data-prefab-id]",
+  "tier": "LOW",
+  "context": "const closestPrefab = target.closest('[data-prefab-id]');"
+ },
+ {
+  "file": "ui-behavior-drag",
+  "line": 12,
+  "text": "button, summary, input, select, .pinned, .person-assignment-token, .ignore-ui-element-drag",
+  "tier": "LOW",
+  "context": "let ignoreFromList = 'button, summary, input, select, .pinned, .person-assignment-token, ."
+ },
+ {
+  "file": "ui-behavior-drag",
+  "line": 18,
+  "text": ", .ui-element-content",
+  "tier": "LOW",
+  "context": "ignoreFromList += ', .ui-element-content';"
+ },
+ {
+  "file": "ui-behavior-drag",
+  "line": 55,
+  "text": "translate( px,  px)",
+  "tier": "LOW",
+  "context": "target.style.transform = `translate(${x}px, ${y}px)`;"
+ },
+ {
+  "file": "ui-behavior-resize",
+  "line": 48,
+  "text": "translate(",
+  "tier": "LOW",
+  "context": "target.style.transform = 'translate(' + x + 'px,' + y + 'px)';"
+ },
+ {
+  "file": "ui-behavior-resize",
+  "line": 79,
+  "text": "button, summary, input, .pinned, .person-assignment-token, .ignore-ui-element-drag, .minim",
+  "tier": "LOW",
+  "context": "ignoreFrom: 'button, summary, input, .pinned, .person-assignment-token, .ignore-ui-element"
+ },
+ {
+  "file": "ui-component-hourglass",
+  "line": 107,
+  "text": "UIHourglass: removing instance after update error",
+  "tier": "LOW",
+  "context": "console.error('UIHourglass: removing instance after update error', err);"
+ },
+ {
+  "file": "ui-component-hourglass",
+  "line": 176,
+  "text": "no hourglass frame provided",
+  "tier": "LOW",
+  "context": "console.error('no hourglass frame provided')"
+ },
+ {
+  "file": "ui-component-hourglass",
+  "line": 243,
+  "text": "url( )",
+  "tier": "LOW",
+  "context": "this._fallEl.style.backgroundImage = `url(${buf.toDataURL()})`;"
+ },
+ {
+  "file": "ui-component-hourglass",
+  "line": 388,
+  "text": "rotate( deg)",
+  "tier": "LOW",
+  "context": "canvas.style.transform = `rotate(${flipped ? 180 : -180}deg)`;"
+ },
+ {
+  "file": "ui-component-person-slot-group",
+  "line": 59,
+  "text": "person-slot person-slot--empty",
+  "tier": "LOW",
+  "context": "slot.className = 'person-slot person-slot--empty'"
+ },
+ {
+  "file": "ui-element-adventure-clouds",
+  "line": 406,
+  "text": "a_edgeScale",
+  "tier": "LOW",
+  "context": "a_edgeScale:   gl.getAttribLocation(prog, 'a_edgeScale'),"
+ },
+ {
+  "file": "ui-element-adventure-clouds",
+  "line": 408,
+  "text": "u_spriteSize",
+  "tier": "LOW",
+  "context": "u_spriteSize:  gl.getUniformLocation(prog, 'u_spriteSize'),"
+ },
+ {
+  "file": "ui-element-adventure-modal",
+  "line": 17,
+  "text": "ui.difficulty.",
+  "tier": "LOW",
+  "context": "return t(`ui.difficulty.${difficulty}`, null, difficulty.charAt(0).toUpperCase() + difficu"
+ },
+ {
+  "file": "ui-element-adventure-modal",
+  "line": 128,
+  "text": "']/g, character => ({",
+  "tier": "LOW",
+  "context": "return String(value ?? '').replace(/[&<>\"']/g, character => ({"
+ },
+ {
+  "file": "ui-element-adventure-modal",
+  "line": 479,
+  "text": "Control",
+  "tier": "LOW",
+  "context": "return;"
+ },
+ {
+  "file": "ui-element-adventure-modal",
+  "line": 485,
+  "text": "Enter",
+  "tier": "LOW",
+  "context": "}"
+ },
+ {
+  "file": "ui-element-adventure-modal",
+  "line": 655,
+  "text": "Adventure not found",
+  "tier": "MEDIUM",
+  "context": "}"
+ },
+ {
+  "file": "ui-element-adventure-modal",
+  "line": 905,
+  "text": "translate( , 0)",
+  "tier": "LOW",
+  "context": "const barOffset = barParentWidth - barWidth + 0.7; // 0.7 = half the width of the outline"
+ },
+ {
+  "file": "ui-element-adventure-modal",
+  "line": 921,
+  "text": "translate( , 0)",
+  "tier": "LOW",
+  "context": "}"
+ },
+ {
+  "file": "ui-element-adventure-modal",
+  "line": 938,
+  "text": "translate( , 0)",
+  "tier": "LOW",
+  "context": ""
+ },
+ {
+  "file": "ui-element-adventure-modal",
+  "line": 996,
+  "text": ".  .fill-bar",
+  "tier": "LOW",
+  "context": "{className: 'bar-build', skill: 'skillBuilder', label: t('ui.adventure.skillName.build')},"
+ },
+ {
+  "file": "ui-element-adventure-modal",
+  "line": 997,
+  "text": ".  .fill-bar-preview",
+  "tier": "LOW",
+  "context": "{className: 'bar-forage', skill: 'skillForager', label: t('ui.adventure.skillName.forage')"
+ },
+ {
+  "file": "ui-element-adventure-modal",
+  "line": 1015,
+  "text": ".  .fill-initial-circle",
+  "tier": "LOW",
+  "context": "* yellow extension beyond the current bar; a loss keeps the remaining"
+ },
+ {
+  "file": "ui-element-adventure-modal",
+  "line": 1019,
+  "text": ".  .fill-thumb",
+  "tier": "LOW",
+  "context": "fillBar.style.fill = '';"
+ },
+ {
+  "file": "ui-element-adventure-modal",
+  "line": 1020,
+  "text": ".  .check",
+  "tier": "LOW",
+  "context": "fillBarPreview.setAttribute('width', currentWidth.toString());"
+ },
+ {
+  "file": "ui-element-adventure-modal",
+  "line": 1021,
+  "text": ".  .cross",
+  "tier": "LOW",
+  "context": "fillBarPreview.style.fill = '#c14444';"
+ },
+ {
+  "file": "ui-element-adventure-outcome-dice-roll",
+  "line": 39,
+  "text": "Win",
+  "tier": "LOW",
+  "context": "const dice = DICE_SKILLS.map((skill) => createDie(skill, rolls[skill] ?? 1, results?.[skil"
+ },
+ {
+  "file": "ui-element-adventure-outcome-dice-roll",
+  "line": 64,
+  "text": "Enter",
+  "tier": "LOW",
+  "context": "const isRollKey = event.code === 'Space' || event.key === ' ' || event.key === 'Enter';"
+ },
+ {
+  "file": "ui-element-adventure-outcome-dice-roll",
+  "line": 121,
+  "text": "The dice roll animation failed.",
+  "tier": "LOW",
+  "context": "console.error('The dice roll animation failed.', error);"
+ },
+ {
+  "file": "ui-element-adventure-outcome-dice-roll",
+  "line": 177,
+  "text": "rotateX(",
+  "tier": "LOW",
+  "context": "const from = 'rotateX(' + die.current.x + ') rotateZ(' + die.current.z + ') rotateY(' + di"
+ },
+ {
+  "file": "ui-element-adventure-outcome-dice-roll",
+  "line": 178,
+  "text": "rotateX(",
+  "tier": "LOW",
+  "context": "const to = 'rotateX(' + endX + 'deg) rotateZ(' + targetZ + ') rotateY(' + endY + 'deg)';"
+ },
+ {
+  "file": "ui-element-adventure-outcome-dice-roll",
+  "line": 182,
+  "text": "cubic-bezier(0.16, 0.84, 0.24, 1)",
+  "tier": "LOW",
+  "context": "easing: 'cubic-bezier(0.16, 0.84, 0.24, 1)'"
+ },
+ {
+  "file": "ui-element-adventure-outcome-dice-roll",
+  "line": 190,
+  "text": "rotateX(",
+  "tier": "LOW",
+  "context": "die.dieElement.style.transform = 'rotateX(' + target.x + ') rotateZ(' + targetZ + ') rotat"
+ },
+ {
+  "file": "ui-element-adventure-outcome-dice-roll",
+  "line": 221,
+  "text": "translate(0px, 0px) scale(1)",
+  "tier": "LOW",
+  "context": "{transform: 'translate(0px, 0px) scale(1)'},"
+ },
+ {
+  "file": "ui-element-adventure-outcome-dice-roll",
+  "line": 222,
+  "text": "translate(",
+  "tier": "LOW",
+  "context": "{transform: 'translate(' + move.dx + 'px, ' + move.dy + 'px) scale(' + move.scale + ')'}"
+ },
+ {
+  "file": "ui-element-adventure-outcome-dice-roll",
+  "line": 226,
+  "text": "cubic-bezier(0.45, 0, 0.2, 1)",
+  "tier": "LOW",
+  "context": "easing: 'cubic-bezier(0.45, 0, 0.2, 1)'"
+ },
+ {
+  "file": "ui-element-adventure-outcome",
+  "line": 12,
+  "text": "ui.difficulty.",
+  "tier": "LOW",
+  "context": "return t(`ui.difficulty.${difficulty}`, null, difficulty.charAt(0).toUpperCase() + difficu"
+ },
+ {
+  "file": "ui-element-adventure-outcome",
+  "line": 75,
+  "text": "Preparing the adventure report failed.",
+  "tier": "LOW",
+  "context": "console.error('Preparing the adventure report failed.', error);"
+ },
+ {
+  "file": "ui-element-adventure-outcome",
+  "line": 227,
+  "text": "button, a, summary, input, select, textarea",
+  "tier": "LOW",
+  "context": "this._claim(btn);"
+ },
+ {
+  "file": "ui-element-adventure-outcome",
+  "line": 243,
+  "text": "[data-tooltip-title]",
+  "tier": "LOW",
+  "context": "if (!reward || !this.contentArea.contains(reward)) {"
+ },
+ {
+  "file": "ui-element-adventure-outcome",
+  "line": 246,
+  "text": "[data-tooltip-title], [data-tooltip], [data-tooltip-keys]",
+  "tier": "LOW",
+  "context": "// Enriched words already have their own global click handler."
+ },
+ {
+  "file": "ui-element-adventure-outcome",
+  "line": 250,
+  "text": "[data-tooltip-title], [data-tooltip], [data-tooltip-keys]",
+  "tier": "LOW",
+  "context": "const ownTooltip = reward.matches('[data-tooltip-title], [data-tooltip], [data-tooltip-key"
+ },
+ {
+  "file": "ui-element-adventure-outcome",
+  "line": 258,
+  "text": "Enter",
+  "tier": "LOW",
+  "context": "requestTooltipUndocking(tooltipTarget, event.clientX, event.clientY);"
+ },
+ {
+  "file": "ui-element-adventure-outcome",
+  "line": 269,
+  "text": "[inert]",
+  "tier": "LOW",
+  "context": "if (!isFocused) {"
+ },
+ {
+  "file": "ui-element-adventure-outcome",
+  "line": 299,
+  "text": "The adventure report window tried to claim an adventure that has no outcome.",
+  "tier": "LOW",
+  "context": "return;"
+ },
+ {
+  "file": "ui-element-adventure-party",
+  "line": 202,
+  "text": "adventure-party adventure-action adventure-action-poi",
+  "tier": "LOW",
+  "context": "marker.className = 'adventure-party adventure-action adventure-action-poi';"
+ },
+ {
+  "file": "ui-element-adventure",
+  "line": 311,
+  "text": "adventure-action adventure-action-reroll",
+  "tier": "LOW",
+  "context": "}"
+ },
+ {
+  "file": "ui-element-adventure",
+  "line": 453,
+  "text": "translate3d( px,  px, 0) scale( )",
+  "tier": "LOW",
+  "context": "const applyTransform = () => {"
+ },
+ {
+  "file": "ui-element-adventure",
+  "line": 636,
+  "text": "translate( px,  px)",
+  "tier": "LOW",
+  "context": ""
+ },
+ {
+  "file": "ui-element-adventure",
+  "line": 637,
+  "text": "rotate( deg)",
+  "tier": "LOW",
+  "context": "arrow.style.display = '';"
+ },
+ {
+  "file": "ui-element-castle-namer",
+  "line": 78,
+  "text": "Enter",
+  "tier": "LOW",
+  "context": "if (event.key === 'Enter') {"
+ },
+ {
+  "file": "ui-element-castle-namer",
+  "line": 89,
+  "text": "Select a name for your castle",
+  "tier": "MEDIUM",
+  "context": "if (CastleName === 'Select a name for your castle') {"
+ },
+ {
+  "file": "ui-element-castle-namer",
+  "line": 96,
+  "text": "Select a name for your castle",
+  "tier": "MEDIUM",
+  "context": "setCastleName('Select a name for your castle');"
+ },
+ {
+  "file": "ui-element-castle-namer",
+  "line": 128,
+  "text": "Lady",
+  "tier": "LOW",
+  "context": "const address = Persons['ruler-0'].profession === 'King' ? ' ' + t('ui.general.lord') : (P"
+ },
+ {
+  "file": "ui-element-credits",
+  "line": 26,
+  "text": "B  u  y   M  e   a   C  o  f  f  e  e  \n       \n     \n     \n \n \n   \n   \n \n \n  Anokolisa  \n",
+  "tier": "HIGH",
+  "context": "const text = `"
+ },
+ {
+  "file": "ui-element-help",
+  "line": 285,
+  "text": "h2, h3, a, .no-enrichment",
+  "tier": "LOW",
+  "context": "this.contentArea.querySelectorAll('h2, h3, a, .no-enrichment').forEach((noEnrichment) => {"
+ },
+ {
+  "file": "ui-element-help",
+  "line": 286,
+  "text": "[data-tooltip-title], [data-tooltip], [data-tooltip-keys]",
+  "tier": "LOW",
+  "context": "noEnrichment.querySelectorAll('[data-tooltip-title], [data-tooltip], [data-tooltip-keys]')"
+ },
+ {
+  "file": "ui-element-help",
+  "line": 610,
+  "text": "Escape",
+  "tier": "LOW",
+  "context": "if (event.key !== 'Escape')"
+ },
+ {
+  "file": "ui-element-message",
+  "line": 55,
+  "text": "Enter",
+  "tier": "LOW",
+  "context": "if (event.key === 'Enter') {"
+ },
+ {
+  "file": "ui-element-message",
+  "line": 63,
+  "text": "button, a, summary, input, select, textarea",
+  "tier": "LOW",
+  "context": "if (event.target.closest('button, a, summary, input, select, textarea'))"
+ },
+ {
+  "file": "ui-element-message",
+  "line": 66,
+  "text": "[data-tooltip-title]",
+  "tier": "LOW",
+  "context": "if (event.target.closest('[data-tooltip-title]'))"
+ },
+ {
+  "file": "ui-element-message",
+  "line": 68,
+  "text": "[data-tooltip-keys], [data-tooltip]",
+  "tier": "LOW",
+  "context": "const target = event.target.closest('[data-tooltip-keys], [data-tooltip]');"
+ },
+ {
+  "file": "ui-element-options-customization",
+  "line": 52,
+  "text": "Enter",
+  "tier": "LOW",
+  "context": "if (event.key === 'Enter') {"
+ },
+ {
+  "file": "ui-element-options-customization",
+  "line": 95,
+  "text": "Nyasha",
+  "tier": "LOW",
+  "context": "'Reginald', 'Nyasha', 'Erik',"
+ },
+ {
+  "file": "ui-element-options-customization",
+  "line": 96,
+  "text": "Alex",
+  "tier": "LOW",
+  "context": "'Elena', 'Baldric', 'Alex',"
+ },
+ {
+  "file": "ui-element-options-customization",
+  "line": 97,
+  "text": "Riven",
+  "tier": "LOW",
+  "context": "'Riven', 'Osric', 'Richard',"
+ },
+ {
+  "file": "ui-element-options-customization",
+  "line": 98,
+  "text": "Ingrid",
+  "tier": "LOW",
+  "context": "'Ingrid', 'Kofi', 'Morgana'"
+ },
+ {
+  "file": "ui-element-options-customization",
+  "line": 150,
+  "text": "Ruler with ID ' ' not found.",
+  "tier": "LOW",
+  "context": "console.error(`Ruler with ID '${rulerId}' not found.`);"
+ },
+ {
+  "file": "ui-element-options-customization",
+  "line": 158,
+  "text": "No radio input found for image ' '.",
+  "tier": "MEDIUM",
+  "context": "console.warn(`No radio input found for image '${ruler.imageName}'.`);"
+ },
+ {
+  "file": "ui-element-options-customization",
+  "line": 167,
+  "text": "No radio input found for profession ' '.",
+  "tier": "MEDIUM",
+  "context": "console.warn(`No radio input found for profession '${ruler.profession}'.`);"
+ },
+ {
+  "file": "ui-element-options-customization",
+  "line": 175,
+  "text": "Name input field not found.",
+  "tier": "LOW",
+  "context": "console.warn(`Name input field not found.`);"
+ },
+ {
+  "file": "ui-element-options-customization",
+  "line": 192,
+  "text": "No ruler image selected.",
+  "tier": "MEDIUM",
+  "context": "console.error(\"No ruler image selected.\");"
+ },
+ {
+  "file": "ui-element-options-customization",
+  "line": 197,
+  "text": "No ruler title selected.",
+  "tier": "MEDIUM",
+  "context": "console.error(\"No ruler title selected.\");"
+ },
+ {
+  "file": "ui-element-options-mods",
+  "line": 68,
+  "text": "Enter",
+  "tier": "LOW",
+  "context": "if (event.key !== 'Enter')"
+ },
+ {
+  "file": "ui-element-options-mods",
+  "line": 200,
+  "text": "\"] .mod-row-status",
+  "tier": "LOW",
+  "context": "const statusDisplay = this.contentArea.querySelector('.mod-row[data-index=\"' + index + '\"]"
+ },
+ {
+  "file": "ui-element-options-mods",
+  "line": 242,
+  "text": "kB",
+  "tier": "LOW",
+  "context": "return (Number.isInteger(sizeInKilobytes) ? sizeInKilobytes : sizeInKilobytes.toFixed(1)) "
+ },
+ {
+  "file": "ui-element-options",
+  "line": 41,
+  "text": "ms \n                         \n                         \n                         \n        ",
+  "tier": "HIGH",
+  "context": "this.contentArea.innerHTML = `"
+ },
+ {
+  "file": "ui-element-options",
+  "line": 161,
+  "text": "Language",
+  "tier": "LOW",
+  "context": "setState('Language', event.target.value);"
+ },
+ {
+  "file": "ui-element-person-pending",
+  "line": 101,
+  "text": "[data-open-roster]",
+  "tier": "LOW",
+  "context": "const rosterButton = event.target.closest('[data-open-roster]');"
+ },
+ {
+  "file": "ui-element-person-pending",
+  "line": 107,
+  "text": "[data-pending-action]",
+  "tier": "LOW",
+  "context": "const personButton = event.target.closest('[data-pending-action]');"
+ },
+ {
+  "file": "ui-element-person-pending",
+  "line": 117,
+  "text": "[data-visitor-toggle]",
+  "tier": "LOW",
+  "context": "const visitorButton = event.target.closest('[data-visitor-toggle]');"
+ },
+ {
+  "file": "ui-element-person-profile",
+  "line": 61,
+  "text": ") : this.person.flavorText}",
+  "tier": "HIGH",
+  "context": "const content = `"
+ },
+ {
+  "file": "ui-element-person-profile",
+  "line": 309,
+  "text": "unknown invisibleTag",
+  "tier": "LOW",
+  "context": "console.warn('unknown invisibleTag', tag);"
+ },
+ {
+  "file": "ui-element-person-roster",
+  "line": 252,
+  "text": "@person-search",
+  "tier": "LOW",
+  "context": "searchInput.dataset.tooltipKeys = '@person-search';"
+ },
+ {
+  "file": "ui-element-person-roster",
+  "line": 258,
+  "text": "@person-search",
+  "tier": "LOW",
+  "context": "searchInfo.dataset.tooltipKeys = '@person-search';"
+ },
+ {
+  "file": "ui-element-person-roster",
+  "line": 291,
+  "text": "person-assignment-token clone-draggable",
+  "tier": "LOW",
+  "context": "figure.className = 'person-assignment-token clone-draggable';"
+ },
+ {
+  "file": "ui-element-person-roster",
+  "line": 292,
+  "text": "@person",
+  "tier": "LOW",
+  "context": "figure.setAttribute('data-tooltip-keys', '@person');"
+ },
+ {
+  "file": "ui-element-person-roster",
+  "line": 307,
+  "text": "person-roster-section person-roster-",
+  "tier": "LOW",
+  "context": "details.className = `person-roster-section person-roster-${categoryKey}`;"
+ },
+ {
+  "file": "ui-element-person-roster",
+  "line": 318,
+  "text": "person-roster-container person-roster-container-",
+  "tier": "LOW",
+  "context": "container.className = `person-roster-container person-roster-container-${categoryKey}`;"
+ },
+ {
+  "file": "ui-element-progress",
+  "line": 486,
+  "text": "item- -",
+  "tier": "LOW",
+  "context": "}"
+ },
+ {
+  "file": "ui-element-progress",
+  "line": 487,
+  "text": "tooltip- -",
+  "tier": "LOW",
+  "context": ""
+ },
+ {
+  "file": "ui-element-registry",
+  "line": 13,
+  "text": "Only one instance of   is allowed",
+  "tier": "LOW",
+  "context": "throw new Error(`Only one instance of ${type} is allowed`);"
+ },
+ {
+  "file": "ui-element-undocked-tooltip",
+  "line": 76,
+  "text": "Current Time",
+  "tier": "MEDIUM",
+  "context": "|| this.contentState.tooltipTitle === 'Current Time'"
+ },
+ {
+  "file": "ui-element-visitor-trading-screen",
+  "line": 143,
+  "text": "Visitor contains unknown trade type:",
+  "tier": "LOW",
+  "context": "console.error('Visitor contains unknown trade type: ' + tradeItem.type);"
+ },
+ {
+  "file": "ui-element-visitor-trading-screen",
+  "line": 226,
+  "text": "[data-drop-zone-id]",
+  "tier": "HIGH",
+  "context": "const assignment = placeholder.closest('[data-drop-zone-id]')?.dataset.dropZoneId;"
+ },
+ {
+  "file": "ui-element-visitor-trading-screen",
+  "line": 338,
+  "text": "# -slider",
+  "tier": "LOW",
+  "context": "const slider = document.querySelector(`#${resourceId}-slider`);"
+ },
+ {
+  "file": "ui-element-visitor-trading-screen",
+  "line": 344,
+  "text": "calc( % + ( px))",
+  "tier": "LOW",
+  "context": "thumbText.style.left = `calc(${percentage}% + (${8 - percentage * 0.15}px))`;"
+ },
+ {
+  "file": "ui-element-visitor-trading-screen",
+  "line": 348,
+  "text": "# -input",
+  "tier": "LOW",
+  "context": "const input = document.querySelector(`#${resourceId}-input`);"
+ },
+ {
+  "file": "ui-element-visitor-trading-screen",
+  "line": 441,
+  "text": "[NAME]",
+  "tier": "LOW",
+  "context": "description = description.replace('[NAME]', person.name);"
+ },
+ {
+  "file": "ui-element-visitor-trading-screen",
+  "line": 528,
+  "text": "`, building: building.name})}",
+  "tier": "HIGH",
+  "context": "contentHtml = `<figure class=\"building-ui-token\" data-tooltip=\"${description}\">"
+ },
+ {
+  "file": "ui-element",
+  "line": 117,
+  "text": "ui-element- -",
+  "tier": "LOW",
+  "context": "return `ui-element-${Date.now()}-${Math.random().toString(36).slice(2, 11)}`;"
+ },
+ {
+  "file": "ui-element",
+  "line": 177,
+  "text": "ui-element-resize-handle ui-element-resize-handle-left",
+  "tier": "LOW",
+  "context": "this.resizeHandleLeft.className = 'ui-element-resize-handle ui-element-resize-handle-left'"
+ },
+ {
+  "file": "ui-element",
+  "line": 181,
+  "text": "ui-element-resize-handle ui-element-resize-handle-right",
+  "tier": "LOW",
+  "context": "this.resizeHandleRight.className = 'ui-element-resize-handle ui-element-resize-handle-righ"
+ },
+ {
+  "file": "ui-element",
+  "line": 195,
+  "text": "ui-element- -btn ui-element-btn",
+  "tier": "LOW",
+  "context": "button.className = `ui-element-${name}-btn ui-element-btn`;"
+ },
+ {
+  "file": "ui-element",
+  "line": 220,
+  "text": "Escape",
+  "tier": "LOW",
+  "context": "if (event.key !== 'Escape') return;"
+ },
+ {
+  "file": "ui-element",
+  "line": 461,
+  "text": "Only one instance of   is allowed. Returning existing instance.",
+  "tier": "LOW",
+  "context": "return existingElement;"
+ },
+ {
+  "file": "ui-element",
+  "line": 473,
+  "text": "is not a valid function.",
+  "tier": "LOW",
+  "context": "return;"
+ },
+ {
+  "file": "ui-element",
+  "line": 532,
+  "text": "text/html",
+  "tier": "LOW",
+  "context": ""
+ },
+ {
+  "file": "ui-element",
+  "line": 562,
+  "text": "(?  n.replace(/[.*+?^ ()|[\\]\\\\]/g, '\\\\$&')).join('|')})(?!\\w)",
+  "tier": "LOW",
+  "context": "'gi'"
+ },
+ {
+  "file": "ui-element",
+  "line": 567,
+  "text": "[data-tooltip-title]",
+  "tier": "LOW",
+  "context": "return;"
+ },
+ {
+  "file": "ui-html",
+  "line": 18,
+  "text": "Image name is not a string. Creating placeholder from empty pixel as fallback.",
+  "tier": "HIGH",
+  "context": "console.error(\"Image name is not a string. Creating placeholder from empty pixel as fallba"
+ },
+ {
+  "file": "ui-html",
+  "line": 43,
+  "text": "xMidYMid meet",
+  "tier": "LOW",
+  "context": "? 'xMidYMid meet'"
+ },
+ {
+  "file": "ui-html",
+  "line": 44,
+  "text": "xMidYMid slice",
+  "tier": "LOW",
+  "context": ": 'xMidYMid slice';"
+ },
+ {
+  "file": "ui-onboarding-arrows",
+  "line": 294,
+  "text": "Unknown position key during onboarding:",
+  "tier": "LOW",
+  "context": "console.error('Unknown position key during onboarding: ' + positionKey);"
+ },
+ {
+  "file": "ui-position-manager",
+  "line": 14,
+  "text": "translate(0)",
+  "tier": "LOW",
+  "context": "el.style.transform = 'translate(0)';"
+ },
+ {
+  "file": "unlock-building-events",
+  "line": 86,
+  "text": "Lady",
+  "tier": "LOW",
+  "context": "const salutation = Persons['ruler-0'].profession === 'King' ? ' ' + t('ui.general.lord') :"
+ },
+ {
+  "file": "unlock-building-events",
+  "line": 102,
+  "text": "Lady",
+  "tier": "LOW",
+  "context": "const salutation = Persons['ruler-0'].profession === 'King' ? ' ' + t('ui.general.lord') :"
+ },
+ {
+  "file": "visitor-system",
+  "line": 181,
+  "text": "Cannot remove visitor because the popup is still opened.",
+  "tier": "LOW",
+  "context": "console.log('Cannot remove visitor because the popup is still opened.');"
+ },
+ {
+  "file": "visitor-system",
+  "line": 276,
+  "text": "[BUFF]",
+  "tier": "LOW",
+  "context": "CurrentVisitor.trade[i].description = CurrentVisitor.trade[i].description.replace('[BUFF]'"
+ },
+ {
+  "file": "visitor-system",
+  "line": 295,
+  "text": "Visitor contains unknown sells.type",
+  "tier": "LOW",
+  "context": "console.error('Visitor contains unknown sells.type ' + CurrentVisitor.trade[i].type);"
+ },
+ {
+  "file": "visitor-system",
+  "line": 395,
+  "text": "Base",
+  "tier": "LOW",
+  "context": "const oldBaseSkill = person[CurrentVisitor.trade[i].id + 'Base'];"
+ },
+ {
+  "file": "visitor-system",
+  "line": 419,
+  "text": "Visitor contains unknown sells.type",
+  "tier": "LOW",
+  "context": "console.error('Visitor contains unknown sells.type ' + CurrentVisitor.trade[i].type);"
+ },
+ {
+  "file": "visitor-system",
+  "line": 512,
+  "text": "Visitor contains unknown sells.type",
+  "tier": "LOW",
+  "context": "console.error('Visitor contains unknown sells.type ' + CurrentVisitor.trade[i].type);"
+ },
+ {
+  "file": "visitor-system",
+  "line": 542,
+  "text": "Base",
+  "tier": "LOW",
+  "context": "const skillLevelStudentBase = person[slotId + 'Base'];"
+ },
+ {
+  "file": "webgl-renderer-image-decoder-worker",
+  "line": 60,
+  "text": "image/gif",
+  "tier": "LOW",
+  "context": "if (type === 'image/gif') {"
+ },
+ {
+  "file": "webgl-renderer-image-decoder-worker",
+  "line": 75,
+  "text": "no ImageDecoder",
+  "tier": "LOW",
+  "context": "throw new Error('no ImageDecoder');"
+ },
+ {
+  "file": "webgl-renderer-image-decoder-worker",
+  "line": 80,
+  "text": "ImageDecoder does not support",
+  "tier": "LOW",
+  "context": "throw new Error('ImageDecoder does not support ' + type);"
+ },
+ {
+  "file": "webgl-renderer-image-decoder-worker",
+  "line": 119,
+  "text": "image/webp",
+  "tier": "LOW",
+  "context": "return 'image/webp';"
+ },
+ {
+  "file": "webgl-renderer-image-decoder-worker",
+  "line": 122,
+  "text": "image/gif",
+  "tier": "LOW",
+  "context": "return 'image/gif';"
+ },
+ {
+  "file": "webgl-renderer-image-decoder-worker",
+  "line": 125,
+  "text": "image/png",
+  "tier": "LOW",
+  "context": "return 'image/png';"
+ },
+ {
+  "file": "webgl-renderer-image-decoder-worker",
+  "line": 151,
+  "text": "a GIF was cut short at",
+  "tier": "LOW",
+  "context": "throw new Error('a GIF was cut short at ' + pos);"
+ },
+ {
+  "file": "webgl-renderer-image-decoder-worker",
+  "line": 183,
+  "text": "a GIF had an unknown block 0x",
+  "tier": "LOW",
+  "context": "throw new Error('a GIF had an unknown block 0x' + blockType.toString(16));"
+ },
+ {
+  "file": "webgl-renderer-image-decoder-worker",
+  "line": 196,
+  "text": "a GIF frame had no colour table",
+  "tier": "LOW",
+  "context": "throw new Error('a GIF frame had no colour table');"
+ },
+ {
+  "file": "webgl-renderer-image-decoder-worker",
+  "line": 201,
+  "text": "a GIF had an unusable code size of",
+  "tier": "LOW",
+  "context": "throw new Error('a GIF had an unusable code size of ' + minCodeSize);"
+ },
+ {
+  "file": "webgl-renderer-image-decoder-worker",
+  "line": 224,
+  "text": "a GIF had no frames",
+  "tier": "LOW",
+  "context": "throw new Error('a GIF had no frames');"
+ },
+ {
+  "file": "webgl-renderer-overlays",
+  "line": 225,
+  "text": "rgba(255, 255, 255, 0.5)",
+  "tier": "LOW",
+  "context": "fill: 'rgba(255, 255, 255, 0.5)',"
+ },
+ {
+  "file": "webgl-renderer-overlays",
+  "line": 391,
+  "text": "rgba(0, 0, 0, 0.5)",
+  "tier": "LOW",
+  "context": "shadow: 'rgba(0, 0, 0, 0.5)',"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 82,
+  "text": "attribute vec2 aCorner;\n    attribute vec2 aOffset;\n    attribute vec2 aSize;\n    /* When ",
+  "tier": "LOW",
+  "context": "const VERTEX_SHADER = `"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 268,
+  "text": "attribute vec2 aPosition;\n\n    varying vec2 vUv;\n\n    void main() {\n        /* The framebu",
+  "tier": "LOW",
+  "context": "const BLIT_VERTEX_SHADER = `"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 494,
+  "text": "uploading atlas",
+  "tier": "LOW",
+  "context": "console.error('uploading atlas ' + atlasId + ' failed:', error);"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 655,
+  "text": "no frames decoded",
+  "tier": "LOW",
+  "context": "throw new Error('no frames decoded');"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 659,
+  "text": "building atlas",
+  "tier": "LOW",
+  "context": "console.error('building atlas ' + url + ' could not be decoded; re-run '"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 660,
+  "text": "tools/atlas-generator.py (a url the atlas index no longer names is a",
+  "tier": "LOW",
+  "context": "+ 'tools/atlas-generator.py (a url the atlas index no longer names is a'"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 661,
+  "text": "stale index):",
+  "tier": "LOW",
+  "context": "+ ' stale index):', error);"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 747,
+  "text": "WebGL building renderer: decoding",
+  "tier": "LOW",
+  "context": "console.log('WebGL building renderer: decoding ' + missing.size + ' image(s) the atlas ind"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 752,
+  "text": "WebGL building renderer:",
+  "tier": "LOW",
+  "context": "console.error('WebGL building renderer: ' + url + ' could not be packed:', error);"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 788,
+  "text": "WebGL building renderer:",
+  "tier": "LOW",
+  "context": "console.error('WebGL building renderer: ' + url + ' could not be decoded:', error);"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 810,
+  "text": "WebGL building renderer:",
+  "tier": "LOW",
+  "context": "console.warn('WebGL building renderer: ' + id + ' could not be decoded:', error);"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 818,
+  "text": "WebGL building renderer: the image decoder failed:",
+  "tier": "LOW",
+  "context": "console.error('WebGL building renderer: the image decoder failed:', error);"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 1195,
+  "text": "WebGL building renderer is off, its shaders will not compile:",
+  "tier": "LOW",
+  "context": "console.error('WebGL building renderer is off, its shaders will not compile:', error);"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 1208,
+  "text": "the index carries no usable atlas list",
+  "tier": "LOW",
+  "context": "throw new Error('the index carries no usable atlas list');"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 1211,
+  "text": "WebGL building renderer is off, its atlas index is unusable:",
+  "tier": "LOW",
+  "context": "console.error('WebGL building renderer is off, its atlas index is unusable:', error);"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 1229,
+  "text": "WebGL building renderer is off, it could not build its textures:",
+  "tier": "LOW",
+  "context": "console.error('WebGL building renderer is off, it could not build its textures:', error);"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 1235,
+  "text": "WebGL building renderer is off, the atlas index maps no images",
+  "tier": "LOW",
+  "context": "console.error('WebGL building renderer is off, the atlas index maps no images');"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 1295,
+  "text": "Building renderer is off, neither a WebGL nor a 2D context is available",
+  "tier": "LOW",
+  "context": "console.warn('Building renderer is off, neither a WebGL nor a 2D context is available');"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 1374,
+  "text": "shader compile failed:",
+  "tier": "LOW",
+  "context": "throw new Error('shader compile failed: ' + log);"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 1397,
+  "text": "program link failed:",
+  "tier": "LOW",
+  "context": "throw new Error('program link failed: ' + log);"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 1447,
+  "text": "blit program link failed:",
+  "tier": "LOW",
+  "context": "throw new Error('blit program link failed: ' + gl.getProgramInfoLog(blitProgram));"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 1973,
+  "text": "WebGL building renderer lost its context; the tiles will come back when it is restored",
+  "tier": "LOW",
+  "context": "console.warn('WebGL building renderer lost its context; the tiles will come back when it i"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 1997,
+  "text": "WebGL building renderer could not recover from a lost context:",
+  "tier": "LOW",
+  "context": "console.error('WebGL building renderer could not recover from a lost context:', error);"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 2028,
+  "text": "WebGL building renderer could not draw a frame:",
+  "tier": "LOW",
+  "context": "console.error('WebGL building renderer could not draw a frame:', error);"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 2240,
+  "text": "translate3d(",
+  "tier": "LOW",
+  "context": "'translate3d(' + offsetX.toFixed(2) + 'px, ' + offsetY.toFixed(2) + 'px, 0) scale(' +"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 2496,
+  "text": "OES_element_index_uint",
+  "tier": "LOW",
+  "context": ": (gl.getExtension('OES_element_index_uint') ? gl.UNSIGNED_INT : null);"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 2814,
+  "text": "uploading the tile extras pack failed:",
+  "tier": "LOW",
+  "context": "console.error('uploading the tile extras pack failed:', error);"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 3419,
+  "text": "grayscale(0.5) sepia(0.5)",
+  "tier": "LOW",
+  "context": "const tintFilter = 'grayscale(0.5) sepia(0.5)';"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 3571,
+  "text": "the bake framebuffer is incomplete",
+  "tier": "LOW",
+  "context": "throw new Error('the bake framebuffer is incomplete');"
+ },
+ {
+  "file": "webgl-renderer",
+  "line": 3582,
+  "text": "WebGL building renderer has no framebuffer to bake into:",
+  "tier": "LOW",
+  "context": "console.error('WebGL building renderer has no framebuffer to bake into:', error);"
+ },
+ {
+  "file": "_atlas-preload",
+  "line": 8,
+  "text": "buildings/",
+  "tier": "LOW",
+  "context": "const TILE_IMAGE_PREFIX = 'buildings/'; // portraits and resource sheets are not as critic"
+ },
+ {
+  "file": "_cheats",
+  "line": 16,
+  "text": "Saving is disabled while time is sped up. Turn it back on with the command %cCheatFasterDi",
+  "tier": "LOW",
+  "context": "console.log('Saving is disabled while time is sped up. Turn it back on with the command %c"
+ },
+ {
+  "file": "_cheats",
+  "line": 23,
+  "text": "Saving enabled",
+  "tier": "LOW",
+  "context": "console.log('Saving enabled');"
+ },
+ {
+  "file": "_cheats",
+  "line": 51,
+  "text": "Saving is now %c",
+  "tier": "LOW",
+  "context": "console.log('Saving is now %c' + SavingActive + '%c.', 'color:' + (SavingActive ? 'green' "
+ },
+ {
+  "file": "_cheats",
+  "line": 85,
+  "text": "Added %c",
+  "tier": "LOW",
+  "context": "console.log('Added %c' + count + '%c.', 'color:green', 'color:');"
+ },
+ {
+  "file": "_cheats",
+  "line": 92,
+  "text": "No more unlockable persons available to add.",
+  "tier": "MEDIUM",
+  "context": "console.warn('No more unlockable persons available to add.');"
+ },
+ {
+  "file": "_cheats",
+  "line": 100,
+  "text": "Added %c",
+  "tier": "LOW",
+  "context": "console.log('Added %c' + toAdd.length + '%c new person(s).', 'color:green', 'color:');"
+ },
+ {
+  "file": "_cheats",
+  "line": 106,
+  "text": "Added innovation %c",
+  "tier": "LOW",
+  "context": "console.log('Added innovation %c' + innovationOrCount + '%c.', 'color:green', 'color:');"
+ },
+ {
+  "file": "_cheats",
+  "line": 116,
+  "text": "Added %c",
+  "tier": "LOW",
+  "context": "console.log('Added %c' + toAdd.length + '%c random innovation(s).', 'color:green', 'color:"
+ },
+ {
+  "file": "_cheats",
+  "line": 119,
+  "text": "CheatAddInnovation requires a string (innovation id) or a number (count).",
+  "tier": "LOW",
+  "context": "console.warn('CheatAddInnovation requires a string (innovation id) or a number (count).');"
+ },
+ {
+  "file": "_cheats",
+  "line": 124,
+  "text": "Removed all innovations.",
+  "tier": "LOW",
+  "context": "console.log('Removed all innovations.');"
+ },
+ {
+  "file": "_cheats",
+  "line": 129,
+  "text": "Added %c",
+  "tier": "LOW",
+  "context": "console.log('Added %c' + buildingId + '%c to inventory.', 'color:green', 'color:');"
+ },
+ {
+  "file": "_cheats",
+  "line": 142,
+  "text": ":any",
+  "tier": "LOW",
+  "context": "keys.add(`${tracker}:any`);"
+ },
+ {
+  "file": "_cheats",
+  "line": 151,
+  "text": "Set all trackers to 99999.",
+  "tier": "LOW",
+  "context": "console.log('Set all trackers to 99999.');"
+ },
+ {
+  "file": "_cheats",
+  "line": 234,
+  "text": "[Adventures]   name variant(s) missing coordinates:",
+  "tier": "LOW",
+  "context": "console.warn(`[Adventures] ${missing.length} name variant(s) missing coordinates:`);"
+ },
+ {
+  "file": "_cheats",
+  "line": 237,
+  "text": "[Adventures] All quest name variants have coordinates.",
+  "tier": "LOW",
+  "context": "console.log('[Adventures] All quest name variants have coordinates.');"
+ },
+ {
+  "file": "_error-report",
+  "line": 7,
+  "text": "/error-reporter.php",
+  "tier": "LOW",
+  "context": "endpoint: '/error-reporter.php',"
+ },
+ {
+  "file": "_error-report",
+  "line": 78,
+  "text": "Content-Type",
+  "tier": "LOW",
+  "context": "headers: { 'Content-Type': 'application/json' },"
+ },
+ {
+  "file": "_error-report",
+  "line": 91,
+  "text": "[ErrorReporter] Failed to send report:",
+  "tier": "LOW",
+  "context": "originalConsole.error.call(console, '[ErrorReporter] Failed to send report:', msg);"
+ },
+ {
+  "file": "_error-report",
+  "line": 95,
+  "text": "[ErrorReporter] Network/send failed:",
+  "tier": "LOW",
+  "context": "originalConsole.error.call(console, '[ErrorReporter] Network/send failed:', (err && err.me"
+ },
+ {
+  "file": "_error-report",
+  "line": 103,
+  "text": "Content-Type",
+  "tier": "LOW",
+  "context": "xhr.setRequestHeader('Content-Type', 'application/json');"
+ },
+ {
+  "file": "_error-report",
+  "line": 111,
+  "text": "[ErrorReporter] Failed to send report:",
+  "tier": "LOW",
+  "context": "originalConsole.error.call(console, '[ErrorReporter] Failed to send report:', msg);"
+ },
+ {
+  "file": "_error-report",
+  "line": 118,
+  "text": "[ErrorReporter] XHR send failed:",
+  "tier": "LOW",
+  "context": "originalConsole.error.call(console, '[ErrorReporter] XHR send failed:', e && e.message ? e"
+ },
+ {
+  "file": "_error-report",
+  "line": 123,
+  "text": "[ErrorReporter] Unexpected error while sending:",
+  "tier": "LOW",
+  "context": "originalConsole.error.call(console, '[ErrorReporter] Unexpected error while sending:', e &"
+ },
+ {
+  "file": "_error-report",
+  "line": 187,
+  "text": "Unhandled error",
+  "tier": "LOW",
+  "context": "const message = ev.message || (e && e.message) || 'Unhandled error';"
+ },
+ {
+  "file": "_error-report",
+  "line": 229,
+  "text": "Endpoint URL too long",
+  "tier": "LOW",
+  "context": "if (endpoint.length > 200) throw new Error('Endpoint URL too long');"
+ },
+ {
+  "file": "_error-report",
+  "line": 234,
+  "text": "Castle ID too long",
+  "tier": "LOW",
+  "context": "if (castleId.length > 50) throw new Error('Castle ID too long');"
+ },
+ {
+  "file": "_game-data",
+  "line": 96,
+  "text": "Game data is not an object",
+  "tier": "LOW",
+  "context": "throw new Error('Game data is not an object');"
+ },
+ {
+  "file": "_game-data",
+  "line": 99,
+  "text": "Game data",
+  "tier": "LOW",
+  "context": "throw new Error('Game data' + (collection.type ? ' of type \"' + collection.type + '\"' : ''"
+ },
+ {
+  "file": "_game-data",
+  "line": 100,
+  "text": "is missing the { type, items } wrapper.",
+  "tier": "LOW",
+  "context": "' is missing the { type, items } wrapper.');"
+ },
+ {
+  "file": "_game-data",
+  "line": 196,
+  "text": "Game data of type \"",
+  "tier": "LOW",
+  "context": "if (Array.isArray(items)) {"
+ },
+ {
+  "file": "_game-data",
+  "line": 206,
+  "text": "Game data of type \"",
+  "tier": "LOW",
+  "context": "}"
+ },
+ {
+  "file": "_game-data",
+  "line": 215,
+  "text": "Game data of type \"",
+  "tier": "LOW",
+  "context": "}"
+ },
+ {
+  "file": "_game-data",
+  "line": 226,
+  "text": "No game data file provides the type \"",
+  "tier": "MEDIUM",
+  "context": "return collections.get(type);"
+ },
+ {
+  "file": "_game-data",
+  "line": 232,
+  "text": "Buffs",
+  "tier": "LOW",
+  "context": "const PrefabBuildings = claim('PrefabBuildings');"
+ },
+ {
+  "file": "_game-data",
+  "line": 236,
+  "text": "Visitors",
+  "tier": "LOW",
+  "context": "const UltimateBuilding = claim('UltimateBuilding');"
+ },
+ {
+  "file": "_game-data",
+  "line": 324,
+  "text": "Please enter the URL of a mod file (JSON or CSS).",
+  "tier": "LOW",
+  "context": "if (!isValidModUrl(trimmedUrl))"
+ },
+ {
+  "file": "_game-data",
+  "line": 327,
+  "text": "This is not a valid URL. Mods must be loaded via http:// or https://.",
+  "tier": "LOW",
+  "context": "const isDuplicate = currentUrls.some((existingUrl, index) => index !== indexToReplace && e"
+ },
+ {
+  "file": "_game-data",
+  "line": 331,
+  "text": "This URL is already in the list.",
+  "tier": "LOW",
+  "context": "const candidateUrls = currentUrls.slice();"
+ },
+ {
+  "file": "_game-data",
+  "line": 340,
+  "text": "The mod list is limited to",
+  "tier": "LOW",
+  "context": ""
+ },
+ {
+  "file": "_game-data",
+  "line": 341,
+  "text": "Remove a mod before adding another one.",
+  "tier": "LOW",
+  "context": "return {ok: true, url: trimmedUrl};"
+ },
+ {
+  "file": "_game-data",
+  "line": 358,
+  "text": "Ignoring mod URL from the save game:",
+  "tier": "LOW",
+  "context": "}"
+ },
+ {
+  "file": "_game-data",
+  "line": 368,
+  "text": "The request timed out after",
+  "tier": "LOW",
+  "context": "// The game asks the host directly, so a failed request is nearly always a missing"
+ },
+ {
+  "file": "_game-data",
+  "line": 374,
+  "text": "The file could not be read. The host most likely does not allow cross-origin requests",
+  "tier": "LOW",
+  "context": ""
+ },
+ {
+  "file": "_game-data",
+  "line": 375,
+  "text": "(it needs to send an \"Access-Control-Allow-Origin\" header) or it cannot be reached at all.",
+  "tier": "LOW",
+  "context": "if (error instanceof SyntaxError)"
+ },
+ {
+  "file": "_game-data",
+  "line": 378,
+  "text": "The file does not contain valid JSON.",
+  "tier": "LOW",
+  "context": "}"
+ },
+ {
+  "file": "_game-data",
+  "line": 403,
+  "text": "url(",
+  "tier": "LOW",
+  "context": "const absoluteUrl = toAbsolute(reference);"
+ },
+ {
+  "file": "_game-data",
+  "line": 408,
+  "text": "@import",
+  "tier": "LOW",
+  "context": "async function appendFetchedStylesheet(modUrl) {"
+ },
+ {
+  "file": "_game-data",
+  "line": 419,
+  "text": "The server responded with HTTP",
+  "tier": "HIGH",
+  "context": "style.textContent = rewriteCssRelativeUrls(await response.text(), modUrl);"
+ },
+ {
+  "file": "_game-data",
+  "line": 439,
+  "text": "The stylesheet did not load in time.",
+  "tier": "LOW",
+  "context": "clearTimeout(timeoutId);"
+ },
+ {
+  "file": "_game-data",
+  "line": 450,
+  "text": "The stylesheet could not be loaded. The host may be unreachable or may not allow cross-ori",
+  "tier": "LOW",
+  "context": "});"
+ },
+ {
+  "file": "_game-data",
+  "line": 486,
+  "text": "Stylesheet loaded.",
+  "tier": "LOW",
+  "context": "console.warn('Mod stylesheet \"' + modUrl + '\" was skipped: ' + status.message, error);"
+ },
+ {
+  "file": "_game-data",
+  "line": 487,
+  "text": "Mod stylesheet loaded:",
+  "tier": "LOW",
+  "context": "}"
+ },
+ {
+  "file": "_game-data",
+  "line": 490,
+  "text": "Mod stylesheet \"",
+  "tier": "LOW",
+  "context": "return status;"
+ },
+ {
+  "file": "_game-data",
+  "line": 503,
+  "text": "The server responded with HTTP",
+  "tier": "LOW",
+  "context": "if (collection && collection.type === MOD_PACK_TYPE) {"
+ },
+ {
+  "file": "_game-data",
+  "line": 509,
+  "text": "A mod pack may not list other packs.",
+  "tier": "LOW",
+  "context": "const packName = (typeof collection.name === 'string') ? collection.name.trim() : '';"
+ },
+ {
+  "file": "_game-data",
+  "line": 511,
+  "text": "The \"items\" entry of the mod pack is not a list of mod URLs.",
+  "tier": "LOW",
+  "context": "const packLabel = (packName !== '' ? ' \"' + packName + '\"' : '') +"
+ },
+ {
+  "file": "_game-data",
+  "line": 527,
+  "text": "Mod pack",
+  "tier": "LOW",
+  "context": "loadedCount++;"
+ },
+ {
+  "file": "_game-data",
+  "line": 535,
+  "text": "Mod pack",
+  "tier": "LOW",
+  "context": "throw new Error('The type \"' + collection.type + '\" is not used by the game.');"
+ },
+ {
+  "file": "_game-data",
+  "line": 539,
+  "text": "The type \"",
+  "tier": "LOW",
+  "context": "status.itemCount = Array.isArray(collection.items) ? collection.items.length : Object.keys"
+ },
+ {
+  "file": "_game-data",
+  "line": 545,
+  "text": "Loaded",
+  "tier": "LOW",
+  "context": "status.message = describeModError(error);"
+ },
+ {
+  "file": "_game-data",
+  "line": 546,
+  "text": "Mod loaded:",
+  "tier": "LOW",
+  "context": "console.warn('Mod \"' + modUrl + '\" was skipped: ' + status.message, error);"
+ },
+ {
+  "file": "_game-data",
+  "line": 550,
+  "text": "Mod \"",
+  "tier": "LOW",
+  "context": ""
+ },
+ {
+  "file": "_game-data",
+  "line": 572,
+  "text": "Loading",
+  "tier": "LOW",
+  "context": "statuses.push(await loadModFile(modUrl));"
+ },
+ {
+  "file": "_game-data",
+  "line": 581,
+  "text": "mod(s) could not be loaded. See the mod options for details.",
+  "tier": "LOW",
+  "context": ""
+ },
+ {
+  "file": "_initialize",
+  "line": 203,
+  "text": "/error-reporter.php",
+  "tier": "LOW",
+  "context": "endpoint: '/error-reporter.php',"
+ },
+ {
+  "file": "_initialize",
+  "line": 223,
+  "text": "Initialization failed:",
+  "tier": "LOW",
+  "context": "console.error('Initialization failed:', error);"
+ },
+ {
+  "file": "_initialize",
+  "line": 231,
+  "text": "Initialization failed:",
+  "tier": "LOW",
+  "context": "console.error('Initialization failed:', error);"
+ },
+ {
+  "file": "_login_popup",
+  "line": 50,
+  "text": "Enter",
+  "tier": "LOW",
+  "context": "if (event.key === 'Enter') {"
+ },
+ {
+  "file": "_login_popup",
+  "line": 75,
+  "text": "Error display element not found",
+  "tier": "LOW",
+  "context": "console.error('Error display element not found');"
+ },
+ {
+  "file": "_login_popup",
+  "line": 132,
+  "text": "Error fetching password:",
+  "tier": "LOW",
+  "context": "console.error('Error fetching password:', error);"
+ },
+ {
+  "file": "_notify-discord",
+  "line": 10,
+  "text": "Content-Type",
+  "tier": "LOW",
+  "context": "headers: {'Content-Type': 'application/x-www-form-urlencoded'},"
+ }
+]

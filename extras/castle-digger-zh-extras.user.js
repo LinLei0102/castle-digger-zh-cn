@@ -44,6 +44,15 @@
     ['Please enter the URL of a mod file (JSON or CSS).', '请输入模组文件的链接（JSON 或 CSS）。']
   ]);
 
+  // 一天里的时段名（scripts/time-display.js 的 getDaytime() 全部硬编码）
+  // 它们出现在时间提示里，句子已经是中文（"第3天，Dawn"），所以只在含中文的节点上替换词尾
+  const DAYPHASE = new Map([
+    ['Midnight', '午夜'], ['Predawn', '天将明'], ['Dawn', '黎明'], ['Aurora', '曙光'],
+    ['Sunup', '日出'], ['Morning', '上午'], ['Midday', '正午'], ['Afternoon', '下午'],
+    ['Sunset', '日落'], ['Eventide', '薄暮'], ['Twilight', '暮色'], ['Gloaming', '昏暮'],
+    ['Dusk', '黄昏'], ['Nightfall', '入夜'], ['Night', '夜晚'], ['Invalid time', '时间无效']
+  ]);
+
   // 前缀替换：用于带变量名的句子
   const PREFIX = [
     ['Replaces ', '替换 '],
@@ -57,7 +66,7 @@
   ];
 
   // 只在这些容器里动手：提示条、mod 面板、消息/提示区
-  const SCOPE = '.cursor-enrichment, #mod-feedback, #mod-list, .ui-element-options-mods, .ce-note';
+  const SCOPE = '.cursor-enrichment, #tooltip, .visitor-is-here, #mod-feedback, #mod-list, .ui-element-options-mods, .ce-note';
 
   function fixText(node) {
     const raw = node.nodeValue;
@@ -72,6 +81,16 @@
 
     const replaced = core.match(/^Replaces (.+)\.$/);
     if (replaced) { node.nodeValue = lead + '替换 ' + replaced[1] + '。' + tail; return; }
+
+    const talkTo = core.match(/^Talk to (.+)$/);
+    if (talkTo) { node.nodeValue = lead + '与 ' + talkTo[1] + ' 交谈' + tail; return; }
+
+    // 只在已经含中文的节点上替换时段词，且必须整段以该词结尾
+    if (/[\u4e00-\u9fff]/.test(core)) {
+      for (const [from, to] of DAYPHASE) {
+        if (core.endsWith(from)) { node.nodeValue = lead + core.slice(0, core.length - from.length) + to + tail; return; }
+      }
+    }
 
     for (const [from, to] of PREFIX) {
       if (core.startsWith(from)) { node.nodeValue = lead + to + core.slice(from.length) + tail; return; }

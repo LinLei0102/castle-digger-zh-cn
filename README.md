@@ -92,7 +92,7 @@ node tools/build-mod.mjs && node tools/verify-merge.mjs
 - **角色名音译**：人物名多是双关（Phteven、Mist-Bound 之类），统一按音译处理，风味文本里的梗改成中文等效梗而非直译。
 - **逻辑字符串没动**：`build/forage/work`、`AND/OR/NOT` 是名册搜索解析器认的关键字，仍保留英文（角色搜索示例里已注明）。同理 `{name}` `[we]` 之类占位符原样保留。
 - **mod 只能覆盖文本**：图片里的文字（如部分建筑图）不在 JSON 里，无法翻译。
-- **还剩几处硬编码**：2026-11-28 的上游更新已经把拖拽提示条那一整组（`Adventure party / Build / Forage / Work / Start digging / Build speed / Speed / Amount / Replaces …`）改成 `tooltip.enrichment.*` 与 `ui.adventure.skillName.*` 键，本汉化已跟进这 20 条。**仍未进 JSON** 的是：城堡命名窗标题、`tooltips.js` 里 `Missing required building / Full storage / No worker`、生产建筑的 `Storage occupied by different recipe`、访客大厅的 `Talk to`、时间显示的 `Invalid time`，以及 mod 面板的几条报错。清单、行号与「怎么催上游」见 [docs/HARDCODED.md](docs/HARDCODED.md)。
+- **还剩几处硬编码**：2026-11-28 的上游更新已经把拖拽提示条那一整组（`Adventure party / Build / Forage / Work / Start digging / Build speed / Speed / Amount / Replaces …`）改成 `tooltip.enrichment.*` 与 `ui.adventure.skillName.*` 键，本汉化已跟进这 20 条。**仍未进 JSON** 的是：一天里的时段名（`Dawn / Dusk / Midnight …` 共 16 条，导致时间提示显示成「第3天，Dawn」）、访客大厅按钮的 `Talk to X`、城堡命名窗的 `Select a name for your castle`、生产建筑的 `Storage occupied by different recipe`，以及 mod 面板的几条报错。清单、行号与「怎么催上游」见 [docs/HARDCODED.md](docs/HARDCODED.md)。
   - 临时补法：装 `extras/castle-digger-zh-extras.user.js`（Tampermonkey/Violentmonkey，只在 castle-digger.com 生效），MutationObserver 在重绘后立刻改字，作用域限定在提示条与 mod 面板。
   - 根治办法：继续请作者把这些搬进 `locales-en-*.json`；他一合并，我这边补 key 就完事。
 

@@ -52,6 +52,37 @@
 | `Talk to` | `scripts/building-special-visitors-hall.js:24` | 访客大厅提示 |
 | `Invalid time` | `scripts/time-display.js:92` | 时间显示异常 |
 
+### 深度审计新发现：一天里的时段名（16 条）
+
+`scripts/time-display.js` 的 `getDaytime()` 返回的是**硬编码英文**，而它被喂进 `tooltip.currentTime.heading`
+（我们的译文是「第{day}天，{time}」），所以时间提示会长成 **「第3天，Dawn」**。这条提示玩家一直能碰到，
+是漏得最明显的一处。16 个值：
+
+| 原文 | 译文 | 原文 | 译文 |
+|---|---|---|---|
+| `Midnight` | 午夜 |
+| `Predawn` | 天将明 |
+| `Dawn` | 黎明 |
+| `Aurora` | 曙光 |
+| `Sunup` | 日出 |
+| `Morning` | 上午 |
+| `Midday` | 正午 |
+| `Afternoon` | 下午 |
+| `Sunset` | 日落 |
+| `Eventide` | 薄暮 |
+| `Twilight` | 暮色 |
+| `Gloaming` | 昏暮 |
+| `Dusk` | 黄昏 |
+| `Nightfall` | 入夜 |
+| `Night` | 夜晚 |
+| `Invalid time` | 时间无效 |
+
+另有两类不太重要的：
+
+- **12 个默认君主名**（Reginald / Nyasha / Erik / Elena / Baldric / Alex / Riven / Osric / Richard / Ingrid / Kofi / Morgana，
+  `ui-element-options-customization.js:93-99`）：选立绘时会预填进姓名框。属人名，留着英文不算错，只是不算汉化。
+- **按键名**（Shift / Escape / Tab / Enter / Ctrl / Control）：快捷键提示里本来就该显示英文键名，不译。
+
 mod 面板 / 加载器报错（`scripts/_game-data.js`，玩家在「设置 → Mods」里加错链接时会看到）：
 `This is not a valid URL…`、`Please enter the URL of a mod file…`、`This URL is already in the list.`、
 `The mod list is limited to …`、`The request timed out after …`、`The file does not contain valid JSON.`、
