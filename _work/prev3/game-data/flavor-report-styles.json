@@ -1,0 +1,2568 @@
+{
+  "type": "REPORT_STYLES",
+  "items": {
+    "default": {
+      "closing": [],
+      "replacements": []
+    },
+    "first-person": {
+      "closing": [
+        [
+          "Your Majesty, ",
+          "Oh my"
+        ],
+        [
+          ", Your Majesty.",
+          "."
+        ],
+        [
+          "how could you ",
+          "how could I "
+        ],
+        [
+          ", my lord.",
+          "."
+        ],
+        [
+          "I beg you",
+          "I beg to myself"
+        ],
+        [
+          "yourself ",
+          "myself "
+        ],
+        [
+          "your ",
+          "my "
+        ],
+        [
+          "by you ",
+          "by me "
+        ],
+        [
+          "you to  ",
+          "me to "
+        ],
+        [
+          "you ",
+          "I "
+        ]
+      ],
+      "inherits": "king"
+    },
+    "king": {
+      "closing": [],
+      "replacements": [
+        [
+          "I ",
+          "Our Royal Highness ",
+          0.25
+        ],
+        [
+          "the land",
+          "my <u>beautiful</u> kingdom",
+          0.25
+        ],
+        [
+          "a small amount of ",
+          "an amount unbefitting of my royal standards of ",
+          0.25
+        ],
+        [
+          "the Great Burn",
+          "the fateful Great Burn",
+          0.25
+        ],
+        [
+          "the Great Burn",
+          "the shameful Great Burn",
+          0.25
+        ],
+        [
+          "magical fog",
+          "cursed fog",
+          0.75
+        ],
+        [
+          "the old",
+          "the venerable",
+          0.5
+        ],
+        [
+          "coins",
+          "coins adorned with my royal effigy",
+          0.5
+        ],
+        [
+          "the task",
+          "the noble task",
+          0.5
+        ],
+        [
+          "ruins",
+          "ruins of my glorious realm",
+          0.5
+        ],
+        [
+          "castle",
+          "my magnificent castle",
+          0.5
+        ],
+        [
+          "survivors",
+          "my soon-to-be subjects",
+          0.5
+        ],
+        [
+          "expedition",
+          "royal expedition",
+          0.5
+        ],
+        [
+          "discovered",
+          "was graced to discover",
+          0.5
+        ],
+        [
+          "returned",
+          "returned triumphantly",
+          0.5
+        ],
+        [
+          "treasure",
+          "treasure befitting royalty",
+          0.5
+        ],
+        [
+          "artifacts",
+          "(soon-to-be royal) artifacts",
+          0.5
+        ],
+        [
+          "empty-handed",
+          "without the prizes worthy of my kingdom",
+          0.5
+        ],
+        [
+          "modest",
+          "hardly worthy of royal attention",
+          0.5
+        ],
+        [
+          "the fog",
+          "the accursed fog",
+          0.25
+        ],
+        [
+          "the mist",
+          "the vexing mist",
+          0.25
+        ],
+        [
+          "quarry",
+          "my royal quarry",
+          0.25
+        ],
+        [
+          "monastery",
+          "the hallowed monastery",
+          0.25
+        ],
+        [
+          "library",
+          "the grand library",
+          0.25
+        ],
+        [
+          "food",
+          "provisions for my royal table",
+          0.25
+        ],
+        [
+          "timber",
+          "timber for my reconstruction",
+          0.25
+        ],
+        [
+          "merchants",
+          "merchants seeking my favor",
+          0.25
+        ],
+        [
+          "payment",
+          "tribute",
+          0.25
+        ],
+        [
+          "the village",
+          "the village under my dominion",
+          0.25
+        ],
+        [
+          "settlement",
+          "settlement loyal to my crown",
+          0.25
+        ],
+        [
+          "the mission",
+          "my royal decree",
+          0.25
+        ],
+        [
+          "the journey",
+          "the journey undertaken in my name",
+          0.25
+        ],
+        [
+          "reward",
+          "offering to my majesty",
+          0.25
+        ],
+        [
+          "desperate",
+          "in dire need of royal assistance",
+          0.25
+        ],
+        [
+          "grateful",
+          "deeply honored",
+          0.25
+        ],
+        [
+          "helped",
+          "bestowed my royal aid upon",
+          0.25
+        ],
+        [
+          "searched",
+          "conducted a royal investigation of",
+          0.25
+        ],
+        [
+          "explored",
+          "surveyed in my regal capacity",
+          0.25
+        ],
+        [
+          "failed",
+          "was momentarily thwarted",
+          0.25
+        ],
+        [
+          "offered to join me",
+          "took an oath to serve me"
+        ],
+        [
+          "offered to join us",
+          "took an oath to serve me"
+        ],
+        [
+          "asked if they could join me.",
+          "pledged their allegiance to me, their rightful king."
+        ],
+        [
+          "asked if they could join us.",
+          "pledged their allegiance to me, their rightful king."
+        ]
+      ]
+    },
+    "sad": {
+      "closing": [
+        [
+          "Your loyal subject, ",
+          "Your lowly one, "
+        ],
+        [
+          "Ever in your favor, ",
+          "This insignificant person, "
+        ],
+        [
+          "At your service, ",
+          "The unworthy subject, "
+        ]
+      ],
+      "replacements": [
+        [
+          "I ",
+          "This lowly one ",
+          0.25
+        ],
+        [
+          "the land",
+          "the gloomy land",
+          0.5
+        ],
+        [
+          "a small amount of ",
+          "a pitiful amount of ",
+          0.25
+        ],
+        [
+          "the Great Burn",
+          "the woeful Great Burn",
+          0.25
+        ],
+        [
+          "the Great Burn",
+          "the Great Burn that still saddens my heart",
+          0.25
+        ],
+        [
+          "magical fog",
+          "mournful mist",
+          0.75
+        ],
+        [
+          "the old",
+          "the desolate",
+          0.5
+        ],
+        [
+          "coins",
+          "pennies",
+          0.5
+        ],
+        [
+          "the task",
+          "the duty",
+          0.75
+        ],
+        [
+          "satisfied",
+          "appeased",
+          0.75
+        ],
+        [
+          "generous",
+          "sufficient",
+          0.75
+        ],
+        [
+          "successful",
+          "necessary",
+          0.5
+        ],
+        [
+          "the remnants of ",
+          "the sorry remnants of ",
+          0.5
+        ],
+        [
+          "glimmer of hope",
+          "faint glimmer of hope",
+          0.5
+        ],
+        [
+          "sense of optimism",
+          "trace of reassurance (but not for long)",
+          0.5
+        ],
+        [
+          "would sustain us and",
+          "would sustain us (for a time) and",
+          0.5
+        ],
+        [
+          "harsh times",
+          "<s>scary and dreadful</s> harsh times",
+          0.25
+        ],
+        [
+          "discovered",
+          "stumbled upon",
+          0.5
+        ],
+        [
+          "treasure",
+          "meager findings",
+          0.5
+        ],
+        [
+          "survivors",
+          "poor souls",
+          0.5
+        ],
+        [
+          "returned",
+          "trudged back",
+          0.5
+        ],
+        [
+          "victory",
+          "small mercy",
+          0.5
+        ],
+        [
+          "triumph",
+          "modest relief",
+          0.5
+        ],
+        [
+          "fortunate",
+          "barely blessed",
+          0.5
+        ],
+        [
+          "celebrated",
+          "quietly acknowledged",
+          0.5
+        ],
+        [
+          "rewarded",
+          "compensated meagerly",
+          0.5
+        ],
+        [
+          "abundant",
+          "scarce",
+          0.5
+        ],
+        [
+          "the fog",
+          "the melancholy fog",
+          0.25
+        ],
+        [
+          "the mist",
+          "the sorrowful mist",
+          0.25
+        ],
+        [
+          "quarry",
+          "forsaken quarry",
+          0.25
+        ],
+        [
+          "monastery",
+          "abandoned monastery",
+          0.25
+        ],
+        [
+          "library",
+          "crumbling library",
+          0.25
+        ],
+        [
+          "castle",
+          "hollow castle",
+          0.25
+        ],
+        [
+          "expedition",
+          "somber journey",
+          0.25
+        ],
+        [
+          "merchants",
+          "weary merchants",
+          0.25
+        ],
+        [
+          "payment",
+          "token payment",
+          0.25
+        ],
+        [
+          "food",
+          "humble rations",
+          0.25
+        ],
+        [
+          "timber",
+          "withered timber",
+          0.25
+        ],
+        [
+          "plentiful",
+          "barely adequate",
+          0.25
+        ],
+        [
+          "bountiful",
+          "barely sufficient",
+          0.25
+        ],
+        [
+          "valuable",
+          "of modest worth",
+          0.25
+        ],
+        [
+          "precious",
+          "somewhat useful",
+          0.25
+        ],
+        [
+          "flourishing",
+          "struggling to survive",
+          0.25
+        ],
+        [
+          "prosper",
+          "endure",
+          0.25
+        ],
+        [
+          "excellent",
+          "passable",
+          0.25
+        ],
+        [
+          "wonderful",
+          "tolerable",
+          0.25
+        ],
+        [
+          "My Liege! ",
+          "Your Majesty, in these troubled times: "
+        ],
+        [
+          "Honored King! ",
+          "Your sorrowful subject beseeches you, my King."
+        ],
+        [
+          "Honored Queen! ",
+          "Your sorrowful subject beseeches you, my Lady."
+        ],
+        [
+          "Honored Sovereign! ",
+          "Your sorrowful subject beseeches you, my Sovereign."
+        ],
+        [
+          "Your Majesty! ",
+          "Your somber servant writes, Your Majesty."
+        ],
+        [
+          "offered to join me",
+          "begged me for help"
+        ],
+        [
+          "offered to join us",
+          "begged us for help"
+        ],
+        [
+          "asked if they could join me",
+          "begged me for help"
+        ],
+        [
+          "asked if they could join us",
+          "begged us for help"
+        ]
+      ]
+    },
+    "lunatic": {
+      "closing": [
+        [
+          "Your loyal subject, ",
+          "Your faithful oddball, "
+        ],
+        [
+          "Your humble servant, ",
+          "Your {NAME} {NAME} {name} {nameLower}..."
+        ],
+        [
+          "At your service, ",
+          "At your service? Yes. "
+        ],
+        [
+          "Your obedient servant, ",
+          "Forever your shadow, "
+        ],
+        [
+          "With utmost respect, ",
+          "With frenzied devotion, "
+        ],
+        [
+          "Ever in your favor, ",
+          "Your doting peasant, "
+        ],
+        [
+          "In loyal service, ",
+          "With lunatic loyalty, "
+        ],
+        [
+          "Your devoted follower, ",
+          "At your service? Yes. "
+        ],
+        [
+          "Your faithful subject, ",
+          "Your bewildered puppet, "
+        ]
+      ],
+      "replacements": [
+        [
+          ". ",
+          "... ",
+          0.5
+        ],
+        [
+          ". ",
+          "? Yes. ",
+          0.5
+        ],
+        [
+          ". ",
+          "! Yes? ",
+          0.5
+        ],
+        [
+          "success. ",
+          "SUCCESS! Sweet, sweet success! ",
+          0.5
+        ],
+        [
+          " fog ",
+          " fog—OH ",
+          0.25
+        ],
+        [
+          "the fog ",
+          "the fog—DECEITFUL ",
+          0.25
+        ],
+        [
+          "the fog ",
+          "the TREACHEROUS fog ",
+          0.25
+        ],
+        [
+          "the fog ",
+          "THE FOG ",
+          0.5
+        ],
+        [
+          " mist ",
+          " mist-OH ",
+          0.5
+        ],
+        [
+          " mist ",
+          " MIST ",
+          0.5
+        ],
+        [
+          " magical ",
+          " bewitched ",
+          0.75
+        ],
+        [
+          "in ruins,",
+          "in RUINS, itsy-bitsy CRUMBS,",
+          0.25
+        ],
+        [
+          "The search ",
+          "The search, OH THE SEARCH, ",
+          0.25
+        ],
+        [
+          "the search ",
+          "<s>the hunt</s> the search ",
+          0.25
+        ],
+        [
+          "the survivors",
+          "the BARELY-burned bunch of survivors",
+          0.25
+        ],
+        [
+          "The survivors",
+          "The BARELY-burned bunch of survivors",
+          0.25
+        ],
+        [
+          " I ",
+          " <s>{name} and</s> I ",
+          0.25
+        ],
+        [
+          " I ",
+          " {name} ",
+          0.5
+        ],
+        [
+          " I ",
+          " <s>{name}</s> I ",
+          0.5
+        ],
+        [
+          ". I ",
+          ". The ONE and only {name} ",
+          0.75
+        ],
+        [
+          " me ",
+          " <s>{name}</s> me ",
+          0.25
+        ],
+        [
+          " us ",
+          " {name} and the others ",
+          0.5
+        ],
+        [
+          "the land",
+          "the cursed land",
+          0.5
+        ],
+        [
+          "a small amount of ",
+          "a miserly morsel of ",
+          0.25
+        ],
+        [
+          "the Great Burn.",
+          "the Great Burn, IT MOCKED US.",
+          0.25
+        ],
+        [
+          "the Great Burn",
+          "the <s>drollery</s> Great Burn",
+          0.25
+        ],
+        [
+          " old ",
+          " creaky ",
+          0.5
+        ],
+        [
+          "coins",
+          "clinking clatters",
+          0.5
+        ],
+        [
+          "the task",
+          "the thing",
+          0.75
+        ],
+        [
+          "broken",
+          "cracked",
+          0.75
+        ],
+        [
+          "castle",
+          "<s>mad house</s> castle",
+          0.5
+        ],
+        [
+          "somewhat",
+          "kinda-sorta",
+          0.5
+        ],
+        [
+          "useful",
+          "helperdoodle",
+          0.5
+        ],
+        [
+          "quantity",
+          "bunch",
+          0.5
+        ],
+        [
+          "minor",
+          "teeny",
+          0.5
+        ],
+        [
+          "minimal",
+          "but teeny-weeny",
+          0.5
+        ],
+        [
+          "empty-handed",
+          "with NOTHING but empty HANDS-yes",
+          0.5
+        ],
+        [
+          "major",
+          "<s>teeny</s>major",
+          0.5
+        ],
+        [
+          "the underground",
+          "the DARKNESS",
+          0.5
+        ],
+        [
+          "understanding",
+          "<s>sensefusing</s> understanding",
+          0.5
+        ],
+        [
+          "approached us",
+          "came TOO CLOSE TO us",
+          0.5
+        ],
+        [
+          "talking",
+          "jabbering",
+          0.5
+        ],
+        [
+          " edge ",
+          " EDGE ",
+          0.5
+        ],
+        [
+          "acknowledged",
+          "HEARD through the chaos",
+          0.5
+        ],
+        [
+          "rewarded",
+          "<s>bathed</s> rewarded",
+          0.5
+        ],
+        [
+          " food.",
+          " nom noms and other THINGS.",
+          0.5
+        ],
+        [
+          " they ",
+          " they (luckily not me) ",
+          0.25
+        ],
+        [
+          " gratitude ",
+          " adulation ",
+          0.5
+        ],
+        [
+          " horrors ",
+          " sweet horrors ",
+          0.5
+        ],
+        [
+          " kingdom ",
+          " kingdom-land ",
+          0.25
+        ],
+        [
+          " pleading ",
+          " PLEADING ",
+          0.25
+        ],
+        [
+          " difficulties ",
+          " whirldwinds ",
+          0.25
+        ],
+        [
+          "the remnants of ",
+          "the bittersweet remnants of ",
+          0.5
+        ],
+        [
+          "exhausting",
+          "<s>soul-sucking</s> exhausting",
+          0.25
+        ],
+        [
+          "scent",
+          "fragrance",
+          0.5
+        ],
+        [
+          "fiery",
+          "INFERNAL",
+          0.5
+        ],
+        [
+          "perils",
+          "FUN",
+          0.5
+        ],
+        [
+          "However,",
+          "Ever-however-how?,",
+          0.5
+        ],
+        [
+          "renowned",
+          "<s>notorious</s> renowned",
+          0.5
+        ],
+        [
+          "riches",
+          "RICHES",
+          0.5
+        ],
+        [
+          "hellish",
+          "<s>beautiful</s> hellish",
+          0.5
+        ],
+        [
+          "disappointment,",
+          "an appointment — no, no, wrong word {name} wrong word...yes! — disappointment,",
+          0.5
+        ],
+        [
+          "the promise of",
+          "the fragrance (oh, I could almost smell it) of",
+          0.5
+        ],
+        [
+          "treasure",
+          "glitter",
+          0.5
+        ],
+        [
+          "discovered",
+          "FOUND-yes-FOUND",
+          0.5
+        ],
+        [
+          "quarry",
+          "big-hole-in-ground",
+          0.5
+        ],
+        [
+          "monastery",
+          "prayer-house-HUGE",
+          0.5
+        ],
+        [
+          "artifacts",
+          "shiny-ancient-thingies",
+          0.5
+        ],
+        [
+          "expedition",
+          "<s>vacation</s> expedition",
+          0.5
+        ],
+        [
+          "returned",
+          "scurried back",
+          0.5
+        ],
+        [
+          "gathered",
+          "SNATCHED",
+          0.5
+        ],
+        [
+          "explored",
+          "poked around",
+          0.5
+        ],
+        [
+          "preserved",
+          "un-rotten",
+          0.5
+        ],
+        [
+          "valuable",
+          "PRECIOUSSS",
+          0.5
+        ],
+        [
+          "library",
+          "book-cave",
+          0.25
+        ],
+        [
+          "merchants",
+          "trading-peoples",
+          0.25
+        ],
+        [
+          "payment",
+          "shiny-reward",
+          0.25
+        ],
+        [
+          "timber",
+          "tree-bones",
+          0.25
+        ],
+        [
+          "settlement",
+          "people-place",
+          0.25
+        ],
+        [
+          "village",
+          "huddle-home",
+          0.25
+        ],
+        [
+          "difficult",
+          "HARD-yes-HARD",
+          0.25
+        ],
+        [
+          "dangerous",
+          "SCARY-bitey",
+          0.25
+        ],
+        [
+          "failed",
+          "did NOT succeed-NO",
+          0.25
+        ],
+        [
+          "attempted",
+          "TRIED-oh-TRIED",
+          0.25
+        ],
+        [
+          "magnificent",
+          "<s>tiny</s> magnificent",
+          0.25
+        ],
+        [
+          "destroyed",
+          "SMASHED-crunched",
+          0.25
+        ],
+        [
+          "abandoned",
+          "LEFT-gone-YES",
+          0.25
+        ],
+        [
+          "ancient",
+          "crusty-OLD",
+          0.25
+        ],
+        [
+          "recovered",
+          "GRABBED-snatched",
+          0.25
+        ],
+        [
+          "chamber",
+          "hidey-room",
+          0.25
+        ],
+        [
+          "passage",
+          "sneaky-corridor",
+          0.25
+        ],
+        [
+          "investigation",
+          "poke-poke-looking",
+          0.25
+        ],
+        [
+          "mysterious",
+          "WEIRD-strange-ODD",
+          0.25
+        ],
+        {
+          "chance": 0.75,
+          "rules": [
+            [
+              "offered to join me",
+              "volunteered to join forces with my insanity"
+            ],
+            [
+              "offered to join us",
+              "volunteered to join forces with my insanity"
+            ],
+            [
+              "asked if they could join me",
+              "decided to hitch a ride on the loony journey"
+            ],
+            [
+              "asked if they could join us",
+              "decided to hitch a ride on the loony journey"
+            ]
+          ]
+        },
+        [
+          "Your Majesty! ",
+          "Hello master-Oh! MASTER! "
+        ],
+        [
+          "Most Gracious! ",
+          "Ah, my regal riddle-maker! "
+        ],
+        [
+          "Most Gracious Lord! ",
+          "Ah, my regal riddle-maker! "
+        ],
+        [
+          "Most Gracious Lady! ",
+          "Ah, my regal riddle-maker! "
+        ],
+        [
+          "Esteemed Monarch! ",
+          "Oh, wise and wondrous warden of the weird! "
+        ],
+        [
+          "My Liege! ",
+          "Hail, Sovereign of the Twisted Realm! "
+        ],
+        [
+          "Honored King! ",
+          "Oh, Majesty of the Muddled Mind! "
+        ],
+        [
+          "Honored Queen! ",
+          "Oh, Majesty of the Muddled Mind! "
+        ],
+        [
+          "Most Revered King! ",
+          "Oh, sovereign of the scattered senses! "
+        ]
+      ]
+    },
+    "stone": {
+      "closing": [
+        [
+          "Your loyal subject, ",
+          "Your steadfast slab, "
+        ],
+        [
+          "Your humble servant, ",
+          "Your unyielding monolith, "
+        ],
+        [
+          "At your service, ",
+          "At your service. Steady as stone. "
+        ],
+        [
+          "Your obedient servant, ",
+          "Ever your immovable guardian, "
+        ],
+        [
+          "With utmost respect, ",
+          "With weighty reverence, "
+        ],
+        [
+          "Ever in your favor, ",
+          "Your unshaken devotee, "
+        ],
+        [
+          "In loyal service, ",
+          "With enduring loyalty, "
+        ],
+        [
+          "Your devoted follower, ",
+          "At your service. Steady as stone. "
+        ],
+        [
+          "Your faithful subject, ",
+          "Your patient sentinel, "
+        ]
+      ],
+      "replacements": [
+        [
+          "shadowy ruins",
+          "ancient ruins of stone"
+        ],
+        [
+          "heavy fog",
+          "thick mist of stone"
+        ],
+        [
+          ", though not plentiful",
+          " though scattered"
+        ],
+        [
+          "desolate",
+          "weathered"
+        ],
+        [
+          "magical mist",
+          "mist of ages"
+        ],
+        [
+          "loomed ahead",
+          "stood firm ahead"
+        ],
+        [
+          "the remnants of ",
+          "the broken pieces of "
+        ],
+        [
+          "sense of optimism",
+          "stone-set resolve"
+        ],
+        [
+          "a small amount of ",
+          "a few rocks of "
+        ],
+        [
+          "only a small collection of",
+          "only scattered remnants of"
+        ],
+        [
+          "discovered",
+          "unearthed"
+        ],
+        [
+          "castle",
+          "fortress of stone"
+        ],
+        [
+          "walls",
+          "walls of ancient stone"
+        ],
+        [
+          "treasure",
+          "mineral wealth"
+        ],
+        [
+          "tools",
+          "instruments of stone"
+        ],
+        [
+          "ruins",
+          "carved remnants"
+        ],
+        [
+          "expedition",
+          "solemn journey"
+        ],
+        [
+          "returned",
+          "came back steadfast"
+        ],
+        [
+          "monastery",
+          "stone sanctuary"
+        ],
+        [
+          "quarry",
+          "pit of bedrock"
+        ],
+        [
+          "artifacts",
+          "stone relics"
+        ],
+        [
+          "empty-handed",
+          "without stone to show"
+        ],
+        [
+          "the fog",
+          "the enduring mist",
+          0.25
+        ],
+        [
+          "the mist",
+          "the eternal haze",
+          0.25
+        ],
+        [
+          "library",
+          "archive of carved tablets",
+          0.25
+        ],
+        [
+          "timber",
+          "petrified wood",
+          0.25
+        ],
+        [
+          "food",
+          "sustenance from stone",
+          0.25
+        ],
+        [
+          "coins",
+          "carved tokens",
+          0.25
+        ],
+        [
+          "merchants",
+          "traders of stone goods",
+          0.25
+        ],
+        [
+          "payment",
+          "mineral compensation",
+          0.25
+        ],
+        [
+          "survivors",
+          "those carved by hardship",
+          0.25
+        ],
+        [
+          "offered to join me",
+          "became my stone companion"
+        ],
+        [
+          "offered to join us",
+          "joined as one with the stone"
+        ],
+        [
+          "asked if they could join me",
+          "became part of my unyielding rock force"
+        ],
+        [
+          "asked if they could join us",
+          "became one with the stone"
+        ],
+        [
+          "Most Gracious! ",
+          "My Sovereign, as solid as the earth! "
+        ],
+        [
+          "Most Gracious Lady! ",
+          "My Lady, as solid as the earth! "
+        ],
+        [
+          "Most Gracious Lord! ",
+          "My Lord, as solid as the earth! "
+        ],
+        [
+          "Esteemed Monarch! ",
+          "I will keep this short, like the strike of a chisel. "
+        ],
+        [
+          "Your Majesty! ",
+          "Your Majesty, I will make it brief like a stone's resolve. "
+        ]
+      ]
+    },
+    "zombie": {
+      "closing": [
+        [
+          "Your loyal subject, ",
+          "Always loyal, "
+        ],
+        [
+          "Your humble servant, ",
+          "Shambling eternally, "
+        ],
+        [
+          "At your service, ",
+          "Graaaaaahhh... "
+        ],
+        [
+          "Your obedient servant, ",
+          "Mindlessly following, "
+        ],
+        [
+          "With utmost respect, ",
+          "With vacant stare, "
+        ],
+        [
+          "Ever in your favor, ",
+          "Decaying yet devoted, "
+        ],
+        [
+          "In loyal service, ",
+          "Animated by your will, "
+        ],
+        [
+          "Your devoted follower, ",
+          "Graaaaaahhh... "
+        ],
+        [
+          "Your faithful subject, ",
+          "Your rotting servant, "
+        ]
+      ],
+      "replacements": [
+        [
+          "I ",
+          "Me... zzz... ",
+          0.5
+        ],
+        [
+          "we ",
+          "uss... ",
+          0.5
+        ],
+        [
+          "we ",
+          "ussss... ",
+          0.5
+        ],
+        [
+          "us ",
+          "uszz... ",
+          0.5
+        ],
+        [
+          " us ",
+          "...us ",
+          0.5
+        ],
+        [
+          "the land",
+          "place... familiar place...",
+          0.5
+        ],
+        [
+          "the task",
+          "thing... do thing...",
+          0.5
+        ],
+        [
+          "satisfied",
+          "good... yes... good...",
+          0.5
+        ],
+        [
+          "generous",
+          "much... many...",
+          0.5
+        ],
+        [
+          " old ",
+          " old... ancient... ",
+          0.5
+        ],
+        [
+          "could",
+          "can"
+        ],
+        [
+          "might",
+          "may"
+        ],
+        [
+          "should",
+          "shall"
+        ],
+        [
+          "shadowy ruins",
+          "broken place"
+        ],
+        [
+          "heavy fog",
+          "cannot see good"
+        ],
+        [
+          ", though not plentiful",
+          "... not many..."
+        ],
+        [
+          "desolate",
+          "empty... lonely..."
+        ],
+        [
+          "magical mist",
+          "strange air... hurts head..."
+        ],
+        [
+          "loomed ahead",
+          "ahead... big... scary..."
+        ],
+        [
+          "the remnants of ",
+          "broken pieces... from before... "
+        ],
+        [
+          "glimmer of hope",
+          "good feeling... remember..."
+        ],
+        [
+          "sense of optimism",
+          "brain say good... coming..."
+        ],
+        [
+          "a small amount of ",
+          "little bit... "
+        ],
+        [
+          "the Great Burn",
+          "the Great ...Beginning"
+        ],
+        [
+          "only a small collection of",
+          "few things... only few..."
+        ],
+        [
+          "monastery",
+          "prayer place"
+        ],
+        [
+          "quarry",
+          "big hole... rocks..."
+        ],
+        [
+          "artifacts",
+          "old things... shiny..."
+        ],
+        [
+          "treasure",
+          "shiny... want..."
+        ],
+        [
+          "discovered",
+          "found... yes... found..."
+        ],
+        [
+          "expedition",
+          "walk... long walk..."
+        ],
+        [
+          "returned",
+          "came back... tired..."
+        ],
+        [
+          "survivors",
+          "living ones... not dead..."
+        ],
+        [
+          "castle",
+          "stone house... big..."
+        ],
+        [
+          "empty-handed",
+          "hands empty... nothing..."
+        ],
+        [
+          "ruins",
+          "broken stones... smell old...",
+          0.25
+        ],
+        [
+          "merchant",
+          "bag-man... smelly bag-man...",
+          0.25
+        ],
+        [
+          "journey",
+          "long... walk... feet hurt...",
+          0.25
+        ],
+        [
+          "castle",
+          "big stone place",
+          0.25
+        ],
+        [
+          "tools",
+          "metal things... forget use...",
+          0.25
+        ],
+        [
+          "payment",
+          "coins... useless... shiny...",
+          0.25
+        ],
+        [
+          "knowledge",
+          "brain stuff... gone...",
+          0.25
+        ],
+        [
+          "burn",
+          "fire... pain... before...",
+          0.25
+        ],
+        [
+          "mist",
+          "thick air... stink...",
+          0.25
+        ],
+        [
+          "ancient",
+          "old... so old...",
+          0.25
+        ],
+        [
+          "discovered",
+          "found... again... (again?)",
+          0.25
+        ],
+        [
+          "valuable",
+          "shiny...",
+          0.25
+        ],
+        [
+          "hidden",
+          "buried... deep...",
+          0.25
+        ],
+        [
+          "lost",
+          "gone... gone...",
+          0.25
+        ],
+        [
+          "return",
+          "come back... again...",
+          0.25
+        ],
+        [
+          "time",
+          "time... nothing... still...",
+          0.25
+        ],
+        [
+          ".",
+          "... uhhhnnn... ",
+          0.5
+        ],
+        [
+          "!",
+          "... UNNNGH! ",
+          0.15
+        ],
+        [
+          "?",
+          "... hrrrmm? ",
+          0.25
+        ],
+        [
+          "found",
+          "see... found..."
+        ],
+        [
+          "walked",
+          "shuffle... move slow..."
+        ],
+        [
+          "saw",
+          "eyes see..."
+        ],
+        [
+          "heard",
+          "ears... noise..."
+        ],
+        [
+          "people",
+          "living ones... fresh meat..."
+        ],
+        [
+          "person",
+          "living one... food..."
+        ],
+        [
+          "dangerous",
+          "hurt us... bad..."
+        ],
+        [
+          "food",
+          "fooooood"
+        ],
+        [
+          "coins",
+          "round shinies... useless now..."
+        ],
+        [
+          " named ",
+          " ...named itself "
+        ],
+        [
+          "offered to join me",
+          "follow... shuffle with me..."
+        ],
+        [
+          "offered to join us",
+          "join horde... more strong..."
+        ],
+        [
+          "asked if they could join me",
+          "want come... follow me... "
+        ],
+        [
+          "asked if they could join us",
+          "want join... horde bigger..."
+        ],
+        [
+          "Most Gracious Lady! ",
+          "Mistress, Mistress! "
+        ],
+        [
+          "Most Gracious Lord! ",
+          "Master, Master! "
+        ],
+        [
+          "Esteemed Monarch! ",
+          "Big leader... me report... "
+        ],
+        [
+          "Most Revered Lady! ",
+          "Lady... remember you... "
+        ],
+        [
+          "Most Revered King! ",
+          "King... remember you... "
+        ],
+        [
+          "Your Majesty! ",
+          "You... still alive... good brain... "
+        ]
+      ],
+      "cryptic": [
+        {
+          "min": 0.95,
+          "text": "Me... remember... before death... castle... cycle... "
+        },
+        {
+          "min": 0.9,
+          "text": "Me... remember... before death... burn... beginning..."
+        },
+        {
+          "min": 0.85,
+          "text": "Me... remember... before death... millenia... again... "
+        },
+        {
+          "min": 0.8,
+          "text": "Remember... cannot remember... "
+        },
+        {
+          "min": 0.7,
+          "text": "Remember... can... not... "
+        }
+      ]
+    },
+    "archon": {
+      "closing": [
+        [
+          "Your loyal subject, ",
+          "By ancient pact bound, "
+        ],
+        [
+          "Your humble servant, ",
+          "From the void, I watch, "
+        ],
+        [
+          "At your service, ",
+          "Until stars fade to darkness, "
+        ],
+        [
+          "Your obedient servant, ",
+          "I am consumed, I serve, "
+        ],
+        [
+          "With utmost respect, ",
+          "Knowledge is key, "
+        ],
+        [
+          "Ever in your favor, ",
+          "Eternity awaits us both, "
+        ],
+        [
+          "In loyal service, ",
+          "Through death's veil, I command, "
+        ],
+        [
+          "Your devoted follower, ",
+          "Until stars fade to darkness, "
+        ],
+        [
+          "Your faithful subject, ",
+          "Your immortal harbinger, "
+        ]
+      ],
+      "replacements": [
+        [
+          "I ",
+          "This ancient vessel ",
+          0.5
+        ],
+        [
+          "we ",
+          "those of us who have transcended mortality ",
+          0.5
+        ],
+        [
+          "the land",
+          "the mortal realm",
+          0.5
+        ],
+        [
+          "the task",
+          "the trivial errand",
+          0.5
+        ],
+        [
+          "satisfied",
+          "temporarily appeased",
+          0.5
+        ],
+        [
+          "generous",
+          "inconsequential",
+          0.5
+        ],
+        [
+          " old ",
+          " ancient beyond your comprehension ",
+          0.5
+        ],
+        [
+          " our",
+          " your frail"
+        ],
+        [
+          " luck ",
+          " fate "
+        ],
+        [
+          " luck!",
+          " fate!"
+        ],
+        [
+          "person",
+          "mortal"
+        ],
+        [
+          "shadowy ruins",
+          "remnants of civilizations long forgotten"
+        ],
+        [
+          "heavy fog",
+          "veil between realms"
+        ],
+        [
+          ", though not plentiful",
+          ", though mere shadows of former abundance"
+        ],
+        [
+          "desolate",
+          "forsaken by both the living and dead"
+        ],
+        [
+          "Magical mist",
+          "Ethereal veil"
+        ],
+        [
+          "magical mist",
+          "ethereal veil"
+        ],
+        [
+          " mist",
+          " veil"
+        ],
+        [
+          "magical fog",
+          "dark veil"
+        ],
+        [
+          "loomed ahead",
+          "awaited with inevitable purpose"
+        ],
+        [
+          "the remnants of ",
+          "the whispers of what once was "
+        ],
+        [
+          "glimmer of hope",
+          "fleeting illusion of salvation"
+        ],
+        [
+          "sense of optimism",
+          "temporary blindness to inevitable fate"
+        ],
+        [
+          "a small amount of ",
+          "a trivial portion of "
+        ],
+        [
+          "Great Burn",
+          "Cataclysm"
+        ],
+        [
+          "only a small collection of",
+          "mere fragments that hint at greater truths"
+        ],
+        [
+          "monastery",
+          "sanctum of forgotten prayers"
+        ],
+        [
+          "quarry",
+          "pit carved by mortal hands"
+        ],
+        [
+          "artifacts",
+          "relics of fleeting civilizations"
+        ],
+        [
+          "treasure",
+          "baubles valued by mortals"
+        ],
+        [
+          "discovered",
+          "uncovered (as was foretold)"
+        ],
+        [
+          "expedition",
+          "mortal journey"
+        ],
+        [
+          "returned",
+          "emerged from the temporal flow"
+        ],
+        [
+          "survivors",
+          "those who cling to existence"
+        ],
+        [
+          "castle",
+          "transient fortress"
+        ],
+        [
+          "empty-handed",
+          "without the ephemeral prizes sought"
+        ],
+        [
+          "walked",
+          "traversed realms",
+          0.5
+        ],
+        [
+          "saw",
+          "witnessed with eyes that have seen the end of countless eras",
+          0.15
+        ],
+        [
+          "heard",
+          "perceived vibrations that carry echoes of truths",
+          0.15
+        ],
+        [
+          "people",
+          "fleeting mortals",
+          0.5
+        ],
+        [
+          "dangerous",
+          "perilous to those who lack eternal perspective",
+          0.5
+        ],
+        [
+          "food",
+          "sustenance that mortals require",
+          0.15
+        ],
+        [
+          "food",
+          "sustenance",
+          0.5
+        ],
+        [
+          "coins",
+          "symbols of ephemeral worth",
+          0.5
+        ],
+        [
+          "offered to join me",
+          "was drawn to serve greater designs"
+        ],
+        [
+          "offered to join us",
+          "surrendered to inevitable paths"
+        ],
+        [
+          "asked if they could join me",
+          "sought purpose in powers beyond comprehension"
+        ],
+        [
+          "asked if they could join us",
+          "accepted their role in the grand tapestry"
+        ],
+        [
+          "Most Gracious! ",
+          "Sovereign of This Fleeting Realm! "
+        ],
+        [
+          "Most Gracious Lady! ",
+          "Lady of This Fleeting Realm! "
+        ],
+        [
+          "Most Gracious Lord! ",
+          "Lord of This Fleeting Realm! "
+        ],
+        [
+          "Esteemed Monarch! ",
+          "Temporary Keeper of Mortal Authority — "
+        ],
+        [
+          "Most Revered Lady! ",
+          "Bearer of the Crown That Will Eventually Crumble — "
+        ],
+        [
+          "Most Revered King! ",
+          "Bearer of the Crown That Will Eventually Crumble — "
+        ],
+        [
+          "Your Majesty! ",
+          "To the One Who Sits Upon a Throne. "
+        ]
+      ],
+      "cryptic": [
+        {
+          "min": 0.95,
+          "text": "There are truths I could share, but your mortal mind would fracture under their weight."
+        },
+        {
+          "min": 0.9,
+          "text": "I have witnessed this cycle before. It ends as all others have."
+        },
+        {
+          "min": 0.85,
+          "text": "What you seek to know would only hasten your despair."
+        },
+        {
+          "min": 0.8,
+          "text": "The tapestry of fate has patterns beyond your perception, yet I see them with perfect clarity."
+        },
+        {
+          "min": 0.75,
+          "text": "The void between stars whispers secrets. I alone can hear them."
+        },
+        {
+          "min": 0.7,
+          "text": "Your mortal struggles amuse those who watch from the shadows between realities."
+        },
+        {
+          "min": 0.65,
+          "text": "Even kings and queens are but pawns in games played across eons."
+        },
+        {
+          "min": 0.6,
+          "text": "I have counted the threads of your life. The number dwindles."
+        },
+        {
+          "min": 0.55,
+          "text": "The ancient ones stir. Their awakening approaches with each turning of the celestial wheel."
+        },
+        {
+          "min": 0.5,
+          "text": "Time is an illusion to one who has transcended death. I have seen your end already."
+        }
+      ],
+      "punctuation": [
+        [
+          "\\. ",
+          ". Yet there is more that remains unsaid... ",
+          0.15
+        ],
+        [
+          "\\! ",
+          "... such is but one thread in the cosmic tapestry. ",
+          0.15
+        ],
+        [
+          "\\? ",
+          "? The question itself reveals your limitations. ",
+          0.15
+        ]
+      ]
+    },
+    "tater": {
+      "closing": [
+        [
+          "Your loyal subject, ",
+          "By ancient pact bound... oh, wait, me? "
+        ],
+        [
+          "Your humble servant, ",
+          "From the void, I watch... nervously... "
+        ],
+        [
+          "At your service, ",
+          "Until stars fade to darkness... who knew I’d be here? "
+        ],
+        [
+          "Your obedient servant, ",
+          "I am consumed, I serve... reluctantly... "
+        ],
+        [
+          "With utmost respect, ",
+          "Knowledge is key... I think? "
+        ],
+        [
+          "Ever in your favor, ",
+          "Eternity awaits us both... or so they say... "
+        ],
+        [
+          "In loyal service, ",
+          "Through death's veil, I command... though I wasn’t ready... "
+        ],
+        [
+          "Your devoted follower, ",
+          "Until stars fade to darkness... me? Really? "
+        ],
+        [
+          "Your faithful subject, ",
+          "Your immortal harbinger... I guess... "
+        ]
+      ],
+      "replacements": [
+        [
+          "I ",
+          "This humble tuber ",
+          0.5
+        ],
+        [
+          "we ",
+          "we, the gathered spuds ",
+          0.5
+        ],
+        [
+          "the land",
+          "the patch of soil",
+          0.5
+        ],
+        [
+          "the task",
+          "the simple chore",
+          0.5
+        ],
+        [
+          "satisfied",
+          "contented",
+          0.5
+        ],
+        [
+          "generous",
+          "modest",
+          0.5
+        ],
+        [
+          " old ",
+          " seasoned ",
+          0.5
+        ],
+        [
+          " our",
+          " your humble"
+        ],
+        [
+          " luck ",
+          " harvest "
+        ],
+        [
+          " luck!",
+          " harvest!"
+        ],
+        [
+          "person",
+          "vegetable"
+        ],
+        [
+          "shadowy ruins",
+          "wilted patches of greenery"
+        ],
+        [
+          "heavy fog",
+          "misty dew"
+        ],
+        [
+          ", though not plentiful",
+          ", though scarce in quantity"
+        ],
+        [
+          "desolate",
+          "barren and dry"
+        ],
+        [
+          "Magical mist",
+          "mystic dew"
+        ],
+        [
+          "magical mist",
+          "mystic dew"
+        ],
+        [
+          " mist",
+          " dew"
+        ],
+        [
+          "magical fog",
+          "foggy soil"
+        ],
+        [
+          "loomed ahead",
+          "sprouted in view"
+        ],
+        [
+          "the remnants of ",
+          "the remains of "
+        ],
+        [
+          "glimmer of hope",
+          "tiny sprout of promise"
+        ],
+        [
+          "sense of optimism",
+          "feeling of growth"
+        ],
+        [
+          "a small amount of ",
+          "a tiny handful of "
+        ],
+        [
+          "Great Burn",
+          "Barren Patch"
+        ],
+        [
+          "only a small collection of",
+          "mere handfuls of"
+        ],
+        [
+          "monastery",
+          "root cellar"
+        ],
+        [
+          "quarry",
+          "soil pit"
+        ],
+        [
+          "artifacts",
+          "old tubers"
+        ],
+        [
+          "treasure",
+          "prized potatoes"
+        ],
+        [
+          "discovered",
+          "unearthed"
+        ],
+        [
+          "expedition",
+          "garden journey"
+        ],
+        [
+          "returned",
+          "brought back to the patch"
+        ],
+        [
+          "survivors",
+          "resilient tubers"
+        ],
+        [
+          "castle",
+          "potato mound"
+        ],
+        [
+          "empty-handed",
+          "without the precious spuds"
+        ],
+        [
+          "walked",
+          "rolled across the patch"
+        ],
+        [
+          "saw",
+          "spotted with all my eyes"
+        ],
+        [
+          "heard",
+          "picked up whispers from the soil"
+        ],
+        [
+          "people",
+          "non-vegetables"
+        ],
+        [
+          "too dangerous",
+          "too risky for fragile sprouts"
+        ],
+        [
+          "food",
+          "nutrients for growth"
+        ],
+        [
+          "food",
+          "nourishment"
+        ],
+        [
+          "coins",
+          "shiny pebbles"
+        ],
+        [
+          "offered to join me",
+          "decided to root alongside me"
+        ],
+        [
+          "offered to join us",
+          "joined our patch"
+        ],
+        [
+          "asked if they could join me",
+          "wished to grow with me"
+        ],
+        [
+          "asked if they could join us",
+          "asked to settle in our soil"
+        ],
+        [
+          "Your Majesty! ",
+          "Who, me? Potato of Infinite Malice? Yes, yes. I am the master of this adventure! "
+        ],
+        [
+          "Most Gracious! ",
+          "Oh... uh... Master of the Tubers? Thank you for placing your trust in my masterful leadership skills. "
+        ],
+        [
+          "Most Gracious Lady! ",
+          "Lady of the Rotting Roots... somehow I managed to lead this expedition... "
+        ],
+        [
+          "Most Gracious Lord! ",
+          "Lord of the Rotting Roots... somehow I managed to lead this expedition... "
+        ],
+        [
+          "Esteemed Monarch! ",
+          "Temporary Keeper of the Potato — I am the master of this expedition now! "
+        ],
+        [
+          "My Liege! ",
+          "Keeper of the Rotten Potatoes... wait, I didn’t expect this! I can lead? "
+        ],
+        [
+          "Honored King! ",
+          "Keeper of the Rotten Potatoes... wait, really? I can lead? "
+        ],
+        [
+          "Honored Queen! ",
+          "Bearer of the Potato Eyes That Will Eventually Sprout, hear me — your potato leader! "
+        ],
+        [
+          "Most Revered Sovereign! ",
+          "Sovereign of the Mushy Turnip Realm... somehow I’m here... leading?  "
+        ],
+        [
+          "Most Revered Lady! ",
+          "Mistress of the Mushy Turnip Realm — was I supposed to lead this adventure? How did you do that? "
+        ],
+        [
+          "Most Revered King! ",
+          "Master of the Mushy Turnip Realm — was I supposed to lead this adventure? How did you do that? "
+        ]
+      ]
+    },
+    "cursed-animal": {
+      "closing": [
+        [
+          "Your loyal subject, ",
+          "Still human within this bestial form, "
+        ],
+        [
+          "Your humble servant, ",
+          "Pawing desperately at parchment, "
+        ],
+        [
+          "At your service, ",
+          "With changed body but unchanged heart, "
+        ],
+        [
+          "Your obedient servant, ",
+          "Trapped in fur and claw, yet devoted, "
+        ],
+        [
+          "With utmost respect, ",
+          "With inhuman gestures of deference, "
+        ],
+        [
+          "Ever in your favor, ",
+          "Howling for your mercy, "
+        ],
+        [
+          "In loyal service, ",
+          "Despite this wretched transformation, "
+        ],
+        [
+          "Your devoted follower, ",
+          "With changed body but unchanged heart, "
+        ],
+        [
+          "Your faithful subject, ",
+          "Yearning for human form again, "
+        ]
+      ],
+      "replacements": [
+        [
+          "I ",
+          "This cursed beast ",
+          0.25
+        ],
+        [
+          "the land",
+          "the land I roamed as human",
+          0.5
+        ],
+        [
+          "a small amount of ",
+          "what my paws could gather of ",
+          0.25
+        ],
+        [
+          "the Great Burn",
+          "the Great Burn that triggered my transformation",
+          0.25
+        ],
+        [
+          "the Great Burn",
+          "the Great Burn that left me in this bestial form",
+          0.25
+        ],
+        [
+          "magical fog",
+          "curse-carrying mist",
+          0.75
+        ],
+        [
+          "the old",
+          "the former human",
+          0.5
+        ],
+        [
+          "coins",
+          "trinkets I can no longer properly hold",
+          0.5
+        ],
+        [
+          "the task",
+          "the task despite my limitations",
+          0.75
+        ],
+        [
+          "satisfied",
+          "tolerant of my animal form",
+          0.75
+        ],
+        [
+          "generous",
+          "kind despite my appearance",
+          0.75
+        ],
+        [
+          "the remnants of ",
+          "what my animal senses detected in ",
+          0.5
+        ],
+        [
+          "glimmer of hope",
+          "hope for returning to human form",
+          0.5
+        ],
+        [
+          "sense of optimism",
+          "dream of breaking this curse",
+          0.5
+        ],
+        [
+          "would sustain us and",
+          "would sustain my transformed body and",
+          0.5
+        ],
+        [
+          "harsh times",
+          "<s>times when I howl at the moon</s> harsh times",
+          0.25
+        ],
+        [
+          "discovered",
+          "sniffed out with my enhanced senses",
+          0.5
+        ],
+        [
+          "walked",
+          "padded on four legs",
+          0.5
+        ],
+        [
+          "returned",
+          "loped back",
+          0.5
+        ],
+        [
+          "castle",
+          "den that was once my castle",
+          0.5
+        ],
+        [
+          "expedition",
+          "hunt with cursed instincts",
+          0.5
+        ],
+        [
+          "treasure ",
+          "prizes my claws cannot grasp ",
+          0.5
+        ],
+        [
+          "survivors ",
+          " humans who recoil from my form ",
+          0.5
+        ],
+        [
+          "monastery",
+          "sacred place that now frightens me",
+          0.5
+        ],
+        [
+          "quarry",
+          "stone pit I navigate on paws",
+          0.5
+        ],
+        [
+          "artifacts",
+          "objects difficult to manipulate",
+          0.5
+        ],
+        [
+          " people ",
+          " folk who scatter at my scent ",
+          0.25
+        ],
+        [
+          "villagers",
+          "pack of wary humans",
+          0.25
+        ],
+        [
+          " road ",
+          " trail ",
+          0.75
+        ],
+        [
+          " ruins",
+          " ruins that echo my growls",
+          0.25
+        ],
+        [
+          "castle",
+          "den of my former masters",
+          0.25
+        ],
+        [
+          "world",
+          "world I now see through beast eyes",
+          0.25
+        ],
+        [
+          "mist",
+          "tainted fog clinging to my fur",
+          0.25
+        ],
+        [
+          "discovered",
+          "tracked down by scent and instinct",
+          0.25
+        ],
+        [
+          "hidden",
+          "buried beneath layers of old scent",
+          0.25
+        ],
+        [
+          "offered to join me",
+          "did not flee from my bestial form"
+        ],
+        [
+          "asked if they could join me",
+          "somehow recognized the human within me"
+        ],
+        [
+          "asked if they could join us",
+          "asked my non-bestial companions if they could join us"
+        ]
+      ]
+    }
+  }
+}

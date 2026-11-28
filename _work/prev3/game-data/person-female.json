@@ -1,0 +1,1929 @@
+{
+  "type": "PrefabPersons",
+  "items": {
+    "female-1": {
+      "name": "Carissima",
+      "profession": "Herbalist",
+      "skillBuilder": 2,
+      "skillForager": 4,
+      "skillWorker": 1,
+      "specialTraits": [
+        "educated"
+      ],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A learned herbalist who gathered healing plants from poisoned soil.",
+      "bgColor": "#99856b",
+      "imageName": "portraits/webp/female-1.webp",
+      "invisibleTags": [
+        "willLeaveIfSubjectSoldIntoSlavery"
+      ]
+    },
+    "female-2": {
+      "name": "Loretta",
+      "profession": "Impostor",
+      "skillBuilder": 1,
+      "skillForager": 5,
+      "skillWorker": 1,
+      "specialTraits": [
+        "educated"
+      ],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "She masqueraded effortlessly as an imposter within nobility before the great burn. Nowadays, she often gets mixed up in what remains of her various identities.",
+      "bgColor": "#bf8a5e",
+      "imageName": "portraits/webp/female-2.webp"
+    },
+    "female-3": {
+      "name": "Kunigunde",
+      "profession": "Seamstress",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 4,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A skilled seamstress who stitched garments from the finest silks. Now she mends whatever scraps we find.",
+      "bgColor": "#6b8c7a",
+      "imageName": "portraits/webp/female-3.webp"
+    },
+    "female-4": {
+      "name": "Isolde",
+      "profession": "Milliner",
+      "skillBuilder": 1,
+      "skillForager": 2,
+      "skillWorker": 3,
+      "specialTraits": [
+        "warrior"
+      ],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "To the surprise of many, her fighting skills developed long before the great burn. She made a life of topping heads — either with hats or with hits.",
+      "bgColor": "#e4c16b",
+      "imageName": "portraits/webp/female-4.webp"
+    },
+    "female-5": {
+      "name": "Astrid",
+      "profession": "Scribe",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 1,
+      "specialTraits": [
+        "scavenger"
+      ],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "An educated scribe, she calls herself. You don’t know which parts of her story are true, though.",
+      "bgColor": "#5f9e4f",
+      "imageName": "portraits/webp/female-5.webp"
+    },
+    "female-6": {
+      "name": "Mechthild",
+      "profession": "Healer",
+      "skillBuilder": 1,
+      "skillForager": 4,
+      "skillWorker": 2,
+      "specialTraits": [
+        "educated"
+      ],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A learned healer who mended bodies with herb and prayer.",
+      "bgColor": "#7a9999",
+      "imageName": "portraits/webp/female-6.webp"
+    },
+    "female-7": {
+      "name": "Giselle",
+      "profession": "Grocer",
+      "skillBuilder": 1,
+      "skillForager": 2,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A practical grocer who sold provisions to families now scattered as ash.",
+      "bgColor": "#5f9e4f",
+      "imageName": "portraits/webp/female-7.webp"
+    },
+    "female-8": {
+      "name": "Fiona",
+      "profession": "Musician",
+      "skillBuilder": 2,
+      "skillForager": 2,
+      "skillWorker": 3,
+      "specialTraits": [
+        "musician"
+      ],
+      "allowRandomUnlock": true,
+      "reportStyle": "lunatic",
+      "hunger": 1,
+      "flavorText": "A musician whose strange melodies somehow capture the world’s new rhythm.",
+      "bgColor": "#bf8a5e",
+      "imageName": "portraits/webp/female-8.webp"
+    },
+    "female-9": {
+      "name": "Marianne",
+      "profession": "Midwife",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A steady midwife who brought life into the world, but never for free.",
+      "bgColor": "#5f9e4f",
+      "imageName": "portraits/webp/female-9.webp",
+      "invisibleTags": [
+        "willLeaveIfUnderpaid"
+      ]
+    },
+    "female-10": {
+      "name": "Eva",
+      "profession": "Baker",
+      "skillBuilder": 1,
+      "skillForager": 2,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A reliable baker. She only abandons her ovens when her own stomach demands feeding.",
+      "bgColor": "#b8945e",
+      "imageName": "portraits/webp/female-10.webp",
+      "invisibleTags": [
+        "willLeaveIfHungry"
+      ]
+    },
+    "female-11": {
+      "name": "Elisabeth",
+      "profession": "Dressmaker",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 4,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A talented dressmaker who clothed ladies in silk and velvet. She values coin above all.",
+      "bgColor": "#a66b8c",
+      "imageName": "portraits/webp/female-11.webp",
+      "invisibleTags": [
+        "willLeaveIfUnderpaid"
+      ]
+    },
+    "female-12": {
+      "name": "Theresa",
+      "profession": "Weaver",
+      "skillBuilder": 2,
+      "skillForager": 2,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A patient weaver who worked her loom with rhythmic precision. Her cloth now cover against the endless ash.",
+      "bgColor": "#b69985",
+      "imageName": "portraits/webp/female-12.webp"
+    },
+    "female-13": {
+      "name": "Jutta",
+      "profession": "Warden",
+      "skillBuilder": 2,
+      "skillForager": 2,
+      "skillWorker": 3,
+      "specialTraits": [
+        "warrior"
+      ],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A warrior warden who guarded prisoners and protected the innocent.",
+      "bgColor": "#8c9973",
+      "imageName": "portraits/webp/female-13.webp"
+    },
+    "female-14": {
+      "name": "Camilla",
+      "profession": "Apothecary",
+      "skillBuilder": 3,
+      "skillForager": 3,
+      "skillWorker": 2,
+      "specialTraits": [
+        "warrior",
+        "educated"
+      ],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "An old apothecary who mixed healing draughts and deadly poisons. After the great burn she learned how to fight and now values fair compensation of her services.",
+      "bgColor": "#5f8e8d",
+      "imageName": "portraits/webp/female-14.webp",
+      "invisibleTags": [
+        "willLeaveIfUnderpaid"
+      ]
+    },
+    "female-15": {
+      "name": "Mpho",
+      "profession": "Hermit",
+      "skillBuilder": 2,
+      "skillForager": 4,
+      "skillWorker": 1,
+      "specialTraits": [
+        "warrior"
+      ],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A warrior who sought solitude in a distant cave. She returned to investigate where that ubiquitous mist is coming from.",
+      "bgColor": "#8b9a6f",
+      "imageName": "portraits/webp/female-15.webp"
+    },
+    "female-16": {
+      "name": "Eliza",
+      "profession": "Trader",
+      "skillBuilder": 2,
+      "skillForager": 4,
+      "skillWorker": 2,
+      "specialTraits": [
+        "warrior",
+        "caravaner"
+      ],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A warrior trader who led caravans through bandit-infested roads. She expects honest payment for dangerous work.",
+      "bgColor": "#5a9a86",
+      "imageName": "portraits/webp/female-16.webp",
+      "invisibleTags": [
+        "willLeaveIfUnderpaid",
+        "willLeaveIfSubjectSoldIntoSlavery"
+      ]
+    },
+    "female-17": {
+      "name": "Anele",
+      "profession": "Pilgrim",
+      "skillBuilder": 1,
+      "skillForager": 3,
+      "skillWorker": 3,
+      "specialTraits": [
+        "warrior"
+      ],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A warrior pilgrim who walked sacred paths seeking divine truth.",
+      "bgColor": "#8b9a6f",
+      "imageName": "portraits/webp/female-17.webp",
+      "invisibleTags": [
+        "willLeaveIfSubjectSoldIntoSlavery"
+      ]
+    },
+    "female-18": {
+      "name": "Matilda",
+      "profession": "Governess",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 4,
+      "specialTraits": [
+        "warrior"
+      ],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A warrior governess who taught noble children proper behavior.",
+      "bgColor": "#9a5e6b",
+      "imageName": "portraits/webp/female-18.webp",
+      "invisibleTags": [
+        "willLeaveIfUnderpaid"
+      ]
+    },
+    "female-19": {
+      "name": "Clara",
+      "profession": "Innkeeper",
+      "skillBuilder": 3,
+      "skillForager": 2,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A welcoming innkeeper who provided warm beds and hearty meals. Her hospitality persists though comfort is nearly extinct.",
+      "bgColor": "#b67f9d",
+      "imageName": "portraits/webp/female-19.webp"
+    },
+    "female-20": {
+      "name": "Sibille",
+      "profession": "Laundress",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A thorough laundress who scrubbed stains from fine garments. When the great burn happened, she grabbed everything that is not nailed down and made a run for it.",
+      "bgColor": "#9a5e6b",
+      "imageName": "portraits/webp/female-20.webp"
+    },
+    "female-21": {
+      "name": "Hilda",
+      "profession": "Shepherdess",
+      "skillBuilder": 1,
+      "skillForager": 4,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A shepherdess who once tended flocks in green meadows.",
+      "bgColor": "#8c9973",
+      "imageName": "portraits/webp/female-21.webp"
+    },
+    "female-22": {
+      "name": "Ava",
+      "profession": "Potter",
+      "skillBuilder": 3,
+      "skillForager": 2,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A skilled potter who shaped clay into vessels both beautiful and useful.",
+      "bgColor": "#6b8599",
+      "imageName": "portraits/webp/female-22.webp"
+    },
+    "female-23": {
+      "name": "Lillian",
+      "profession": "Cook",
+      "skillBuilder": 2,
+      "skillForager": 2,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 2,
+      "flavorText": "A hungry cook who prepared feasts for grateful families. She abandoned here own family when faced with starvation.",
+      "bgColor": "#9e4f8c",
+      "imageName": "portraits/webp/female-23.webp",
+      "invisibleTags": [
+        "willLeaveIfHungry"
+      ]
+    },
+    "female-24": {
+      "name": "Hannah",
+      "profession": "Midwife",
+      "skillBuilder": 2,
+      "skillForager": 3,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A principled midwife who brought babies into the world safely.",
+      "bgColor": "#6b7a8c",
+      "imageName": "portraits/webp/female-24.webp",
+      "invisibleTags": [
+        "willLeaveIfSubjectSoldIntoSlavery"
+      ]
+    },
+    "female-25": {
+      "name": "Sophia",
+      "profession": "Farmwoman",
+      "skillBuilder": 1,
+      "skillForager": 3,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A hardworking farmwoman. That is all there is to say.",
+      "bgColor": "#9db67f",
+      "imageName": "portraits/webp/female-25.webp"
+    },
+    "female-26": {
+      "name": "Evelyn",
+      "profession": "Dressmaker",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 4,
+      "specialTraits": [
+        "warrior"
+      ],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A dressmaker who sewed gowns for dancing and celebration. Then she learned how to fight - but only for fair compensation.",
+      "bgColor": "#4f6b9e",
+      "imageName": "portraits/webp/female-26.webp",
+      "invisibleTags": [
+        "willLeaveIfUnderpaid"
+      ]
+    },
+    "female-27": {
+      "name": "Anna",
+      "profession": "Weaver",
+      "skillBuilder": 2,
+      "skillForager": 2,
+      "skillWorker": 3,
+      "specialTraits": [
+        "warrior"
+      ],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A weaver who worked cloth into patterns of beauty. Her fighting skills developed more recently, but she wouldn’t talk about it.",
+      "bgColor": "#7a9985",
+      "imageName": "portraits/webp/female-27.webp"
+    },
+    "female-28": {
+      "name": "Victoria",
+      "profession": "Candle Maker",
+      "skillBuilder": 2,
+      "skillForager": 2,
+      "skillWorker": 3,
+      "specialTraits": [
+        "warrior"
+      ],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 2,
+      "flavorText": "A candle maker who crafted light sources from tallow and wax. She still carries a single peace candle, as she calls it — it contains the piece of a skull.",
+      "bgColor": "#d4804f",
+      "imageName": "portraits/webp/female-28.webp"
+    },
+    "female-29": {
+      "name": "Emma",
+      "profession": "Apothecary",
+      "skillBuilder": 1,
+      "skillForager": 5,
+      "skillWorker": 1,
+      "specialTraits": [
+        "warrior"
+      ],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "An apothecary who dosed fear as neatly as fever. She fights like someone who knows the price of every bruise — and charges it.",
+      "bgColor": "#a69973",
+      "imageName": "portraits/webp/female-29.webp",
+      "invisibleTags": [
+        "willLeaveIfUnderpaid"
+      ]
+    },
+    "female-30": {
+      "name": "Olivia",
+      "profession": "Ferrywoman",
+      "skillBuilder": 2,
+      "skillForager": 3,
+      "skillWorker": 1,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": " A young ferrywoman. When we found her, she still tried to demand a fare, even when the river was only ash.",
+      "bgColor": "#4f6b9e",
+      "imageName": "portraits/webp/female-30.webp"
+    },
+    "female-31": {
+      "name": "Isabella",
+      "profession": "Herbalist",
+      "skillBuilder": 1,
+      "skillForager": 4,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": " A herbalist who learned which weeds thrive in poisoned soil. She trusts roots over people.",
+      "bgColor": "#9db67f",
+      "imageName": "portraits/webp/female-31.webp"
+    },
+    "female-32": {
+      "name": "Margaret",
+      "profession": "Baker",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 4,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A baker who kept the ovens hot while the world went cold. She is loyal to a fault.",
+      "bgColor": "#bf8a5e",
+      "imageName": "portraits/webp/female-32.webp"
+    },
+    "female-33": {
+      "name": "Alice",
+      "profession": "Midwife",
+      "skillBuilder": 1,
+      "skillForager": 3,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A midwife but also a gossip-monger. She has delivered more secrets than children.",
+      "bgColor": "#b6738c",
+      "imageName": "portraits/webp/female-33.webp"
+    },
+    "female-34": {
+      "name": "Beatrice",
+      "profession": "Spinner",
+      "skillBuilder": 2,
+      "skillForager": 2,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "Beatrice claimed she could read fortunes in thread patterns and charged villagers to have their futures spun. Her predictions were surprisingly accurate, or suspiciously vague.",
+      "bgColor": "#6b8599",
+      "imageName": "portraits/webp/female-34.webp"
+    },
+    "female-35": {
+      "name": "Catherine",
+      "profession": "Innkeeper",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 4,
+      "specialTraits": [
+        "negotiator"
+      ],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "An innkeeper who could sell straw pallets as feather beds. Her welcome lasts exactly as long as your coin does.",
+      "bgColor": "#99856b",
+      "imageName": "portraits/webp/female-35.webp",
+      "invisibleTags": [
+        "willLeaveIfUnderpaid"
+      ]
+    },
+    "female-36": {
+      "name": "Eleanor",
+      "profession": "Seamstress",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 4,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A seamstress who stitched banners for causes that burned away. Now she mends armor and never asks which side it was on.",
+      "bgColor": "#4f6b9e",
+      "imageName": "portraits/webp/female-36.webp"
+    },
+    "female-37": {
+      "name": "Ida",
+      "profession": "Scribe",
+      "skillBuilder": 3,
+      "skillForager": 2,
+      "skillWorker": 4,
+      "specialTraits": [
+        "educated"
+      ],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A scribe who catalogued truths before the libraries fell.",
+      "bgColor": "#c69b9c",
+      "imageName": "portraits/webp/female-37.webp"
+    },
+    "female-38": {
+      "name": "Edith",
+      "profession": "Cook",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 4,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A cook who turned scraps into feasts. She refuses to taste her own broth, though — too many memories simmer there.",
+      "bgColor": "#4d9e7a",
+      "imageName": "portraits/webp/female-38.webp"
+    },
+    "female-39": {
+      "name": "Petrissa",
+      "profession": "Merchant",
+      "skillBuilder": 3,
+      "skillForager": 2,
+      "skillWorker": 4,
+      "specialTraits": [
+        "caravaner"
+      ],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A merchant who rode shattered roads with a caravan of debts. She haggles like a blade: quick, cold, and leaving a mark.",
+      "bgColor": "#b6738c",
+      "imageName": "portraits/webp/female-39.webp",
+      "invisibleTags": [
+        "willLeaveIfUnderpaid"
+      ]
+    },
+    "female-40": {
+      "name": "Agnes",
+      "profession": "Washerwoman",
+      "skillBuilder": 2,
+      "skillForager": 2,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "An honest washerwoman. That is all she is. She swears!",
+      "bgColor": "#d4804f",
+      "imageName": "portraits/webp/female-40.webp"
+    },
+    "female-41": {
+      "name": "Marian",
+      "profession": "Patrician",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 1,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A patrician through and through. She mistakes courtesy for tribute and expects both.",
+      "bgColor": "#5f9e4f",
+      "imageName": "portraits/webp/female-41.webp",
+      "invisibleTags": [
+        "willLeaveIfUnderpaid",
+        "willLeaveIfHungry"
+      ]
+    },
+    "female-42": {
+      "name": "Rosamund",
+      "profession": "Shepherdess",
+      "skillBuilder": 1,
+      "skillForager": 5,
+      "skillWorker": 2,
+      "specialTraits": [
+        "warrior"
+      ],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A shepherdess who learned to guard flocks with a spear. Wolves, men, now that strange fog — she counts them all the same.",
+      "bgColor": "#b69985",
+      "imageName": "portraits/webp/female-42.webp"
+    },
+    "female-43": {
+      "name": "Philippa",
+      "profession": "Laundress",
+      "skillBuilder": 2,
+      "skillForager": 2,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "sad",
+      "hunger": 1,
+      "flavorText": "A laundress who scrubbed until her knuckles bled and the stains still stayed. She believes some dirt belongs to the soul.",
+      "bgColor": "#6b5c99",
+      "imageName": "portraits/webp/female-43.webp"
+    },
+    "female-44": {
+      "name": "Hildegard",
+      "profession": "Noblewoman",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [
+        "negotiator"
+      ],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A noblewoman who bargains as if titles are rations. She has never carried her own pack — and never intends to.",
+      "bgColor": "#6b8599",
+      "imageName": "portraits/webp/female-44.webp",
+      "invisibleTags": [
+        "willLeaveIfUnderpaid",
+        "willLeaveIfHungry"
+      ]
+    },
+    "female-45": {
+      "name": "Gwendolyn",
+      "profession": "Potter",
+      "skillBuilder": 3,
+      "skillForager": 2,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A potter by trade. Her cups chip easily; her resolve does not.",
+      "bgColor": "#8b9a6f",
+      "imageName": "portraits/webp/female-45.webp"
+    },
+    "female-46": {
+      "name": "Aveline",
+      "profession": "Tanner",
+      "skillBuilder": 3,
+      "skillForager": 2,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A tanner who made leather from cats and worse. The reek never leaves, and neither does she.",
+      "bgColor": "#c18d6b",
+      "imageName": "portraits/webp/female-46.webp"
+    },
+    "female-47": {
+      "name": "Helena",
+      "profession": "Brewer",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 4,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A woman who condenses hope in barrels. Her ales are strong enough to make you forget — briefly.",
+      "bgColor": "#8b9a6f",
+      "imageName": "portraits/webp/female-47.webp"
+    },
+    "female-48": {
+      "name": "Bridget",
+      "profession": "Milkmaid",
+      "skillBuilder": 1,
+      "skillForager": 3,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A milkmaid who was chased away because she bartered cream for rumors. You are certainly glad that she’s here with you now, aren’t you?",
+      "bgColor": "#6b8599",
+      "imageName": "portraits/webp/female-48.webp"
+    },
+    "female-49": {
+      "name": "Adele",
+      "profession": "Carpenter",
+      "skillBuilder": 3,
+      "skillForager": 2,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A carpenter who built shelters and coffins. She still carries a measuring cord for timber — and people.",
+      "bgColor": "#9e4f8c",
+      "imageName": "portraits/webp/female-49.webp"
+    },
+    "female-50": {
+      "name": "Ysabel",
+      "profession": "Falconer",
+      "skillBuilder": 2,
+      "skillForager": 3,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A falconer who taught birds to hunt. She still holds up hopes that they will return to her, eventually.",
+      "bgColor": "#7a9999",
+      "imageName": "portraits/webp/female-50.webp"
+    },
+    "female-51": {
+      "name": "Elinor",
+      "profession": "Alewife",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "An alewife who poured courage for cowards and silence for talkers. She counts pints the way others count sins.",
+      "bgColor": "#6b8c7a",
+      "imageName": "portraits/webp/female-51.webp"
+    },
+    "female-52": {
+      "name": "Guinevere",
+      "profession": "Seamstress",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A seamstress who embroidered maps, tools and weapons into hems for those in desperate situations. She never stayed long enough to see if they worked.",
+      "bgColor": "#4b8196",
+      "imageName": "portraits/webp/female-52.webp"
+    },
+    "female-53": {
+      "name": "Adelaide",
+      "profession": "Lacemaker",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A lacemaker who knotted patterns precise as oaths. She speaks softly.",
+      "bgColor": "#99856b",
+      "imageName": "portraits/webp/female-53.webp"
+    },
+    "female-54": {
+      "name": "Grethe",
+      "profession": "Spice Merchant",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [
+        "educated"
+      ],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A spice merchant. She seasons every deal with a lesson.",
+      "bgColor": "#c9b69c",
+      "imageName": "portraits/webp/female-54.webp"
+    },
+    "female-55": {
+      "name": "Juliana",
+      "profession": "Chandler",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A soft-spoken chandler who fears the dark which is why most candles she ever made were already half burned.",
+      "bgColor": "#8c6b6b",
+      "imageName": "portraits/webp/female-55.webp"
+    },
+    "female-56": {
+      "name": "Petronilla",
+      "profession": "Dyer",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A dyer who coaxed color from dead plants. Her hands are stained in shades no water can lift.",
+      "bgColor": "#4b8196",
+      "imageName": "portraits/webp/female-56.webp"
+    },
+    "female-57": {
+      "name": "Sybil",
+      "profession": "Glover",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A glover who learned to fit hands that tremble. She keeps a pair with the fingers cut off — for knife work.",
+      "bgColor": "#c69b9c",
+      "imageName": "portraits/webp/female-57.webp"
+    },
+    "female-58": {
+      "name": "Clarice",
+      "profession": "Vintner",
+      "skillBuilder": 2,
+      "skillForager": 2,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A vintner who pressed wine from sour grapes and grape marc mixed with water.",
+      "bgColor": "#b69985",
+      "imageName": "portraits/webp/female-58.webp"
+    },
+    "female-59": {
+      "name": "Beatrix",
+      "profession": "Cheesemaker",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "sad",
+      "hunger": 1,
+      "flavorText": "A cheesemaker who aged wheels in her own cellar. She still hoards salt like others hoard hope.",
+      "bgColor": "#8c6b6b",
+      "imageName": "portraits/webp/female-59.webp"
+    },
+    "female-60": {
+      "name": "Amice",
+      "profession": "Fisherwoman",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "Has an unhealthy fascination with fires and insists on lighting every candle, torch, and hearth she encounters. Banned from several taverns.",
+      "bgColor": "#6b7a8c",
+      "imageName": "portraits/webp/female-60.webp"
+    },
+    "female-61": {
+      "name": "Blanche",
+      "profession": "Herbalist",
+      "skillBuilder": 1,
+      "skillForager": 2,
+      "skillWorker": 1,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A wise herbalist who gathered healing plants from meadows and forests. She likes to cultivate fungi in the castle’s damp corners.",
+      "bgColor": "#9db67f",
+      "imageName": "portraits/webp/female-61.webp"
+    },
+    "female-62": {
+      "name": "Lettice",
+      "profession": "Housekeeper",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A meticulous housekeeper who maintained grand estates with spotless efficiency. She keeps the underground halls surprisingly clean despite everything.",
+      "bgColor": "#a68b7a",
+      "imageName": "portraits/webp/female-62.webp"
+    },
+    "female-63": {
+      "name": "Rosalind",
+      "profession": "Gardener",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A patient gardener who tended flowers and vegetables in sunny plots. She coaxes life from seeds in the castle’s shadowed chambers.",
+      "bgColor": "#8b9a6f",
+      "imageName": "portraits/webp/female-63.webp"
+    },
+    "female-64": {
+      "name": "Elena",
+      "profession": "Bowyer",
+      "skillBuilder": 3,
+      "skillForager": 2,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A skilled bowyer who carved longbows from seasoned yew wood. She crafts weapons for hunting the twisted things that wander above.",
+      "bgColor": "#5f8e8d",
+      "imageName": "portraits/webp/female-64.webp"
+    },
+    "female-65": {
+      "name": "Sabina",
+      "profession": "Soapmaker",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A practical soapmaker who rendered fats into cleansing bars with lye. Hygiene matters more when you’re trapped underground with others.",
+      "bgColor": "#6b5c99",
+      "imageName": "portraits/webp/female-65.webp"
+    },
+    "female-66": {
+      "name": "Emeline",
+      "profession": "Ropemaker",
+      "skillBuilder": 3,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A strong ropemaker who twisted hemp fibers into sturdy cordage. Lately, she discovered an interest in creating small figurines out of robe.",
+      "bgColor": "#c18d6b",
+      "imageName": "portraits/webp/female-66.webp"
+    },
+    "female-67": {
+      "name": "Melisende",
+      "profession": "Basket Weaver",
+      "skillBuilder": 2,
+      "skillForager": 2,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A clever basket weaver who wove containers from willow and reed. She weaves storage for the castle’s dwindling supplies and treasures.",
+      "bgColor": "#8c7a99",
+      "imageName": "portraits/webp/female-67.webp"
+    },
+    "female-68": {
+      "name": "Alys",
+      "profession": "Netmaker",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A patient netmaker who knotted fishing nets with precise uniform knots. Her nets now trap the crawling horrors that seep through cracks. Or so she claims.",
+      "bgColor": "#e4c16b",
+      "imageName": "portraits/webp/female-68.webp"
+    },
+    "female-69": {
+      "name": "Diana",
+      "profession": "Huntress",
+      "skillBuilder": 1,
+      "skillForager": 3,
+      "skillWorker": 2,
+      "specialTraits": [
+        "survivalist"
+      ],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A fierce huntress who tracked deer through ancient woodlands. Now the woodlands are all gone.",
+      "bgColor": "#b6738c",
+      "imageName": "portraits/webp/female-69.webp"
+    },
+    "female-70": {
+      "name": "Edeline",
+      "profession": "Gardener",
+      "skillBuilder": 2,
+      "skillForager": 3,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A devoted gardener who cultivated both beauty and sustenance in soil. She tends whatever grows in the ash and sand with stubborn hope.",
+      "bgColor": "#6b8599",
+      "imageName": "portraits/webp/female-70.webp"
+    },
+    "female-71": {
+      "name": "Rowena",
+      "profession": "Leatherworker",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A skilled leatherworker who tanned hides into supple boots and armor. She patches boots that must walk through endless gray wasteland.",
+      "bgColor": "#9e4f8c",
+      "imageName": "portraits/webp/female-71.webp"
+    },
+    "female-72": {
+      "name": "Winifred",
+      "profession": "Cooper",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A sturdy cooper who shaped wooden staves into watertight barrels. Her barrels store precious water that tastes of distant smoke.",
+      "bgColor": "#6f8b8b",
+      "imageName": "portraits/webp/female-72.webp"
+    },
+    "female-73": {
+      "name": "Cecily",
+      "profession": "Miller",
+      "skillBuilder": 3,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A powerful miller who ground grain between massive grinding stones. You found her during an adventure still grinding wheat (and ash crumps) as if nothing had happened.",
+      "bgColor": "#8c7a99",
+      "imageName": "portraits/webp/female-73.webp"
+    },
+    "female-74": {
+      "name": "Ermentrude",
+      "profession": "Minstrel",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A melodious minstrel who sang ballads in taverns and noble halls. Her songs now mourn the world that was before the flames.",
+      "bgColor": "#4f6b9e",
+      "imageName": "portraits/webp/female-74.webp",
+      "invisibleTags": [
+        "willLeaveIfSubjectSoldIntoSlavery"
+      ]
+    },
+    "female-75": {
+      "name": "Mirabel",
+      "profession": "Fishmonger",
+      "skillBuilder": 1,
+      "skillForager": 2,
+      "skillWorker": 2,
+      "specialTraits": [
+        "negotiator"
+      ],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "Mirabel could sell a single sardine for the price of a feast through sheer force of personality. She once convinced a monk that fish was actually a vegetable.",
+      "bgColor": "#99856b",
+      "imageName": "portraits/webp/female-75.webp"
+    },
+    "female-76": {
+      "name": "Aethel",
+      "profession": "Horner",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "Aethel believed she could read the future in bone marrow patterns and horn grain. Villagers consulted her before major decisions, trusting bovine prophecy over human wisdom.",
+      "bgColor": "#8c998c",
+      "imageName": "portraits/webp/female-76.webp"
+    },
+    "female-77": {
+      "name": "Hester",
+      "profession": "Basketmaker",
+      "skillBuilder": 2,
+      "skillForager": 2,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "Hester created specialized baskets for every conceivable purpose and labeled them in three languages. She once made a basket specifically for holding smaller baskets.",
+      "bgColor": "#7a6b99",
+      "imageName": "portraits/webp/female-77.webp"
+    },
+    "female-78": {
+      "name": "Frances",
+      "profession": "Housekeeper",
+      "skillBuilder": 1,
+      "skillForager": 2,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "Frances organized manor life with military precision, creating schedules so detailed they included bathroom breaks. Servants feared her clipboard more than their lords’ wrath.",
+      "bgColor": "#4f6b9e",
+      "imageName": "portraits/webp/female-78.webp"
+    },
+    "female-79": {
+      "name": "Millicent",
+      "profession": "Beekeeper",
+      "skillBuilder": 1,
+      "skillForager": 3,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "Millicent could identify honey’s flower source by taste alone and refused to sell anything less than perfect. She treated her apiaries like wine vineyards.",
+      "bgColor": "#a69973",
+      "imageName": "portraits/webp/female-79.webp"
+    },
+    "female-80": {
+      "name": "Constance",
+      "profession": "Cheesemonger",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "Constance aged her cheeses like precious wines, maintaining detailed journals of temperature and humidity. She could predict a wheel’s peak flavor down to the hour",
+      "bgColor": "#6b7a8c",
+      "imageName": "portraits/webp/female-80.webp"
+    },
+    "female-81": {
+      "name": "Florence",
+      "profession": "Tailor",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A skilled tailor who stitched elegant garments for wealthy clients. Her needle now mends the tattered rags of survivors.",
+      "bgColor": "#7a9985",
+      "imageName": "portraits/webp/female-81.webp"
+    },
+    "female-82": {
+      "name": "Elvira",
+      "profession": "Glassblower",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "Elvira believed the furnace flames spoke to her, revealing the perfect shape for each piece. She performed elaborate rituals before lighting her forge.",
+      "bgColor": "#6f8b8b",
+      "imageName": "portraits/webp/female-82.webp"
+    },
+    "female-83": {
+      "name": "Bertha",
+      "profession": "Weaver",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A steady weaver who worked her loom from dawn until dusk. She weaves burial shrouds faster than coffins can be built.",
+      "bgColor": "#5f9e4f",
+      "imageName": "portraits/webp/female-83.webp"
+    },
+    "female-84": {
+      "name": "Drusilla",
+      "profession": "Woodcarver",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "Drusilla carved wooden portraits of nobles’ ancestors, charging premium prices for capturing family resemblances. She memorized faces after single meetings.",
+      "bgColor": "#b69985",
+      "imageName": "portraits/webp/female-84.webp"
+    },
+    "female-85": {
+      "name": "Honoria",
+      "profession": "Linen Worker",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A diligent linen worker who could spot a single broken thread in acres of linen and refused to sell anything less than perfect.",
+      "bgColor": "#8a9e4f",
+      "imageName": "portraits/webp/female-85.webp"
+    },
+    "female-86": {
+      "name": "Odilia",
+      "profession": "Wool Spinner",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "sad",
+      "hunger": 1,
+      "flavorText": "Odilia spun while reciting mournful ballads about lost love and departed sheep. Customers bought her yarn as much for the emotional experience as the quality.",
+      "bgColor": "#5a9a86",
+      "imageName": "portraits/webp/female-86.webp"
+    },
+    "female-87": {
+      "name": "Ursula",
+      "profession": "Lacemaker",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A meticulous lacemaker who crafted intricate patterns with delicate threads. She once spent a year on a single doily that told an entire epic poem.",
+      "bgColor": "#9e4f8c",
+      "imageName": "portraits/webp/female-87.webp"
+    },
+    "female-88": {
+      "name": "Yolanda",
+      "profession": "Water Carrier",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [
+        "warrior"
+      ],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A strong water carrier who hauled buckets from wells to homes. It is considered a big secret how she came to be a fulminant warrior.",
+      "bgColor": "#e4c16b",
+      "imageName": "portraits/webp/female-88.webp"
+    },
+    "female-89": {
+      "name": "Amicia",
+      "profession": "Fruit Seller",
+      "skillBuilder": 2,
+      "skillForager": 2,
+      "skillWorker": 2,
+      "specialTraits": [
+        "warrior"
+      ],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A cheerful fruit seller who hawked apples in the marketplace. After the great burn she guarded the last orchards from desperate raiders.",
+      "bgColor": "#96855a",
+      "imageName": "portraits/webp/female-89.webp"
+    },
+    "female-90": {
+      "name": "Isabeau",
+      "profession": "Herb Seller",
+      "skillBuilder": 1,
+      "skillForager": 3,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A knowledgeable herb seller who gathered healing plants from forest glades. Sometimes she tries to forage for remedies among the mists.",
+      "bgColor": "#bf8a5e",
+      "imageName": "portraits/webp/female-90.webp"
+    },
+    "female-91": {
+      "name": "Lydia",
+      "profession": "Churner",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A hardworking churner who turned cream into golden butter with rhythmic strokes. She often uses the phrase \"the churn is still half-full\".",
+      "bgColor": "#8a9e4f",
+      "imageName": "portraits/webp/female-91.webp"
+    },
+    "female-92": {
+      "name": "Maud",
+      "profession": "Poulterer",
+      "skillBuilder": 1,
+      "skillForager": 2,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "Maud swears she once heard a rooster speak prophecy. She listens closely to crows and other birds, just in case it happens again.",
+      "bgColor": "#6b8599",
+      "imageName": "portraits/webp/female-92.webp"
+    },
+    "female-93": {
+      "name": "Zenobia",
+      "profession": "Fruiterer",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 1,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "lunatic",
+      "hunger": 1,
+      "flavorText": "A weary fruiterer who once arranged perfect pyramids of apples and pears. She still sorts things by color and size, though now it’s bones and rubble.",
+      "bgColor": "#b67f9d",
+      "imageName": "portraits/webp/female-93.webp"
+    },
+    "female-94": {
+      "name": "Eudocia",
+      "profession": "Ale Brewer",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 2,
+      "flavorText": "She laughs too loudly and drinks too deeply, claiming her brew keeps ghosts away. The ghosts haven’t disagreed.",
+      "bgColor": "#8c998c",
+      "imageName": "portraits/webp/female-94.webp"
+    },
+    "female-95": {
+      "name": "Freda",
+      "profession": "Goatherd",
+      "skillBuilder": 2,
+      "skillForager": 2,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 2,
+      "flavorText": "Freda speaks fluent goat and bites back when irritated. She leaves if unfed, mumbling about \"greener shadows.\"",
+      "bgColor": "#a66b8c",
+      "imageName": "portraits/webp/female-95.webp",
+      "invisibleTags": [
+        "willLeaveIfHungry"
+      ]
+    },
+    "female-96": {
+      "name": "Cunigund",
+      "profession": "Bell Founder",
+      "skillBuilder": 3,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A skilled bell founder who cast bronze into resonant church bells. She can stand anything, but hunger.",
+      "bgColor": "#8c998c",
+      "imageName": "portraits/webp/female-96.webp",
+      "invisibleTags": [
+        "willLeaveIfHungry"
+      ]
+    },
+    "female-97": {
+      "name": "Theophania",
+      "profession": "Salt Boiler",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "sad",
+      "hunger": 1,
+      "flavorText": "A melancholy salt boiler who extracted white crystals from seawater. The only thing keeping her spirits up is food.",
+      "bgColor": "#96855a",
+      "imageName": "portraits/webp/female-97.webp",
+      "invisibleTags": [
+        "willLeaveIfHungry"
+      ]
+    },
+    "female-98": {
+      "name": "Gwenllian",
+      "profession": "Plowwoman",
+      "skillBuilder": 3,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A plowwoman that rarely stays at one place for long. Whenever faced with any difficulty, she tries to run - this has always been a successful strategy for her.",
+      "bgColor": "#4f6b9e",
+      "imageName": "portraits/webp/female-98.webp",
+      "invisibleTags": [
+        "willLeaveIfHungry",
+        "willLeaveIfSubjectSoldIntoSlavery",
+        "willLeaveIfUnderpaid"
+      ]
+    },
+    "female-99": {
+      "name": "Jacquetta",
+      "profession": "Seamstress",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": true,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A precise seamstress who stitched garments with perfect tiny stitches. She flees her needle when hunger calls louder than duty.",
+      "bgColor": "#8c9973",
+      "imageName": "portraits/webp/female-99.webp",
+      "invisibleTags": [
+        "willLeaveIfHungry"
+      ]
+    },
+    "female-100": {
+      "name": "Soso",
+      "profession": "Historian",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 1,
+      "specialTraits": [
+        "educated"
+      ],
+      "allowRandomUnlock": false,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A cheerful woman who seems oddly aware of being watched. She waves at empty spaces and makes references to 'players' and 'audience members' that no one else can see.",
+      "bgColor": "#8c998c",
+      "imageName": "portraits/webp/female-100.webp"
+    },
+    "female-101": {
+      "name": "Euphemia",
+      "profession": "Silkweaver",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": false,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A skilled silkweaver who once crafted luxurious fabrics for nobles. Her loom now weaves shrouds for the endless dead.",
+      "bgColor": "#6b5c99",
+      "imageName": "portraits/webp/female-101.webp"
+    },
+    "female-102": {
+      "name": "Kateline",
+      "profession": "Bookbinder",
+      "skillBuilder": 1,
+      "skillForager": 3,
+      "skillWorker": 1,
+      "specialTraits": [
+        "educated"
+      ],
+      "allowRandomUnlock": false,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A meticulous bookbinder who preserved written knowledge in leather covers. She hoards the last books like precious gold.",
+      "bgColor": "#4f6b9e",
+      "imageName": "portraits/webp/female-102.webp"
+    },
+    "female-103": {
+      "name": "Nicola",
+      "profession": "Jeweler",
+      "skillBuilder": 1,
+      "skillForager": 2,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": false,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A master jeweler who set precious stones for the wealthy. Now she melts down trinkets of the fallen aristocracy.",
+      "bgColor": "#96855a",
+      "imageName": "portraits/webp/female-103.webp"
+    },
+    "female-104": {
+      "name": "Nicola",
+      "profession": "Clockmaker",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [
+        "educated"
+      ],
+      "allowRandomUnlock": false,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A precise clockmaker who built intricate timepieces with delicate gears. Time itself seems broken since the great burn.",
+      "bgColor": "#4f6b9e",
+      "imageName": "portraits/webp/female-104.webp"
+    },
+    "female-105": {
+      "name": "Wilma",
+      "profession": "Glassworker",
+      "skillBuilder": 3,
+      "skillForager": 1,
+      "skillWorker": 3,
+      "specialTraits": [
+        "scavenger"
+      ],
+      "allowRandomUnlock": false,
+      "reportStyle": "sad",
+      "hunger": 1,
+      "flavorText": "A melancholy glassworker who shaped molten sand into vessels. She now salvages shards from the realm’s shattered windows.",
+      "bgColor": "#9e4f8c",
+      "imageName": "portraits/webp/female-105.webp"
+    },
+    "female-106": {
+      "name": "Tiffania",
+      "profession": "Fletcher",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": false,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A steady fletcher who crafted arrows for hunters and soldiers. Her arrows now pierce things that shouldn’t still move.",
+      "bgColor": "#a68b7a",
+      "imageName": "portraits/webp/female-106.webp"
+    },
+    "female-107": {
+      "name": "Ysmay",
+      "profession": "Soap Boiler",
+      "skillBuilder": 1,
+      "skillForager": 4,
+      "skillWorker": 1,
+      "specialTraits": [],
+      "allowRandomUnlock": false,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A resourceful soap boiler who rendered fat into cleansing bars. Now that the world reeks of ash and death she made cleanliness her calling.",
+      "bgColor": "#8c9973",
+      "imageName": "portraits/webp/female-107.webp"
+    },
+    "female-108": {
+      "name": "Zephyra",
+      "profession": "Confectioner",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 1,
+      "specialTraits": [],
+      "allowRandomUnlock": false,
+      "reportStyle": "default",
+      "hunger": 2,
+      "flavorText": "A sweet confectioner who created delicate pastries and treats. She still craves fine foods despite the world’s ruin.",
+      "bgColor": "#bf8a5e",
+      "imageName": "portraits/webp/female-108.webp",
+      "invisibleTags": [
+        "willLeaveIfHungry"
+      ]
+    },
+    "female-109": {
+      "name": "Ermengarde",
+      "profession": "Tapestry Weaver",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [],
+      "allowRandomUnlock": false,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A visionary tapestry weaver who wove prophecies into cloth. Every thread told of fire and ash, though none believed her warnings.",
+      "bgColor": "#b67f9d",
+      "imageName": "portraits/webp/female-109.webp"
+    },
+    "female-110": {
+      "name": "Godiva",
+      "profession": "Pilgrim",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 1,
+      "specialTraits": [
+        "caravaner"
+      ],
+      "allowRandomUnlock": false,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A devout pilgrim who walked sacred roads barefoot for penance. She counts her steps aloud obsessively, believing numbers are prayers the gods still hear.",
+      "bgColor": "#6f8b8b",
+      "imageName": "portraits/webp/female-110.webp"
+    },
+    "female-111": {
+      "name": "Helewisa",
+      "profession": "Ink Maker",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 1,
+      "specialTraits": [],
+      "allowRandomUnlock": false,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A meticulous ink maker who mixed pigments with her own tears for \"true black\". She claims sorrow makes the finest writing fluid.",
+      "bgColor": "#5f9e4f",
+      "imageName": "portraits/webp/female-111.webp",
+      "invisibleTags": [
+        "willLeaveIfUnderpaid",
+        "willLeaveIfHungry"
+      ]
+    },
+    "female-112": {
+      "name": "Gisela",
+      "profession": "Combmaker",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 1,
+      "specialTraits": [
+        "scavenger"
+      ],
+      "allowRandomUnlock": false,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A careful combmaker who carved grooming tools from bone and horn. She whispers the names of the dead into each tooth she cuts.",
+      "bgColor": "#b8945e",
+      "imageName": "portraits/webp/female-112.webp",
+      "invisibleTags": [
+        "willLeaveIfUnderpaid"
+      ]
+    },
+    "female-113": {
+      "name": "Imma",
+      "profession": "Dairymaid",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 3,
+      "specialTraits": [],
+      "allowRandomUnlock": false,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A devoted dairymaid who churned butter in perfect rhythm. She still hums the old milking songs whenever she is working.",
+      "bgColor": "#b6738c",
+      "imageName": "portraits/webp/female-113.webp"
+    },
+    "female-114": {
+      "name": "Cordula",
+      "profession": "Peddler",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 1,
+      "specialTraits": [
+        "negotiator"
+      ],
+      "allowRandomUnlock": false,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A shrewd peddler who never forgot a single price from her traveling days. She recites old market rates like prayers, haggling with memories.",
+      "bgColor": "#b69985",
+      "imageName": "portraits/webp/female-114.webp",
+      "invisibleTags": [
+        "willLeaveIfUnderpaid"
+      ]
+    },
+    "female-115": {
+      "name": "Roswitha",
+      "profession": "Servant",
+      "skillBuilder": 2,
+      "skillForager": 1,
+      "skillWorker": 1,
+      "specialTraits": [
+        "educated"
+      ],
+      "allowRandomUnlock": false,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "An educated servant who polished silver until it gleamed like mirrors. She still buffs any metal surface obsessively, searching for her reflection in a broken world.",
+      "bgColor": "#8c7a99",
+      "imageName": "portraits/webp/female-115.webp"
+    },
+    "female-116": {
+      "name": "Fastrada",
+      "profession": "Servant",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 2,
+      "specialTraits": [
+        "educated"
+      ],
+      "allowRandomUnlock": false,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A diligent servant who folded linens into perfect squares each dawn. She creases and refolds the same rags endlessly, finding comfort in precise corners.",
+      "bgColor": "#c18d6b",
+      "imageName": "portraits/webp/female-116.webp"
+    },
+    "female-117": {
+      "name": "Liutgard",
+      "profession": "Poet",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 1,
+      "specialTraits": [
+        "educated"
+      ],
+      "allowRandomUnlock": false,
+      "reportStyle": "sad",
+      "hunger": 1,
+      "flavorText": "A gifted poet who carved verses into her own arms when parchment ran out. She reads her skin like scripture, reciting pain as poetry.",
+      "bgColor": "#a66b8c",
+      "imageName": "portraits/webp/female-117.webp",
+      "invisibleTags": [
+        "willLeaveIfSubjectSoldIntoSlavery"
+      ]
+    },
+    "female-118": {
+      "name": "Sieglinde",
+      "profession": "Apothecary",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 1,
+      "specialTraits": [
+        "educated"
+      ],
+      "allowRandomUnlock": false,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A wise apothecary who tastes every remedy before dispensing it. Her tongue has turned black from sampling poisons, but she claims it helps her diagnose.",
+      "bgColor": "#d4804f",
+      "imageName": "portraits/webp/female-118.webp"
+    },
+    "female-119": {
+      "name": "Engelberga",
+      "profession": "Librarian",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 1,
+      "specialTraits": [
+        "educated"
+      ],
+      "allowRandomUnlock": false,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A devoted librarian who memorized entire books before they burned. She recites random pages aloud to prevent the words from dying in her mind.",
+      "bgColor": "#b6738c",
+      "imageName": "portraits/webp/female-119.webp"
+    },
+    "female-120": {
+      "name": "Hildegunde",
+      "profession": "Farmwoman",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 1,
+      "specialTraits": [],
+      "allowRandomUnlock": false,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A simple farmwoman who plants seeds in her pockets and forgets them. Sprouts peek from her clothes like tiny green hopes.",
+      "bgColor": "#c9b69c",
+      "imageName": "portraits/webp/female-120.webp",
+      "invisibleTags": [
+        "willLeaveIfHungry"
+      ]
+    },
+    "female-121": {
+      "name": "Barbara",
+      "profession": "Farmwoman",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 1,
+      "specialTraits": [],
+      "allowRandomUnlock": false,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A humble farmwoman who talks to earthworms as old friends. She claims they whisper secrets about which soil might still grow food.",
+      "bgColor": "#a66b8c",
+      "imageName": "portraits/webp/female-121.webp"
+    },
+    "female-122": {
+      "name": "Oda",
+      "profession": "Bone Carver",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 1,
+      "specialTraits": [
+        "survivalist"
+      ],
+      "allowRandomUnlock": false,
+      "reportStyle": "lunatic",
+      "hunger": 1,
+      "flavorText": "A friendly bone carver who crafts intricate trinkets from animal remains. Her lunatic ramblings irritate everyone around her, though.",
+      "bgColor": "#8c998c",
+      "imageName": "portraits/webp/female-122.webp"
+    },
+    "female-123": {
+      "name": "Radegunde",
+      "profession": "Farmwoman",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 1,
+      "specialTraits": [
+        "scavenger"
+      ],
+      "allowRandomUnlock": false,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "A sturdy farmwoman who hoards every bent nail and broken wheel. She builds useless contraptions, convinced one will restore the world.",
+      "bgColor": "#7a9985",
+      "imageName": "portraits/webp/female-123.webp"
+    },
+    "female-124": {
+      "name": "Mathilde",
+      "profession": "Spinner",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 1,
+      "specialTraits": [],
+      "allowRandomUnlock": false,
+      "reportStyle": "sad",
+      "hunger": 1,
+      "flavorText": "Mathilde ran the village gossip network from her spinning wheel, trading secrets for wool. She once caused three broken betrothals with a single afternoon of weaving.",
+      "bgColor": "#c9b69c",
+      "imageName": "portraits/webp/female-124.webp"
+    },
+    "female-125": {
+      "name": "Jordana",
+      "profession": "Farmwoman",
+      "skillBuilder": 1,
+      "skillForager": 1,
+      "skillWorker": 1,
+      "specialTraits": [
+        "survivalist"
+      ],
+      "allowRandomUnlock": false,
+      "reportStyle": "default",
+      "hunger": 1,
+      "flavorText": "Jordana stockpiled enough grain to feed her village through seven lean winters. Neighbors thought she was mad until the drought came and she became their savior.",
+      "bgColor": "#99856b",
+      "imageName": "portraits/webp/female-125.webp"
+    }
+  }
+}

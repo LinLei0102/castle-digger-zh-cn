@@ -1,0 +1,73 @@
+{
+  "type": "PLACEHOLDER_SETS",
+  "items": {
+    "plural": {
+      "[us]": {
+        "plural": "us",
+        "singular": "me"
+      },
+      "[we]": {
+        "plural": "we",
+        "singular": "I"
+      },
+      "[we all]": {
+        "plural": "we all",
+        "singular": "I"
+      },
+      "[our]": {
+        "plural": "our",
+        "singular": "my"
+      },
+      "[our group]": {
+        "plural": "our group",
+        "singular": "me"
+      },
+      "[ours]": {
+        "plural": "ours",
+        "singular": "mine"
+      },
+      "[ourselves]": {
+        "plural": "ourselves",
+        "singular": "myself"
+      },
+      "[are]": {
+        "plural": "are",
+        "singular": "is"
+      },
+      "[were]": {
+        "plural": "were",
+        "singular": "was"
+      },
+      "[s]": {
+        "plural": "s",
+        "singular": ""
+      },
+      "[we're]": {
+        "plural": "we're",
+        "singular": "I'm"
+      }
+    },
+    "gendered": {
+      "[he]": {
+        "male": "he",
+        "female": "she"
+      },
+      "[him]": {
+        "male": "him",
+        "female": "her"
+      },
+      "[his]": {
+        "male": "his",
+        "female": "her"
+      },
+      "[himself]": {
+        "male": "himself",
+        "female": "herself"
+      },
+      "[son]": {
+        "male": "son",
+        "female": "daughter"
+      }
+    }
+  }
+}

@@ -1,0 +1,680 @@
+{
+  "type": "PrefabAdventures",
+  "items": {
+    "blooming-hulks-discovery": {
+      "type": "quest",
+      "names": [
+        "Discover the Blooming Hulks",
+        "Find the Ship Graveyard",
+        "Track the Crow-Haunted Coast"
+      ],
+      "coordinates": [
+        {
+          "x": 813,
+          "y": 1321,
+          "region": "region-south-east"
+        },
+        {
+          "x": 827,
+          "y": 1294,
+          "region": "region-south-east"
+        },
+        {
+          "x": 829,
+          "y": 1270,
+          "region": "region-south-east"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-preview-1.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-1.webp",
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-2.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-1.webp",
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-2.webp",
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-crow-2.webp",
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-crow-3.webp"
+      ],
+      "preview": "Rumors speak of a lavender-drowned ship graveyard nearby that was raised from the sea. They warn of crows.",
+      "good": [
+        "The rumors led [us] to a ridge overlooking a valley that shouldn't exist — dozens of ship hulls, keels up and half-sunk in purple bloom, crows wheeling above them in silent columns. No river, no coastline, nothing to explain how a fleet ended up here. [Our] scouting found a safe path down. The lavender's scent nearly masked the rot beneath it. [We] marked the site and returned with word of a find too strange to keep secret.",
+        "It took three days of following crow-song through the mist before the wrecks came into view. Masts jutted from the hillside like broken ribs, wrapped in vines of lavender that had no business growing this thick, this fast. [We] kept our distance from the largest rookeries and mapped a route in. Whatever raised these ships, it was a long time ago. [We] marked the site on our map.",
+        "The crows saw [us] long before [we] saw the ships. By the time the first hull emerged from the fog, hundreds of black shapes had already gathered on the rigging, watching. [Our] approach was cautious, but the birds never moved to attack — just watched, and waited. [We] found a stable vantage point and confirmed the field was real, not some trick of the mist. The castle will want to know what's out there.",
+        "Found it. A whole graveyard of ships, sitting in a bowl of dead earth turned violet with wildflower and lavender, as if the land itself grew something soft over something broken. Where once was the sea, there now is none. The crows didn't so much as flinch at [our] approach — like they'd been expecting company.",
+        "The scent of lavender reached [us] before the wrecks did. Then the crows started calling, one to the next, down the whole length of the valley, until it felt like the ships themselves were announcing [our] arrival. [We] mapped an entry point and left before dusk.",
+        "[We] found the hulks exactly where the old traveler's story said they'd be — which is to say, somewhere that makes no sense for a ship to be at all. The birds kept their distance. For now, that's good enough.",
+        "Found the wrecks. The crows didn't blink. Neither did [we].",
+        "Ships, lavender, crows — all real, all strange, all noted.",
+        "Quiet approach, quiet crows. Good sign, for once.",
+        "Marked the site and left before the birds got curious."
+      ],
+      "regular": [
+        "[We] found the wreck field, though getting close proved harder than expected. The crows didn't attack, but their constant, watchful cawing set nerves on edge and slowed [our] approach to a crawl. [We] confirmed the site's location and little else — the wrecks themselves will have to wait for another trip.",
+        "The lavender grew thicker than [we] expected, tangling boots and hiding uneven ground underfoot. [We] spotted the first hulls from a distance but didn't push further in — the crow colonies nesting in the rigging seemed too numerous to risk a closer look today. Location confirmed; that will have to do.",
+        "Half a day spent picking through fog and bramble before the first ship's ribs broke the skyline. [We] noted the scale of the field — larger than the rumors suggested — but the birds grew agitated as [we] neared, so [we] pulled back rather than press our luck.",
+        "The wrecks are real. That much [we] can confirm. Getting any closer than a distant look wasn't in the cards today — the crows made their opinion on visitors clear enough without needing to move a wing.",
+        "[We] mapped the outer edge of the field and turned back before the fog thickened further. No injuries, no real progress beyond confirming the place exists — which, given the stories, might be enough for now.",
+        "Found the ships. Left them alone. The crows seemed content with that arrangement, and so were [we].",
+        "Confirmed the wrecks exist. That's about it.",
+        "Saw the ships, kept our distance, called it a day.",
+        "Slow going, but the location's marked now.",
+        "Nothing gained but confirmation — still worth something."
+      ],
+      "bad": [
+        "The fog turned against [us] halfway to the site, swallowing landmarks and doubling back on itself until no one could say which direction the ships even lay in. [We] returned without having laid eyes on a single hull, exhausted and thoroughly lost for the better part of a day.",
+        "The crows noticed [us] long before [we] noticed them, and made their displeasure known — a deafening wall of noise that sent [us] stumbling back the way [we] came before anyone got a good look at the wrecks. Nothing to show for the trip but ringing ears.",
+        "[We] found the valley, or thought [we] did — the lavender fields all looked the same in the mist, and by the time [we] realized [we]'d circled back on [our] own tracks, the light was failing. No wrecks confirmed, no ground gained.",
+        "One misstep on rotten planking hidden beneath the lavender was enough to end the scouting trip early. [We] limped back with a clearer sense of the danger and nothing else.",
+        "The birds didn't attack, but they didn't need to — the sheer number of them wheeling low overhead was enough to spook the party into retreat before [we] confirmed anything.",
+        "Wasted effort. The mist never lifted, the crows never quieted, and [we] came home with nothing but scratches from the bramble and a story no one back home will quite believe.",
+        "Lost in the fog, found nothing, came back tired.",
+        "The crows screamed us off before we got close.",
+        "Wasted the day chasing rumors through the mist.",
+        "Turned back empty-handed. The birds win this round."
+      ],
+      "found_person": [
+        "Near the edge of the field, [we] found a [PROFESSION] named [NAME], half-lost in the lavender and unable to say how long [he]'d been wandering there. After a cautious conversation, [he] asked to join [us].",
+        "A [PROFESSION] called [NAME] emerged from the fog just as [we] turned to leave, claiming to have been drawn here by the crows themselves. [We] talked for a while, and [he] offered to join [us]."
+      ],
+      "found_person_multiple": [
+        "A small huddle of survivors was sheltering in the lee of a beached hull, none of them able to explain how they'd ended up among the wrecks. After some talking, a few asked to join [us]."
+      ],
+      "possibleRewardsBase": [
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Uncovered a route to the Blooming Hulks"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnFail": true,
+          "content": "</em>was <em>wounded"
+        },
+        {
+          "type": "resource",
+          "id": "wood",
+          "baseAmount": 5,
+          "maxAmount": 10,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 2,
+          "maxAmount": 8
+        },
+        {
+          "type": "resource",
+          "id": "textiles",
+          "baseAmount": 0,
+          "maxAmount": 2,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "person",
+          "id": "any",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyOnSuccess": true
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 2,
+        "skillForager": 4,
+        "skillWorker": 2
+      },
+      "helpfulTraits": [
+        "educated",
+        "caravaner"
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 2,
+      "duration": 480,
+      "powerLevelMin": 320,
+      "powerLevelMax": 500,
+      "onlyOnce": false,
+      "onlyUntilSuccess": true,
+      "locked": false,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "blooming-hulks-explore-area",
+      "requiresCondition": "",
+      "overwritesQuest": ""
+    },
+    "blooming-hulks-explore-area": {
+      "type": "quest",
+      "names": [
+        "Scavenge the Blooming Hulks",
+        "Search the Ship Graveyard",
+        "Comb the Wreck Field"
+      ],
+      "coordinates": [
+        {
+          "x": 874,
+          "y": 1289,
+          "region": "region-south-east"
+        },
+        {
+          "x": 858,
+          "y": 1300,
+          "region": "region-south-east"
+        },
+        {
+          "x": 870,
+          "y": 1269,
+          "region": "region-south-east"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-preview-1.webp",
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-preview-2.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-1.webp",
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-2.webp",
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-3.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-crow-1.webp",
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-crow-2.webp",
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-crow-7.webp"
+      ],
+      "preview": "The wreck field lies open for scavenging, its driftwood and cargo holds picked over by crows that don't take kindly to visitors.",
+      "good": [
+        "The driftwood here doesn't rot like normal wood — it just dries out, greys, and grows lavender straight through the grain. [We] picked through the smaller wrecks methodically, prying loose planking and salvaging what cargo hadn't gone to splinters. The crows watched from a distance, occasionally diving to snatch something shiny from [our] hands, but nothing worse than that. [We] came back with a solid haul.",
+        "Working in pairs to keep watch on the rookeries above, [we] cleared two beached hulls of anything worth carrying — coils of rope gone stiff with salt long since dried out, crates of goods no one alive could name, and a fair amount of scrap metal. The crows mobbed anyone who lingered too long near a nest, but a few thrown stones kept them at bay.",
+        "The lavender's roots have worked their way into everything — hulls, crates, even the bones scattered along a tideline that hasn't felt water in years. [We] pulled a small fortune in salvage from the wreckage regardless. The crows are more nuisance than threat, so long as you don't stand still long enough for them to get curious.",
+        "Found a cargo hold mostly intact, its contents preserved in some strange, dry way the lavender seems to cause. [We] cleared it out before the birds took much notice. A good day's work, and hardly a feather ruffled — ours or theirs.",
+        "The crows tried their usual tricks — diving at loose items, screaming from the rigging to rattle nerves — but [we]'d learned the pattern by now. Kept the group moving, kept the salvage coming. Solid haul, no real trouble.",
+        "Cleared a stretch of driftwood and one smaller wreck without a single serious problem. The birds squabbled over scraps [we] tossed them, which seemed to keep them occupied well enough.",
+        "Quick haul, quiet crows. Can't ask for more.",
+        "Driftwood cleared, pockets fuller, birds unbothered.",
+        "In, out, salvage secured. Easy day.",
+        "The crows squawked, we ignored them, we won."
+      ],
+      "regular": [
+        "The salvage was there, but slow going — every plank had to be checked for rot, every crow-watched crate approached carefully. [We] came away with a modest haul and a few new scratches from birds that got bolder than expected.",
+        "[We] picked through what [we] could reach before the crows' agitation made further searching not worth the risk. Salvage was middling — some usable wood, a bit of scrap, nothing remarkable.",
+        "The wrecks gave up their goods reluctantly. Half the crates [we] found had already rotted through or been picked clean by scavengers — birds or otherwise — long before [we] arrived. Fair haul, nothing more.",
+        "A few tense standoffs with nesting crows slowed [us] down more than expected. [We] still managed a decent haul by day's end, though nothing worth writing home about.",
+        "The lavender made everything smell better than it looked. Salvage was passable — some usable timber, a little scrap metal, and more crow feathers stuck to [our] boots than [we]'d like.",
+        "Slow, careful work. The crows kept their distance mostly, and [we] came back with enough to call the trip worthwhile, if unremarkable.",
+        "Modest haul. The crows made sure of that.",
+        "Some salvage, some scratches, fair trade.",
+        "Slow work, decent pay-off.",
+        "Nothing special, but nothing wasted either."
+      ],
+      "bad": [
+        "The crows turned aggressive the moment [we] got near the larger rookery, diving in numbers and driving [us] back before [we]'d salvaged much of anything. [We] retreated with a few nasty scratches and little to show for the trip.",
+        "A section of rotten deck gave way underfoot mid-search, spilling salvage and scavengers alike into the hold below. [We] climbed out with less than [we] went in with, and the crows made sure to voice their opinion on the whole affair.",
+        "The birds mobbed [us] in earnest today, dive-bombing anyone carrying something that caught the light. [We] lost more salvage to the air than [we] managed to keep on the ground.",
+        "Whatever's holding these wrecks together is failing faster than expected — a hull [we] were searching partially collapsed, and [we] barely got clear in time. No salvage worth the risk.",
+        "The crows seemed to be working together today, herding [us] away from the richer wrecks toward the picked-over ones. [We] came back with next to nothing, and a healthy new respect for how smart those birds are.",
+        "A bad day all around. Between the collapsing planks and the birds' foul mood, [we] spent more effort surviving the search than actually searching.",
+        "Crows won this round. We barely got out.",
+        "Rotten planks, angry birds, empty hands.",
+        "Lost more to the crows than we kept.",
+        "Bad haul, worse mood, home early."
+      ],
+      "found_person": [
+        "Half-buried in driftwood, [we] found a [PROFESSION] named [NAME], who claimed to have been living among the wrecks for longer than [he] could count. [He] offered to join [us] in exchange for somewhere less crow-infested to sleep.",
+        "A [PROFESSION] named [NAME] surprised [us] from inside a gutted hull, having apparently made a home there. After some talking, [he] agreed to join [us]."
+      ],
+      "found_person_multiple": [
+        "A handful of scavengers were already picking through the same wreck [we] approached. Rather than fight over scraps, some of them asked to join [us] instead."
+      ],
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.4,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnFail": true,
+          "content": "</em>was <em>wounded"
+        },
+        {
+          "type": "resource",
+          "id": "wood",
+          "baseAmount": 5,
+          "maxAmount": 15
+        },
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 5,
+          "maxAmount": 15
+        },
+        {
+          "type": "resource",
+          "id": "money-albus",
+          "baseAmount": 0,
+          "maxAmount": 2
+        },
+        {
+          "type": "resource",
+          "id": "textiles",
+          "baseAmount": 1,
+          "maxAmount": 4
+        },
+        {
+          "type": "resource",
+          "id": "silver-ore",
+          "baseAmount": 0,
+          "maxAmount": 2
+        },
+        {
+          "type": "trait",
+          "id": "scavenger",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "person",
+          "id": "any",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyOnSuccess": true
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 3,
+        "skillForager": 5,
+        "skillWorker": 2
+      },
+      "helpfulTraits": [
+        "scavenger",
+        "survivalist",
+        "animal"
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 4,
+      "duration": 600,
+      "powerLevelMin": 340,
+      "powerLevelMax": 550,
+      "onlyOnce": false,
+      "onlyUntilSuccess": false,
+      "locked": true,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "",
+      "overwritesQuest": ""
+    },
+    "blooming-hulks-shipwreck-2": {
+      "type": "quest",
+      "names": [
+        "Descend into the Oldest Hulk",
+        "Search the Rotted Flagship",
+        "Brave the Crow King's Wreck"
+      ],
+      "coordinates": [
+        {
+          "x": 893,
+          "y": 1276,
+          "region": "region-south-east"
+        },
+        {
+          "x": 851,
+          "y": 1284,
+          "region": "region-south-east"
+        },
+        {
+          "x": 873,
+          "y": 1315,
+          "region": "region-south-east"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-preview-4.webp",
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-preview-5.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-2.webp",
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-5.webp",
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-6.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-crow-3.webp",
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-crow-4.webp",
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-crow-5.webp",
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-crow-6.webp"
+      ],
+      "preview": "The oldest hulk lies furthest out, its timbers black with rot and crows, holding secrets, probably.",
+      "good": [
+        "This hulk sat furthest from the others, its timbers black with age and so thoroughly claimed by lavender that it looked more like a hill than a ship. The crow colony here dwarfed every other rookery in the field — thousands of them, silent until [we] were well inside. [We] found the hold mostly undisturbed and hauled out a small fortune before the birds so much as stirred.",
+        "The deeper [we] went, the older everything felt — timbers no living shipwright would recognize, fittings from no craft [we]'d ever seen. Whatever this ship was, it predates every story anyone's told about how these wrecks got here. [We] found its strongroom intact and left with more than [we] dared hope for.",
+        "The birds here didn't scatter or scream like the others — they watched, rows of them lining every beam, utterly still. Unnerving, but harmless, so long as [we] kept moving. [We] cleared the accessible holds of everything worth carrying and made it out before whatever patience the crows had ran thin.",
+        "Found a chamber below where the waterline once sat, sealed behind a door none of [us] could explain the make of. [We] broke it open and found the richest haul yet, along with a lot of questions no one back home is likely to answer.",
+        "Oldest wreck, richest haul, watchful crows.",
+        "Strongroom cracked open. Worth the nerves.",
+        "Quiet birds, quiet steps, loud reward.",
+        "Found more gold than questions. Barely."
+      ],
+      "regular": [
+        "The wreck's scale worked against [us] — so much ground to cover, so many nesting crows to work around, that [we] only managed to clear a fraction of the holds before turning back. Decent haul for the effort, nothing more.",
+        "Half the interior had flooded with something that wasn't seawater and wasn't quite anything else either. [We] salvaged what [we] could from the dry sections and left the rest for another trip.",
+        "The sheer number of birds nesting throughout this hulk made careful, quiet work the only option. [We] came away with a fair haul, slowed considerably by all the tiptoeing.",
+        "Some of the passages had collapsed long before [we] arrived, cutting off entire sections of the ship. [We] made do with what remained accessible — solid, if unspectacular.",
+        "Vast wreck, small haul, long walk back.",
+        "Careful steps, modest reward, no losses.",
+        "Half explored, fully exhausted.",
+        "Some gold, more caution, fair trade."
+      ],
+      "bad": [
+        "The crow colony here reacted to [us] all at once, an entire wreck's worth of birds taking to the air the moment someone lost their footing on the rotted deck. [We] barely made it out with the salvage [we]'d already gathered.",
+        "Whatever's holding this ancient hull together is failing badly — a section of the lower deck gave way entirely while [we] searched it, taking most of [our] gathered salvage down with it.",
+        "The deeper holds proved far more dangerous than expected, riddled with rot and worse. [We] retreated early, having found little worth the risk, with more injuries than [we]'d like to admit.",
+        "A bad trip from the start — the birds agitated, the timbers unstable, and barely a coin's worth of salvage to justify the danger.",
+        "The whole rookery rose at once. We ran.",
+        "Deck collapsed, haul lost, nerves shot.",
+        "Barely made it out. Barely anything to show.",
+        "Rot and ruin. Little else."
+      ],
+      "found_person": [
+        "In the ship's oldest chamber, [we] found a [PROFESSION] named [NAME], who seemed as puzzled by the wreck's age as [we] were. [He] asked to join [us] rather than stay any longer.",
+        "A [PROFESSION] named [NAME] had apparently been living among the rot and crows for years, and welcomed the chance to leave. [He] agreed to join [us]."
+      ],
+      "found_person_multiple": [
+        "A small band of long-term survivors had made their home in the driest part of the hulk. After [we] talked, some of them asked to join [us]."
+      ],
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "faced-their-fears-x",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyFirstRewardWithThisTag": true
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnFail": true,
+          "content": "</em>was <em>wounded"
+        },
+        {
+          "type": "resource",
+          "id": "wood",
+          "baseAmount": 15,
+          "maxAmount": 30
+        },
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 10,
+          "maxAmount": 25
+        },
+        {
+          "type": "resource",
+          "id": "money-albus",
+          "baseAmount": 2,
+          "maxAmount": 5
+        },
+        {
+          "type": "resource",
+          "id": "gold-ore",
+          "baseAmount": 1,
+          "maxAmount": 3,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "trait",
+          "id": "scavenger",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "building",
+          "id": "any",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "person",
+          "id": "any",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyOnSuccess": true
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 4,
+        "skillForager": 8,
+        "skillWorker": 4
+      },
+      "helpfulTraits": [
+        "scavenger",
+        "animal",
+        "musician"
+      ],
+      "requiredPersonsMin": 2,
+      "requiredPersonsMax": 5,
+      "duration": 1440,
+      "powerLevelMin": 900,
+      "powerLevelMax": 1290,
+      "onlyOnce": false,
+      "onlyUntilSuccess": false,
+      "locked": false,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "",
+      "overwritesQuest": ""
+    },
+    "blooming-hulks-shipwreck-1": {
+      "type": "quest",
+      "names": [
+        "Explore the Broken Galleon",
+        "Search the Larger Wreck",
+        "The Lavender Hulk"
+      ],
+      "coordinates": [
+        {
+          "x": 893,
+          "y": 1276,
+          "region": "region-south-east"
+        },
+        {
+          "x": 851,
+          "y": 1284,
+          "region": "region-south-east"
+        },
+        {
+          "x": 873,
+          "y": 1315,
+          "region": "region-south-east"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-preview-4.webp",
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-preview-5.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-3.webp",
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-4.webp",
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-5.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-crow-3.webp",
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-crow-4.webp",
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-crow-5.webp",
+        "adventures/quest-blooming-hulks/webp/blooming-hulks-crow-6.webp"
+      ],
+      "preview": "Deeper in the Blooming Hulks sits a larger wreck, half-swallowed by lavender and crowded with nests. Its holds may still hold something worth the risk.",
+      "good": [
+        "The galleon's hull had cracked clean in two, its lower decks packed floor to ceiling with lavender roots thick as rope. Whatever cargo it once carried, most of it had fused with the growth over the years — but [we] pried loose a locked chest that had somehow stayed intact. The rookery in the rigging above screamed the whole time [we] worked, but never came down. [We] left with the chest and most of our nerves.",
+        "Getting inside meant crawling through a gap in the ruined hull barely wide enough for a person, straight past a nest of crows that eyed [us] the entire way. [We] found the captain's quarters undisturbed — untouched cargo, a strongbox, and a logbook too water-damaged to read. The birds let [us] leave in peace, for reasons [we] don't fully understand and aren't eager to test twice.",
+        "The deeper decks were dark, damp with old sea-rot, and utterly silent except for the crows scratching at the timbers above. [We] worked fast and quiet, hauling out crates of preserved goods before the birds worked up the nerve to investigate the noise. Good haul, minimal trouble.",
+        "This wreck's held together better than most, which meant more to search and more crows guarding it. A few well-placed distractions kept the rookery occupied while [we] cleared the hold. Came back with a solid haul and a healthy respect for whoever built this ship.",
+        "[We] found an intact strongbox wedged beneath a collapsed bulkhead, its lock long since rusted through. The crows fussed but didn't press the matter. Sometimes that's all you can ask for out here.",
+        "Chest secured, crows quiet. Good day's work.",
+        "In and out before the rookery noticed.",
+        "Solid haul, minimal noise, no trouble.",
+        "Found the strongbox. Left the birds be."
+      ],
+      "regular": [
+        "Half the wreck's interior had already caved in, cutting off whatever might've been in the deeper holds. [We] salvaged what was reachable — a modest haul, slowed considerably by the rookery's constant noise overhead.",
+        "The lavender had grown straight through the deck boards in places, making footing treacherous and searching slow. [We] came away with a fair haul, though the birds made every step of it feel harder than it should have been.",
+        "Getting past the nesting crows took more time than the actual searching did. By the time [we] reached the lower holds, most of the easy salvage was long gone — [we] settled for what remained.",
+        "A partial collapse blocked the route to what looked like the richest part of the hold. [We] made do with the outer decks instead — decent salvage, nothing spectacular.",
+        "The wreck gave up a fair amount, though nothing to write home about. The crows kept their distance more than [we] expected, which honestly made the whole trip feel almost too easy.",
+        "Half the hold, half the haul, fair enough.",
+        "Slow search, modest reward.",
+        "Cleared what we could reach. Called it done.",
+        "Fair haul, tired arms, no real trouble."
+      ],
+      "bad": [
+        "The rookery came down on [us] the moment [we] disturbed what turned out to be their main nesting deck. [We] fled with barely any salvage and more than a few scratches to show for the encounter.",
+        "A section of rotted flooring gave way underfoot, dropping part of the group into a flooded lower hold. [We] climbed out empty-handed and thoroughly soaked in something that smelled far too much like the lavender outside.",
+        "Whatever held this wreck together finally gave up while [we] were still inside — a support beam cracked, bringing down a section of ceiling and most of [our] enthusiasm for finishing the search.",
+        "The crows mobbed [us] in earnest this time, driving [us] back through the gap [we]'d come in through before [we]'d found much of anything worth taking.",
+        "A bad search from start to finish — collapsed passages, aggressive nesting birds, and barely a handful of scrap to show for the trouble.",
+        "Deck gave way, haul lost, birds furious.",
+        "Barely escaped the rookery's wrath.",
+        "Bad footing, worse luck, little to show.",
+        "Collapsed passage, empty hands, quick retreat."
+      ],
+      "found_person": [
+        "Deep in the wreck's hold, [we] found a [PROFESSION] named [NAME], who'd apparently been sheltering there for some time, living off whatever the crows didn't claim first. [He] asked to join [us].",
+        "A [PROFESSION] named [NAME] had rigged a hidden camp inside the wreck's upper deck. After a wary conversation, [he] agreed to join [us]."
+      ],
+      "found_person_multiple": [
+        "A small group had made a rough camp inside the wreck's driest compartment. After [we] explained ourselves, some of them asked to join [us]."
+      ],
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "faced-their-fears-x",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyFirstRewardWithThisTag": true
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.45,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnFail": true,
+          "content": "</em>was <em>wounded"
+        },
+        {
+          "type": "resource",
+          "id": "wood",
+          "baseAmount": 10,
+          "maxAmount": 20
+        },
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 8,
+          "maxAmount": 20
+        },
+        {
+          "type": "resource",
+          "id": "money-albus",
+          "baseAmount": 1,
+          "maxAmount": 3
+        },
+        {
+          "type": "resource",
+          "id": "gold-ore",
+          "baseAmount": 0,
+          "maxAmount": 2,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "resource",
+          "id": "silver-ore",
+          "baseAmount": 1,
+          "maxAmount": 3
+        },
+        {
+          "type": "trait",
+          "id": "scavenger",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "building",
+          "id": "any",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "person",
+          "id": "any",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyOnSuccess": true
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 3,
+        "skillForager": 6,
+        "skillWorker": 3
+      },
+      "helpfulTraits": [
+        "scavenger",
+        "animal"
+      ],
+      "requiredPersonsMin": 2,
+      "requiredPersonsMax": 4,
+      "duration": 960,
+      "powerLevelMin": 550,
+      "powerLevelMax": 880,
+      "onlyOnce": false,
+      "onlyUntilSuccess": false,
+      "locked": false,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "",
+      "overwritesQuest": ""
+    }
+  }
+}

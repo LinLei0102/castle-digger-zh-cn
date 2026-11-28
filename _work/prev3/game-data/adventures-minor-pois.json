@@ -1,0 +1,4513 @@
+{
+  "type": "PrefabAdventures",
+  "items": {
+    "minor-poi-crystal-shard-1": {
+      "type": "minor",
+      "names": [
+        "A Crystal That Hums When Touched"
+      ],
+      "coordinates": [
+        {
+          "x": 552,
+          "y": 1078,
+          "region": "region-north"
+        }
+      ],
+      "preview": "Faint, warm light pulses from somewhere deep inside.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "sun-crystal",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-witchs-hut-1": {
+      "type": "minor",
+      "names": [
+        "A Hut That Smells Faintly of Smoke and Worse"
+      ],
+      "coordinates": [
+        {
+          "x": 447,
+          "y": 1219,
+          "region": "region-west"
+        }
+      ],
+      "preview": "Someone lived here, and left in a hurry. Or was taken.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "tools",
+          "baseAmount": 5,
+          "maxAmount": 5,
+          "fixedAmount": true
+        },
+        {
+          "type": "trait",
+          "id": "scavenger",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-scrap-metal-1": {
+      "type": "minor",
+      "names": [
+        "Scrap Iron"
+      ],
+      "coordinates": [
+        {
+          "x": 672,
+          "y": 1135,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Metal scraps from old contraptions.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "iron",
+          "baseAmount": 8,
+          "maxAmount": 8,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-ash-wanderer-1": {
+      "type": "minor",
+      "names": [
+        "A Shivering Stranger in the Ash"
+      ],
+      "coordinates": [
+        {
+          "x": 600,
+          "y": 1130,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "She hasn't said a word, but she followed you back anyway.",
+      "possibleRewardsBase": [
+        {
+          "type": "person",
+          "id": "any",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-storm-tossed-fittings-1": {
+      "type": "minor",
+      "names": [
+        "Storm-Tossed Ship Fittings"
+      ],
+      "coordinates": [
+        {
+          "x": 856,
+          "y": 1327,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "Sharp edges, still wet from the last tide.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "iron",
+          "baseAmount": 5,
+          "maxAmount": 5,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "iron-ore",
+          "baseAmount": 5,
+          "maxAmount": 5,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-food-berries-1": {
+      "type": "minor",
+      "names": [
+        "A Handful of Ripe Berries"
+      ],
+      "coordinates": [
+        {
+          "x": 646,
+          "y": 1241,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Sweet, wild, and growing right up against the castle wall.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "food",
+          "baseAmount": 20,
+          "maxAmount": 20,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-stone-cask-1": {
+      "type": "minor",
+      "names": [
+        "Stone Cask"
+      ],
+      "coordinates": [
+        {
+          "x": 577,
+          "y": 1185,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Stone cask, dried up.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 10,
+          "maxAmount": 10,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-misaligned-circle-1": {
+      "type": "minor",
+      "names": [
+        "A Circle Facing the Wrong Way"
+      ],
+      "coordinates": [
+        {
+          "x": 635,
+          "y": 1072,
+          "region": "region-north"
+        }
+      ],
+      "preview": "This one was built facing away from the sun.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 6,
+          "maxAmount": 6,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 6,
+          "maxAmount": 6,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 6,
+          "maxAmount": 6,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-corrupted-shrine-1": {
+      "type": "minor",
+      "names": [
+        "A Shrine Gone Crooked"
+      ],
+      "coordinates": [
+        {
+          "x": 791,
+          "y": 1254,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "A faint oily light leaks from its cracks.",
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "traveling-expertise-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-derelict-cart-1": {
+      "type": "minor",
+      "names": [
+        "Derelict Cart"
+      ],
+      "coordinates": [
+        {
+          "x": 606,
+          "y": 1253,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "There isn't a mine anywhere nearby, is there?",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "wood",
+          "baseAmount": 5,
+          "maxAmount": 5,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "iron-ore",
+          "baseAmount": 15,
+          "maxAmount": 15,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-cold-kiln-camp-1": {
+      "type": "minor",
+      "names": [
+        "A Kiln Gone Permanently Cold"
+      ],
+      "coordinates": [
+        {
+          "x": 551,
+          "y": 1161,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "The burner never came back to tend it.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "coal",
+          "baseAmount": 25,
+          "maxAmount": 25,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-librarians-last-pages-1": {
+      "type": "minor",
+      "names": [
+        "The Librarian's Last Pages"
+      ],
+      "coordinates": [
+        {
+          "x": 850,
+          "y": 1245,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "Knowledge that curdles the mind, slowly.",
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "mist-apprehension-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-abandoned-bag-1": {
+      "type": "minor",
+      "names": [
+        "Abandoned Bag"
+      ],
+      "coordinates": [
+        {
+          "x": 665,
+          "y": 1233,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Abandoned backpack, still sealed.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "food",
+          "baseAmount": 25,
+          "maxAmount": 25,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-plague-wagon-1": {
+      "type": "minor",
+      "names": [
+        "A Wagon the Wolves Claimed First"
+      ],
+      "coordinates": [
+        {
+          "x": 913,
+          "y": 1295,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "The crows know better than to linger here.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "tools",
+          "baseAmount": 10,
+          "maxAmount": 10,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-sunwarded-cairn-ring-1": {
+      "type": "minor",
+      "names": [
+        "A Ring Once Meant to Ward the Sun"
+      ],
+      "coordinates": [
+        {
+          "x": 754,
+          "y": 1079,
+          "region": "region-north"
+        }
+      ],
+      "preview": "Whatever it warded off, it stopped working.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "iron",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "silver",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "gold",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-scorched-spellwork-1": {
+      "type": "minor",
+      "names": [
+        "Scorched Spells on Scrap Parchment"
+      ],
+      "coordinates": [
+        {
+          "x": 670,
+          "y": 1158,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "The magic here is only half-remembered.",
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "mist-apprehension-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-plague-house-1": {
+      "type": "minor",
+      "names": [
+        "The House Nobody Reopened"
+      ],
+      "coordinates": [
+        {
+          "x": 642,
+          "y": 1318,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "Boarded shut from the outside — for everyone else's protection.",
+      "possibleRewardsBase": [
+        {
+          "type": "skill",
+          "id": "skillBuilder",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "trait",
+          "id": "warrior",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-surface-ruins-1": {
+      "type": "minor",
+      "names": [
+        "Bigly Ruins"
+      ],
+      "coordinates": [
+        {
+          "x": 723,
+          "y": 1236,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Not much left standing, but the rubble's still good for salvage.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 20,
+          "maxAmount": 20,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "coal",
+          "baseAmount": 5,
+          "maxAmount": 5,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-oath-breaker-stone-1": {
+      "type": "minor",
+      "names": [
+        "The Oath-Breaker's Stone"
+      ],
+      "coordinates": [
+        {
+          "x": 756,
+          "y": 1216,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "It hums a little louder when you lie near it.",
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "traveling-expertise-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-old-map-1": {
+      "type": "minor",
+      "names": [
+        "Old Map"
+      ],
+      "coordinates": [
+        {
+          "x": 773,
+          "y": 1196,
+          "region": "region-north-east"
+        }
+      ],
+      "preview": "Faded map with partial routes.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 15,
+          "maxAmount": 15,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-apocrypha-fragment-1": {
+      "type": "minor",
+      "names": [
+        "The Apocrypha, Half-Burned"
+      ],
+      "coordinates": [
+        {
+          "x": 419,
+          "y": 1347,
+          "region": "region-south-west"
+        }
+      ],
+      "preview": "What survived is somehow worse than what burned.",
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "mist-apprehension-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-tidal-scaffold-1": {
+      "type": "minor",
+      "names": [
+        "A Scaffold Claimed by the Tide"
+      ],
+      "coordinates": [
+        {
+          "x": 857,
+          "y": 1345,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "The waves haven't finished with it yet.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 60,
+          "maxAmount": 60,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-second-omen-cairn-1": {
+      "type": "minor",
+      "names": [
+        "A Second Omen Cairn"
+      ],
+      "coordinates": [
+        {
+          "x": 724,
+          "y": 1079,
+          "region": "region-north"
+        }
+      ],
+      "preview": "A different message from the same dead.",
+      "possibleRewardsBase": [
+        {
+          "type": "skill",
+          "id": "skillForager",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-charcoal-camp-1": {
+      "type": "minor",
+      "names": [
+        "An Old Charcoal Burner's Camp"
+      ],
+      "coordinates": [
+        {
+          "x": 739,
+          "y": 1249,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "The kiln went cold long ago.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "coal",
+          "baseAmount": 25,
+          "maxAmount": 25,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-quarry-block-1": {
+      "type": "minor",
+      "names": [
+        "The Quarry's Last Good Block"
+      ],
+      "coordinates": [
+        {
+          "x": 823,
+          "y": 1162,
+          "region": "region-north-east"
+        }
+      ],
+      "preview": "Everything else here has crumbled. This one's holding out.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 50,
+          "maxAmount": 50,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-drowned-gibbet-1": {
+      "type": "minor",
+      "names": [
+        "A Gibbet Half-Swallowed by the Sea"
+      ],
+      "coordinates": [
+        {
+          "x": 438,
+          "y": 1146,
+          "region": "region-west"
+        }
+      ],
+      "preview": "Rusted iron and older bones, rocking gently with the tide.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 60,
+          "maxAmount": 60,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-millers-sacks-1": {
+      "type": "minor",
+      "names": [
+        "The Miller's Abandoned Flour Sacks"
+      ],
+      "coordinates": [
+        {
+          "x": 685,
+          "y": 1218,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Stacked neatly against a wheel that hasn't turned in years.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "food",
+          "baseAmount": 35,
+          "maxAmount": 35,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-stone-frame-1": {
+      "type": "minor",
+      "names": [
+        "Stone Frame"
+      ],
+      "coordinates": [
+        {
+          "x": 625,
+          "y": 1168,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Stone frame, portrait faded.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 8,
+          "maxAmount": 8,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-drained-altar-1": {
+      "type": "minor",
+      "names": [
+        "An Altar Drained to the Bone"
+      ],
+      "coordinates": [
+        {
+          "x": 622,
+          "y": 1095,
+          "region": "region-north"
+        }
+      ],
+      "preview": "Centuries of rain never washed it clean.",
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "faced-their-fears-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-tools-cache-1": {
+      "type": "minor",
+      "names": [
+        "Scavenged Tool Pouch"
+      ],
+      "coordinates": [
+        {
+          "x": 658,
+          "y": 1075,
+          "region": "region-north"
+        }
+      ],
+      "preview": "Rusted but usable tools.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "tools",
+          "baseAmount": 20,
+          "maxAmount": 20,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-keelplate-fasteners-1": {
+      "type": "minor",
+      "names": [
+        "Fasteners from a Sunken Keel"
+      ],
+      "coordinates": [
+        {
+          "x": 895,
+          "y": 1323,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "Still sharp enough to bite through leather.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "iron",
+          "baseAmount": 10,
+          "maxAmount": 10,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-widows-gibbet-tree-1": {
+      "type": "minor",
+      "names": [
+        "The Widow's Gibbet Tree"
+      ],
+      "coordinates": [
+        {
+          "x": 438,
+          "y": 1335,
+          "region": "region-south-west"
+        }
+      ],
+      "preview": "Three ropes hang here, none of them recent.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "wood",
+          "baseAmount": 15,
+          "maxAmount": 15,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-glassed-riverbed-1": {
+      "type": "minor",
+      "names": [
+        "A Riverbed Baked to Glass"
+      ],
+      "coordinates": [
+        {
+          "x": 749,
+          "y": 1270,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "The firestorm boiled it dry, for a time.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "silver-ore",
+          "baseAmount": 20,
+          "maxAmount": 20,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-charred-covenstead-1": {
+      "type": "minor",
+      "names": [
+        "A Charred Covenstead"
+      ],
+      "coordinates": [
+        {
+          "x": 427,
+          "y": 1228,
+          "region": "region-west"
+        }
+      ],
+      "preview": "The circle of stones outside is still warm.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "tools",
+          "baseAmount": 5,
+          "maxAmount": 5,
+          "fixedAmount": true
+        },
+        {
+          "type": "trait",
+          "id": "scavenger",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-plague-pit-1": {
+      "type": "minor",
+      "names": [
+        "A Plague Pit Gone Quiet"
+      ],
+      "coordinates": [
+        {
+          "x": 751,
+          "y": 1198,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Lime was thrown over the bodies, but not enough.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 40,
+          "maxAmount": 40,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-sealed-crypt-1": {
+      "type": "minor",
+      "names": [
+        "A Crypt Sealed for a Reason"
+      ],
+      "coordinates": [
+        {
+          "x": 824,
+          "y": 1111,
+          "region": "region-north-east"
+        }
+      ],
+      "preview": "The seal's broken now.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "silver-ore",
+          "baseAmount": 5,
+          "maxAmount": 5,
+          "fixedAmount": true
+        },
+        {
+          "type": "person-undead",
+          "id": "any",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-wrong-gods-pedestal-1": {
+      "type": "minor",
+      "names": [
+        "A Pedestal to a Nameless God"
+      ],
+      "coordinates": [
+        {
+          "x": 400,
+          "y": 1176,
+          "region": "region-west"
+        }
+      ],
+      "preview": "Something was offered here, often and willingly.",
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "traveling-expertise-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-wooden-gear-1": {
+      "type": "minor",
+      "names": [
+        "Wooden Gear"
+      ],
+      "coordinates": [
+        {
+          "x": 490,
+          "y": 1197,
+          "region": "region-west"
+        }
+      ],
+      "preview": "Wooden gears frozen in time.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "wood",
+          "baseAmount": 10,
+          "maxAmount": 10,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-mass-grave-1": {
+      "type": "minor",
+      "names": [
+        "A Mound Best Left Unwalked"
+      ],
+      "coordinates": [
+        {
+          "x": 611,
+          "y": 1110,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Too many bones for one grave, and none of them buried deep.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 40,
+          "maxAmount": 40,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-old-world-planking-1": {
+      "type": "minor",
+      "names": [
+        "Salt-Stained Planks from the Old World"
+      ],
+      "coordinates": [
+        {
+          "x": 424,
+          "y": 1189,
+          "region": "region-west"
+        }
+      ],
+      "preview": "Timber from a ship that sank before the Burn.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "wood",
+          "baseAmount": 20,
+          "maxAmount": 20,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-doomsayers-stand-1": {
+      "type": "minor",
+      "names": [
+        "The Doomsayer's Charred Stand"
+      ],
+      "coordinates": [
+        {
+          "x": 573,
+          "y": 1167,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "The sermon never really ended here.",
+      "possibleRewardsBase": [
+        {
+          "type": "skill",
+          "id": "skillBuilder",
+          "baseAmount": 2,
+          "maxAmount": 2,
+          "fixedAmount": true
+        },
+        {
+          "type": "report-style-change",
+          "id": "lunatic",
+          "content": "now speaks like a doomsday preacher"
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-scattered-cinder-camp-1": {
+      "type": "minor",
+      "names": [
+        "A Camp of Scattered Cinders"
+      ],
+      "coordinates": [
+        {
+          "x": 561,
+          "y": 1217,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Whoever worked here left mid-task.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "coal",
+          "baseAmount": 25,
+          "maxAmount": 25,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-cursed-grimoire-fragment-1": {
+      "type": "minor",
+      "names": [
+        "A Cursed Grimoire Fragment"
+      ],
+      "coordinates": [
+        {
+          "x": 400,
+          "y": 1288,
+          "region": "region-south-west"
+        }
+      ],
+      "preview": "The words rearrange themselves when you blink.",
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "mist-apprehension-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-forgotten-harness-1": {
+      "type": "minor",
+      "names": [
+        "A Trapper's Forgotten Harness"
+      ],
+      "coordinates": [
+        {
+          "x": 592,
+          "y": 1290,
+          "region": "region-south-west"
+        }
+      ],
+      "preview": "Hung up and never reclaimed.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "tools",
+          "baseAmount": 20,
+          "maxAmount": 20,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-frozen-ore-1": {
+      "type": "minor",
+      "names": [
+        "Ore Trapped in Ice"
+      ],
+      "coordinates": [
+        {
+          "x": 635,
+          "y": 1353,
+          "region": "region-south-west"
+        }
+      ],
+      "preview": "The ice was not here before the Great Burn. How strange.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "silver-ore",
+          "baseAmount": 15,
+          "maxAmount": 15,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-stone-deposit-1": {
+      "type": "minor",
+      "names": [
+        "Stones, Practically Begging to Be Collected"
+      ],
+      "coordinates": [
+        {
+          "x": 771,
+          "y": 1112,
+          "region": "region-north-east"
+        }
+      ],
+      "preview": "Someone already did the hard work of piling these up.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 30,
+          "maxAmount": 30,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-old-coins-1": {
+      "type": "minor",
+      "names": [
+        "Old Coins"
+      ],
+      "coordinates": [
+        {
+          "x": 626,
+          "y": 1052,
+          "region": "region-north"
+        }
+      ],
+      "preview": "Forgotten treasury cache.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 20,
+          "maxAmount": 20,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-broken-vase-1": {
+      "type": "minor",
+      "names": [
+        "A Broken Vase"
+      ],
+      "coordinates": [
+        {
+          "x": 723,
+          "y": 1192,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Shards of ancient porcelain.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 5,
+          "maxAmount": 5,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-stubborn-slab-1": {
+      "type": "minor",
+      "names": [
+        "A Slab That Refuses to Split"
+      ],
+      "coordinates": [
+        {
+          "x": 751,
+          "y": 1148,
+          "region": "region-north-east"
+        }
+      ],
+      "preview": "Every chisel mark just bounces off.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 50,
+          "maxAmount": 50,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-hollow-log-1": {
+      "type": "minor",
+      "names": [
+        "Hollow Log Packed with Nuts and Grain"
+      ],
+      "coordinates": [
+        {
+          "x": 557,
+          "y": 1282,
+          "region": "region-south-west"
+        }
+      ],
+      "preview": "Some creature's winter stockpile.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "food",
+          "baseAmount": 30,
+          "maxAmount": 30,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-ash-wood-1": {
+      "type": "minor",
+      "names": [
+        "Trees That Refused to Burn"
+      ],
+      "coordinates": [
+        {
+          "x": 686,
+          "y": 1126,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "A stubborn stand of timber that outlasted the ashfall.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "wood",
+          "baseAmount": 30,
+          "maxAmount": 30,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-driftwood-1": {
+      "type": "minor",
+      "names": [
+        "Driftwood with a Story to Tell"
+      ],
+      "coordinates": [
+        {
+          "x": 840,
+          "y": 1307,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "Washed ashore from who-knows-where, still good for burning.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "wood",
+          "baseAmount": 20,
+          "maxAmount": 20,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-shifted-marker-cache-1": {
+      "type": "minor",
+      "names": [
+        "A Chest Beneath a Shifted Marker"
+      ],
+      "coordinates": [
+        {
+          "x": 784,
+          "y": 1212,
+          "region": "region-north-east"
+        }
+      ],
+      "preview": "Someone moved the marker stone, but not far enough.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 50,
+          "maxAmount": 50,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-stone-tablet-1": {
+      "type": "minor",
+      "names": [
+        "Stone Tablet"
+      ],
+      "coordinates": [
+        {
+          "x": 790,
+          "y": 1196,
+          "region": "region-north-east"
+        }
+      ],
+      "preview": "Stone tablet with partial text.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 8,
+          "maxAmount": 8,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-crystal-tome-1": {
+      "type": "minor",
+      "names": [
+        "Crystal Tome"
+      ],
+      "coordinates": [
+        {
+          "x": 398,
+          "y": 1237,
+          "region": "region-west"
+        }
+      ],
+      "preview": "Crystal glowing inside burned pages.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "sun-crystal",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "trait",
+          "id": "educated",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-coastal-wreckage-1": {
+      "type": "minor",
+      "names": [
+        "Coastal Wreckage, Freshly Surfaced"
+      ],
+      "coordinates": [
+        {
+          "x": 449,
+          "y": 1125,
+          "region": "region-west"
+        }
+      ],
+      "preview": "The sea's recycling never really stops.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "iron",
+          "baseAmount": 5,
+          "maxAmount": 5,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "iron-ore",
+          "baseAmount": 5,
+          "maxAmount": 5,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-wooden-shard-1": {
+      "type": "minor",
+      "names": [
+        "Wooden Shard"
+      ],
+      "coordinates": [
+        {
+          "x": 701,
+          "y": 1165,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Wooden fragments shaped like vase.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "wood",
+          "baseAmount": 12,
+          "maxAmount": 12,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-rusted-gibbet-cage-1": {
+      "type": "minor",
+      "names": [
+        "A Rusted Gibbet, Still Swinging"
+      ],
+      "coordinates": [
+        {
+          "x": 399,
+          "y": 1154,
+          "region": "region-west"
+        }
+      ],
+      "preview": "Whoever built this wanted the whole road to see.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "iron",
+          "baseAmount": 15,
+          "maxAmount": 15,
+          "fixedAmount": true
+        },
+        {
+          "type": "trait",
+          "id": "warrior",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-scavenged-food-1": {
+      "type": "minor",
+      "names": [
+        "Scavenged Food Supplies"
+      ],
+      "coordinates": [
+        {
+          "x": 717,
+          "y": 1177,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Preserved food, still edible.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "food",
+          "baseAmount": 30,
+          "maxAmount": 30,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-shifting-bone-marker-1": {
+      "type": "minor",
+      "names": [
+        "A Bone Marker That Keeps Changing"
+      ],
+      "coordinates": [
+        {
+          "x": 833,
+          "y": 1234,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "The warning reads differently on every visit.",
+      "possibleRewardsBase": [
+        {
+          "type": "skill",
+          "id": "skillForager",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-sea-glass-1": {
+      "type": "minor",
+      "names": [
+        "Sea Glass, Sharp Enough to Be Useful"
+      ],
+      "coordinates": [
+        {
+          "x": 428,
+          "y": 1099,
+          "region": "region-west"
+        }
+      ],
+      "preview": "Over here! I found a colorful rock!",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "tools",
+          "baseAmount": 15,
+          "maxAmount": 15,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-blood-ditch-1": {
+      "type": "minor",
+      "names": [
+        "A Ditch That Never Ran Dry"
+      ],
+      "coordinates": [
+        {
+          "x": 473,
+          "y": 1213,
+          "region": "region-west"
+        }
+      ],
+      "preview": "The stain here goes deeper than the stone.",
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "faced-their-fears-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-iron-ore-nugget-1": {
+      "type": "minor",
+      "names": [
+        "A Stubborn Iron Nugget"
+      ],
+      "coordinates": [
+        {
+          "x": 797,
+          "y": 1214,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Half-buried in ash, refusing to fully disappear.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "iron-ore",
+          "baseAmount": 5,
+          "maxAmount": 5,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-veiled-refugee-1": {
+      "type": "minor",
+      "names": [
+        "A Refugee Behind a Veil of Ash"
+      ],
+      "coordinates": [
+        {
+          "x": 917,
+          "y": 1214,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "She won't say what she's hiding from.",
+      "possibleRewardsBase": [
+        {
+          "type": "person",
+          "id": "any",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-warm-humming-shard-1": {
+      "type": "minor",
+      "names": [
+        "A Shard That Hums Without a Source"
+      ],
+      "coordinates": [
+        {
+          "x": 894,
+          "y": 1222,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "Warmth radiates from it with no visible cause.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "sun-crystal",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-windmill-blade-1": {
+      "type": "minor",
+      "names": [
+        "The Last Standing Windmill Blade"
+      ],
+      "coordinates": [
+        {
+          "x": 729,
+          "y": 1209,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Something pushed it all the way over here.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "wood",
+          "baseAmount": 25,
+          "maxAmount": 25,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-bone-warning-1": {
+      "type": "minor",
+      "names": [
+        "Bones Rearranged Into a Warning"
+      ],
+      "coordinates": [
+        {
+          "x": 552,
+          "y": 1267,
+          "region": "region-south-west"
+        }
+      ],
+      "preview": "Whoever arranged this wanted the next traveler to be careful.",
+      "possibleRewardsBase": [
+        {
+          "type": "skill",
+          "id": "skillForager",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-ashveiled-gold-seam-1": {
+      "type": "minor",
+      "names": [
+        "A Gold Seam Veiled in Ash"
+      ],
+      "coordinates": [
+        {
+          "x": 782,
+          "y": 1074,
+          "region": "region-north-east"
+        }
+      ],
+      "preview": "Just under the crust, waiting to be dug free.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "gold-ore",
+          "baseAmount": 5,
+          "maxAmount": 5,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-wandering-expertise-1": {
+      "type": "minor",
+      "names": [
+        "Wandering Expertise"
+      ],
+      "coordinates": [
+        {
+          "x": 626,
+          "y": 1411,
+          "region": "region-south-west"
+        }
+      ],
+      "preview": "Worn bandages with faint magic.",
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "traveling-expertise-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-weeping-stones-1": {
+      "type": "minor",
+      "names": [
+        "The Weeping Stone Circle"
+      ],
+      "coordinates": [
+        {
+          "x": 553,
+          "y": 1239,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "Stand in the middle long enough.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 6,
+          "maxAmount": 6,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 6,
+          "maxAmount": 6,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 6,
+          "maxAmount": 6,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-verdant-herb-1": {
+      "type": "minor",
+      "names": [
+        "Tasty Strawberries"
+      ],
+      "coordinates": [
+        {
+          "x": 519,
+          "y": 1207,
+          "region": "region-west"
+        }
+      ],
+      "preview": "Probably cursed, but surprisingly tasty.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "food",
+          "baseAmount": 50,
+          "maxAmount": 50,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-rusty-shield-1": {
+      "type": "minor",
+      "names": [
+        "A Rusty Shield"
+      ],
+      "coordinates": [
+        {
+          "x": 685,
+          "y": 1071,
+          "region": "region-north"
+        }
+      ],
+      "preview": "Rusty shield half-buried in soil.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "iron",
+          "baseAmount": 15,
+          "maxAmount": 15,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-cursed-well-1": {
+      "type": "minor",
+      "names": [
+        "A Well That Answers If You Listen"
+      ],
+      "coordinates": [
+        {
+          "x": 501,
+          "y": 1137,
+          "region": "region-west"
+        }
+      ],
+      "preview": "It knows all of your secrets.",
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "great-forager",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-forbidden-manuscript-1": {
+      "type": "minor",
+      "names": [
+        "Scraps of a Forbidden Manuscript"
+      ],
+      "coordinates": [
+        {
+          "x": 527,
+          "y": 1170,
+          "region": "region-west"
+        }
+      ],
+      "preview": "Half the pages are missing. The remaining half explains why.",
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "mist-apprehension-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-hedgewitch-cottage-1": {
+      "type": "minor",
+      "names": [
+        "The Hedge-Witch's Cottage"
+      ],
+      "coordinates": [
+        {
+          "x": 482,
+          "y": 1246,
+          "region": "region-south-west"
+        }
+      ],
+      "preview": "Herbs still hang drying from the rafters.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "tools",
+          "baseAmount": 5,
+          "maxAmount": 5,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-cracked-idol-1": {
+      "type": "minor",
+      "names": [
+        "Whispers from a Cracked Idol"
+      ],
+      "coordinates": [
+        {
+          "x": 905,
+          "y": 1153,
+          "region": "region-north-east"
+        }
+      ],
+      "preview": "It doesn't ask for anything.",
+      "possibleRewardsBase": [
+        {
+          "type": "text",
+          "content": "The idol's crack widens ever so slightly."
+        },
+        {
+          "type": "buff",
+          "id": "faced-their-fears-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-milder-berry-patch-1": {
+      "type": "minor",
+      "names": [
+        "A Berry Patch, Less Cursed Than Most"
+      ],
+      "coordinates": [
+        {
+          "x": 568,
+          "y": 1230,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Noticeably less bitter than the last bush.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "food",
+          "baseAmount": 50,
+          "maxAmount": 50,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-frost-bitten-traveler-1": {
+      "type": "minor",
+      "names": [
+        "A Frost-Bitten Traveler"
+      ],
+      "coordinates": [
+        {
+          "x": 555,
+          "y": 1138,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "He's been walking longer than seems possible.",
+      "possibleRewardsBase": [
+        {
+          "type": "person",
+          "id": "any",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-mossy-cache-log-1": {
+      "type": "minor",
+      "names": [
+        "A Mossy Log Packed with Grain"
+      ],
+      "coordinates": [
+        {
+          "x": 711,
+          "y": 1112,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Someone's careful hoarding, long abandoned.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "food",
+          "baseAmount": 30,
+          "maxAmount": 30,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-trappers-toolbelt-1": {
+      "type": "minor",
+      "names": [
+        "A Trapper's Forgotten Toolbelt"
+      ],
+      "coordinates": [
+        {
+          "x": 628,
+          "y": 1127,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Hung on a branch, never taken down.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "tools",
+          "baseAmount": 20,
+          "maxAmount": 20,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-crying-stone-cluster-1": {
+      "type": "minor",
+      "names": [
+        "A Crying Stone Cluster"
+      ],
+      "coordinates": [
+        {
+          "x": 702,
+          "y": 1301,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "The ground beneath is always soaked.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 6,
+          "maxAmount": 6,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 6,
+          "maxAmount": 6,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 6,
+          "maxAmount": 6,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-nameless-survivor-1": {
+      "type": "minor",
+      "names": [
+        "A Survivor Who Forgot Her Name"
+      ],
+      "coordinates": [
+        {
+          "x": 594,
+          "y": 1324,
+          "region": "region-south-west"
+        }
+      ],
+      "preview": "She answers to nothing you've tried yet.",
+      "possibleRewardsBase": [
+        {
+          "type": "person",
+          "id": "any",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-scorched-lectern-1": {
+      "type": "minor",
+      "names": [
+        "A Scorched Roadside Lectern"
+      ],
+      "coordinates": [
+        {
+          "x": 849,
+          "y": 1205,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "Fire stopped the words, not the meaning.",
+      "possibleRewardsBase": [
+        {
+          "type": "skill",
+          "id": "skillBuilder",
+          "baseAmount": 2,
+          "maxAmount": 2,
+          "fixedAmount": true
+        },
+        {
+          "type": "report-style-change",
+          "id": "lunatic",
+          "content": "now speaks with apocalyptic fervor"
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-whispering-vault-1": {
+      "type": "minor",
+      "names": [
+        "A Vault That Whispers Through Cracks"
+      ],
+      "coordinates": [
+        {
+          "x": 474,
+          "y": 1306,
+          "region": "region-south-west"
+        }
+      ],
+      "preview": "Dust sifts down whenever something shifts inside.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "silver-ore",
+          "baseAmount": 5,
+          "maxAmount": 5,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-wood-cache-1": {
+      "type": "minor",
+      "names": [
+        "A Woodpile with Secrets"
+      ],
+      "coordinates": [
+        {
+          "x": 615,
+          "y": 1229,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Neatly stacked logs — and scribbled notes tucked between them.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "wood",
+          "baseAmount": 10,
+          "maxAmount": 10,
+          "fixedAmount": true
+        },
+        {
+          "type": "trait",
+          "id": "educated",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-shipwreck-nail-1": {
+      "type": "minor",
+      "names": [
+        "Nails Pried from a Wrecked Hull"
+      ],
+      "coordinates": [
+        {
+          "x": 895,
+          "y": 1299,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "Rusty and bent, but still good iron underneath.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "iron",
+          "baseAmount": 12,
+          "maxAmount": 12,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-burned-pulpit-1": {
+      "type": "minor",
+      "names": [
+        "The Preacher's Burned Pulpit"
+      ],
+      "coordinates": [
+        {
+          "x": 889,
+          "y": 1184,
+          "region": "region-north-east"
+        }
+      ],
+      "preview": "Whatever sermon was interrupted here, someone's about to finish it.",
+      "possibleRewardsBase": [
+        {
+          "type": "skill",
+          "id": "skillBuilder",
+          "baseAmount": 2,
+          "maxAmount": 2,
+          "fixedAmount": true
+        },
+        {
+          "type": "report-style-change",
+          "id": "lunatic",
+          "content": "has gone full doomsayer"
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-interrogation-pit-1": {
+      "type": "minor",
+      "names": [
+        "The Interrogation Pit"
+      ],
+      "coordinates": [
+        {
+          "x": 406,
+          "y": 1133,
+          "region": "region-west"
+        }
+      ],
+      "preview": "The hooks still hold old, dark stains.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "iron",
+          "baseAmount": 20,
+          "maxAmount": 20,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-gravel-pit-1": {
+      "type": "minor",
+      "names": [
+        "A Gravel Pit, Practically Overflowing"
+      ],
+      "coordinates": [
+        {
+          "x": 732,
+          "y": 1143,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "More loose stone here than anyone reasonably needs.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 100,
+          "maxAmount": 100,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-forsaken-kiln-1": {
+      "type": "minor",
+      "names": [
+        "A Forsaken Charcoal Kiln"
+      ],
+      "coordinates": [
+        {
+          "x": 625,
+          "y": 1247,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "The charcoal inside is somehow still good.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "coal",
+          "baseAmount": 25,
+          "maxAmount": 25,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-ironclast-boulder-1": {
+      "type": "minor",
+      "names": [
+        "The Fist-Sized Ironclast"
+      ],
+      "coordinates": [
+        {
+          "x": 794,
+          "y": 1130,
+          "region": "region-north-east"
+        }
+      ],
+      "preview": "Poking through the ash-slag like a clenched fist.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "iron-ore",
+          "baseAmount": 15,
+          "maxAmount": 15,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-glazed-streambed-1": {
+      "type": "minor",
+      "names": [
+        "A Streambed Glazed by Firestorm"
+      ],
+      "coordinates": [
+        {
+          "x": 759,
+          "y": 1254,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Sharp enough underfoot to cut through boots.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "silver-ore",
+          "baseAmount": 20,
+          "maxAmount": 20,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-torture-chamber-1": {
+      "type": "minor",
+      "names": [
+        "A Room With Too Many Hooks"
+      ],
+      "coordinates": [
+        {
+          "x": 399,
+          "y": 1206,
+          "region": "region-west"
+        }
+      ],
+      "preview": "Whoever built this wasn't interested in comfort. Or mercy.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "iron",
+          "baseAmount": 13,
+          "maxAmount": 13,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-glacier-splinter-1": {
+      "type": "minor",
+      "names": [
+        "A Glacier Splinter, Warm to the Touch"
+      ],
+      "coordinates": [
+        {
+          "x": 570,
+          "y": 1059,
+          "region": "region-north"
+        }
+      ],
+      "preview": "Ice that shouldn't exist, wrapped around good ore.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "silver-ore",
+          "baseAmount": 15,
+          "maxAmount": 15,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-fused-riverbank-1": {
+      "type": "minor",
+      "names": [
+        "A Riverbank Fused to Glass"
+      ],
+      "coordinates": [
+        {
+          "x": 771,
+          "y": 1237,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "The heat boiled the water clean out of it.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "silver-ore",
+          "baseAmount": 20,
+          "maxAmount": 20,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-screaming-altar-1": {
+      "type": "minor",
+      "names": [
+        "The Screaming Altar"
+      ],
+      "coordinates": [
+        {
+          "x": 473,
+          "y": 1262,
+          "region": "region-south-west"
+        }
+      ],
+      "preview": "You only notice when it finally stops.",
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "traveling-expertise-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-shattered-vanguard-1": {
+      "type": "minor",
+      "names": [
+        "Where the Vanguard Broke"
+      ],
+      "coordinates": [
+        {
+          "x": 547,
+          "y": 1056,
+          "region": "region-north"
+        }
+      ],
+      "preview": "Shields split clean through, still holding shape.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "iron-ore",
+          "baseAmount": 15,
+          "maxAmount": 15,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-tideline-scrap-1": {
+      "type": "minor",
+      "names": [
+        "Iron Scrap Left by the Tide"
+      ],
+      "coordinates": [
+        {
+          "x": 568,
+          "y": 1346,
+          "region": "region-south-west"
+        }
+      ],
+      "preview": "The sea gives back what it takes.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "iron",
+          "baseAmount": 5,
+          "maxAmount": 5,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "iron-ore",
+          "baseAmount": 5,
+          "maxAmount": 5,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-coral-shard-1": {
+      "type": "minor",
+      "names": [
+        "A Coral Shard Worth Real Money"
+      ],
+      "coordinates": [
+        {
+          "x": 838,
+          "y": 1325,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "Merchants love this stuff. No one's quite sure why.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 100,
+          "maxAmount": 100,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-whispering-stone-idol-1": {
+      "type": "minor",
+      "names": [
+        "A Second Whispering Idol"
+      ],
+      "coordinates": [
+        {
+          "x": 651,
+          "y": 1053,
+          "region": "region-north"
+        }
+      ],
+      "preview": "It's started to know your name.",
+      "possibleRewardsBase": [
+        {
+          "type": "text",
+          "content": "The idol's crack widens ever so slightly."
+        },
+        {
+          "type": "buff",
+          "id": "faced-their-fears-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-permafrost-seam-1": {
+      "type": "minor",
+      "names": [
+        "A Seam Locked in Permafrost"
+      ],
+      "coordinates": [
+        {
+          "x": 372,
+          "y": 1303,
+          "region": "region-south-west"
+        }
+      ],
+      "preview": "The cold bites through gloves in seconds.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "silver-ore",
+          "baseAmount": 15,
+          "maxAmount": 15,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-hymning-megaliths-1": {
+      "type": "minor",
+      "names": [
+        "Megaliths That Hum in Unison"
+      ],
+      "coordinates": [
+        {
+          "x": 414,
+          "y": 1311,
+          "region": "region-south-west"
+        }
+      ],
+      "preview": "The ground beneath is always wet.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 6,
+          "maxAmount": 6,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 6,
+          "maxAmount": 6,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 6,
+          "maxAmount": 6,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-carved-tablet-1": {
+      "type": "minor",
+      "names": [
+        "Ancient Tablet"
+      ],
+      "coordinates": [
+        {
+          "x": 754,
+          "y": 1176,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Old symbols, carefully etched, worth a closer look.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "trait",
+          "id": "educated",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-gallows-tree-1": {
+      "type": "minor",
+      "names": [
+        "The Gallows Tree"
+      ],
+      "coordinates": [
+        {
+          "x": 722,
+          "y": 1303,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "Old rope still hangs from the branch.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "wood",
+          "baseAmount": 15,
+          "maxAmount": 15,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 3,
+          "maxAmount": 3,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-emberless-hearth-1": {
+      "type": "minor",
+      "names": [
+        "A Hearth Long Since Emptied"
+      ],
+      "coordinates": [
+        {
+          "x": 668,
+          "y": 1212,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Someone left here in a great hurry.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "coal",
+          "baseAmount": 25,
+          "maxAmount": 25,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-fungus-cluster-1": {
+      "type": "minor",
+      "names": [
+        "Mushrooms of Questionable Origin"
+      ],
+      "coordinates": [
+        {
+          "x": 645,
+          "y": 1097,
+          "region": "region-north"
+        }
+      ],
+      "preview": "They look edible. They probably are. Probably.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "food",
+          "baseAmount": 50,
+          "maxAmount": 50,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-unbroken-keystone-1": {
+      "type": "minor",
+      "names": [
+        "The Quarry's Unbroken Keystone"
+      ],
+      "coordinates": [
+        {
+          "x": 716,
+          "y": 1254,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "Holding firm while everything else crumbles.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 50,
+          "maxAmount": 50,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-profaned-offering-table-1": {
+      "type": "minor",
+      "names": [
+        "The Profaned Offering Table"
+      ],
+      "coordinates": [
+        {
+          "x": 362,
+          "y": 1316,
+          "region": "region-south-west"
+        }
+      ],
+      "preview": "The offerings still rot, slower than they should.",
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "traveling-expertise-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-sickhouse-1": {
+      "type": "minor",
+      "names": [
+        "The Sickhouse Nobody Cleared"
+      ],
+      "coordinates": [
+        {
+          "x": 662,
+          "y": 1318,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "Nailed shut from the outside, for good reason.",
+      "possibleRewardsBase": [
+        {
+          "type": "skill",
+          "id": "skillBuilder",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "trait",
+          "id": "warrior",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-icebound-hollow-1": {
+      "type": "minor",
+      "names": [
+        "The Icebound Hollow"
+      ],
+      "coordinates": [
+        {
+          "x": 393,
+          "y": 1267,
+          "region": "region-south-west"
+        }
+      ],
+      "preview": "Something down there keeps the frost alive.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "silver-ore",
+          "baseAmount": 15,
+          "maxAmount": 15,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-brinewashed-iron-1": {
+      "type": "minor",
+      "names": [
+        "Brine-Washed Iron Scraps"
+      ],
+      "coordinates": [
+        {
+          "x": 468,
+          "y": 1372,
+          "region": "region-south-west"
+        }
+      ],
+      "preview": "The ocean keeps giving back what it takes.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "iron",
+          "baseAmount": 5,
+          "maxAmount": 5,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "iron-ore",
+          "baseAmount": 5,
+          "maxAmount": 5,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-abandoned-burn-pit-1": {
+      "type": "minor",
+      "names": [
+        "An Abandoned Charcoal Burn-Pit"
+      ],
+      "coordinates": [
+        {
+          "x": 733,
+          "y": 1224,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Embers still glow somewhere deep below.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "coal",
+          "baseAmount": 25,
+          "maxAmount": 25,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-reclaimed-hoard-1": {
+      "type": "minor",
+      "names": [
+        "A Hoard Someone Came Back For"
+      ],
+      "coordinates": [
+        {
+          "x": 455,
+          "y": 1083,
+          "region": "region-west"
+        }
+      ],
+      "preview": "Half of it is already gone.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 50,
+          "maxAmount": 50,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-lost-peoples-tablet-1": {
+      "type": "minor",
+      "names": [
+        "A Tablet for a Lost People"
+      ],
+      "coordinates": [
+        {
+          "x": 707,
+          "y": 1283,
+          "region": "region-south-west"
+        }
+      ],
+      "preview": "Carved warnings meant for ears long gone.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "trait",
+          "id": "educated",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-squirrel-larder-1": {
+      "type": "minor",
+      "names": [
+        "A Forgotten Squirrel's Larder"
+      ],
+      "coordinates": [
+        {
+          "x": 734,
+          "y": 1100,
+          "region": "region-north"
+        }
+      ],
+      "preview": "Crammed with more nuts than one creature needs.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "food",
+          "baseAmount": 30,
+          "maxAmount": 30,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-splintered-vane-1": {
+      "type": "minor",
+      "names": [
+        "A Splintered Windmill Vane"
+      ],
+      "coordinates": [
+        {
+          "x": 708,
+          "y": 1235,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "The wind hasn't turned it in years.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "wood",
+          "baseAmount": 25,
+          "maxAmount": 25,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-slagheap-shard-1": {
+      "type": "minor",
+      "names": [
+        "A Shard Fused Into Old Slag"
+      ],
+      "coordinates": [
+        {
+          "x": 702,
+          "y": 1140,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Half-melted into slag, but still worth cracking free.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "iron-ore",
+          "baseAmount": 15,
+          "maxAmount": 15,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-sunken-gallows-1": {
+      "type": "minor",
+      "names": [
+        "Gallows Sunk to the Waterline"
+      ],
+      "coordinates": [
+        {
+          "x": 422,
+          "y": 1167,
+          "region": "region-west"
+        }
+      ],
+      "preview": "The rope sways gently with the current now.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "money-albus",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "iron",
+          "baseAmount": 10,
+          "maxAmount": 10,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-burrow-stockpile-1": {
+      "type": "minor",
+      "names": [
+        "A Burrow's Winter Stockpile"
+      ],
+      "coordinates": [
+        {
+          "x": 489,
+          "y": 1220,
+          "region": "region-south-west"
+        }
+      ],
+      "preview": "Whatever dug this never came back for it.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "food",
+          "baseAmount": 30,
+          "maxAmount": 30,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-toppled-sailarm-1": {
+      "type": "minor",
+      "names": [
+        "A Toppled Sail-Arm"
+      ],
+      "coordinates": [
+        {
+          "x": 746,
+          "y": 1233,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Something pushed it further than wind ever could.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "wood",
+          "baseAmount": 25,
+          "maxAmount": 25,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-idols-echo-1": {
+      "type": "minor",
+      "names": [
+        "The Cracked Idol's Echo"
+      ],
+      "coordinates": [
+        {
+          "x": 454,
+          "y": 1266,
+          "region": "region-south-west"
+        }
+      ],
+      "preview": "The crack widens a little more each visit.",
+      "possibleRewardsBase": [
+        {
+          "type": "text",
+          "content": "The idol's crack widens ever so slightly."
+        },
+        {
+          "type": "buff",
+          "id": "faced-their-fears-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-soot-streaked-child-1": {
+      "type": "minor",
+      "names": [
+        "A Soot-Streaked Child, Alone"
+      ],
+      "coordinates": [
+        {
+          "x": 574,
+          "y": 1109,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Too young to be out here without a guardian.",
+      "possibleRewardsBase": [
+        {
+          "type": "person",
+          "id": "any",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-hanging-cage-1": {
+      "type": "minor",
+      "names": [
+        "A Cage Someone Forgot to Take Down"
+      ],
+      "coordinates": [
+        {
+          "x": 684,
+          "y": 1315,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "Whatever was locked in here left in a hurry.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "iron",
+          "baseAmount": 5,
+          "maxAmount": 5,
+          "fixedAmount": true
+        },
+        {
+          "type": "trait",
+          "id": "warrior",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-corpse-cart-1": {
+      "type": "minor",
+      "names": [
+        "A Cart the Crows Never Left"
+      ],
+      "coordinates": [
+        {
+          "x": 907,
+          "y": 1243,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "Nobody came to collect what was inside.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "tools",
+          "baseAmount": 10,
+          "maxAmount": 10,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-tidepolished-shard-1": {
+      "type": "minor",
+      "names": [
+        "Glass Tumbled Smooth by the Tide"
+      ],
+      "coordinates": [
+        {
+          "x": 714,
+          "y": 1340,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "Sharp enough at the edges to still be useful.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "tools",
+          "baseAmount": 15,
+          "maxAmount": 15,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-glittering-cave-wall-1": {
+      "type": "minor",
+      "names": [
+        "A Cave Wall Glittering with Ore"
+      ],
+      "coordinates": [
+        {
+          "x": 807,
+          "y": 1120,
+          "region": "region-north-east"
+        }
+      ],
+      "preview": "Whoever mined this far clearly meant to come back for more.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "gold-ore",
+          "baseAmount": 8,
+          "maxAmount": 8,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-goldstreaked-cavern-1": {
+      "type": "minor",
+      "names": [
+        "A Cavern Streaked with Gold"
+      ],
+      "coordinates": [
+        {
+          "x": 540,
+          "y": 1320,
+          "region": "region-south-west"
+        }
+      ],
+      "preview": "The glitter here cuts deeper than the last one.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "gold-ore",
+          "baseAmount": 8,
+          "maxAmount": 8,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-priced-coral-fragment-1": {
+      "type": "minor",
+      "names": [
+        "A Coral Fragment Traders Still Want"
+      ],
+      "coordinates": [
+        {
+          "x": 919,
+          "y": 1278,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "No one's sure why merchants pay so well for it.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 100,
+          "maxAmount": 100,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-mineral-vein-1": {
+      "type": "minor",
+      "names": [
+        "A Vein of Gold, Barely Hidden"
+      ],
+      "coordinates": [
+        {
+          "x": 528,
+          "y": 1262,
+          "region": "region-south-west"
+        }
+      ],
+      "preview": "Glinting just beneath the surface for anyone willing to dig.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "gold-ore",
+          "baseAmount": 5,
+          "maxAmount": 5,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-rusted-snareline-1": {
+      "type": "minor",
+      "names": [
+        "A Rusted Snare-Line Kit"
+      ],
+      "coordinates": [
+        {
+          "x": 717,
+          "y": 1100,
+          "region": "region-north"
+        }
+      ],
+      "preview": "The buckles are rusted shut, but still usable.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "tools",
+          "baseAmount": 20,
+          "maxAmount": 20,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-wrongness-altar-1": {
+      "type": "minor",
+      "names": [
+        "An Altar Radiating Wrongness"
+      ],
+      "coordinates": [
+        {
+          "x": 586,
+          "y": 1078,
+          "region": "region-north"
+        }
+      ],
+      "preview": "Touch it if you must know. Everyone touches it eventually.",
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "traveling-expertise-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-ash-pile-1": {
+      "type": "minor",
+      "names": [
+        "Ash Pile"
+      ],
+      "coordinates": [
+        {
+          "x": 698,
+          "y": 1223,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Ash from earlier firestorms.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "coal",
+          "baseAmount": 25,
+          "maxAmount": 25,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-hollow-eyed-drifter-1": {
+      "type": "minor",
+      "names": [
+        "A Hollow-Eyed Drifter"
+      ],
+      "coordinates": [
+        {
+          "x": 444,
+          "y": 1300,
+          "region": "region-south-west"
+        }
+      ],
+      "preview": "He hasn't blinked since you found him.",
+      "possibleRewardsBase": [
+        {
+          "type": "person",
+          "id": "any",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-hullbolt-cache-1": {
+      "type": "minor",
+      "names": [
+        "A Cache of Rusted Hull-Bolts"
+      ],
+      "coordinates": [
+        {
+          "x": 914,
+          "y": 1261,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "Bent but unbroken, pried loose with some effort.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "iron",
+          "baseAmount": 20,
+          "maxAmount": 20,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-sacrificial-stone-1": {
+      "type": "minor",
+      "names": [
+        "A Stone Stained the Wrong Colour"
+      ],
+      "coordinates": [
+        {
+          "x": 524,
+          "y": 1067,
+          "region": "region-north"
+        }
+      ],
+      "preview": "Someone carved careful grooves into it.",
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "faced-their-fears-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-mute-pilgrim-1": {
+      "type": "minor",
+      "names": [
+        "A Pilgrim Who Speaks in Gestures"
+      ],
+      "coordinates": [
+        {
+          "x": 605,
+          "y": 1366,
+          "region": "region-south-west"
+        }
+      ],
+      "preview": "Her hands tell a story her mouth won't.",
+      "possibleRewardsBase": [
+        {
+          "type": "person",
+          "id": "any",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-heat-cracked-boulder-1": {
+      "type": "minor",
+      "names": [
+        "A Boulder Split by the Firestorm"
+      ],
+      "coordinates": [
+        {
+          "x": 865,
+          "y": 1157,
+          "region": "region-north-east"
+        }
+      ],
+      "preview": "The heat cracked it clean through.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 40,
+          "maxAmount": 40,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-namesake-idol-1": {
+      "type": "minor",
+      "names": [
+        "The Idol That Remembers Faces"
+      ],
+      "coordinates": [
+        {
+          "x": 598,
+          "y": 1051,
+          "region": "region-north"
+        }
+      ],
+      "preview": "It's started recognizing returning visitors.",
+      "possibleRewardsBase": [
+        {
+          "type": "text",
+          "content": "The idol's crack widens ever so slightly."
+        },
+        {
+          "type": "buff",
+          "id": "faced-their-fears-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 60,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-battlefield-bones-1": {
+      "type": "minor",
+      "names": [
+        "Where an Army Stopped Marching"
+      ],
+      "coordinates": [
+        {
+          "x": 639,
+          "y": 1037,
+          "region": "region-north"
+        }
+      ],
+      "preview": "Broken blades and older bones, half-swallowed by the ash.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "iron-ore",
+          "baseAmount": 15,
+          "maxAmount": 15,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-smugglers-chest-1": {
+      "type": "minor",
+      "names": [
+        "A Smuggler's Buried Chest"
+      ],
+      "coordinates": [
+        {
+          "x": 614,
+          "y": 1214,
+          "region": "region-castle"
+        }
+      ],
+      "preview": "Marked only by a stone that doesn't quite match the ones around it.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 50,
+          "maxAmount": 50,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-heretics-scrawl-1": {
+      "type": "minor",
+      "names": [
+        "A Heretic's Hurried Scrawl"
+      ],
+      "coordinates": [
+        {
+          "x": 673,
+          "y": 1332,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "The ink still looks wet, though it's been years.",
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "mist-apprehension-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    },
+    "minor-poi-damp-standing-circle-1": {
+      "type": "minor",
+      "names": [
+        "A Damp Standing Circle"
+      ],
+      "coordinates": [
+        {
+          "x": 778,
+          "y": 1283,
+          "region": "region-south-east"
+        }
+      ],
+      "preview": "Another ring, the same strange moisture.",
+      "possibleRewardsBase": [
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 6,
+          "maxAmount": 6,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 6,
+          "maxAmount": 6,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "stone",
+          "baseAmount": 6,
+          "maxAmount": 6,
+          "fixedAmount": true
+        }
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "onlyOnce": true,
+      "locked": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": ""
+    }
+  }
+}

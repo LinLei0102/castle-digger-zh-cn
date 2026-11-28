@@ -1,0 +1,14 @@
+{
+ "id": "ui014",
+ "cat": "ui",
+ "units": [
+  {
+   "k": "L|ui.credits.translations.title",
+   "e": "Translations"
+  },
+  {
+   "k": "L|ui.credits.translations.body",
+   "e": "Thank you to these people for their help with translations:"
+  }
+ ]
+}

@@ -1,0 +1,3009 @@
+{
+  "type": "PrefabBuildings",
+  "items": {
+    "building-rationers-workshop": {
+      "name": "Rationer's Workshop",
+      "description": "Packages food into travel rations to speed up adventures. Requires textiles.",
+      "width": 3,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 100
+        },
+        {
+          "resource": "wood",
+          "value": 50
+        }
+      ],
+      "time": 300,
+      "imageName": [
+        "buildings/webp/building-rationers-workshop.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": true,
+      "slots": 2,
+      "special": {
+        "production": [
+          {
+            "resource": "travel-rations",
+            "value": "1",
+            "time": "120",
+            "costResource": [
+              "food",
+              "textiles"
+            ],
+            "costValue": [
+              1,
+              1
+            ],
+            "requiredVicinityBonuses": [],
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 40
+          },
+          {
+            "resource": "travel-rations",
+            "value": "10",
+            "time": "600",
+            "costResource": [
+              "food",
+              "textiles",
+              "tools"
+            ],
+            "costValue": [
+              10,
+              5,
+              1
+            ],
+            "requiredVicinityBonuses": [
+              "vicinity-building-workshop"
+            ],
+            "requirementVerbal": "Requires workshop vicinity",
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 40
+          }
+        ]
+      },
+      "priceInDenar": 3600
+    },
+    "rock-addon-iron-ore": {
+      "name": "Iron Ore Vein",
+      "description": "This rock contains iron ore. Dig it up.",
+      "width": 1,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "iron-ore",
+          "value": 5
+        }
+      ],
+      "time": 30,
+      "imageName": [
+        "buildings/webp/rock-addon-iron-ore-1.webp",
+        "buildings/webp/rock-addon-iron-ore-2.webp",
+        "buildings/webp/rock-addon-iron-ore-3.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": true,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "building-quarry-a": {
+      "name": "Timerift Quarry",
+      "description": "Tears through the fabric of reality itself, dragging raw stone from distant timelines.",
+      "width": 3,
+      "height": 2,
+      "cost": [
+        {
+          "resource": "sun-crystal",
+          "value": 9
+        },
+        {
+          "resource": "iron",
+          "value": 99
+        },
+        {
+          "resource": "tools",
+          "value": 999
+        }
+      ],
+      "time": 600,
+      "imageName": [
+        "buildings/webp/building-quarry-a.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": true,
+      "allowRandomUnlock": false,
+      "slots": 3,
+      "special": {
+        "selfReplacement": {
+          "progress": 0,
+          "replacements": [
+            {
+              "offsetX": 0,
+              "offsetY": 0,
+              "replacement": [
+                "building-quarry-b"
+              ]
+            },
+            {
+              "offsetX": 0,
+              "offsetY": 1,
+              "replacement": [
+                "rock-addon-hardrock"
+              ]
+            },
+            {
+              "offsetX": 1,
+              "offsetY": 1,
+              "replacement": [
+                "rock-addon-hardrock"
+              ]
+            },
+            {
+              "offsetX": 2,
+              "offsetY": 1,
+              "replacement": [
+                "rock-addon-hardrock"
+              ]
+            }
+          ],
+          "time": 300
+        }
+      },
+      "priceInDenar": 0
+    },
+    "rock-addon-silver-ore": {
+      "name": "Silver Ore Vein",
+      "description": "Finest silver ore. Dig it up.",
+      "width": 1,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "silver-ore",
+          "value": 3
+        }
+      ],
+      "time": 50,
+      "imageName": [
+        "buildings/webp/rock-addon-silver-ore-1.webp",
+        "buildings/webp/rock-addon-silver-ore-2.webp",
+        "buildings/webp/rock-addon-silver-ore-3.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": true,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "building-quarry-b": {
+      "name": "Timerift Quarry",
+      "description": "Tears through the fabric of reality itself, dragging raw stone from distant timelines.",
+      "width": 3,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "sun-crystal",
+          "value": 9
+        },
+        {
+          "resource": "tools",
+          "value": 99
+        },
+        {
+          "resource": "coal",
+          "value": 999
+        }
+      ],
+      "time": 600,
+      "imageName": [
+        "buildings/webp/building-quarry-b.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": true,
+      "allowRandomUnlock": false,
+      "slots": 3,
+      "special": {
+        "selfReplacement": {
+          "progress": 0,
+          "replacements": [
+            {
+              "offsetX": 0,
+              "offsetY": 0,
+              "replacement": [
+                "building-quarry-a"
+              ]
+            }
+          ],
+          "time": 0
+        }
+      },
+      "priceInDenar": 0
+    },
+    "rock-addon-gold-ore": {
+      "name": "Gold Ore Vein",
+      "description": "Gold! Gold!",
+      "width": 1,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "gold-ore",
+          "value": 1
+        }
+      ],
+      "time": 100,
+      "imageName": [
+        "buildings/webp/rock-addon-gold-ore-1.webp",
+        "buildings/webp/rock-addon-gold-ore-2.webp",
+        "buildings/webp/rock-addon-gold-ore-3.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": true,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "building-sunforge-smelter": {
+      "name": "Sunforge Smelter",
+      "description": "Smelts large quantities of ores into ingots with high efficiency, but must be built next to an artificial sun. Also reduces the production time of nearby metallurgy buildings by +20%.",
+      "width": 3,
+      "height": 2,
+      "cost": [
+        {
+          "resource": "sun-crystal",
+          "value": 1
+        },
+        {
+          "resource": "stone",
+          "value": 200
+        },
+        {
+          "resource": "iron",
+          "value": 25
+        }
+      ],
+      "time": 1200,
+      "imageName": [
+        "buildings/webp/building-sunforge-smelter.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": true,
+      "allowRandomUnlock": true,
+      "slots": 3,
+      "special": {
+        "vicinityAura": {
+          "name": "vicinity-building-sunforge-smelter",
+          "properties": [
+            "production.time"
+          ],
+          "additions": [
+            0
+          ],
+          "multiplierBonuses": [
+            -0.2
+          ],
+          "appliesTo": [
+            "all-metallurgy"
+          ]
+        },
+        "production": [
+          {
+            "resource": "iron",
+            "value": "12",
+            "time": "2000",
+            "costResource": [
+              "iron-ore",
+              "coal"
+            ],
+            "costValue": [
+              10,
+              20
+            ],
+            "requiredVicinityBonuses": [
+              "vicinity-building-sun"
+            ],
+            "requirementVerbal": "Requires artificial sun",
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 48
+          },
+          {
+            "resource": "silver",
+            "value": "12",
+            "time": "4000",
+            "costResource": [
+              "silver-ore",
+              "coal"
+            ],
+            "costValue": [
+              50,
+              100
+            ],
+            "requiredVicinityBonuses": [
+              "vicinity-building-sun"
+            ],
+            "requirementVerbal": "Requires artificial sun",
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 48
+          },
+          {
+            "resource": "gold",
+            "value": "12",
+            "time": "6000",
+            "costResource": [
+              "gold-ore",
+              "coal"
+            ],
+            "costValue": [
+              100,
+              200
+            ],
+            "requiredVicinityBonuses": [
+              "vicinity-building-sun"
+            ],
+            "requirementVerbal": "Requires artificial sun",
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 48
+          },
+          {
+            "resource": "iron",
+            "value": "24",
+            "time": "2000",
+            "costResource": [
+              "iron-ore",
+              "coal",
+              "tools"
+            ],
+            "costValue": [
+              10,
+              20,
+              10
+            ],
+            "requiredVicinityBonuses": [
+              "vicinity-building-sun",
+              "vicinity-building-workshop"
+            ],
+            "requirementVerbal": "Requires artificial sun and workshop",
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 48
+          },
+          {
+            "resource": "silver",
+            "value": "24",
+            "time": "4000",
+            "costResource": [
+              "silver-ore",
+              "coal",
+              "tools"
+            ],
+            "costValue": [
+              50,
+              100,
+              10
+            ],
+            "requiredVicinityBonuses": [
+              "vicinity-building-sun",
+              "vicinity-building-workshop"
+            ],
+            "requirementVerbal": "Requires artificial sun and workshop",
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 48
+          },
+          {
+            "resource": "gold",
+            "value": "24",
+            "time": "6000",
+            "costResource": [
+              "gold-ore",
+              "coal",
+              "tools"
+            ],
+            "costValue": [
+              100,
+              200,
+              10
+            ],
+            "requiredVicinityBonuses": [
+              "vicinity-building-sun",
+              "vicinity-building-workshop"
+            ],
+            "requirementVerbal": "Requires artificial sun and workshop",
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 48
+          }
+        ]
+      },
+      "priceInDenar": 9600
+    },
+    "building-stonemasons-guild": {
+      "name": "Masons' Guild",
+      "description": "Unique building. All of your subjects are supervised to build more efficiently as if they had their skill increased by 0.5 levels.",
+      "width": 3,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 200
+        },
+        {
+          "resource": "wood",
+          "value": 100
+        },
+        {
+          "resource": "silver",
+          "value": 5
+        }
+      ],
+      "time": 600,
+      "imageName": [
+        "buildings/webp/building-stonemasons-guild.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": true,
+      "allowRandomUnlock": true,
+      "slots": 0,
+      "special": {
+        "globalPersonBuff": "building-buff-stonemasons-guild"
+      },
+      "priceInDenar": 3600
+    },
+    "building-collector-food": {
+      "name": "Hunting Cabin",
+      "description": "Workers leave your castle to hunt the last game that roams the ashes of the overworld. Requires wood for traps and equipment. Forage skill increases yield.",
+      "width": 3,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 50
+        },
+        {
+          "resource": "wood",
+          "value": 10
+        },
+        {
+          "resource": "iron",
+          "value": 5
+        }
+      ],
+      "time": 120,
+      "imageName": [
+        "buildings/webp/building-hunting-cabin.webp"
+      ],
+      "additionalClass": "slot-icon-hybrid-work-forage,gray-wall-connection",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": true,
+      "slots": 2,
+      "special": {
+        "production": [
+          {
+            "resource": "food",
+            "value": "2",
+            "time": "120",
+            "costResource": [
+              "wood"
+            ],
+            "costValue": [
+              1
+            ],
+            "requiredVicinityBonuses": [],
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 40
+          },
+          {
+            "resource": "food",
+            "value": "5",
+            "time": "120",
+            "costResource": [
+              "wood",
+              "tools"
+            ],
+            "costValue": [
+              1,
+              1
+            ],
+            "requiredVicinityBonuses": [
+              "vicinity-building-workshop"
+            ],
+            "requirementVerbal": "Requires workshop vicinity",
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 40
+          }
+        ],
+        "collector": {}
+      },
+      "priceInDenar": 960
+    },
+    "building-hospital": {
+      "name": "Hospital",
+      "description": "Significantly speeds up wound recovery. Requires a steady supply of textiles for bandages when operating.",
+      "width": 3,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "textiles",
+          "value": 300
+        },
+        {
+          "resource": "tools",
+          "value": 300
+        },
+        {
+          "resource": "stone",
+          "value": 300
+        }
+      ],
+      "time": 600,
+      "imageName": [
+        "buildings/webp/building-hospital.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": true,
+      "allowRandomUnlock": true,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 4000
+    },
+    "building-bedroom-servants": {
+      "name": "Quarters",
+      "description": "A place to sleep for four subjects. Prevents tiredness. Quite cuddlesome and no one pays you rent.",
+      "width": 1,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 10
+        },
+        {
+          "resource": "wood",
+          "value": 5
+        }
+      ],
+      "time": 10,
+      "imageName": [
+        "buildings/webp/building-bedroom-servants-1.webp",
+        "buildings/webp/building-bedroom-servants-2a.webp",
+        "buildings/webp/building-bedroom-servants-3.webp",
+        "buildings/webp/building-bedroom-servants-4.webp",
+        "buildings/webp/building-bedroom-servants-1a.webp",
+        "buildings/webp/building-bedroom-servants-2.webp"
+      ],
+      "additionalClass": "brown-wall-connection",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": true,
+      "slots": 0,
+      "special": {
+        "beds": 4
+      },
+      "priceInDenar": 8
+    },
+    "rock-addon-coal": {
+      "name": "Coal Deposit",
+      "description": "This rock contains coal. Dig it up.",
+      "width": 1,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "coal",
+          "value": 5
+        }
+      ],
+      "time": 30,
+      "imageName": [
+        "buildings/webp/rock-addon-coal-1.webp",
+        "buildings/webp/rock-addon-coal-2.webp",
+        "buildings/webp/rock-addon-coal-3.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": true,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "empty-3x2": {
+      "name": "Empty Hall",
+      "description": "",
+      "width": 3,
+      "height": 2,
+      "cost": [],
+      "time": 60,
+      "imageName": [
+        "buildings/webp/emptypixel.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": true,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "empty-3x3": {
+      "name": "Empty Hall",
+      "description": "",
+      "width": 3,
+      "height": 3,
+      "cost": [],
+      "time": 60,
+      "imageName": [
+        "buildings/webp/emptypixel.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": true,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "empty-3x1": {
+      "name": "Empty Hall",
+      "description": "",
+      "width": 3,
+      "height": 1,
+      "cost": [],
+      "time": 60,
+      "imageName": [
+        "buildings/webp/emptypixel.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": true,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "building-mint": {
+      "name": "Mint",
+      "description": "Mints fresh coins. At 100% speed, your subjects produce 1&nbsp;denar every day. Can also produce valuable albus or florin if provided with silver or gold ingots.",
+      "width": 3,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 50
+        },
+        {
+          "resource": "wood",
+          "value": 10
+        },
+        {
+          "resource": "iron",
+          "value": 10
+        }
+      ],
+      "time": 120,
+      "imageName": [
+        "buildings/webp/building-mint.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": true,
+      "slots": 2,
+      "special": {
+        "production": [
+          {
+            "resource": "money-denar",
+            "value": "1",
+            "time": "300",
+            "costResource": [],
+            "costValue": [],
+            "requiredVicinityBonuses": [],
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 100
+          },
+          {
+            "resource": "money-albus",
+            "value": "12",
+            "time": "600",
+            "costResource": [
+              "silver"
+            ],
+            "costValue": [
+              1
+            ],
+            "requiredVicinityBonuses": [],
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 100
+          },
+          {
+            "resource": "money-florin",
+            "value": "3",
+            "time": "1200",
+            "costResource": [
+              "gold"
+            ],
+            "costValue": [
+              1
+            ],
+            "requiredVicinityBonuses": [],
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 100
+          },
+          {
+            "resource": "money-albus",
+            "value": "16",
+            "time": "600",
+            "costResource": [
+              "silver",
+              "tools"
+            ],
+            "costValue": [
+              1,
+              1
+            ],
+            "requiredVicinityBonuses": [
+              "vicinity-building-workshop"
+            ],
+            "requirementVerbal": "Requires workshop vicinity",
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 100
+          },
+          {
+            "resource": "money-florin",
+            "value": "4",
+            "time": "1200",
+            "costResource": [
+              "gold",
+              "tools"
+            ],
+            "costValue": [
+              1,
+              1
+            ],
+            "requiredVicinityBonuses": [
+              "vicinity-building-workshop"
+            ],
+            "requirementVerbal": "Requires workshop vicinity",
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 100
+          }
+        ]
+      },
+      "priceInDenar": 480
+    },
+    "building-debug6": {
+      "name": "test 1x2",
+      "description": "Debug-Test",
+      "width": 1,
+      "height": 2,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 1
+        }
+      ],
+      "time": 3,
+      "imageName": [
+        "buildings/webp/building-empty-1x2.webp"
+      ],
+      "additionalClass": "effect-nexus",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {
+        "increaseConcurrentAdventures": 1,
+        "globalPersonBuff": "building-buff-adventurers-guild"
+      },
+      "priceInDenar": 0
+    },
+    "empty-2x3": {
+      "name": "Empty Hall",
+      "description": "",
+      "width": 2,
+      "height": 3,
+      "cost": [],
+      "time": 60,
+      "imageName": [
+        "buildings/webp/emptypixel.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": true,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "empty-2x2": {
+      "name": "Empty Hall",
+      "description": "",
+      "width": 2,
+      "height": 2,
+      "cost": [],
+      "time": 60,
+      "imageName": [
+        "buildings/webp/emptypixel.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": true,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "empty-2x1": {
+      "name": "Empty Hall",
+      "description": "",
+      "width": 2,
+      "height": 1,
+      "cost": [],
+      "time": 60,
+      "imageName": [
+        "buildings/webp/emptypixel.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": true,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "clutter-ruins": {
+      "name": "Cubbyhole",
+      "description": "An old cubbyhole filled with worthless rubbish. I should demolish it... Should I?",
+      "width": 1,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 10
+        },
+        {
+          "resource": "wood",
+          "value": 10
+        },
+        {
+          "resource": "food",
+          "value": 2
+        }
+      ],
+      "time": 10,
+      "imageName": [
+        "buildings/webp/clutter-ruins.webp"
+      ],
+      "additionalClass": "gray-wall-connection",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "building-infinite-silver-ore": {
+      "name": "Silvercrest Orb",
+      "description": "An ancient and unending source of silver ore. Requires no workers, but must be placed next to an artificial sun. Bonus production if placed in great depths.",
+      "width": 2,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "sun-crystal",
+          "value": 3
+        },
+        {
+          "resource": "stone",
+          "value": 999
+        },
+        {
+          "resource": "tools",
+          "value": 999
+        }
+      ],
+      "time": 1000,
+      "imageName": [
+        "buildings/webp/building-infinite-silver-ore.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": true,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {
+        "production": [
+          {
+            "resource": "silver-ore",
+            "value": "1",
+            "time": "120",
+            "costResource": [],
+            "costValue": [],
+            "requiredVicinityBonuses": [
+              "vicinity-building-sun"
+            ],
+            "requirementVerbal": "Requires artificial sun",
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 10,
+            "baseWorkingSkill": 1
+          }
+        ],
+        "depthBonus": {
+          "extraRentPerDepth": 0,
+          "extraProductionValuePerDepth": 0.1
+        }
+      },
+      "priceInDenar": 15000
+    },
+    "cave": {
+      "name": "Cave",
+      "description": "Empty cave. Free real estate.",
+      "width": 1,
+      "height": 1,
+      "cost": [],
+      "time": 10,
+      "imageName": [
+        "buildings/webp/emptypixel.webp"
+      ],
+      "additionalClass": "tunnel",
+      "isEmpty": true,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "building-nexus": {
+      "name": "The Nexus",
+      "description": "Unique artifact. This is what started all of this. And now it is here. It pulsates. Should we do it? Should we dare to activate it? <br/><br/> Increases the maximum supported concurrent adventures. <br/><br/> Activate it to find out what else it can do.<br/><br/><span style='color:yellowgreen; font-family: mono'> YOU WIN!\nThis is where a NEW GAME+ with many exciting new features I’ve planned would unlock—if it were fully implemented yet. (It’s not, unfortunately!)\nI’d love to hear your feedback! Did you enjoy the game so far? Let me know if you’d like me to keep working on it.<br/><br/><b>If you do activate it now, you will keep all innovations and can unlock more of them. You might also find new characters or rooms you have not uncovered yet. This could be fun.</b></span>",
+      "width": 3,
+      "height": 3,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 999
+        },
+        {
+          "resource": "wood",
+          "value": 999
+        },
+        {
+          "resource": "gold",
+          "value": 9
+        }
+      ],
+      "time": 1800,
+      "imageName": [
+        "buildings/webp/building-nexus.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": true,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {
+        "increaseConcurrentAdventures": 1,
+        "nexus": {}
+      },
+      "priceInDenar": 48000
+    },
+    "clutter-wine-cellar": {
+      "name": "Wine Cellar",
+      "description": "All the barrels are empty. I should demolish this.",
+      "width": 2,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 15
+        },
+        {
+          "resource": "wood",
+          "value": 50
+        },
+        {
+          "resource": "food",
+          "value": 5
+        }
+      ],
+      "time": 20,
+      "imageName": [
+        "buildings/webp/clutter-wine-cellar.webp"
+      ],
+      "additionalClass": "old-wall-connection",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "building-collector-wood": {
+      "name": "Wood Scavenger",
+      "description": "Workers leave your castle to search for pieces of wood between the ashes of the overworld. Trees are rare since the great burn happened. Forage skill increases yield.",
+      "width": 3,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 50
+        },
+        {
+          "resource": "wood",
+          "value": 10
+        },
+        {
+          "resource": "iron",
+          "value": 5
+        }
+      ],
+      "time": 120,
+      "imageName": [
+        "buildings/webp/building-collector-wood.webp"
+      ],
+      "additionalClass": "slot-icon-hybrid-work-forage",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": true,
+      "slots": 2,
+      "special": {
+        "production": [
+          {
+            "resource": "wood",
+            "value": "2",
+            "time": "300",
+            "costResource": [
+              "food"
+            ],
+            "costValue": [
+              1
+            ],
+            "requiredVicinityBonuses": [],
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 20
+          },
+          {
+            "resource": "wood",
+            "value": "4",
+            "time": "300",
+            "costResource": [
+              "food",
+              "tools"
+            ],
+            "costValue": [
+              1,
+              1
+            ],
+            "requiredVicinityBonuses": [
+              "vicinity-building-workshop"
+            ],
+            "requirementVerbal": "Requires workshop vicinity",
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 20
+          }
+        ],
+        "collector": {}
+      },
+      "priceInDenar": 960
+    },
+    "building-artificial-sun-2x2": {
+      "name": "Compact Sun",
+      "description": "Twice the price, two-thirds the size. A magnificent testament to Your (slightly smaller) grandiosity! Underground farms next to this room will be capable of growing plants.<br/><br/>In addition, the hot core also allows one daring worker to break down regular stone into trace elements of ores. This is a very slow process.",
+      "width": 2,
+      "height": 2,
+      "cost": [
+        {
+          "resource": "sun-crystal",
+          "value": 2
+        },
+        {
+          "resource": "stone",
+          "value": 500
+        },
+        {
+          "resource": "iron",
+          "value": 100
+        }
+      ],
+      "time": 1200,
+      "imageName": [
+        "buildings/webp/building-artificial-sun-2x2.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": true,
+      "allowRandomUnlock": false,
+      "slots": 1,
+      "special": {
+        "vicinityAura": {
+          "name": "vicinity-building-sun",
+          "properties": [],
+          "additions": [],
+          "multiplierBonuses": [],
+          "appliesTo": [
+            "all-affected-by-sun"
+          ]
+        },
+        "production": [
+          {
+            "resource": "iron-ore",
+            "value": "1",
+            "time": "600",
+            "costResource": [
+              "stone"
+            ],
+            "costValue": [
+              10
+            ],
+            "requiredVicinityBonuses": [],
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 10
+          },
+          {
+            "resource": "silver-ore",
+            "value": "1",
+            "time": "3600",
+            "costResource": [
+              "stone"
+            ],
+            "costValue": [
+              10
+            ],
+            "requiredVicinityBonuses": [],
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 10
+          },
+          {
+            "resource": "gold-ore",
+            "value": "1",
+            "time": "7200",
+            "costResource": [
+              "stone"
+            ],
+            "costValue": [
+              10
+            ],
+            "requiredVicinityBonuses": [],
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 10
+          }
+        ]
+      },
+      "priceInDenar": 9600
+    },
+    "building-workshop-lifter": {
+      "name": "Workshop Hub",
+      "description": "Reduces production time of all neighbouring rooms by +10%. Also unlocks more efficient recipes for these rooms that use up tools. Twice a day, each person who is assigned here will collect all resources from one neighbouring room.",
+      "width": 1,
+      "height": 2,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 100
+        },
+        {
+          "resource": "wood",
+          "value": 100
+        },
+        {
+          "resource": "tools",
+          "value": 20
+        }
+      ],
+      "time": 300,
+      "imageName": [
+        "buildings/webp/building-workshop-lifter-1x2.webp"
+      ],
+      "additionalClass": "slot-icon-none",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": true,
+      "allowRandomUnlock": true,
+      "slots": 1,
+      "special": {
+        "vicinityAura": {
+          "name": "vicinity-building-workshop",
+          "properties": [
+            "production.time"
+          ],
+          "additions": [
+            0
+          ],
+          "multiplierBonuses": [
+            -0.1
+          ],
+          "appliesTo": [
+            "all"
+          ]
+        },
+        "lifter": {}
+      },
+      "priceInDenar": 4800
+    },
+    "building-toolsmithy": {
+      "name": "Toolsmithy",
+      "description": "Produces tools from wood and iron.",
+      "width": 3,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 50
+        },
+        {
+          "resource": "wood",
+          "value": 50
+        },
+        {
+          "resource": "iron",
+          "value": 20
+        }
+      ],
+      "time": 250,
+      "imageName": [
+        "buildings/webp/building-toolsmithy.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": true,
+      "slots": 2,
+      "special": {
+        "production": [
+          {
+            "resource": "tools",
+            "value": "10",
+            "time": "600",
+            "costResource": [
+              "wood",
+              "iron"
+            ],
+            "costValue": [
+              2,
+              1
+            ],
+            "requiredVicinityBonuses": [],
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 10
+          },
+          {
+            "resource": "tools",
+            "value": "20",
+            "time": "600",
+            "costResource": [
+              "wood",
+              "iron",
+              "tools"
+            ],
+            "costValue": [
+              3,
+              1,
+              1
+            ],
+            "requiredVicinityBonuses": [
+              "vicinity-building-workshop"
+            ],
+            "requirementVerbal": "Requires workshop vicinity",
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 20
+          }
+        ]
+      },
+      "priceInDenar": 1440
+    },
+    "rock-addon-hardrock-2x2": {
+      "name": "Huge Rock Formation",
+      "description": "This huge rock formation is a nuisance. It is time-consuming to remove.",
+      "width": 2,
+      "height": 2,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 50
+        }
+      ],
+      "time": 400,
+      "imageName": [
+        "buildings/webp/rock-addon-hardrock-2x2-1.webp",
+        "buildings/webp/rock-addon-hardrock-2x2-2.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": true,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "building-chapel": {
+      "name": "Chapel",
+      "description": "Unique building. All of your subjects are motivated to work faster as if they had their skill increased by 0.5 levels.",
+      "width": 3,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 200
+        },
+        {
+          "resource": "wood",
+          "value": 100
+        },
+        {
+          "resource": "gold",
+          "value": 3
+        }
+      ],
+      "time": 600,
+      "imageName": [
+        "buildings/webp/building-chapel.webp"
+      ],
+      "additionalClass": "old-wall-connection",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": true,
+      "allowRandomUnlock": true,
+      "slots": 0,
+      "special": {
+        "globalPersonBuff": "building-buff-chapel"
+      },
+      "priceInDenar": 4800
+    },
+    "building-storage-lifter": {
+      "name": "Storage Hub",
+      "description": "Neighbouring rooms have their storage capacity increased by +300%. Each additional identical bonus to a building has a reduced effectiveness. Twice a day, each person who is assigned here will collect all resources from one neighbouring room.",
+      "width": 1,
+      "height": 2,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 100
+        },
+        {
+          "resource": "wood",
+          "value": 100
+        },
+        {
+          "resource": "iron",
+          "value": 20
+        }
+      ],
+      "time": 200,
+      "imageName": [
+        "buildings/webp/building-storage-lifter-1x2.webp"
+      ],
+      "additionalClass": "slot-icon-none",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": true,
+      "allowRandomUnlock": true,
+      "slots": 1,
+      "special": {
+        "vicinityAura": {
+          "name": "vicinity-building-storage",
+          "properties": [
+            "production.maxStorage"
+          ],
+          "additions": [
+            0
+          ],
+          "multiplierBonuses": [
+            3
+          ],
+          "appliesTo": [
+            "all"
+          ]
+        },
+        "lifter": {}
+      },
+      "priceInDenar": 4800
+    },
+    "empty": {
+      "name": "Empty Hall",
+      "description": "Empty hall. You can construct buildings here.",
+      "width": 1,
+      "height": 1,
+      "cost": [],
+      "time": 60,
+      "imageName": [
+        "buildings/webp/building-empty-1.webp",
+        "buildings/webp/building-empty-2.webp",
+        "buildings/webp/building-empty-3.webp",
+        "buildings/webp/building-empty-4.webp",
+        "buildings/webp/building-empty-5.webp",
+        "buildings/webp/building-empty-6.webp",
+        "buildings/webp/building-empty-7.webp",
+        "buildings/webp/building-empty-8.webp",
+        "buildings/webp/building-empty-9.webp",
+        "buildings/webp/building-empty-10.webp",
+        "buildings/webp/building-empty-11.webp",
+        "buildings/webp/building-empty-12.webp",
+        "buildings/webp/building-empty-13.webp",
+        "buildings/webp/building-empty-14.webp",
+        "buildings/webp/building-empty-15.webp"
+      ],
+      "additionalClass": "gray-wall-connection",
+      "isEmpty": true,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "tunnel-2x2": {
+      "name": "Tunnel",
+      "description": "Empty tunnel. You can construct buildings here.",
+      "width": 2,
+      "height": 2,
+      "cost": [],
+      "time": 10,
+      "imageName": [
+        "buildings/webp/emptypixel.webp"
+      ],
+      "additionalClass": "tunnel",
+      "isEmpty": true,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "entrance": {
+      "name": "Entrance",
+      "description": "If you want to go on adventures, construct a camp in the overworld.",
+      "width": 1,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 10
+        }
+      ],
+      "time": 10,
+      "imageName": [
+        "buildings/webp/entrance.webp"
+      ],
+      "additionalClass": "old-wall-connection",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {
+        "entrance": true
+      },
+      "priceInDenar": 0
+    },
+    "building-visitors-hall": {
+      "name": "Visitor's Hall",
+      "description": " A welcoming hall for guests, including traders and travelers. Visitors will arrive randomly once this building is constructed.",
+      "width": 3,
+      "height": 2,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 100
+        },
+        {
+          "resource": "wood",
+          "value": 100
+        }
+      ],
+      "time": 120,
+      "imageName": [
+        "buildings/webp/building-visitors-hall.webp"
+      ],
+      "additionalClass": "old-wall-connection",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": true,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {
+        "visitorsHall": {}
+      },
+      "priceInDenar": 480
+    },
+    "building-school-forage": {
+      "name": "Foragers' School",
+      "description": "Unique building. Assign a master and students to train the forage skill. Students can never surpass the master.<br/><br/>The larger the difference in skill, the faster teaching goes.",
+      "width": 3,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 200
+        },
+        {
+          "resource": "wood",
+          "value": 100
+        },
+        {
+          "resource": "iron",
+          "value": 25
+        }
+      ],
+      "time": 600,
+      "imageName": [
+        "buildings/webp/building-school-forage.webp"
+      ],
+      "additionalClass": "slot-icon-forage,gray-wall-connection",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": true,
+      "allowRandomUnlock": true,
+      "slots": 3,
+      "special": {
+        "school": {
+          "subject": "skillForager",
+          "teachingTime": 3600,
+          "progress": 0,
+          "started": false
+        }
+      },
+      "priceInDenar": 4800
+    },
+    "building-school-work": {
+      "name": "Workers' School",
+      "description": "Unique building. Assign a master and students to train the work skill. Students can never surpass the master.<br/><br/>The larger the difference in skill, the faster teaching goes.",
+      "width": 3,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 200
+        },
+        {
+          "resource": "wood",
+          "value": 100
+        },
+        {
+          "resource": "iron",
+          "value": 25
+        }
+      ],
+      "time": 600,
+      "imageName": [
+        "buildings/webp/building-school-work.webp"
+      ],
+      "additionalClass": "slot-icon-work,gray-wall-connection",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": true,
+      "allowRandomUnlock": true,
+      "slots": 3,
+      "special": {
+        "school": {
+          "subject": "skillWorker",
+          "teachingTime": 3600,
+          "progress": 0,
+          "started": false
+        }
+      },
+      "priceInDenar": 4800
+    },
+    "building-smelter": {
+      "name": "Smelter",
+      "description": "Smelts ore into ingots. Can smelt iron, silver and gold. Requires coal. Also reduces the production time of nearby metallurgy buildings by 10%.",
+      "width": 3,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 100
+        },
+        {
+          "resource": "wood",
+          "value": 10
+        }
+      ],
+      "time": 120,
+      "imageName": [
+        "buildings/webp/building-smelter.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": true,
+      "slots": 2,
+      "special": {
+        "vicinityAura": {
+          "name": "vicinity-building-smelter",
+          "properties": [
+            "production.time"
+          ],
+          "additions": [
+            0
+          ],
+          "multiplierBonuses": [
+            -0.1
+          ],
+          "appliesTo": [
+            "all-metallurgy"
+          ]
+        },
+        "production": [
+          {
+            "resource": "iron",
+            "value": "1",
+            "time": "200",
+            "costResource": [
+              "iron-ore",
+              "coal"
+            ],
+            "costValue": [
+              1,
+              2
+            ],
+            "requiredVicinityBonuses": [],
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 6
+          },
+          {
+            "resource": "silver",
+            "value": "1",
+            "time": "400",
+            "costResource": [
+              "silver-ore",
+              "coal"
+            ],
+            "costValue": [
+              5,
+              10
+            ],
+            "requiredVicinityBonuses": [],
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 6
+          },
+          {
+            "resource": "gold",
+            "value": "1",
+            "time": "600",
+            "costResource": [
+              "gold-ore",
+              "coal"
+            ],
+            "costValue": [
+              10,
+              20
+            ],
+            "requiredVicinityBonuses": [],
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 6
+          },
+          {
+            "resource": "iron",
+            "value": "2",
+            "time": "200",
+            "costResource": [
+              "iron-ore",
+              "coal",
+              "tools"
+            ],
+            "costValue": [
+              1,
+              2,
+              1
+            ],
+            "requiredVicinityBonuses": [
+              "vicinity-building-workshop"
+            ],
+            "requirementVerbal": "Requires workshop vicinity",
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 6
+          },
+          {
+            "resource": "silver",
+            "value": "2",
+            "time": "400",
+            "costResource": [
+              "silver-ore",
+              "coal",
+              "tools"
+            ],
+            "costValue": [
+              5,
+              10,
+              1
+            ],
+            "requiredVicinityBonuses": [
+              "vicinity-building-workshop"
+            ],
+            "requirementVerbal": "Requires workshop vicinity",
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 6
+          },
+          {
+            "resource": "gold",
+            "value": "2",
+            "time": "600",
+            "costResource": [
+              "gold-ore",
+              "coal",
+              "tools"
+            ],
+            "costValue": [
+              10,
+              20,
+              1
+            ],
+            "requiredVicinityBonuses": [
+              "vicinity-building-workshop"
+            ],
+            "requirementVerbal": "Requires workshop vicinity",
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 6
+          }
+        ]
+      },
+      "priceInDenar": 480
+    },
+    "building-mushroom-farm": {
+      "name": "Mushroom Farm",
+      "description": "Produces edible mushrooms. Not exactly delicious, but nutritious.",
+      "width": 2,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 30
+        },
+        {
+          "resource": "wood",
+          "value": 5
+        }
+      ],
+      "time": 20,
+      "imageName": [
+        "buildings/webp/building-mushroom-farm.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": true,
+      "slots": 1,
+      "special": {
+        "production": [
+          {
+            "resource": "food",
+            "value": "1",
+            "time": "120",
+            "costResource": [],
+            "costValue": [],
+            "requiredVicinityBonuses": [],
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 10
+          }
+        ]
+      },
+      "priceInDenar": 8
+    },
+    "building-bedroom": {
+      "name": "Bedroom",
+      "description": "A place to call home. Prevents tiredness. The subject that lives here has 1 denar of rent deducted from their wages.",
+      "width": 1,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 10
+        },
+        {
+          "resource": "wood",
+          "value": 5
+        }
+      ],
+      "time": 10,
+      "imageName": [
+        "buildings/webp/building-bedroom-1.webp",
+        "buildings/webp/building-bedroom-2a.webp",
+        "buildings/webp/building-bedroom-3.webp",
+        "buildings/webp/building-bedroom-4a.webp",
+        "buildings/webp/building-bedroom-5.webp",
+        "buildings/webp/building-bedroom-6.webp",
+        "buildings/webp/building-bedroom-1a.webp",
+        "buildings/webp/building-bedroom-2.webp",
+        "buildings/webp/building-bedroom-3a.webp",
+        "buildings/webp/building-bedroom-4.webp"
+      ],
+      "additionalClass": "brown-wall-connection",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": true,
+      "slots": 0,
+      "special": {
+        "beds": 1,
+        "rent": 1
+      },
+      "priceInDenar": 8
+    },
+    "rock-addon-ruins-1": {
+      "name": "Ruins",
+      "description": "You discovered the Sunken Vault. Do you dare to enter?",
+      "width": 1,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 5
+        }
+      ],
+      "time": 0,
+      "imageName": [
+        "buildings/webp/rock-addon-ruins-1.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": true,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "rock-addon-ruins-3": {
+      "name": "Ruins",
+      "description": "You discovered the Ruins of the Deep. Do you dare to enter?",
+      "width": 1,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 5
+        }
+      ],
+      "time": 0,
+      "imageName": [
+        "buildings/webp/rock-addon-ruins-3.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": true,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "rock-addon-ruins-2": {
+      "name": "Ruins",
+      "description": "You discovered the Forgotten Hollow. Do you dare to enter?",
+      "width": 1,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 5
+        }
+      ],
+      "time": 0,
+      "imageName": [
+        "buildings/webp/rock-addon-ruins-2.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": true,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "rock-addon-ruins-5": {
+      "name": "Ruins",
+      "description": "You discovered the Blackened Reliquary. Do you dare to enter?",
+      "width": 1,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 5
+        }
+      ],
+      "time": 0,
+      "imageName": [
+        "buildings/webp/rock-addon-ruins-5.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": true,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "rock-addon-ruins-4": {
+      "name": "Ruins",
+      "description": "You discovered the Buried Bastion. Do you dare to enter?",
+      "width": 1,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 5
+        }
+      ],
+      "time": 0,
+      "imageName": [
+        "buildings/webp/rock-addon-ruins-4.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": true,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "rock-addon-mushroom": {
+      "name": "Wild Mushrooms",
+      "description": "Wild mushrooms. Probably edible. Dig them up.",
+      "width": 1,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "food",
+          "value": 3
+        }
+      ],
+      "time": 10,
+      "imageName": [
+        "buildings/webp/rock-addon-mushroom-1.webp",
+        "buildings/webp/rock-addon-mushroom-2.webp",
+        "buildings/webp/rock-addon-mushroom-3.webp",
+        "buildings/webp/rock-addon-mushroom-4.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": true,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "rock-addon-ruins-6": {
+      "name": "Ruins",
+      "description": "You discovered the Echoing Crypts. Do you dare to enter?",
+      "width": 1,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 5
+        }
+      ],
+      "time": 0,
+      "imageName": [
+        "buildings/webp/rock-addon-ruins-6.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": true,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "building-debug5": {
+      "name": "test 3x2",
+      "description": "Debug-Test",
+      "width": 3,
+      "height": 2,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 1
+        }
+      ],
+      "time": 3,
+      "imageName": [
+        "buildings/webp/building-empty-3x2.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {
+        "increaseConcurrentAdventures": 1,
+        "globalPersonBuff": "building-buff-adventurers-guild"
+      },
+      "priceInDenar": 0
+    },
+    "building-storage": {
+      "name": "Storage Room",
+      "description": "Neighbouring rooms have their storage capacity increased by +300%. Each additional identical bonus to a building has a reduced effectiveness.",
+      "width": 2,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 50
+        },
+        {
+          "resource": "wood",
+          "value": 50
+        },
+        {
+          "resource": "iron",
+          "value": 10
+        }
+      ],
+      "time": 100,
+      "imageName": [
+        "buildings/webp/building-storage-1.webp",
+        "buildings/webp/building-storage-2.webp"
+      ],
+      "additionalClass": "brown-wall-connection",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": true,
+      "slots": 0,
+      "special": {
+        "vicinityAura": {
+          "name": "vicinity-building-storage",
+          "properties": [
+            "production.maxStorage"
+          ],
+          "additions": [
+            0
+          ],
+          "multiplierBonuses": [
+            3
+          ],
+          "appliesTo": [
+            "all"
+          ]
+        }
+      },
+      "priceInDenar": 240
+    },
+    "building-infinite-iron-ore": {
+      "name": "Ironheart Orb",
+      "description": "An ancient and unending source of iron ore. Requires no workers, but must be placed next to an artificial sun. Bonus production if placed in great depths.",
+      "width": 2,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "sun-crystal",
+          "value": 3
+        },
+        {
+          "resource": "stone",
+          "value": 999
+        },
+        {
+          "resource": "tools",
+          "value": 999
+        }
+      ],
+      "time": 1000,
+      "imageName": [
+        "buildings/webp/building-infinite-iron-ore.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": true,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {
+        "production": [
+          {
+            "resource": "iron-ore",
+            "value": "1",
+            "time": "60",
+            "costResource": [],
+            "costValue": [],
+            "requiredVicinityBonuses": [
+              "vicinity-building-sun"
+            ],
+            "requirementVerbal": "Requires artificial sun",
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 10,
+            "baseWorkingSkill": 1
+          }
+        ],
+        "depthBonus": {
+          "extraRentPerDepth": 0,
+          "extraProductionValuePerDepth": 0.1
+        }
+      },
+      "priceInDenar": 10000
+    },
+    "building-debug1": {
+      "name": "test 3x3",
+      "description": "Debug-Test",
+      "width": 3,
+      "height": 3,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 1
+        }
+      ],
+      "time": 3,
+      "imageName": [
+        "buildings/webp/building-empty-3x3.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {
+        "increaseConcurrentAdventures": 1,
+        "globalPersonBuff": "building-buff-adventurers-guild"
+      },
+      "priceInDenar": 0
+    },
+    "building-farmstead": {
+      "name": "Farmstead",
+      "description": "Produces food. Requires artificial sunlight.",
+      "width": 3,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "sun-crystal",
+          "value": 1
+        },
+        {
+          "resource": "stone",
+          "value": 200
+        },
+        {
+          "resource": "wood",
+          "value": 20
+        }
+      ],
+      "time": 600,
+      "imageName": [
+        "buildings/webp/building-farmstead.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": true,
+      "slots": 3,
+      "special": {
+        "production": [
+          {
+            "resource": "food",
+            "value": "6",
+            "time": "300",
+            "costResource": [],
+            "costValue": [],
+            "requiredVicinityBonuses": [
+              "vicinity-building-sun"
+            ],
+            "requirementVerbal": "Requires artificial sun",
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 60
+          },
+          {
+            "resource": "food",
+            "value": "12",
+            "time": "300",
+            "costResource": [
+              "tools"
+            ],
+            "costValue": [
+              1
+            ],
+            "requiredVicinityBonuses": [
+              "vicinity-building-workshop",
+              "vicinity-building-sun"
+            ],
+            "requirementVerbal": "Requires artificial sun and workshop",
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 60
+          }
+        ]
+      },
+      "priceInDenar": 3600
+    },
+    "building-debug3": {
+      "name": "test 1x3",
+      "description": "Debug-Test",
+      "width": 1,
+      "height": 3,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 1
+        }
+      ],
+      "time": 3,
+      "imageName": [
+        "buildings/webp/building-empty-1x3.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {
+        "increaseConcurrentAdventures": 1,
+        "globalPersonBuff": "building-buff-adventurers-guild"
+      },
+      "priceInDenar": 0
+    },
+    "building-debug2": {
+      "name": "test 2x3",
+      "description": "Debug-Test",
+      "width": 2,
+      "height": 3,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 1
+        }
+      ],
+      "time": 3,
+      "imageName": [
+        "buildings/webp/building-empty-2x3.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {
+        "increaseConcurrentAdventures": 1,
+        "globalPersonBuff": "building-buff-adventurers-guild"
+      },
+      "priceInDenar": 0
+    },
+    "rock-addon-hardrock": {
+      "name": "Huge Rock",
+      "description": "This huge rock is a nuisance. It is time-consuming to remove.",
+      "width": 1,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 15
+        }
+      ],
+      "time": 100,
+      "imageName": [
+        "buildings/webp/rock-addon-hardrock-1.webp",
+        "buildings/webp/rock-addon-hardrock-2.webp",
+        "buildings/webp/rock-addon-hardrock-3.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": true,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "building-debug4": {
+      "name": "test 2x2",
+      "description": "Debug-Test",
+      "width": 2,
+      "height": 2,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 1
+        }
+      ],
+      "time": 3,
+      "imageName": [
+        "buildings/webp/building-empty-2x2.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {
+        "increaseConcurrentAdventures": 1,
+        "globalPersonBuff": "building-buff-adventurers-guild"
+      },
+      "priceInDenar": 0
+    },
+    "building-infinite-gold-ore": {
+      "name": "Goldflare Orb",
+      "description": "An ancient and unending source of gold ore. Requires no workers, but must be placed next to an artificial sun. Bonus production if placed in great depths.",
+      "width": 2,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "sun-crystal",
+          "value": 3
+        },
+        {
+          "resource": "stone",
+          "value": 999
+        },
+        {
+          "resource": "tools",
+          "value": 999
+        }
+      ],
+      "time": 1000,
+      "imageName": [
+        "buildings/webp/building-infinite-gold-ore.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": true,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {
+        "production": [
+          {
+            "resource": "gold-ore",
+            "value": "1",
+            "time": "240",
+            "costResource": [],
+            "costValue": [],
+            "requiredVicinityBonuses": [
+              "vicinity-building-sun"
+            ],
+            "requirementVerbal": "Requires artificial sun",
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 10,
+            "baseWorkingSkill": 1
+          }
+        ],
+        "depthBonus": {
+          "extraRentPerDepth": 0,
+          "extraProductionValuePerDepth": 0.1
+        }
+      },
+      "priceInDenar": 20000
+    },
+    "tunnel": {
+      "name": "Tunnel",
+      "description": "Empty tunnel. You can construct buildings here.",
+      "width": 1,
+      "height": 1,
+      "cost": [],
+      "time": 10,
+      "imageName": [
+        "buildings/webp/emptypixel.webp"
+      ],
+      "additionalClass": "tunnel,gray-wall-connection",
+      "isEmpty": true,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "building-collector-coal": {
+      "name": "Coal Collector",
+      "description": "Workers leave your castle and collect coal from the overworld. Since my kingdom burned down, there is more than enough of it. Forage skill increases yield.",
+      "width": 3,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 50
+        },
+        {
+          "resource": "wood",
+          "value": 10
+        },
+        {
+          "resource": "iron",
+          "value": 5
+        }
+      ],
+      "time": 120,
+      "imageName": [
+        "buildings/webp/building-collector-coal.webp"
+      ],
+      "additionalClass": "slot-icon-hybrid-work-forage",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": true,
+      "slots": 2,
+      "special": {
+        "production": [
+          {
+            "resource": "coal",
+            "value": "4",
+            "time": "240",
+            "costResource": [
+              "food"
+            ],
+            "costValue": [
+              1
+            ],
+            "requiredVicinityBonuses": [],
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 40
+          },
+          {
+            "resource": "coal",
+            "value": "8",
+            "time": "240",
+            "costResource": [
+              "food",
+              "tools"
+            ],
+            "costValue": [
+              1,
+              1
+            ],
+            "requiredVicinityBonuses": [
+              "vicinity-building-workshop"
+            ],
+            "requirementVerbal": "Requires workshop vicinity",
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 40
+          }
+        ],
+        "collector": {}
+      },
+      "priceInDenar": 720
+    },
+    "building-school-build": {
+      "name": "Builders' School",
+      "description": "Unique building. Assign a master and students to train the build skill. Students can never surpass the master.<br/><br/>The larger the difference in skill, the faster teaching goes.",
+      "width": 3,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 200
+        },
+        {
+          "resource": "wood",
+          "value": 100
+        },
+        {
+          "resource": "iron",
+          "value": 25
+        }
+      ],
+      "time": 600,
+      "imageName": [
+        "buildings/webp/building-school-build.webp"
+      ],
+      "additionalClass": "slot-icon-build,gray-wall-connection",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": true,
+      "allowRandomUnlock": true,
+      "slots": 3,
+      "special": {
+        "school": {
+          "subject": "skillBuilder",
+          "teachingTime": 3600,
+          "progress": 0,
+          "started": false
+        }
+      },
+      "priceInDenar": 4800
+    },
+    "building-adventurers-guild": {
+      "name": "Explorers' Guild",
+      "description": "Unique building. All of your subjects are outfitted to forage more efficiently as if they had their skill increased by 0.5 levels. Also increases the maximum supported concurrent adventures.",
+      "width": 3,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 200
+        },
+        {
+          "resource": "wood",
+          "value": 100
+        },
+        {
+          "resource": "iron",
+          "value": 25
+        }
+      ],
+      "time": 600,
+      "imageName": [
+        "buildings/webp/building-adventurers-guild.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": true,
+      "allowRandomUnlock": true,
+      "slots": 0,
+      "special": {
+        "increaseConcurrentAdventures": 1,
+        "globalPersonBuff": "building-buff-adventurers-guild"
+      },
+      "priceInDenar": 3600
+    },
+    "building-lifter": {
+      "name": "Lifter",
+      "description": "Twice a day, each person who is assigned here will collect all resources from one neighbouring room.",
+      "width": 1,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 25
+        },
+        {
+          "resource": "wood",
+          "value": 25
+        },
+        {
+          "resource": "iron",
+          "value": 10
+        }
+      ],
+      "time": 100,
+      "imageName": [
+        "buildings/webp/building-lifter.webp"
+      ],
+      "additionalClass": "slot-icon-none,brown-wall-connection",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": true,
+      "slots": 1,
+      "special": {
+        "lifter": {}
+      },
+      "priceInDenar": 480
+    },
+    "building-workshop": {
+      "name": "Workshop",
+      "description": "Reduces production time of all neighbouring rooms by +10%. Also unlocks more efficient recipes for these rooms that use up tools.",
+      "width": 2,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 50
+        },
+        {
+          "resource": "wood",
+          "value": 50
+        },
+        {
+          "resource": "tools",
+          "value": 10
+        }
+      ],
+      "time": 250,
+      "imageName": [
+        "buildings/webp/building-workshop-1.webp",
+        "buildings/webp/building-workshop-2.webp"
+      ],
+      "additionalClass": "gray-wall-connection",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": true,
+      "slots": 0,
+      "special": {
+        "vicinityAura": {
+          "name": "vicinity-building-workshop",
+          "properties": [
+            "production.time"
+          ],
+          "additions": [
+            0
+          ],
+          "multiplierBonuses": [
+            -0.1
+          ],
+          "appliesTo": [
+            "all"
+          ]
+        }
+      },
+      "priceInDenar": 960
+    },
+    "building-sheepfold": {
+      "name": "Sheepfold",
+      "description": "Produces textiles. Requires food and artificial sunlight.",
+      "width": 3,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "sun-crystal",
+          "value": 1
+        },
+        {
+          "resource": "stone",
+          "value": 200
+        },
+        {
+          "resource": "wood",
+          "value": 20
+        }
+      ],
+      "time": 600,
+      "imageName": [
+        "buildings/webp/building-sheepfold.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": true,
+      "slots": 2,
+      "special": {
+        "production": [
+          {
+            "resource": "textiles",
+            "value": "6",
+            "time": "600",
+            "costResource": [
+              "food"
+            ],
+            "costValue": [
+              12
+            ],
+            "requiredVicinityBonuses": [
+              "vicinity-building-sun"
+            ],
+            "requirementVerbal": "Requires artificial sun",
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 60
+          },
+          {
+            "resource": "textiles",
+            "value": "12",
+            "time": "600",
+            "costResource": [
+              "food",
+              "tools"
+            ],
+            "costValue": [
+              12,
+              1
+            ],
+            "requiredVicinityBonuses": [
+              "vicinity-building-workshop",
+              "vicinity-building-sun"
+            ],
+            "requirementVerbal": "Requires artificial sun and workshop",
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 60
+          }
+        ]
+      },
+      "priceInDenar": 3600
+    },
+    "rock": {
+      "name": "Rock",
+      "description": "Dig here to expand your castle.",
+      "width": 1,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 5
+        }
+      ],
+      "time": 20,
+      "imageName": [
+        "buildings/webp/rock-1.webp",
+        "buildings/webp/rock-2.webp",
+        "buildings/webp/rock-3.webp",
+        "buildings/webp/rock-4.webp",
+        "buildings/webp/rock-5.webp",
+        "buildings/webp/rock-6.webp",
+        "buildings/webp/rock-7.webp",
+        "buildings/webp/rock-8.webp",
+        "buildings/webp/rock-9.webp",
+        "buildings/webp/rock-10.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": true,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "building-tavern": {
+      "name": "Tavern",
+      "description": "Unique building. All of your subjects are motivated to work faster as if they had their skill increased by 0.5 levels. Also comes with three rentable rooms for your subjects.",
+      "width": 3,
+      "height": 1,
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 200
+        },
+        {
+          "resource": "wood",
+          "value": 100
+        },
+        {
+          "resource": "silver",
+          "value": 10
+        }
+      ],
+      "time": 600,
+      "imageName": [
+        "buildings/webp/building-tavern.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": true,
+      "allowRandomUnlock": true,
+      "slots": 0,
+      "special": {
+        "beds": 3,
+        "globalPersonBuff": "building-buff-tavern",
+        "rent": 3
+      },
+      "priceInDenar": 4800
+    },
+    "building-artificial-sun": {
+      "name": "Artificial Sun",
+      "description": "A magnificent testament to Your grandiosity! Underground farms next to this room will be capable of growing plants.<br/><br/>In addition, the hot core also allows one daring worker to break down regular stone into trace elements of ores. This is a very slow process.",
+      "width": 3,
+      "height": 2,
+      "cost": [
+        {
+          "resource": "sun-crystal",
+          "value": 1
+        },
+        {
+          "resource": "stone",
+          "value": 500
+        },
+        {
+          "resource": "iron",
+          "value": 100
+        }
+      ],
+      "time": 1200,
+      "imageName": [
+        "buildings/webp/building-artificial-sun.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": false,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 1,
+      "special": {
+        "vicinityAura": {
+          "name": "vicinity-building-sun",
+          "properties": [],
+          "additions": [],
+          "multiplierBonuses": [],
+          "appliesTo": [
+            "all-affected-by-sun"
+          ]
+        },
+        "production": [
+          {
+            "resource": "iron-ore",
+            "value": "1",
+            "time": "600",
+            "costResource": [
+              "stone"
+            ],
+            "costValue": [
+              10
+            ],
+            "requiredVicinityBonuses": [],
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 10
+          },
+          {
+            "resource": "silver-ore",
+            "value": "1",
+            "time": "3600",
+            "costResource": [
+              "stone"
+            ],
+            "costValue": [
+              10
+            ],
+            "requiredVicinityBonuses": [],
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 10
+          },
+          {
+            "resource": "gold-ore",
+            "value": "1",
+            "time": "7200",
+            "costResource": [
+              "stone"
+            ],
+            "costValue": [
+              10
+            ],
+            "requiredVicinityBonuses": [],
+            "progress": 0,
+            "ready": false,
+            "currentStorage": 0,
+            "maxStorage": 10
+          }
+        ]
+      },
+      "priceInDenar": 9600
+    },
+    "empty-1x2": {
+      "name": "Empty Hall",
+      "description": "",
+      "width": 1,
+      "height": 2,
+      "cost": [],
+      "time": 60,
+      "imageName": [
+        "buildings/webp/emptypixel.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": true,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    },
+    "empty-1x3": {
+      "name": "Empty Hall",
+      "description": "",
+      "width": 1,
+      "height": 3,
+      "cost": [],
+      "time": 60,
+      "imageName": [
+        "buildings/webp/emptypixel.webp"
+      ],
+      "additionalClass": "",
+      "isEmpty": true,
+      "isRock": false,
+      "isUnique": false,
+      "allowRandomUnlock": false,
+      "slots": 0,
+      "special": {},
+      "priceInDenar": 0
+    }
+  }
+}

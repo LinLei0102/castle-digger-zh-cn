@@ -1,0 +1,943 @@
+{
+  "type": "Innovations",
+  "items": {
+    "ultimate-building-rationers-workshop": {
+      "name": "Bark Bread",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-rationers-workshop"
+      ],
+      "target": "building",
+      "effectDescription": "New recipe: make your food go further by adding supplements.",
+      "properties": [
+        "add-recipe"
+      ],
+      "additions": [
+        0
+      ],
+      "multiplierBonuses": [
+        0
+      ],
+      "recipes": [
+        {
+          "resource": "travel-rations",
+          "value": 20,
+          "time": 600,
+          "costResource": [
+            "food",
+            "textiles",
+            "tools",
+            "wood"
+          ],
+          "costValue": [
+            10,
+            5,
+            1,
+            1
+          ],
+          "requiredVicinityBonuses": [
+            "vicinity-building-workshop"
+          ],
+          "requirementVerbal": "Requires workshop vicinity",
+          "progress": 0,
+          "ready": false,
+          "currentStorage": 0,
+          "maxStorage": 80
+        }
+      ]
+    },
+    "ultimate-building-sunforge-smelter": {
+      "name": "Sunforge Reach (+1 Range, even diagonally)",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-sunforge-smelter"
+      ],
+      "target": "building",
+      "effectDescription": "Extends the range of this building’s vicinity bonus.",
+      "properties": [
+        "vicinity-aura-range"
+      ],
+      "additions": [
+        2
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "ultimate-building-collector-food": {
+      "name": "Hunting Spoils",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-collector-food"
+      ],
+      "target": "building",
+      "effectDescription": "Working buildings produces 5 extra food per completed adventure.",
+      "properties": [
+        "add-new-special"
+      ],
+      "additions": [
+        0
+      ],
+      "multiplierBonuses": [
+        0
+      ],
+      "newSpecials": [
+        {
+          "special": "adventureCompletionProduction",
+          "resource": "food",
+          "value": 5
+        }
+      ]
+    },
+    "ultimate-building-mint": {
+      "name": "Gold Standard",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-mint"
+      ],
+      "target": "building",
+      "effectDescription": "New recipe: gold and sun crystal are struck into florin.",
+      "recipes": [
+        {
+          "resource": "money-florin",
+          "value": 18,
+          "time": 2400,
+          "costResource": [
+            "gold",
+            "sun-crystal"
+          ],
+          "costValue": [
+            2,
+            1
+          ],
+          "requiredVicinityBonuses": [],
+          "progress": 0,
+          "ready": false,
+          "currentStorage": 0,
+          "maxStorage": 120
+        }
+      ],
+      "properties": [
+        "add-recipe"
+      ],
+      "additions": [
+        0
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "ultimate-building-collector-wood": {
+      "name": "Scavenged Timber",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-collector-wood"
+      ],
+      "target": "building",
+      "effectDescription": "Working buildings produces 5 extra wood per completed adventure.",
+      "properties": [
+        "add-new-special"
+      ],
+      "additions": [
+        0
+      ],
+      "multiplierBonuses": [
+        0
+      ],
+      "newSpecials": [
+        {
+          "special": "adventureCompletionProduction",
+          "resource": "wood",
+          "value": 5
+        }
+      ]
+    },
+    "ultimate-building-toolsmithy": {
+      "name": "Stone Tools",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-toolsmithy"
+      ],
+      "target": "building",
+      "effectDescription": "New recipe: wood and stone are knapped into tools.",
+      "properties": [
+        "add-recipe"
+      ],
+      "additions": [
+        0
+      ],
+      "multiplierBonuses": [
+        0
+      ],
+      "recipes": [
+        {
+          "resource": "tools",
+          "value": 3,
+          "time": 300,
+          "costResource": [
+            "wood",
+            "stone"
+          ],
+          "costValue": [
+            2,
+            1
+          ],
+          "requiredVicinityBonuses": [],
+          "progress": 0,
+          "ready": false,
+          "currentStorage": 0,
+          "maxStorage": 80
+        }
+      ]
+    },
+    "ultimate-building-smelter": {
+      "name": "Far-reaching Heat (+1 Range, even diagonally)",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-smelter"
+      ],
+      "target": "building",
+      "effectDescription": "Extends the range of this building’s vicinity bonus.",
+      "properties": [
+        "vicinity-aura-range"
+      ],
+      "additions": [
+        2
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "ultimate-building-mushroom-farm": {
+      "name": "Fungal Fuel",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-mushroom-farm"
+      ],
+      "target": "building",
+      "effectDescription": "New recipe: surplus food is fermented into a coal-like slurry.",
+      "recipes": [
+        {
+          "resource": "coal",
+          "value": 50,
+          "time": 500,
+          "costResource": [
+            "food"
+          ],
+          "costValue": [
+            100
+          ],
+          "requiredVicinityBonuses": [],
+          "progress": 0,
+          "ready": false,
+          "currentStorage": 0,
+          "maxStorage": 100
+        }
+      ],
+      "properties": [
+        "add-recipe"
+      ],
+      "additions": [
+        0
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "ultimate-building-farmstead": {
+      "name": "Husbandry",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-farmstead"
+      ],
+      "target": "building",
+      "effectDescription": "New recipe: Synergy between Sheepfold and Farmstead.",
+      "properties": [
+        "add-recipe"
+      ],
+      "additions": [
+        0
+      ],
+      "multiplierBonuses": [
+        0
+      ],
+      "recipes": [
+        {
+          "resource": "food",
+          "value": 12,
+          "time": 300,
+          "costResource": [],
+          "costValue": [],
+          "requiredVicinityBonuses": [
+            "vicinity-building-workshop",
+            "vicinity-building-sun"
+          ],
+          "requiredVicinityBuildings": [
+            "building-sheepfold"
+          ],
+          "progress": 0,
+          "ready": false,
+          "currentStorage": 0,
+          "maxStorage": 120,
+          "requirementVerbal": "Requires workshop, artificial sun and sheepfold"
+        }
+      ]
+    },
+    "ultimate-building-sheepfold": {
+      "name": "Lonely Shepherd",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-sheepfold"
+      ],
+      "target": "building",
+      "effectDescription": "The sheepfold is three times as efficient when only a single worker tends it.",
+      "properties": [
+        "add-new-special"
+      ],
+      "additions": [
+        0
+      ],
+      "multiplierBonuses": [
+        0
+      ],
+      "newSpecials": [
+        {
+          "special": "loneWorkerEfficiency",
+          "multiplier": 3
+        }
+      ]
+    },
+    "ultimate-building-artificial-sun": {
+      "name": "Solar Reach (+1 Range, even diagonally)",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-artificial-sun",
+        "building-artificial-sun-2x2"
+      ],
+      "target": "building",
+      "effectDescription": "Extends the range of this building’s vicinity bonus.",
+      "properties": [
+        "vicinity-aura-range"
+      ],
+      "additions": [
+        2
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "ultimate-building-quarry-a": {
+      "name": "Living Quarry",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-quarry-a",
+        "building-quarry-b"
+      ],
+      "target": "building",
+      "effectDescription": "The quarry may produce stone directly. Scales with depth.",
+      "newSpecials": [
+        {
+          "special": "production",
+          "production": [
+            {
+              "resource": "stone",
+              "value": 5,
+              "time": 300,
+              "costResource": [],
+              "costValue": [],
+              "requiredVicinityBonuses": [],
+              "progress": 0,
+              "ready": false,
+              "currentStorage": 0,
+              "maxStorage": 500
+            }
+          ]
+        },
+        {
+          "special": "depthBonus",
+          "extraRentPerDepth": 0,
+          "extraProductionValuePerDepth": 5
+        }
+      ],
+      "properties": [
+        "add-new-special",
+        "add-new-special"
+      ],
+      "additions": [
+        0,
+        0
+      ],
+      "multiplierBonuses": [
+        0,
+        0
+      ]
+    },
+    "ultimate-building-stonemasons-guild": {
+      "name": "Guild Commissions",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-stonemasons-guild"
+      ],
+      "target": "building",
+      "effectDescription": "The guild takes commissions: stone and tools become coin.",
+      "newSpecials": [
+        {
+          "special": "production",
+          "production": [
+            {
+              "resource": "money-albus",
+              "value": 1,
+              "time": 600,
+              "costResource": [
+                "stone",
+                "tools"
+              ],
+              "costValue": [
+                20,
+                1
+              ],
+              "requiredVicinityBonuses": [],
+              "progress": 0,
+              "ready": false,
+              "currentStorage": 0,
+              "maxStorage": 240
+            }
+          ]
+        }
+      ],
+      "properties": [
+        "add-new-special",
+        "slots"
+      ],
+      "additions": [
+        0,
+        2
+      ],
+      "multiplierBonuses": [
+        0,
+        0
+      ]
+    },
+    "ultimate-building-school-work": {
+      "name": "Inspired Teaching",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-school-work"
+      ],
+      "target": "building",
+      "effectDescription": "Every lesson raises the teacher’s skill by 0.1 levels.",
+      "properties": [
+        "add-new-special"
+      ],
+      "additions": [
+        0
+      ],
+      "multiplierBonuses": [
+        0
+      ],
+      "newSpecials": [
+        {
+          "special": "teacherSkillGain",
+          "amount": 0.1
+        }
+      ]
+    },
+    "ultimate-building-storage": {
+      "name": "Efficient Storage (+10% Neighbour Efficiency)",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-storage",
+        "building-storage-lifter"
+      ],
+      "target": "building",
+      "effectDescription": "All neighbouring rooms produce 10% faster.",
+      "properties": [
+        "vicinity-aura-bonus"
+      ],
+      "additions": [
+        0
+      ],
+      "multiplierBonuses": [
+        0
+      ],
+      "vicinityAuraBonus": {
+        "properties": [
+          "production.time"
+        ],
+        "additions": [
+          0
+        ],
+        "multiplierBonuses": [
+          -0.1
+        ]
+      }
+    },
+    "ultimate-building-workshop": {
+      "name": "Efficient Workshop (+10% Neighbour Efficiency)",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-workshop",
+        "building-workshop-lifter"
+      ],
+      "target": "building",
+      "effectDescription": "All neighbouring rooms produce 10% faster.",
+      "properties": [
+        "vicinity-aura-bonus"
+      ],
+      "additions": [
+        0
+      ],
+      "multiplierBonuses": [
+        0
+      ],
+      "vicinityAuraBonus": {
+        "properties": [
+          "production.time"
+        ],
+        "additions": [
+          0
+        ],
+        "multiplierBonuses": [
+          -0.1
+        ]
+      }
+    },
+    "ultimate-building-tavern": {
+      "name": "Tavern Kitchen",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-tavern"
+      ],
+      "target": "building",
+      "effectDescription": "The tavern kitchen distills mushrooms into travel rations.",
+      "properties": [
+        "add-recipe"
+      ],
+      "additions": [
+        0
+      ],
+      "multiplierBonuses": [
+        0
+      ],
+      "recipes": [
+        {
+          "resource": "travel-rations",
+          "value": 5,
+          "time": 900,
+          "costResource": [
+            "food"
+          ],
+          "costValue": [
+            10
+          ],
+          "requiredVicinityBonuses": [],
+          "requiredVicinityBuildings": [
+            "building-mushroom-farm"
+          ],
+          "progress": 0,
+          "ready": false,
+          "currentStorage": 0,
+          "maxStorage": 80,
+          "baseWorkingSkill": 1,
+          "requirementVerbal": "Requires mushroom farm"
+        }
+      ]
+    },
+    "ultimate-building-infinite-silver-ore": {
+      "name": "Resonant Silver",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-infinite-silver-ore"
+      ],
+      "target": "building",
+      "effectDescription": "Silver yield now grows with the forage skill of its workers.",
+      "properties": [
+        "add-new-special",
+        "slots"
+      ],
+      "additions": [
+        0,
+        1
+      ],
+      "multiplierBonuses": [
+        0,
+        0
+      ],
+      "newSpecials": [
+        {
+          "special": "collector"
+        }
+      ]
+    },
+    "ultimate-building-infinite-iron-ore": {
+      "name": "Ironheart Resonance",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-infinite-iron-ore"
+      ],
+      "target": "building",
+      "effectDescription": "Iron yield now grows with the forage skill of its workers.",
+      "properties": [
+        "add-new-special",
+        "slots"
+      ],
+      "additions": [
+        0,
+        1
+      ],
+      "multiplierBonuses": [
+        0,
+        0
+      ],
+      "newSpecials": [
+        {
+          "special": "collector"
+        }
+      ]
+    },
+    "ultimate-building-infinite-gold-ore": {
+      "name": "Goldflare Resonance",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-infinite-gold-ore"
+      ],
+      "target": "building",
+      "effectDescription": "Gold yield now grows with the forage skill of its workers.",
+      "properties": [
+        "add-new-special",
+        "slots"
+      ],
+      "additions": [
+        0,
+        1
+      ],
+      "multiplierBonuses": [
+        0,
+        0
+      ],
+      "newSpecials": [
+        {
+          "special": "collector"
+        }
+      ]
+    },
+    "ultimate-building-collector-coal": {
+      "name": "Scavenged Coal",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-collector-coal"
+      ],
+      "target": "building",
+      "effectDescription": "Working buildings produces 5 extra coal per completed adventure.",
+      "properties": [
+        "add-new-special"
+      ],
+      "additions": [
+        0
+      ],
+      "multiplierBonuses": [
+        0
+      ],
+      "newSpecials": [
+        {
+          "special": "adventureCompletionProduction",
+          "resource": "coal",
+          "value": 5
+        }
+      ]
+    },
+    "ultimate-building-hospital": {
+      "name": "Routine Checkup",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-hospital"
+      ],
+      "target": "building",
+      "effectDescription": "Routine checkups bring in 5 denar per completed adventure.",
+      "properties": [
+        "add-new-special"
+      ],
+      "additions": [
+        0
+      ],
+      "multiplierBonuses": [
+        0
+      ],
+      "newSpecials": [
+        {
+          "special": "adventureCompletionProduction",
+          "resource": "money-denar",
+          "value": 5
+        }
+      ]
+    },
+    "ultimate-building-bedroom-servants": {
+      "name": "Servants’ Comfort",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-bedroom-servants"
+      ],
+      "target": "building",
+      "effectDescription": "Quarters cost only 5 stone and 1 wood.",
+      "properties": [
+        "cost"
+      ],
+      "additions": [
+        0
+      ],
+      "multiplierBonuses": [
+        0
+      ],
+      "cost": [
+        {
+          "resource": "stone",
+          "value": 5
+        },
+        {
+          "resource": "wood",
+          "value": 1
+        }
+      ]
+    },
+    "ultimate-building-chapel": {
+      "name": "Chapel Blessing",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-chapel"
+      ],
+      "target": "building",
+      "effectDescription": "A permanent blessing raises all skills by another 0.5 levels.",
+      "newSpecials": [
+        {
+          "special": "globalPersonBuff",
+          "globalPersonBuff": "building-buff-chapel-blessed"
+        }
+      ],
+      "properties": [
+        "add-new-special"
+      ],
+      "additions": [
+        0
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "ultimate-building-school-build": {
+      "name": "Inspired Teaching",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-school-build"
+      ],
+      "target": "building",
+      "effectDescription": "Every lesson raises the teacher’s skill by 0.1 levels.",
+      "properties": [
+        "add-new-special"
+      ],
+      "additions": [
+        0
+      ],
+      "multiplierBonuses": [
+        0
+      ],
+      "newSpecials": [
+        {
+          "special": "teacherSkillGain",
+          "amount": 0.1
+        }
+      ]
+    },
+    "ultimate-building-visitors-hall": {
+      "name": "Rumor Mill",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-visitors-hall"
+      ],
+      "target": "global-variable",
+      "effectDescription": "Visitors bring rumors: one more minor adventure per region.",
+      "properties": [
+        "MinorAdventuresPerRegion"
+      ],
+      "additions": [
+        1
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "ultimate-building-school-forage": {
+      "name": "Inspired Teaching",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-school-forage"
+      ],
+      "target": "building",
+      "effectDescription": "Every lesson raises the teacher’s skill by 0.1 levels.",
+      "properties": [
+        "add-new-special"
+      ],
+      "additions": [
+        0
+      ],
+      "multiplierBonuses": [
+        0
+      ],
+      "newSpecials": [
+        {
+          "special": "teacherSkillGain",
+          "amount": 0.1
+        }
+      ]
+    },
+    "ultimate-building-bedroom": {
+      "name": "Roommates",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-bedroom"
+      ],
+      "target": "building",
+      "effectDescription": "Adds one more bed.",
+      "properties": [
+        "beds"
+      ],
+      "additions": [
+        1
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "ultimate-building-adventurers-guild": {
+      "name": "Guild Expeditions",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-adventurers-guild"
+      ],
+      "target": "global-variable",
+      "effectDescription": "Unlocking the Explorers' Guild immediately adds twelve minor adventures.",
+      "properties": [
+        "MinorAdventuresPerRegion"
+      ],
+      "additions": [
+        0
+      ],
+      "multiplierBonuses": [
+        0
+      ]
+    },
+    "ultimate-building-lifter": {
+      "name": "+1 Collection Amount",
+      "priceInDenar": 0,
+      "requireGameResetCount": 0,
+      "positive": true,
+      "source": "ultimate-building",
+      "affectedBuildings": [
+        "building-lifter"
+      ],
+      "target": "building",
+      "effectDescription": "Every resource the lifter collects is increased by 1.",
+      "properties": [
+        "add-new-special"
+      ],
+      "additions": [
+        0
+      ],
+      "multiplierBonuses": [
+        0
+      ],
+      "newSpecials": [
+        {
+          "special": "lifterBonusAmount",
+          "amount": 1
+        }
+      ]
+    }
+  }
+}
