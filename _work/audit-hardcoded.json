@@ -330,14 +330,14 @@
  },
  {
   "file": "building-special-production",
-  "line": 225,
+  "line": 220,
   "text": "Tried to update status description for building without element.",
   "tier": "LOW",
   "context": "console.warn('Tried to update status description for building without element.', building)"
  },
  {
   "file": "building-special-production",
-  "line": 302,
+  "line": 297,
   "text": "li>a",
   "tier": "LOW",
   "context": "const selectionDropdownOptions = selectionDropdown.querySelectorAll('li>a');"
@@ -376,13 +376,6 @@
   "text": "Base",
   "tier": "LOW",
   "context": "const teacherSkillBase = Persons[teacherId][subject + 'Base'] ?? 0;"
- },
- {
-  "file": "building-special-visitors-hall",
-  "line": 24,
-  "text": "Talk to",
-  "tier": "HIGH",
-  "context": "buttonSpan.innerText = 'Talk to ' + CurrentVisitor.name;"
  },
  {
   "file": "camera",
@@ -556,6 +549,13 @@
   "file": "i18n",
   "line": 344,
   "text": "[data-tooltip-key]",
+  "tier": "LOW",
+  "context": "});"
+ },
+ {
+  "file": "i18n",
+  "line": 347,
+  "text": "[data-i18n]",
   "tier": "LOW",
   "context": "});"
  },
@@ -2562,118 +2562,6 @@
   "context": "throw new Error('thirdparty-interact.js: interact.min.js has not globalThis.interact - not"
  },
  {
-  "file": "time-display",
-  "line": 62,
-  "text": "Midnight",
-  "tier": "LOW",
-  "context": "return \"Midnight\";"
- },
- {
-  "file": "time-display",
-  "line": 64,
-  "text": "Predawn",
-  "tier": "LOW",
-  "context": "return \"Predawn\";"
- },
- {
-  "file": "time-display",
-  "line": 66,
-  "text": "Dawn",
-  "tier": "LOW",
-  "context": "return \"Dawn\";"
- },
- {
-  "file": "time-display",
-  "line": 68,
-  "text": "Aurora",
-  "tier": "LOW",
-  "context": "return \"Aurora\";"
- },
- {
-  "file": "time-display",
-  "line": 70,
-  "text": "Sunup",
-  "tier": "LOW",
-  "context": "return \"Sunup\";"
- },
- {
-  "file": "time-display",
-  "line": 72,
-  "text": "Morning",
-  "tier": "LOW",
-  "context": "return \"Morning\";"
- },
- {
-  "file": "time-display",
-  "line": 74,
-  "text": "Midday",
-  "tier": "LOW",
-  "context": "return \"Midday\";"
- },
- {
-  "file": "time-display",
-  "line": 76,
-  "text": "Afternoon",
-  "tier": "LOW",
-  "context": "return \"Afternoon\";"
- },
- {
-  "file": "time-display",
-  "line": 78,
-  "text": "Sunset",
-  "tier": "LOW",
-  "context": "return \"Sunset\";"
- },
- {
-  "file": "time-display",
-  "line": 80,
-  "text": "Eventide",
-  "tier": "LOW",
-  "context": "return \"Eventide\";"
- },
- {
-  "file": "time-display",
-  "line": 82,
-  "text": "Twilight",
-  "tier": "LOW",
-  "context": "return \"Twilight\";"
- },
- {
-  "file": "time-display",
-  "line": 84,
-  "text": "Gloaming",
-  "tier": "LOW",
-  "context": "return \"Gloaming\";"
- },
- {
-  "file": "time-display",
-  "line": 86,
-  "text": "Dusk",
-  "tier": "LOW",
-  "context": "return \"Dusk\";"
- },
- {
-  "file": "time-display",
-  "line": 88,
-  "text": "Nightfall",
-  "tier": "LOW",
-  "context": "return \"Nightfall\";"
- },
- {
-  "file": "time-display",
-  "line": 90,
-  "text": "Night",
-  "tier": "LOW",
-  "context": "return \"Night\";"
- },
- {
-  "file": "time-display",
-  "line": 92,
-  "text": "Invalid time",
-  "tier": "MEDIUM",
-  "context": "return \"Invalid time\";"
- },
- {
   "file": "tooltips",
   "line": 18,
   "text": "ui.difficulty.",
@@ -3151,20 +3039,6 @@
  },
  {
   "file": "ui-element-castle-namer",
-  "line": 89,
-  "text": "Select a name for your castle",
-  "tier": "MEDIUM",
-  "context": "if (CastleName === 'Select a name for your castle') {"
- },
- {
-  "file": "ui-element-castle-namer",
-  "line": 96,
-  "text": "Select a name for your castle",
-  "tier": "MEDIUM",
-  "context": "setCastleName('Select a name for your castle');"
- },
- {
-  "file": "ui-element-castle-namer",
   "line": 128,
   "text": "Lady",
   "tier": "LOW",
@@ -3312,14 +3186,14 @@
  },
  {
   "file": "ui-element-options-mods",
-  "line": 200,
+  "line": 202,
   "text": "\"] .mod-row-status",
   "tier": "LOW",
   "context": "const statusDisplay = this.contentArea.querySelector('.mod-row[data-index=\"' + index + '\"]"
  },
  {
   "file": "ui-element-options-mods",
-  "line": 242,
+  "line": 250,
   "text": "kB",
   "tier": "LOW",
   "context": "return (Number.isInteger(sizeInKilobytes) ? sizeInKilobytes : sizeInKilobytes.toFixed(1)) "
@@ -4155,263 +4029,207 @@
   "line": 96,
   "text": "Game data is not an object",
   "tier": "LOW",
-  "context": "throw new Error('Game data is not an object');"
+  "context": "const error = new Error('Game data is not an object');"
  },
  {
   "file": "_game-data",
-  "line": 99,
+  "line": 101,
   "text": "Game data",
   "tier": "LOW",
-  "context": "throw new Error('Game data' + (collection.type ? ' of type \"' + collection.type + '\"' : ''"
+  "context": "const error = new Error('Game data' + (collection.type ? ' of type \"' + collection.type + "
  },
  {
   "file": "_game-data",
-  "line": 100,
+  "line": 102,
   "text": "is missing the { type, items } wrapper.",
   "tier": "LOW",
   "context": "' is missing the { type, items } wrapper.');"
  },
  {
   "file": "_game-data",
-  "line": 196,
+  "line": 201,
   "text": "Game data of type \"",
   "tier": "LOW",
   "context": "if (Array.isArray(items)) {"
  },
  {
   "file": "_game-data",
-  "line": 206,
+  "line": 211,
   "text": "Game data of type \"",
   "tier": "LOW",
   "context": "}"
  },
  {
   "file": "_game-data",
-  "line": 215,
+  "line": 220,
   "text": "Game data of type \"",
   "tier": "LOW",
   "context": "}"
  },
  {
   "file": "_game-data",
-  "line": 226,
+  "line": 231,
   "text": "No game data file provides the type \"",
   "tier": "MEDIUM",
   "context": "return collections.get(type);"
  },
  {
   "file": "_game-data",
-  "line": 232,
+  "line": 237,
   "text": "Buffs",
   "tier": "LOW",
   "context": "const PrefabBuildings = claim('PrefabBuildings');"
  },
  {
   "file": "_game-data",
-  "line": 236,
+  "line": 241,
   "text": "Visitors",
   "tier": "LOW",
   "context": "const UltimateBuilding = claim('UltimateBuilding');"
  },
  {
   "file": "_game-data",
-  "line": 324,
-  "text": "Please enter the URL of a mod file (JSON or CSS).",
-  "tier": "LOW",
-  "context": "if (!isValidModUrl(trimmedUrl))"
- },
- {
-  "file": "_game-data",
-  "line": 327,
-  "text": "This is not a valid URL. Mods must be loaded via http:// or https://.",
-  "tier": "LOW",
-  "context": "const isDuplicate = currentUrls.some((existingUrl, index) => index !== indexToReplace && e"
- },
- {
-  "file": "_game-data",
-  "line": 331,
-  "text": "This URL is already in the list.",
-  "tier": "LOW",
-  "context": "const candidateUrls = currentUrls.slice();"
- },
- {
-  "file": "_game-data",
-  "line": 340,
+  "line": 345,
   "text": "The mod list is limited to",
   "tier": "LOW",
-  "context": ""
+  "context": "reasonKey: 'ui.options.mods.error.listTooLarge',"
  },
  {
   "file": "_game-data",
-  "line": 341,
+  "line": 346,
   "text": "Remove a mod before adding another one.",
   "tier": "LOW",
-  "context": "return {ok: true, url: trimmedUrl};"
+  "context": "reasonParams: {kilobytes: MAX_MOD_URL_LIST_BYTES / 1024}};"
  },
  {
   "file": "_game-data",
-  "line": 358,
+  "line": 365,
   "text": "Ignoring mod URL from the save game:",
   "tier": "LOW",
   "context": "}"
  },
  {
   "file": "_game-data",
-  "line": 368,
+  "line": 376,
   "text": "The request timed out after",
   "tier": "LOW",
-  "context": "// The game asks the host directly, so a failed request is nearly always a missing"
+  "context": "messageParams: {seconds: MOD_FETCH_TIMEOUT_MS / 1000}"
  },
  {
   "file": "_game-data",
-  "line": 374,
+  "line": 387,
   "text": "The file could not be read. The host most likely does not allow cross-origin requests",
   "tier": "LOW",
-  "context": ""
+  "context": "messageKey: 'ui.options.mods.error.cors'"
  },
  {
   "file": "_game-data",
-  "line": 375,
+  "line": 388,
   "text": "(it needs to send an \"Access-Control-Allow-Origin\" header) or it cannot be reached at all.",
   "tier": "LOW",
-  "context": "if (error instanceof SyntaxError)"
+  "context": "};"
  },
  {
   "file": "_game-data",
-  "line": 378,
-  "text": "The file does not contain valid JSON.",
-  "tier": "LOW",
-  "context": "}"
- },
- {
-  "file": "_game-data",
-  "line": 403,
+  "line": 423,
   "text": "url(",
   "tier": "LOW",
   "context": "const absoluteUrl = toAbsolute(reference);"
  },
  {
   "file": "_game-data",
-  "line": 408,
+  "line": 428,
   "text": "@import",
   "tier": "LOW",
   "context": "async function appendFetchedStylesheet(modUrl) {"
  },
  {
   "file": "_game-data",
-  "line": 419,
+  "line": 439,
   "text": "The server responded with HTTP",
-  "tier": "HIGH",
-  "context": "style.textContent = rewriteCssRelativeUrls(await response.text(), modUrl);"
+  "tier": "LOW",
+  "context": "}"
  },
  {
   "file": "_game-data",
-  "line": 439,
+  "line": 463,
   "text": "The stylesheet did not load in time.",
   "tier": "LOW",
   "context": "clearTimeout(timeoutId);"
  },
  {
   "file": "_game-data",
-  "line": 450,
-  "text": "The stylesheet could not be loaded. The host may be unreachable or may not allow cross-ori",
-  "tier": "LOW",
-  "context": "});"
- },
- {
-  "file": "_game-data",
-  "line": 486,
-  "text": "Stylesheet loaded.",
-  "tier": "LOW",
-  "context": "console.warn('Mod stylesheet \"' + modUrl + '\" was skipped: ' + status.message, error);"
- },
- {
-  "file": "_game-data",
-  "line": 487,
+  "line": 514,
   "text": "Mod stylesheet loaded:",
   "tier": "LOW",
-  "context": "}"
+  "context": "status.messageKey = described.messageKey;"
  },
  {
   "file": "_game-data",
-  "line": 490,
+  "line": 520,
   "text": "Mod stylesheet \"",
   "tier": "LOW",
   "context": "return status;"
  },
  {
   "file": "_game-data",
-  "line": 503,
+  "line": 533,
   "text": "The server responded with HTTP",
   "tier": "LOW",
-  "context": "if (collection && collection.type === MOD_PACK_TYPE) {"
+  "context": "}"
  },
  {
   "file": "_game-data",
-  "line": 509,
-  "text": "A mod pack may not list other packs.",
-  "tier": "LOW",
-  "context": "const packName = (typeof collection.name === 'string') ? collection.name.trim() : '';"
- },
- {
-  "file": "_game-data",
-  "line": 511,
-  "text": "The \"items\" entry of the mod pack is not a list of mod URLs.",
-  "tier": "LOW",
-  "context": "const packLabel = (packName !== '' ? ' \"' + packName + '\"' : '') +"
- },
- {
-  "file": "_game-data",
-  "line": 527,
+  "line": 567,
   "text": "Mod pack",
   "tier": "LOW",
   "context": "loadedCount++;"
  },
  {
   "file": "_game-data",
-  "line": 535,
+  "line": 575,
   "text": "Mod pack",
   "tier": "LOW",
-  "context": "throw new Error('The type \"' + collection.type + '\" is not used by the game.');"
+  "context": "validate(collection);"
  },
  {
   "file": "_game-data",
-  "line": 539,
+  "line": 581,
   "text": "The type \"",
   "tier": "LOW",
-  "context": "status.itemCount = Array.isArray(collection.items) ? collection.items.length : Object.keys"
+  "context": "}"
  },
  {
   "file": "_game-data",
-  "line": 545,
+  "line": 591,
   "text": "Loaded",
   "tier": "LOW",
-  "context": "status.message = describeModError(error);"
+  "context": "}"
  },
  {
   "file": "_game-data",
-  "line": 546,
+  "line": 594,
   "text": "Mod loaded:",
   "tier": "LOW",
-  "context": "console.warn('Mod \"' + modUrl + '\" was skipped: ' + status.message, error);"
+  "context": "status.message = described.message;"
  },
  {
   "file": "_game-data",
-  "line": 550,
+  "line": 601,
   "text": "Mod \"",
   "tier": "LOW",
   "context": ""
  },
  {
   "file": "_game-data",
-  "line": 572,
+  "line": 623,
   "text": "Loading",
   "tier": "LOW",
   "context": "statuses.push(await loadModFile(modUrl));"
  },
  {
   "file": "_game-data",
-  "line": 581,
+  "line": 632,
   "text": "mod(s) could not be loaded. See the mod options for details.",
   "tier": "LOW",
   "context": ""
