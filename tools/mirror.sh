@@ -13,9 +13,8 @@ PY
 cat _upstream/urls.txt | while read -r url; do
   rel="${url#https://castle-digger.com/}"
   mkdir -p "_upstream/$(dirname "$rel")"
-  if [ ! -s "_upstream/$rel" ]; then
-    curl -sS --retry 2 -o "_upstream/$rel" "$url" &
-  fi
+  # 每次都重下：按文件存在与否跳过会让上一版/本地改过的文件永远留着
+  curl -sS --retry 2 -o "_upstream/$rel.tmp" "$url" && mv "_upstream/$rel.tmp" "_upstream/$rel" &
   while [ "$(jobs -r | wc -l)" -ge 16 ]; do wait -n || true; done
 done
 wait

@@ -4,18 +4,29 @@
 
 作者（Simeon Guthier，玩家常叫他 Tarte）在更新里把所有硬编码文本搬进了 JSON，并加了 `LOCALES` 集合与语言选择器 —— 这就是本汉化能纯以 MOD 实现的原因。参考实现：<https://github.com/simeonpfeiffer/castle-digger-example-mods>。
 
-## 装上去（玩家视角，1 分钟）
+## 装上去（玩家视角：一步，不用粘链接）
 
-1. 打开 <https://castle-digger.com/play.html>，进入自己的存档。
-2. 右上角齿轮（选项）→ **Mods**（模组）。
-3. 在输入框里粘贴 mod pack 的网址（**装这一条就够**）：
+作者已经把中文包登记进游戏的语言列表（`scripts/ui-element-options.js` 的 `REMOTE_LANGUAGE_PACKS`），
+玩家只要在下拉里选中文，游戏会自己把本仓库的 mod pack 加进 `ModUrls` 并重载：
+
+1. 打开 <https://castle-digger.com/play.html>，进入或新建存档。
+2. 齿轮（选项）→ **Language / 语言**。
+3. 选 **简体中文**（还没装的时候只显示名字，没有百分比）。
+4. 页面自动保存并重载；再看语言下拉会变成 **简体中文 (100%)**。
+   Mods 面板里同时会多出一条 `.../castle-digger-zh-cn.modpack.json` —— 那是游戏替你加的。
+
+切回英文：同一处下拉选 English（英文是基准语言，永远完整）。
+卸载：Mods 面板删掉那条 → 刷新 → 语言选 English。
+
+> 制作人员名单（咖啡杯图标）→「翻译」里也有本仓库的链接，是作者手写进 `ui-element-credits.js` 的。
+
+## 手动安装（换 fork、自托管，或作者没内置的版本）
+
+1. 齿轮 → **Mods**，粘贴：
    ```
    https://raw.githubusercontent.com/LinLei0102/castle-digger-zh-cn/main/dist/castle-digger-zh-cn.modpack.json
    ```
-4. 点 **Add**，然后刷新页面。
-5. 再次打开 选项 → **Language**（语言），下拉里会出现 **简体中文 (100%)**，选它 —— 页面会自动重载并保存。
-
-想切回英文：同一处下拉选 English，页面重载后即恢复原文（英文是基准语言，永远完整）。
+2. **Add** → 刷新 → 齿轮 → **Language** → 简体中文。
 
 > 只想要界面文字、不要内容翻译？只装 `castle-digger-zh-cn-ui.json` 这一个网址即可（界面/提示/帮助 100% 中文，建造、角色、冒险等仍为英文）。
 
@@ -23,18 +34,24 @@
 
 | 文件 | 内容 |
 |---|---|
-| `dist/castle-digger-zh-cn-ui.json` | 1149 条界面文案：选项、名册、角色档案、帮助手册（御用手册全文）、提示气泡、消息框、冒险报告抬头/落款 |
+| `dist/castle-digger-zh-cn-ui.json` | 1188 条界面文案：选项、名册、角色档案、帮助手册（御用手册全文）、提示气泡、消息框、冒险报告抬头/落款 |
 | `dist/castle-digger-zh-cn-content.json` | 建筑、资源、增益/减益、特质、创新、地表建筑、提示富集（tooltip enrichment）的名称与说明 |
 | `dist/castle-digger-zh-cn-persons.json` | 全部角色与访客：姓名、职业、风味文本、交易项 |
 | `dist/castle-digger-zh-cn-adv-*.json` | 8 个冒险数据文件的名称、预览、成功/一般/失败叙述、发现角色、奖励标签 |
 | `dist/castle-digger-zh-cn-flavor.json` | 随机城堡名、技能评价短语、新手问候、僵尸拟声、报告心情插入、圣物库/墓穴氛围文本、语法占位符（`[we]`→我们/我 等） |
-| `dist/castle-digger-zh-cn.modpack.json` | mod pack：上面 11 个文件的清单，一条 URL 装全部 |
+| `dist/castle-digger-zh-cn.modpack.json` | mod pack：上面 11 个文件的清单，一条 URL 装全部（作者内置入口指向的就是它） |
 
-规模：**6600 条译文 / 65 万字符原文，100% 覆盖**（界面文案 1149 条全中）。验收过程与证据见 [docs/VERIFICATION.md](docs/VERIFICATION.md)，分文件明细见 [docs/COVERAGE.md](docs/COVERAGE.md)。
+规模：**6639 条译文 / 65 万字符原文，100% 覆盖**（界面文案 1188 条全中）。验收过程与证据见 [docs/VERIFICATION.md](docs/VERIFICATION.md)，分文件明细见 [docs/COVERAGE.md](docs/COVERAGE.md)。
 
-## 自己托管（必要步骤：MOD 必须能被跨域读取）
+## 链接稳定性（重要）
 
-游戏的 mod 加载器只接受 **直接返回 JSON、带 CORS 头** 的地址，所以网盘类链接不行。
+游戏里那条内置入口是**写死指向本仓库 raw 地址**的，所以：
+
+- 别改仓库名、别删 `main` 分支、别移动 `dist/` 目录 —— 一旦 404，所有玩家的中文会静默失效（游戏只在 Mods 面板里报错，不会弹窗）。
+- 真要迁移：先把旧仓库保留成空壳并在 README 里指向新地址，或者请作者改 `REMOTE_LANGUAGE_PACKS` 里的 `modpackUrl`。
+- raw 有几分钟 CDN 缓存，改完内容不必慌，等一会儿就同步。
+
+## 自己托管（想换链接 / 做自己的 fork）
 
 **GitHub（推荐）**
 
