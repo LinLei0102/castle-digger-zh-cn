@@ -1,6 +1,6 @@
 # Castle Digger 简体中文汉化（MOD 形式）
 
-把浏览器放置游戏 [Castle Digger](https://castle-digger.com/) 汉化成简体中文。**不修改游戏本体**：整套中文以官方 MOD 机制加载（一个 `LOCALES` 类型的数据 mod + 一个 mod pack），随时可以关掉、可以跟版、不会碰你的存档结构。
+把浏览器放置游戏 [Castle Digger](https://castle-digger.com/) 汉化成简体中文。仓库：<https://github.com/LinLei0102/castle-digger-zh-cn>**不修改游戏本体**：整套中文以官方 MOD 机制加载（一个 `LOCALES` 类型的数据 mod + 一个 mod pack），随时可以关掉、可以跟版、不会碰你的存档结构。
 
 作者（Simeon Guthier，玩家常叫他 Tarte）在更新里把所有硬编码文本搬进了 JSON，并加了 `LOCALES` 集合与语言选择器 —— 这就是本汉化能纯以 MOD 实现的原因。参考实现：<https://github.com/simeonpfeiffer/castle-digger-example-mods>。
 
@@ -8,7 +8,10 @@
 
 1. 打开 <https://castle-digger.com/play.html>，进入自己的存档。
 2. 右上角齿轮（选项）→ **Mods**（模组）。
-3. 在输入框里粘贴 mod pack 的网址（**得是你自己托管后的地址**，形如 `https://raw.githubusercontent.com/<你的账号>/castle-digger-zh-cn/main/dist/castle-digger-zh-cn.modpack.json`；托管步骤见下面的「自己托管」）。
+3. 在输入框里粘贴 mod pack 的网址（**装这一条就够**）：
+   ```
+   https://raw.githubusercontent.com/LinLei0102/castle-digger-zh-cn/main/dist/castle-digger-zh-cn.modpack.json
+   ```
 4. 点 **Add**，然后刷新页面。
 5. 再次打开 选项 → **Language**（语言），下拉里会出现 **简体中文 (100%)**，选它 —— 页面会自动重载并保存。
 
