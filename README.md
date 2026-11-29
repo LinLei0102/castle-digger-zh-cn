@@ -39,7 +39,8 @@
 | `dist/castle-digger-zh-cn-persons.json` | 全部角色与访客：姓名、职业、风味文本、交易项 |
 | `dist/castle-digger-zh-cn-adv-*.json` | 8 个冒险数据文件的名称、预览、成功/一般/失败叙述、发现角色、奖励标签 |
 | `dist/castle-digger-zh-cn-flavor.json` | 随机城堡名、技能评价短语、新手问候、僵尸拟声、报告心情插入、圣物库/墓穴氛围文本、语法占位符（`[we]`→我们/我 等） |
-| `dist/castle-digger-zh-cn.modpack.json` | mod pack：上面 11 个文件的清单，一条 URL 装全部（作者内置入口指向的就是它） |
+| `dist/castle-digger-zh-cn.css` | CSS mod：修样式表里写死的文案（角色卡上「技能 / 特质 / 工钱 / 受到的影响 / 大焚毁前」、创新小标题、学校里的「学生 / 师傅 / 已出师」、挖到底提示）。作者对德语也是这么做的（`html[lang="de"]` 规则） |
+| `dist/castle-digger-zh-cn.modpack.json` | mod pack：上面 12 个文件的清单，一条 URL 装全部（作者内置入口指向的就是它） |
 
 规模：**6639 条译文 / 65 万字符原文，100% 覆盖**（界面文案 1188 条全中）。验收过程与证据见 [docs/VERIFICATION.md](docs/VERIFICATION.md)，分文件明细见 [docs/COVERAGE.md](docs/COVERAGE.md)。
 

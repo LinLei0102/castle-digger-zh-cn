@@ -14,6 +14,30 @@
 
 也就是说，玩家可见的正文/提示/报错现在**全部走 JSON**，数据 mod 能 100% 覆盖（界面键 1186 条全中）。
 
+## CSS 里写死的文案（已用 CSS mod 覆盖）
+
+有一层文案既不在 JSON、也不在 JS，而是写在样式表的 `content:` 里 —— 最典型的是角色悬停卡的五条小标题
+（`styles/tooltips.css:114-133`）：`Before the burn:` / `Skills:` / `Traits:` / `Wages:` / `Affected by:`。
+
+作者对德语的处理方式就是再写一组 `html[lang="de"]` 规则（同文件 `:135-152`）—— 这也是「德语看着正常、中文不正常」的真正原因：
+德语有 CSS 覆盖，中文当时没有。
+
+现在 `dist/castle-digger-zh-cn.css` 用同一套办法补上（只在 `html[lang="zh"]` 下生效）：
+
+| 选择器 | 原文 | 译文 |
+|---|---|---|
+| `#tooltip .profession:before` | Before the burn: | 大焚毁前： |
+| `#tooltip .skillBuilder:before` | Skills: | 技能： |
+| `#tooltip .skillSpecial:before` | Traits: | 特质： |
+| `#tooltip .skillWage:before` | Wages: | 工钱： |
+| `#tooltip .buff-list-header:before` | Affected by: | 受到的影响： |
+| `.innovation-description:first-of-type::before` | Innovations: | 创新： |
+| `.student::before` / `.master::before` / `.fully-trained::before` | Student / Master / Fully trained | 学生 / 师傅 / 已出师 |
+| `#grid-area.reached-rock-bottom::after` | You have reached rock bottom, for now. | 你已经挖到底了——至少目前是这样。 |
+
+验证方式：无头浏览器里同时加载游戏的 `tooltips.css` 与本 CSS，读 `getComputedStyle(el, '::before').content`，
+结果全部为中文（见提交 `6dedad9`）。
+
 ## 现在仍然硬编码的（都不影响阅读）
 
 | 文案 | 位置 | 说明 |
