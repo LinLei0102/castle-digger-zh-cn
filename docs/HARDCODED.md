@@ -46,6 +46,18 @@ content: attr(data-rock-bottom-message);
 | `Current Time` | `scripts/ui-element-undocked-tooltip.js:76` | 只是与 `tooltipTitle` 做**比较**的分支判断，不显示 |
 | `Converted …` / `Removed …` / `Moved …` | `scripts/state-convert-to-newest.js` | 存档迁移日志（console / 迁移记录），玩家看不到 |
 
+## 暂时不译：传令官的两份数据
+
+2026-11-30 的上游新增了 `flavor-herald-message-of-the-day.json`（`HERALD_DAILY_MESSAGES`，1066 条）
+和 `flavor-herald-message-events.json`（`HERALD_EVENT_MESSAGES`，52 条）。作者明确说**先别管** ——
+传令官还不可解锁，文本仍在改。等他说完成，跑一次 `extract-units.mjs` 就能按新类型补进来
+（需要先在 `tools/extract-units.mjs` 的 `switch` 里给这两个 type 加字段规则）。
+
+## 不适用的
+
+`state-convert-to-newest.js`、`_error-report.js`、`message-system.js` 里那些「Converted …」「Removed …」
+是存档迁移日志（写进 console / 迁移记录），玩家看不到，不译也不影响。
+
 ## 用户脚本现在还需要吗
 
 不需要了。`extras/castle-digger-zh-extras.user.js` 当初补的四类（提示条、时段名、`Talk to X`、mod 面板报错）**上游全部改成 JSON 键**，
