@@ -1,0 +1,58 @@
+{
+ "id": "ui015",
+ "cat": "ui",
+ "units": [
+  {
+   "k": "L|message.heraldUnlock.alt",
+   "e": "Harald the frog herald in front of a speech bubble"
+  },
+  {
+   "k": "L|message.heraldUnlock.body",
+   "e": "<p>Oh! Majesty! I finally found You! Yes, it is me, Harald — your herald. <em>You remember me. No?</em> Hm.</p><br/><p>Really, no memory? Twelve years I have served you faithfully. Twelve! <em>*Ribbit!*</em> I announced your victories, mostly softened your defeats, and once heralded an entire wedding that never happened.</p><br/><p>Why do I look like a frog now? That is certainly beside the point, Your Highness. Really. <em>*Ribbit!*</em> Please stop staring.</p><br/><p>Anyway, I am back. Click me if you missed something. I will croak — I mean, repeat it.</p>"
+  },
+  {
+   "k": "L|message.heraldUnlock.close",
+   "e": "You look great, Harald"
+  },
+  {
+   "k": "L|message.heraldUnlock.heading",
+   "e": "Ribbit, ribbit!"
+  },
+  {
+   "k": "L|ui.herald.title",
+   "e": "Harald the Frog Herald"
+  },
+  {
+   "k": "L|ui.herald.tooltip",
+   "e": "Harald, your herald"
+  },
+  {
+   "k": "L|ui.herald.noNews",
+   "e": "Harald clears his throat. No news yet."
+  },
+  {
+   "k": "L|ui.herald.firstMessage",
+   "e": "Hear ye, hear ye! The herald has returned! *Ribbit*"
+  },
+  {
+   "k": "L|ui.person.schoolRole.student",
+   "e": "Student"
+  },
+  {
+   "k": "L|ui.person.schoolRole.master",
+   "e": "Master"
+  },
+  {
+   "k": "L|ui.person.schoolRole.fullyTrained",
+   "e": "Fully trained"
+  },
+  {
+   "k": "L|ui.grid.rockBottom",
+   "e": "You have reached rock bottom, for now."
+  },
+  {
+   "k": "L|ui.message.accept",
+   "e": "Accept"
+  }
+ ]
+}

@@ -153,11 +153,8 @@ function emit(name, payload) {
 const uiStrings = { type: 'LOCALES', items: { zh: { name: '简体中文', direction: 'ltr', strings } } };
 emit('castle-digger-zh-cn-ui.json', uiStrings);
 
-// CSS 里写死的文案（作者用 html[lang="de"] 的同一套做法），作为 CSS mod 一起发
-fs.copyFileSync('src/castle-digger-zh-cn.css', path.join(OUT, 'castle-digger-zh-cn.css'));
-
 const order = Object.keys(fileGroups).sort();
-const files = ['castle-digger-zh-cn-ui.json', 'castle-digger-zh-cn.css'];
+const files = ['castle-digger-zh-cn-ui.json'];
 for (const g of order) {
   const fg = fileGroups[g];
   const payload = { type: 'LOCALES', items: { zh: { data: fg.data } } };

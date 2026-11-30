@@ -1,0 +1,104 @@
+{
+  "type": "PrefabOverworldConnectors",
+  "items": {
+    "overworld-connector-bc-1": {
+      "id": "overworld-connector-bc-1",
+      "from": "overworld-structure-gate",
+      "to": "overworld-structure-camp",
+      "fromStage": 3,
+      "toStage": 6,
+      "width": 448,
+      "image": "overworld-structures/webp/overworld-connector-bc-1-static.webp"
+    },
+    "overworld-connector-bc-2": {
+      "id": "overworld-connector-bc-2",
+      "from": "overworld-structure-gate",
+      "to": "overworld-structure-camp",
+      "fromStage": 4,
+      "toStage": 7,
+      "width": 448,
+      "image": "overworld-structures/webp/overworld-connector-bc-2-static.webp"
+    },
+    "overworld-connector-bc-3": {
+      "id": "overworld-connector-bc-3",
+      "from": "overworld-structure-gate",
+      "to": "overworld-structure-camp",
+      "fromStage": 100,
+      "toStage": 100,
+      "width": 448,
+      "image": "overworld-structures/webp/overworld-connector-bc-3-static.webp"
+    },
+    "overworld-connector-cd-1": {
+      "id": "overworld-connector-cd-1",
+      "from": "overworld-structure-camp",
+      "to": "overworld-structure-archive",
+      "fromStage": 6,
+      "toStage": 4,
+      "width": 448,
+      "image": "overworld-structures/webp/overworld-connector-cd-1-static.webp"
+    },
+    "overworld-connector-cd-2": {
+      "id": "overworld-connector-cd-2",
+      "from": "overworld-structure-camp",
+      "to": "overworld-structure-archive",
+      "fromStage": 100,
+      "toStage": 100,
+      "width": 448,
+      "image": "overworld-structures/webp/overworld-connector-cd-2-static.webp"
+    },
+    "overworld-connector-cd-3": {
+      "id": "overworld-connector-cd-3",
+      "from": "overworld-structure-camp",
+      "to": "overworld-structure-archive",
+      "fromStage": 100,
+      "toStage": 100,
+      "width": 448,
+      "image": "overworld-structures/webp/overworld-connector-cd-3-static.webp"
+    },
+    "overworld-connector-de-1": {
+      "id": "overworld-connector-de-1",
+      "from": "overworld-structure-archive",
+      "to": "overworld-structure-unused-e",
+      "fromStage": 100,
+      "toStage": 100,
+      "width": 448,
+      "image": "overworld-structures/webp/overworld-connector-de-1-static.webp"
+    },
+    "overworld-connector-de-2": {
+      "id": "overworld-connector-de-2",
+      "from": "overworld-structure-archive",
+      "to": "overworld-structure-unused-e",
+      "fromStage": 100,
+      "toStage": 100,
+      "width": 448,
+      "image": "overworld-structures/webp/overworld-connector-de-2-static.webp"
+    },
+    "overworld-connector-de-3": {
+      "id": "overworld-connector-de-3",
+      "from": "overworld-structure-archive",
+      "to": "overworld-structure-unused-e",
+      "fromStage": 100,
+      "toStage": 100,
+      "width": 448,
+      "image": "overworld-structures/webp/overworld-connector-de-3-static.webp"
+    },
+    "overworld-connector-ef-1": {
+      "id": "overworld-connector-ef-1",
+      "from": "overworld-structure-unused-e",
+      "to": "overworld-structure-unused-f",
+      "fromStage": 100,
+      "toStage": 100,
+      "width": 448,
+      "image": "overworld-structures/webp/overworld-connector-ef-1-static.webp"
+    },
+    "overworld-connector-ef-2": {
+      "id": "overworld-connector-ef-2",
+      "from": "overworld-structure-unused-e",
+      "to": "overworld-structure-unused-f",
+      "fromStage": 100,
+      "toStage": 100,
+      "width": 448,
+      "image": "overworld-structures/webp/overworld-connector-ef-2-static.webp"
+    }
+  }
+}

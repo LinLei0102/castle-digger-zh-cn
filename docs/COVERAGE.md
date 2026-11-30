@@ -1,8 +1,8 @@
 # 翻译覆盖率报告
 
-生成时间：2026-11-28T10:49:28.628Z
+生成时间：2026-11-30T15:08:28.815Z
 
-总计：**6637 / 6637** 条译文（100%），原文合计 652090 字符。
+总计：**6651 / 6651** 条译文（100%），原文合计 653115 字符。
 
 | 文件 | 条目 | 已译 | 覆盖率 | 原文字符 |
 |---|---:|---:|---:|---:|
@@ -11,11 +11,11 @@
 | adventures-quest-artifacts.json | 299 | 299 | 100% | 44760 |
 | adventures-quest-strange-phenomena.json | 328 | 328 | 100% | 35334 |
 | adventures-quest-main-story.json | 138 | 138 | 100% | 32226 |
-| locales-en-messages.json | 406 | 406 | 100% | 29740 |
+| locales-en-messages.json | 410 | 410 | 100% | 30392 |
 | adventures-quest-blooming-hulks.json | 144 | 144 | 100% | 19716 |
 | person-female.json | 375 | 375 | 100% | 16830 |
 | person-male.json | 345 | 345 | 100% | 15603 |
-| locales-en-ui.json | 437 | 437 | 100% | 14931 |
+| locales-en-ui.json | 447 | 447 | 100% | 15304 |
 | locales-en-help.json | 162 | 162 | 100% | 14768 |
 | adventures-quest-regions.json | 70 | 70 | 100% | 13157 |
 | visitors.json | 163 | 163 | 100% | 12640 |

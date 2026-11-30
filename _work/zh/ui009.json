@@ -99,7 +99,6 @@
  "L|ui.visitor.innovationForBuilding": "{building}的{innovation}",
  "L|ui.message.title": "消息",
  "L|ui.message.turnAway": "打发他们走",
- "L|ui.message.acceptHotkey": "接纳（快捷键 {hotkey}）",
  "L|ui.element.undockedTooltip": "浮动提示",
  "L|ui.element.titleWithSkills": "{heading}（技能）",
  "L|ui.element.titleWithCoords": "{heading} [{coords}]",

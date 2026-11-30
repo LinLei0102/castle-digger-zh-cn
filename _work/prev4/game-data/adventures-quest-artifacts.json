@@ -1,0 +1,2000 @@
+{
+  "type": "PrefabAdventures",
+  "items": {
+    "fiery-pits-treasure-hunt-infinite-iron-2": {
+      "type": "quest",
+      "names": [
+        "Unending Iron"
+      ],
+      "coordinates": [
+        {
+          "x": 843,
+          "y": 1171,
+          "region": "region-north-east"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-artifacts/webp/preview-fiery-pits-1.webp",
+        "adventures/quest-artifacts/webp/preview-fiery-pits-2.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-artifacts/webp/artifact-infinite-iron-core.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-artifacts/webp/fiery-pits-1.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-2.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-3.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-4.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-5.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-6.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-7.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-8.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-9.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-10.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-11.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-12.webp"
+      ],
+      "preview": "Venture into the deepest recesses of the Fiery Pits to recover an unending source of iron.",
+      "good": [
+        "The ancient writings led [us] through a labyrinth of superheated tunnels to a hidden shrine far away from the fiery pits. At its center rested a sphere of unknown metal composition — This 'Ironheart,' as it was quickly named, bears the distinctive markings described in the inscriptions, but centuries of inactivity left their mark. When carefully removed from its resting place, the Ironheart revealed minuscule iron shavings beneath it, hinting at its dormant power. Now safely transported to [our] settlement, this remarkable artifact awaits to be reactivated to its full capabilities."
+      ],
+      "bad": [
+        "As [we] neared the supposed source, the volcano rumbled to life. Poisoned air and collapsing tunnels forced [our] retreat.",
+        "Just before reaching the supposed artifact, ancient metal guardians rose from the walls. Naturally, [we] fled.",
+        "[We] triggered ancient traps and fled empty-handed.",
+        "[We] located the chamber, or at least what [we] believed to be the correct chamber. There was no artifact, but only bitter disappointment."
+      ],
+      "found_person": [],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnFail": true,
+          "content": "</em>was <em>wounded"
+        },
+        {
+          "type": "building",
+          "id": [
+            "building-infinite-iron-ore"
+          ],
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "trait",
+          "id": "survivalist",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "buff",
+          "id": "faced-their-fears-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "buff",
+          "id": "mist-apprehension-x",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "report-style-change",
+          "id": "lunatic",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.25,
+          "onlyOnFail": true
+        },
+        {
+          "type": "buff",
+          "id": "fiery-pits-buff-1",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyFirstRewardWithThisTag": true
+        },
+        {
+          "type": "buff",
+          "id": "fiery-pits-buff-2",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyFirstRewardWithThisTag": true
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 6,
+        "skillForager": 5,
+        "skillWorker": 6
+      },
+      "helpfulTraits": [
+        "scavenger",
+        "survivalist",
+        "educated"
+      ],
+      "requiredPersonsMin": 5,
+      "requiredPersonsMax": 5,
+      "duration": 1800,
+      "powerLevelMin": 1100,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": true,
+      "locked": true,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "fiery-pits-treasure-hunt-infinite-silver-1",
+      "requiresCondition": "",
+      "overwritesQuest": ""
+    },
+    "fiery-pits-treasure-hunt-infinite-gold-1": {
+      "type": "quest",
+      "names": [
+        "Treasure Hunt in the Fiery Pits",
+        "Seek the Smoldering Riches",
+        "Venture into the Scorching Depths",
+        "Inferno's Bounty",
+        "Fiery Pits' Secrets",
+        "Blazing Chasm"
+      ],
+      "coordinates": [
+        {
+          "x": 861,
+          "y": 1185,
+          "region": "region-north-east"
+        },
+        {
+          "x": 882,
+          "y": 1162,
+          "region": "region-north-east"
+        },
+        {
+          "x": 868,
+          "y": 1123,
+          "region": "region-north-east"
+        },
+        {
+          "x": 912,
+          "y": 1168,
+          "region": "region-north-east"
+        },
+        {
+          "x": 882,
+          "y": 1162,
+          "region": "region-north-east"
+        },
+        {
+          "x": 831,
+          "y": 1139,
+          "region": "region-north-east"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-artifacts/webp/preview-adventurer-1.webp",
+        "adventures/quest-artifacts/webp/preview-adventurer-2.webp",
+        "adventures/quest-artifacts/webp/preview-adventurer-3.webp",
+        "adventures/quest-artifacts/webp/preview-adventurer-4.webp",
+        "adventures/quest-artifacts/webp/preview-adventurer-5.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-artifacts/webp/fiery-pits-inscription-3.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-artifacts/webp/fiery-pits-1.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-2.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-3.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-4.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-5.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-6.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-7.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-8.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-9.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-10.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-11.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-12.webp"
+      ],
+      "preview": "Join an adventurer's quest for treasure in the treacherous Fiery Pits.",
+      "good": [
+        "Hidden beneath a slag-covered ridge, [we] uncovered a third inscription — newer than the others, and etched in strangely gleaming stone. It spoke of a <em>'Crown beneath the molten sky'</em>, and warned that only those bearing the marks of Iron and Silver may approach. The implication was clear: the Ironheart and Silvercrest are keys, and a third orb — golden, radiant — lies deeper still."
+      ],
+      "bad": [
+        "The Fiery Pits lived up to their terrible reputation. Searing winds and treacherous ground thwarted [our] every move. [We] found only worthless trinkets before a sudden magma eruption forced a hasty retreat. [We] returned exhausted and empty-handed, with nothing but blisters and regrets to show for [our] efforts.",
+        "[Our] treasure hunt in the Fiery Pits ended in disaster. Choking sulfur clouds and deceptive mirages led [us] astray until the ground began collapsing beneath [our] feet. [We] barely escaped with [our] lives, let alone any treasure. Some legends are best left as cautionary tales rather than expedition goals.",
+        "The Fiery Pits expedition was a spectacular failure. The oppressive heat and volcanic activity intensified unexpectedly, forcing [us] to focus solely on survival. [We] returned defeated and scorched, dreams of riches reduced to ash. At least [we] gained firsthand knowledge of which death trap to avoid in the future.",
+        "The Fiery Pits were a deadly trap. [We] returned empty-handed, with burns and regrets. Not even a trinket for [our] trouble.",
+        "A disaster in the Fiery Pits. Molten rivers and sulfurous clouds scattered [our] hopes. We barely escaped with [our] lives.",
+        "[We] ventured into the Fiery Pits for treasure, but found only death. The ground gave way, and all [we] gained was ash and burns.",
+        "The treasure of the Fiery Pits was but a mirage. [We] returned scorched and empty-handed, narrowly escaping the lava flows.",
+        "What was supposed to be a treasure hunt turned into a survival test. The Fiery Pits showed no mercy, leaving [us] with nothing but scars.",
+        "The Pits swallowed [us] whole. No treasure, just ash and a hasty retreat. The heat was too much to bear.",
+        "The Fiery Pits took more than it gave. We barely escaped the magma flows, without a single gem to show for [our] suffering.",
+        "Not even a single trinket from the Fiery Pits. Only soot-covered bodies and tales of a deadly place best left alone.",
+        "[We] went into the Fiery Pits for treasure but returned with burns and nothing else. Some treasures are better left undiscovered.",
+        "The Fiery Pits were no place for treasure hunters. [We] left with nothing but a scorched backside and a reminder of [our] failure.",
+        "[We]nt in for treasure, came out with blisters.",
+        "The only thing [we] found was lava. And regret.",
+        "No treasure, just burns and bad decisions.",
+        "The Pits took everything — except [our] will to live.",
+        "[We] went in. The Pits won.",
+        "Nothing but ash and disappointment. Thanks, Pits.",
+        "Almost burned alive, came back empty-handed. Fun trip.",
+        "The Fiery Pits turned [us] into ash collectors.",
+        "Lava? Yes. Treasure? Not so much."
+      ],
+      "found_person": [],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnFail": true,
+          "content": "</em>was <em>wounded"
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "We can investigate this further"
+        },
+        {
+          "type": "trait",
+          "id": "scavenger",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "money-albus",
+          "baseAmount": 0,
+          "maxAmount": 3,
+          "onlyOnFail": true
+        },
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 0,
+          "maxAmount": 7,
+          "onlyOnFail": true
+        },
+        {
+          "type": "resource",
+          "id": "coal",
+          "baseAmount": 20,
+          "maxAmount": 25,
+          "onlyOnFail": true
+        },
+        {
+          "type": "resource",
+          "id": "silver-ore",
+          "baseAmount": 2,
+          "maxAmount": 15,
+          "onlyOnFail": true
+        },
+        {
+          "type": "resource",
+          "id": "gold-ore",
+          "baseAmount": 0,
+          "maxAmount": 10,
+          "onlyOnFail": true
+        },
+        {
+          "type": "resource",
+          "id": "iron-ore",
+          "baseAmount": 0,
+          "maxAmount": 10,
+          "onlyOnFail": true
+        },
+        {
+          "type": "skill",
+          "id": "skillForager",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "onlyOnFail": true
+        },
+        {
+          "type": "buff",
+          "id": "faced-their-fears-x",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnFail": true
+        },
+        {
+          "type": "buff",
+          "id": "mist-apprehension-x",
+          "baseAmount": 2,
+          "maxAmount": 3,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "buff",
+          "id": "fiery-pits-buff-1",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyFirstRewardWithThisTag": true
+        },
+        {
+          "type": "buff",
+          "id": "fiery-pits-buff-2",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyFirstRewardWithThisTag": true
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 5,
+        "skillForager": 6,
+        "skillWorker": 5
+      },
+      "helpfulTraits": [
+        "scavenger",
+        "survivalist"
+      ],
+      "requiredPersonsMin": 3,
+      "requiredPersonsMax": 5,
+      "duration": 1200,
+      "powerLevelMin": 1300,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": true,
+      "locked": true,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "fiery-pits-treasure-hunt-infinite-gold-2",
+      "requiresCondition": "",
+      "overwritesQuest": "fiery-pits-treasure-hunt"
+    },
+    "fiery-pits-treasure-hunt-infinite-silver-2": {
+      "type": "quest",
+      "names": [
+        "Claim the Second Orb"
+      ],
+      "coordinates": [
+        {
+          "x": 887,
+          "y": 1140,
+          "region": "region-north-east"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-artifacts/webp/preview-fiery-pits-1.webp",
+        "adventures/quest-artifacts/webp/preview-fiery-pits-2.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-artifacts/webp/artifact-infinite-silver-core.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-artifacts/webp/fiery-pits-1.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-2.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-3.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-4.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-5.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-6.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-7.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-8.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-9.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-10.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-11.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-12.webp"
+      ],
+      "preview": "Armed with knowledge from both inscriptions, we embark to recover another legendary artifact.",
+      "good": [
+        "Guided by both inscriptions, [we] followed fissures and forgotten roads to an eerily quiet courtyard where the artifact awaited — a smooth orb of burnished metal, obviously diminished, but radiating faint warmth. [We] found the name Silvercrest fitting. When lifted, it pulsed once with inner light. The team secured the artifact and began the long journey home."
+      ],
+      "bad": [
+        "The stone melted, the path closed, the artifact remained beyond [our] reach.",
+        "The lava flow changed. The chamber was unreachable, the heat unbearable. [We] barely escaped.",
+        "The final tunnel was blocked by a fresh collapse. Even with days of effort, it proved impenetrable.",
+        "[We] located a chamber, but it had been stripped clean — not even ash remained. Did [we] choose the wrong path?"
+      ],
+      "found_person": [],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnFail": true,
+          "content": "</em>was <em>wounded"
+        },
+        {
+          "type": "building",
+          "id": [
+            "building-infinite-silver-ore"
+          ],
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "trait",
+          "id": "survivalist",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "buff",
+          "id": "faced-their-fears-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "buff",
+          "id": "mist-apprehension-x",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "report-style-change",
+          "id": "lunatic",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.25,
+          "onlyOnFail": true
+        },
+        {
+          "type": "buff",
+          "id": "fiery-pits-buff-1",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyFirstRewardWithThisTag": true
+        },
+        {
+          "type": "buff",
+          "id": "fiery-pits-buff-2",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyFirstRewardWithThisTag": true
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 6,
+        "skillForager": 7,
+        "skillWorker": 7
+      },
+      "helpfulTraits": [
+        "scavenger",
+        "survivalist",
+        "educated"
+      ],
+      "requiredPersonsMin": 5,
+      "requiredPersonsMax": 5,
+      "duration": 1800,
+      "powerLevelMin": 1200,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": true,
+      "locked": true,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "fiery-pits-treasure-hunt-infinite-gold-1",
+      "requiresCondition": "",
+      "overwritesQuest": ""
+    },
+    "fiery-pits-treasure-hunt-infinite-gold-2": {
+      "type": "quest",
+      "names": [
+        "The Goldpath Descent"
+      ],
+      "coordinates": [
+        {
+          "x": 852,
+          "y": 1140,
+          "region": "region-north-east"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-artifacts/webp/preview-fiery-pits-1.webp",
+        "adventures/quest-artifacts/webp/preview-fiery-pits-2.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-artifacts/webp/artifact-infinite-gold-core.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-artifacts/webp/fiery-pits-1.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-2.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-3.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-4.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-5.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-6.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-7.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-8.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-9.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-10.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-11.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-12.webp"
+      ],
+      "preview": "Armed with knowledge from both inscriptions, we embark to recover another legendary artifact.",
+      "good": [
+        "Far away behind the molten rivers and blackened vaults, [we] finally found it: a sphere of radiant gold standing untarnished within the ruins of a crumbled temple. As [we] approached, the golden orb stirred. This final piece, dubbed the 'Goldflare' by [us], now rests within the castle. Together, the three cores pulse faintly in unison. Your people are saying that something ancient is waking."
+      ],
+      "bad": [
+        "Inside the ruins, something stirred — a sentinel for sure. [We] abandoned the retrieval rather than face its wrath.",
+        "The team argued over the path, and by the time [we] reached the target area, [our] food had run out.",
+        "[We] wandered deeper than ever before — and nearly didn't return at all.",
+        "Everything aligned — until it didn't. No clues, no symbols, only silence."
+      ],
+      "found_person": [],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnFail": true,
+          "content": "</em>was <em>wounded"
+        },
+        {
+          "type": "building",
+          "id": [
+            "building-infinite-gold-ore"
+          ],
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "trait",
+          "id": "survivalist",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "buff",
+          "id": "faced-their-fears-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "buff",
+          "id": "mist-apprehension-x",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "report-style-change",
+          "id": "lunatic",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.25,
+          "onlyOnFail": true
+        },
+        {
+          "type": "buff",
+          "id": "fiery-pits-buff-1",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyFirstRewardWithThisTag": true
+        },
+        {
+          "type": "buff",
+          "id": "fiery-pits-buff-2",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyFirstRewardWithThisTag": true
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 7,
+        "skillForager": 8,
+        "skillWorker": 8
+      },
+      "helpfulTraits": [
+        "scavenger",
+        "survivalist",
+        "educated"
+      ],
+      "requiredPersonsMin": 5,
+      "requiredPersonsMax": 5,
+      "duration": 1800,
+      "powerLevelMin": 1300,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": true,
+      "locked": true,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "",
+      "overwritesQuest": ""
+    },
+    "fiery-pits-treasure-hunt-infinite-iron-1": {
+      "type": "quest",
+      "names": [
+        "Treasure Hunt in the Fiery Pits",
+        "Seek the Smoldering Riches",
+        "Venture into the Scorching Depths",
+        "Inferno's Bounty",
+        "Fiery Pits' Secrets",
+        "Blazing Chasm"
+      ],
+      "coordinates": [
+        {
+          "x": 861,
+          "y": 1185,
+          "region": "region-north-east"
+        },
+        {
+          "x": 882,
+          "y": 1162,
+          "region": "region-north-east"
+        },
+        {
+          "x": 868,
+          "y": 1123,
+          "region": "region-north-east"
+        },
+        {
+          "x": 912,
+          "y": 1168,
+          "region": "region-north-east"
+        },
+        {
+          "x": 882,
+          "y": 1162,
+          "region": "region-north-east"
+        },
+        {
+          "x": 831,
+          "y": 1139,
+          "region": "region-north-east"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-artifacts/webp/preview-adventurer-1.webp",
+        "adventures/quest-artifacts/webp/preview-adventurer-2.webp",
+        "adventures/quest-artifacts/webp/preview-adventurer-3.webp",
+        "adventures/quest-artifacts/webp/preview-adventurer-4.webp",
+        "adventures/quest-artifacts/webp/preview-adventurer-5.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-artifacts/webp/fiery-pits-inscription-1.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-artifacts/webp/fiery-pits-1.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-2.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-3.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-4.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-5.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-6.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-7.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-8.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-9.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-10.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-11.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-12.webp"
+      ],
+      "preview": "Join an adventurer's quest for treasure in the treacherous Fiery Pits.",
+      "good": [
+        "Deep within the Fiery Pits, [we] discovered ancient runes carved into obsidian walls that had miraculously survived the intense heat. The cryptic message spoke of <em>'the blood of the earth that flows eternal'</em> and described landmarks leading to what the ancients called <em>'The Vein That Never Sleeps.'</em> Though [we] couldn't locate the source itself during this expedition, [we] meticulously copied all the inscriptions. While [we] do have yet to find it, the discovery has already stirred hope among [our] metalworkers."
+      ],
+      "bad": [
+        "The Fiery Pits lived up to their terrible reputation. Searing winds and treacherous ground thwarted [our] every move. [We] found only worthless trinkets before a sudden magma eruption forced a hasty retreat. [We] returned exhausted and empty-handed, with nothing but blisters and regrets to show for [our] efforts.",
+        "[Our] treasure hunt in the Fiery Pits ended in disaster. Choking sulfur clouds and deceptive mirages led [us] astray until the ground began collapsing beneath [our] feet. [We] barely escaped with [our] lives, let alone any treasure. Some legends are best left as cautionary tales rather than expedition goals.",
+        "The Fiery Pits expedition was a spectacular failure. The oppressive heat and volcanic activity intensified unexpectedly, forcing [us] to focus solely on survival. [We] returned defeated and scorched, dreams of riches reduced to ash. At least [we] gained firsthand knowledge of which death trap to avoid in the future.",
+        "The Fiery Pits were a deadly trap. [We] returned empty-handed, with burns and regrets. Not even a trinket for [our] trouble.",
+        "A disaster in the Fiery Pits. Molten rivers and sulfurous clouds scattered [our] hopes. We barely escaped with [our] lives.",
+        "[We] ventured into the Fiery Pits for treasure, but found only death. The ground gave way, and all [we] gained was ash and burns.",
+        "The treasure of the Fiery Pits was but a mirage. [We] returned scorched and empty-handed, narrowly escaping the lava flows.",
+        "What was supposed to be a treasure hunt turned into a survival test. The Fiery Pits showed no mercy, leaving [us] with nothing but scars.",
+        "The Pits swallowed [us] whole. No treasure, just ash and a hasty retreat. The heat was too much to bear.",
+        "The Fiery Pits took more than it gave. We barely escaped the magma flows, without a single gem to show for [our] suffering.",
+        "Not even a single trinket from the Fiery Pits. Only soot-covered bodies and tales of a deadly place best left alone.",
+        "[We] went into the Fiery Pits for treasure but returned with burns and nothing else. Some treasures are better left undiscovered.",
+        "The Fiery Pits were no place for treasure hunters. [We] left with nothing but a scorched backside and a reminder of [our] failure.",
+        "[We]nt in for treasure, came out with blisters.",
+        "The only thing [we] found was lava. And regret.",
+        "No treasure, just burns and bad decisions.",
+        "The Pits took everything — except [our] will to live.",
+        "[We] went in. The Pits won.",
+        "Nothing but ash and disappointment. Thanks, Pits.",
+        "Almost burned alive, came back empty-handed. Fun trip.",
+        "The Fiery Pits turned [us] into ash collectors.",
+        "Lava? Yes. Treasure? Not so much."
+      ],
+      "found_person": [],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnFail": true,
+          "content": "</em>was <em>wounded"
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "We can investigate this further"
+        },
+        {
+          "type": "trait",
+          "id": "scavenger",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "money-albus",
+          "baseAmount": 0,
+          "maxAmount": 3,
+          "onlyOnFail": true
+        },
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 0,
+          "maxAmount": 7,
+          "onlyOnFail": true
+        },
+        {
+          "type": "resource",
+          "id": "coal",
+          "baseAmount": 20,
+          "maxAmount": 25,
+          "onlyOnFail": true
+        },
+        {
+          "type": "resource",
+          "id": "silver-ore",
+          "baseAmount": 2,
+          "maxAmount": 15,
+          "onlyOnFail": true
+        },
+        {
+          "type": "resource",
+          "id": "gold-ore",
+          "baseAmount": 0,
+          "maxAmount": 10,
+          "onlyOnFail": true
+        },
+        {
+          "type": "resource",
+          "id": "iron-ore",
+          "baseAmount": 0,
+          "maxAmount": 10,
+          "onlyOnFail": true
+        },
+        {
+          "type": "skill",
+          "id": "skillForager",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "onlyOnFail": true
+        },
+        {
+          "type": "buff",
+          "id": "faced-their-fears-x",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnFail": true
+        },
+        {
+          "type": "buff",
+          "id": "mist-apprehension-x",
+          "baseAmount": 2,
+          "maxAmount": 3,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "buff",
+          "id": "fiery-pits-buff-1",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyFirstRewardWithThisTag": true
+        },
+        {
+          "type": "buff",
+          "id": "fiery-pits-buff-2",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyFirstRewardWithThisTag": true
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 5,
+        "skillForager": 6,
+        "skillWorker": 5
+      },
+      "helpfulTraits": [
+        "scavenger",
+        "survivalist"
+      ],
+      "requiredPersonsMin": 3,
+      "requiredPersonsMax": 5,
+      "duration": 1200,
+      "powerLevelMin": 1100,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": true,
+      "locked": true,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "fiery-pits-treasure-hunt-infinite-iron-2",
+      "requiresCondition": "",
+      "overwritesQuest": "fiery-pits-treasure-hunt"
+    },
+    "explore-library-sun-crystal-1": {
+      "type": "quest",
+      "names": [
+        "Library Exploration",
+        "Knowledge Retrieval"
+      ],
+      "coordinates": [
+        {
+          "x": 656,
+          "y": 1157,
+          "region": "region-castle"
+        },
+        {
+          "x": 656,
+          "y": 1157,
+          "region": "region-castle"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-artifacts/webp/preview-library-exploration.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-artifacts/webp/exploration-library-forgotten-wing.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-artifacts/webp/exploration-library-finish.webp"
+      ],
+      "preview": "Embark on a mission to explore the library's remnants in search of knowledge that could aid our rebuilding efforts.",
+      "good": [
+        "Behind a crumbling wall, [we] discovered a forgotten wing of the library. Though time has claimed most of it, several fragile manuscripts remain, alongside correspondence between the librarian and a certain Monastery. Sadly, the most important part — its name —  is written in a completely illegible handwriting. The texts repeatedly mention 'the sun' and a mysterious crystal said to hold sacred light. It might be wise to investigate this further, Your Majesty.",
+        "The team uncovers a sealed-off section of the library. It's mostly empty, but a few deteriorated manuscripts and faded letters survive. Repeated references to 'the sun' and a crystal are found, along with letters exchanged with a certain Monastery. Sadly, mice have eaten the part where it states the name. The details are too fragmented to piece together. It might be wise to investigate this further, Your Majesty."
+      ],
+      "bad": [
+        "A section of the eastern wall felt oddly solid — too smooth, too whole. But without tools or time, [we] moved on. Whatever hid behind it remained untouched, its secrets sealed away by stone and stubbornness.",
+        "Something about the layout felt wrong — corridors ending abruptly, gaps in the shelving pattern. [We] suspected a hidden wing, but lacked the means to confirm it. The ruins kept their silence.",
+        "An archway led nowhere, bricked up with care centuries ago. [We] knocked, listened, hesitated. In the end, the wall remained. Whatever lay beyond was not for [us] to find.",
+        "A faint draft hinted at a cavity behind the old masonry, but the wall held firm. [Our] efforts to breach it proved fruitless, and time was not on our side.",
+        "One of the expedition swore they heard echoes behind a sealed wall — but no passage revealed itself. With no tools to break through, [we] left the mystery intact and walked away with empty hands.",
+        "Dust patterns and floor scarring suggested a long-lost hallway, now blocked. The sealed stones were too thick, and [our] gear too meager. Another forgotten archive, just out of reach.",
+        "A collapsed section revealed a sliver of hidden structure beyond, just enough to torment the imagination. With no way to safely clear the debris, [we] had no choice but to turn back.",
+        "Old architectural notes hinted at an additional wing — yet no such space could be found. [We] searched, tapped, mapped — nothing. Either it was gone, or it never was.",
+        "Something was off. The air shifted near a far wall, and old blueprints hinted at more. But [we] lacked the knowledge or tools to act on it. Whatever was hidden remains so.",
+        "A sealed archway bore traces of recent collapse. Beyond it, silence. [We] tried to force a way through, but stone answered with indifference. No lore, no relics — just frustration."
+      ],
+      "found_person": [
+        "Just as [we] [were] about to leave the library, a person approached [us]. [He] introduced [himself] as [NAME], a [PROFESSION] by trade, and offered to join [us]."
+      ],
+      "found_person_multiple": [
+        "Just as [we] [were] about to leave the library, a small group of people approached [us]. After talking for a while, some of them asked if they could join [us]."
+      ],
+      "possibleRewardsBase": [
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "We can investigate this further"
+        },
+        {
+          "type": "trait",
+          "id": "educated",
+          "baseAmount": -1,
+          "maxAmount": 1
+        },
+        {
+          "type": "skill",
+          "id": "skillWorker",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "skill",
+          "id": "skillForager",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 1,
+          "maxAmount": 5
+        },
+        {
+          "type": "person",
+          "id": "any",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 2,
+        "skillForager": 2,
+        "skillWorker": 3
+      },
+      "helpfulTraits": [
+        "educated"
+      ],
+      "requiredPersonsMin": 2,
+      "requiredPersonsMax": 3,
+      "duration": 600,
+      "powerLevelMin": 190,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": true,
+      "locked": false,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "explore-library-sun-crystal-2",
+      "requiresCondition": "",
+      "overwritesQuest": "explore-library"
+    },
+    "fiery-pits-treasure-hunt-infinite-silver-1": {
+      "type": "quest",
+      "names": [
+        "Treasure Hunt in the Fiery Pits",
+        "Seek the Smoldering Riches",
+        "Venture into the Scorching Depths",
+        "Inferno's Bounty",
+        "Fiery Pits' Secrets",
+        "Blazing Chasm"
+      ],
+      "coordinates": [
+        {
+          "x": 861,
+          "y": 1185,
+          "region": "region-north-east"
+        },
+        {
+          "x": 882,
+          "y": 1162,
+          "region": "region-north-east"
+        },
+        {
+          "x": 868,
+          "y": 1123,
+          "region": "region-north-east"
+        },
+        {
+          "x": 912,
+          "y": 1168,
+          "region": "region-north-east"
+        },
+        {
+          "x": 882,
+          "y": 1162,
+          "region": "region-north-east"
+        },
+        {
+          "x": 831,
+          "y": 1139,
+          "region": "region-north-east"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-artifacts/webp/preview-adventurer-1.webp",
+        "adventures/quest-artifacts/webp/preview-adventurer-2.webp",
+        "adventures/quest-artifacts/webp/preview-adventurer-3.webp",
+        "adventures/quest-artifacts/webp/preview-adventurer-4.webp",
+        "adventures/quest-artifacts/webp/preview-adventurer-5.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-artifacts/webp/fiery-pits-inscription-2.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-artifacts/webp/fiery-pits-1.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-2.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-3.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-4.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-5.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-6.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-7.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-8.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-9.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-10.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-11.webp",
+        "adventures/quest-artifacts/webp/fiery-pits-12.webp"
+      ],
+      "preview": "Join an adventurer's quest for treasure in the treacherous Fiery Pits.",
+      "good": [
+        "This latest expedition into the Fiery Pits yielded a remarkable discovery: a second inscription, carved next to a circular pedestal in matching style to the one that led us to the Ironheart artifact. The script itself was partially submerged beneath molten magma. The readable part referenced a <em>'silver that caps the heart of fire'</em>. Though damaged by centuries of tremors, the message reaffirmed the existence of a second artifact. Hope swells in [our] ranks — the signs align too closely to be coincidence."
+      ],
+      "bad": [
+        "The Fiery Pits lived up to their terrible reputation. Searing winds and treacherous ground thwarted [our] every move. [We] found only worthless trinkets before a sudden magma eruption forced a hasty retreat. [We] returned exhausted and empty-handed, with nothing but blisters and regrets to show for [our] efforts.",
+        "[Our] treasure hunt in the Fiery Pits ended in disaster. Choking sulfur clouds and deceptive mirages led [us] astray until the ground began collapsing beneath [our] feet. [We] barely escaped with [our] lives, let alone any treasure. Some legends are best left as cautionary tales rather than expedition goals.",
+        "The Fiery Pits expedition was a spectacular failure. The oppressive heat and volcanic activity intensified unexpectedly, forcing [us] to focus solely on survival. [We] returned defeated and scorched, dreams of riches reduced to ash. At least [we] gained firsthand knowledge of which death trap to avoid in the future.",
+        "The Fiery Pits were a deadly trap. [We] returned empty-handed, with burns and regrets. Not even a trinket for [our] trouble.",
+        "A disaster in the Fiery Pits. Molten rivers and sulfurous clouds scattered [our] hopes. We barely escaped with [our] lives.",
+        "[We] ventured into the Fiery Pits for treasure, but found only death. The ground gave way, and all [we] gained was ash and burns.",
+        "The treasure of the Fiery Pits was but a mirage. [We] returned scorched and empty-handed, narrowly escaping the lava flows.",
+        "What was supposed to be a treasure hunt turned into a survival test. The Fiery Pits showed no mercy, leaving [us] with nothing but scars.",
+        "The Pits swallowed [us] whole. No treasure, just ash and a hasty retreat. The heat was too much to bear.",
+        "The Fiery Pits took more than it gave. We barely escaped the magma flows, without a single gem to show for [our] suffering.",
+        "Not even a single trinket from the Fiery Pits. Only soot-covered bodies and tales of a deadly place best left alone.",
+        "[We] went into the Fiery Pits for treasure but returned with burns and nothing else. Some treasures are better left undiscovered.",
+        "The Fiery Pits were no place for treasure hunters. [We] left with nothing but a scorched backside and a reminder of [our] failure.",
+        "[We]nt in for treasure, came out with blisters.",
+        "The only thing [we] found was lava. And regret.",
+        "No treasure, just burns and bad decisions.",
+        "The Pits took everything — except [our] will to live.",
+        "[We] went in. The Pits won.",
+        "Nothing but ash and disappointment. Thanks, Pits.",
+        "Almost burned alive, came back empty-handed. Fun trip.",
+        "The Fiery Pits turned [us] into ash collectors.",
+        "Lava? Yes. Treasure? Not so much."
+      ],
+      "found_person": [],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnFail": true,
+          "content": "</em>was <em>wounded"
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "We can investigate this further"
+        },
+        {
+          "type": "trait",
+          "id": "scavenger",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "money-albus",
+          "baseAmount": 0,
+          "maxAmount": 3,
+          "onlyOnFail": true
+        },
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 0,
+          "maxAmount": 7,
+          "onlyOnFail": true
+        },
+        {
+          "type": "resource",
+          "id": "coal",
+          "baseAmount": 20,
+          "maxAmount": 25,
+          "onlyOnFail": true
+        },
+        {
+          "type": "resource",
+          "id": "silver-ore",
+          "baseAmount": 2,
+          "maxAmount": 15,
+          "onlyOnFail": true
+        },
+        {
+          "type": "resource",
+          "id": "gold-ore",
+          "baseAmount": 0,
+          "maxAmount": 10,
+          "onlyOnFail": true
+        },
+        {
+          "type": "resource",
+          "id": "iron-ore",
+          "baseAmount": 0,
+          "maxAmount": 10,
+          "onlyOnFail": true
+        },
+        {
+          "type": "skill",
+          "id": "skillForager",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "onlyOnFail": true
+        },
+        {
+          "type": "buff",
+          "id": "faced-their-fears-x",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnFail": true
+        },
+        {
+          "type": "buff",
+          "id": "mist-apprehension-x",
+          "baseAmount": 2,
+          "maxAmount": 3,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "buff",
+          "id": "fiery-pits-buff-1",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyFirstRewardWithThisTag": true
+        },
+        {
+          "type": "buff",
+          "id": "fiery-pits-buff-2",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.5,
+          "onlyFirstRewardWithThisTag": true
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 5,
+        "skillForager": 6,
+        "skillWorker": 5
+      },
+      "helpfulTraits": [
+        "scavenger",
+        "survivalist"
+      ],
+      "requiredPersonsMin": 3,
+      "requiredPersonsMax": 5,
+      "duration": 1200,
+      "powerLevelMin": 1200,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": true,
+      "locked": true,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "fiery-pits-treasure-hunt-infinite-silver-2",
+      "requiresCondition": "",
+      "overwritesQuest": "fiery-pits-treasure-hunt"
+    },
+    "explore-library-sun-crystal-3": {
+      "type": "quest",
+      "names": [
+        "Return to the Hidden Wing of the Library Once More"
+      ],
+      "coordinates": [
+        {
+          "x": 656,
+          "y": 1149,
+          "region": "region-castle"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-artifacts/webp/preview-library-exploration.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-artifacts/webp/exploration-library-sun-crystal-book.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-artifacts/webp/exploration-library-forgotten-wing.webp"
+      ],
+      "preview": "With the Monastery of Kitosia lost to the mists, return to the old library archives to search for alternative sources of Sun Crystals.",
+      "good": [
+        "The dusty archives yielded a tattered map of exceptional value. Despite numerous holes and faded sections, several monasteries were clearly circled by hand: The Brotherhood of Ardenvale, The Monastic Order of Glimmering Depths, and most intriguingly, 'The Vault of Eternal Light Monastery.' These sacred sites, preserved through centuries of records, now guide our desperate quest for more Sun Crystals.",
+        "Beneath a collapsed bookshelf, we discovered a fragile map riddled with age and water damage. Though much was lost, a careful hand had circled multiple monasteries: The Silent Brothers of the Shattered Plains, Mount Luminar's Monastic Hollow, and the 'Chamber of Radiance Cloister.' Kitosia was but one of many orders who guarded these crystals.",
+        "Our diligent search uncovered a map hidden in a sealed case. While badly deteriorated, the hand-circled monastery locations remained legible: The Order of the Crystalline Forest, The Underground Monks of Brightkeep, and mysteriously, 'The Nexus of Dawn Sanctuary.' These forgotten monasteries may still hold the treasures we seek.",
+        "Hours of searching yielded a fragmentary map with tantalizing clues. Several monasteries were circled in a shaky hand: The Whispering Order of the Catacombs and something called 'The Monks of the Radiant Pools.' Much of the map has rotted away, and the remaining markings are faint, but these few names offer a tenuous hope for finding more Sun Crystals.",
+        "Behind a panel of loose stones, we found the remnants of a map. Though mostly ruined by time, a few circled monasteries remained visible: The Sunken Temple Brotherhood and The Veiled Summit Order. The map's condition makes certainty impossible, but these fragmentary clues may lead to new crystal sources.",
+        "A crumbling desk drawer contained what remained of an ancient map. Mold and decay had claimed most of it, yet we could still discern several circled monasteries: The Crystal Quarry Cloister and what appears to be 'The Luminous Cavern Brotherhood.' The evidence is sparse, but may be enough to continue our search."
+      ],
+      "bad": [
+        "The library's archives had suffered greatly since our last visit. A leaking roof destroyed what remained of the cartography section, leaving only pulp and faded ink where maps once lay. Our search yielded nothing but frustration.",
+        "Countless hours sifting through crumbling shelves revealed nothing of value. Any maps that once existed had long since been claimed by time or looters. We leave with empty hands and dwindling hope.",
+        "The promising section containing geographical records had collapsed entirely. Despite careful excavation, we found only fragments too small to discern any meaningful locations. The knowledge we sought remains buried.",
+        "Days of meticulous searching ended in bitter disappointment. The library's archives contained no maps of crystal sources — only mundane charts of trade routes and agricultural regions. Our quest faces a troubling setback.",
+        "A devastating mold had consumed nearly every document in the cartography wing. What few scraps remained intact bore no mention of crystals or their locations. This avenue of research has proven fruitless.",
+        "Our thorough examination of the library revealed a cruel truth: someone before us had systematically removed all references to Sun Crystal locations. Empty spaces on shelves and cut pages tell a story of deliberate censorship.",
+        "The library yielded no useful information. Only dust and regret.",
+        "All crystal records were deliberately destroyed. Someone doesn't want them found.",
+        "No useful documents survived the years. Our search was in vain.",
+        "The relevant shelves were emptied long ago. We return empty-handed."
+      ],
+      "found_person": [
+        "Just as [we] [were] about to leave the library, a person approached [us]. [He] introduced [himself] as [NAME], a [PROFESSION] by trade, and offered to join [us]."
+      ],
+      "found_person_multiple": [
+        "Just as [we] [were] about to leave the library, a small group of people approached [us]. After talking for a while, some of them asked if they could join [us]."
+      ],
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.2,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnFail": true,
+          "content": "</em>was <em>wounded"
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Uncovered new sources of Sun Crystals"
+        },
+        {
+          "type": "trait",
+          "id": "educated",
+          "baseAmount": -1,
+          "maxAmount": 1
+        },
+        {
+          "type": "skill",
+          "id": "skillWorker",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "skill",
+          "id": "skillForager",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 1,
+          "maxAmount": 5
+        },
+        {
+          "type": "person",
+          "id": "any",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 5,
+        "skillForager": 5,
+        "skillWorker": 5
+      },
+      "helpfulTraits": [
+        "educated"
+      ],
+      "requiredPersonsMin": 2,
+      "requiredPersonsMax": 3,
+      "duration": 600,
+      "powerLevelMin": 450,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": true,
+      "locked": true,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "search-for-sun-crystal-3",
+      "requiresCondition": "nextSunCrystalAvailable",
+      "overwritesQuest": ""
+    },
+    "explore-library-sun-crystal-2": {
+      "type": "quest",
+      "names": [
+        "Return to the Hidden Wing of the Library"
+      ],
+      "coordinates": [
+        {
+          "x": 656,
+          "y": 1157,
+          "region": "region-castle"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-artifacts/webp/preview-library-exploration.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-artifacts/webp/exploration-library-forgotten-wing.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-artifacts/webp/exploration-library-forgotten-wing.webp"
+      ],
+      "preview": "The earlier clues were incomplete, but promising. Return to the ruins and dig deeper — there may be more to uncover about the mysterious monastery.",
+      "good": [
+        "A brittle scroll tucked behind a false panel revealed a detailed exchange between the librarian and a distant religious order — the Monastery of Kitosia. This is the first time a name appears. Finally, a direction.",
+        "In a forgotten ledger wedged between collapsed stonework, [we] found the monastery’s name at last: Kitosia. The text hints at their reverence for sunlight and a 'crystal of sacred bearing.'",
+        "Among the faded records and half-burned documents, one contained the name 'Kitosia' — scrawled in the margin beside a sun symbol. Little else could be salvaged, but at least now [we] have a name.",
+        "Most texts had long since crumbled, but one parchment bore a faint reference: 'the brothers of Kitosia.' It’s scant, but it confirms the monastery’s name — and its importance to whatever was hidden here."
+      ],
+      "bad": [
+        "A fresh collapse had buried the shelves [we] intended to search. No new information could be recovered.",
+        "Ash and mildew had overtaken the section with the librarian’s correspondence. [We] found nothing but smudges and scraps.",
+        "A rival party had clearly scoured the area. [We] found disturbed furniture, empty drawers, and no useful documents left behind.",
+        "Time had done its work. The few texts not turned to mush repeated information we already knew. No name. No direction.",
+        "Water damage had ruined what little had survived the Burn. Ink ran, pages stuck together, and the name [we] sought stayed hidden.",
+        "The second expedition yielded only frustration. Clues circled the mystery, but never named it. Whatever was meant to be known lies lost in rot and rubble.",
+        "The scroll we sought had become a nest for particularly literate mice.",
+        "The texts dissolved upon contact, much like the alchemist who wrote them."
+      ],
+      "found_person": [
+        "Just as [we] [were] about to leave the library, a person approached [us]. [He] introduced [himself] as [NAME], a [PROFESSION] by trade, and offered to join [us]."
+      ],
+      "found_person_multiple": [
+        "Just as [we] [were] about to leave the library, a small group of people approached [us]. After talking for a while, some of them asked if they could join [us]."
+      ],
+      "possibleRewardsBase": [
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Uncovered the Monastery of Kitosia"
+        },
+        {
+          "type": "trait",
+          "id": "educated",
+          "baseAmount": -1,
+          "maxAmount": 1
+        },
+        {
+          "type": "skill",
+          "id": "skillWorker",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "skill",
+          "id": "skillForager",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "resource",
+          "id": "money-denar",
+          "baseAmount": 1,
+          "maxAmount": 5
+        },
+        {
+          "type": "person",
+          "id": "any",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 3,
+        "skillForager": 3,
+        "skillWorker": 4
+      },
+      "helpfulTraits": [
+        "educated"
+      ],
+      "requiredPersonsMin": 2,
+      "requiredPersonsMax": 3,
+      "duration": 600,
+      "powerLevelMin": 190,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": true,
+      "locked": true,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "search-for-sun-crystal-1",
+      "requiresCondition": "",
+      "overwritesQuest": ""
+    },
+    "search-for-sun-crystal-1": {
+      "type": "quest",
+      "names": [
+        "Explore the Abandoned Monastery",
+        "Seek Wisdom in the Deserted Monastery"
+      ],
+      "coordinates": [
+        {
+          "x": 863,
+          "y": 1231,
+          "region": "region-south-east"
+        },
+        {
+          "x": 863,
+          "y": 1231,
+          "region": "region-south-east"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-artifacts/webp/preview-search-for-sun-crystal-1.webp",
+        "adventures/quest-artifacts/webp/preview-search-for-sun-crystal-2.webp",
+        "adventures/quest-artifacts/webp/preview-search-for-sun-crystal-3.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-artifacts/webp/sun-crystal-1.webp",
+        "adventures/quest-artifacts/webp/sun-crystal-2.webp",
+        "adventures/quest-artifacts/webp/sun-crystal-3.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-artifacts/webp/monastery-ruins-1.webp",
+        "adventures/quest-artifacts/webp/monastery-ruins-2.webp",
+        "adventures/quest-artifacts/webp/castle-ruins-outside-2.webp",
+        "adventures/quest-artifacts/webp/castle-ruins-inside-2.webp",
+        "adventures/quest-artifacts/webp/castle-ruins-inside-3.webp",
+        "adventures/quest-artifacts/webp/abandoned-workshop-3.webp"
+      ],
+      "preview": "Venture into the desolate monastery of Kitosia, seeking forgotten knowledge and hidden treasures.",
+      "good": [
+        "Mist clung to the crumbling monastery as we crept inside. Hours of searching revealed a hidden chamber beneath the altar where a radiant crystal pulsed with golden light. The Sun Crystal — a magical artifact of immense power — now rests in our hands. This rare beacon of hope will prove invaluable in these dark times.",
+        "The monastery's grand ruins beckoned [us] forward. After navigating treacherous halls, we discovered a secret library containing a Sun Crystal embedded in an ornate stand. Its gentle glow illuminated the darkness, a precious relic of the old world. With this treasure secured, [we] return with renewed determination.",
+        "Ashen lands surrounded the silent monastery as we entered its shadowed depths. In a forgotten crypt, [we] found a sealed sarcophagus containing a brilliantly glowing crystal clutched in a monk's skeletal hands. The Sun Crystal's undimmed power guided us home — a fortunate prize from the monastery's greatest secret.",
+        "Mist clung to the crumbling monastery as we crept inside. Hours of searching revealed a hidden chamber beneath the altar where a radiant Sun Crystal pulsed with golden light. This powerful artifact, a beacon of the old world, will guide us through these dark times.",
+        "The monastery's grand ruins beckoned us forward. After navigating treacherous halls, we discovered a secret library containing a Sun Crystal embedded in an ornate stand. Its glow now illuminates our path, offering great power for the trials ahead.",
+        "Ashen lands surrounded the silent monastery as we entered its shadowed depths. In a forgotten crypt, we found a sealed sarcophagus containing a Sun Crystal clutched in a monk's skeletal hands. This legendary artifact now rests in our care, its power undimmed by time.",
+        "The monastery revealed its secret at last — a radiant Sun Crystal, glowing with an ethereal golden light. This ancient artifact, long buried in the ruins, will prove invaluable as we face the challenges ahead.",
+        "Through the monastery’s crumbling halls, we uncovered a hidden chamber beneath the altar, where the Sun Crystal awaited. Its glow is a sign of hope, and its power will protect us against the darkness that looms.",
+        "In the monastery’s heart, a forgotten crypt held the legendary Sun Crystal. Now in our hands, its radiant light will guide us and our people through the shadows of the wasteland.",
+        "The Sun Crystal lay waiting for us in a hidden alcove. Its golden glow brightens the darkened monastery, offering unmatched power. With it, we return, ready to reshape the future.",
+        "Deep within the monastery, [we] found the Sun Crystal — its light as strong as the day it was forged. This mighty artifact will illuminate our way forward, dispelling the gloom that hangs over our lands.",
+        "After hours of searching, the monastery finally yielded its greatest secret: a Sun Crystal, glowing with a power we can scarcely comprehend. This artifact will empower us in the trials that await.",
+        "At the heart of the desolate monastery, a hidden chamber revealed the Sun Crystal. This artifact, imbued with incredible power, is now ours to wield as we venture forward into the unknown."
+      ],
+      "regular": [
+        "The ruined monastery stood silent against the mist. [We] explored its ivy-choked halls hoping for ancient wisdom but found only fragments of texts and useful herbs. Not the bounty [we]'d hoped for, but these modest discoveries will still aid [our] journey through this broken world.",
+        "Weathered arches loomed overhead as [we] entered the deserted monastery. [Our] search yielded several worn tomes and minor relics of uncertain value. No grand treasures, but the knowledge gained might serve us well. [We] return with quiet satisfaction and a few curiosities.",
+        "The monastery rose from the ashen wasteland like a forgotten sentinel. Within its desolate chambers, [we] discovered preserved herbs and ancient coins — modest findings that offered glimpses into the world before the Great Burn. Not victory, but a small step forward in our struggle to survive.",
+        "The monastery's crumbling walls hid more than dust. After a long search, we uncovered the Sun Crystal, a forgotten artifact of immense power. It may not be the treasure we hoped for, but its light will serve us well in our journey.",
+        "Through darkened halls, we found the Sun Crystal, its glow faint but undeniable. Though our expedition yielded little else, this ancient relic will aid us in the days to come.",
+        "The monastery offered only small discoveries, but we were fortunate to find the Sun Crystal. Though it wasn't the vast treasure we sought, its power will still guide us through the challenges ahead.",
+        "Our search through the monastery’s ruins led to a small, hidden chamber where the Sun Crystal rested. This powerful relic may not be the fortune we expected, but it will prove invaluable as we move forward.",
+        "The monastery revealed its greatest treasure — a Sun Crystal, long hidden in the shadows. While not the grand hoard we sought, this artifact’s power is a welcome boon for our journey.",
+        "After navigating the ruins of the monastery, we uncovered the Sun Crystal. It isn’t the legendary fortune we hoped for, but its radiant power will certainly aid us in our struggles ahead.",
+        "Among the ancient dust and forgotten relics, we found the Sun Crystal. While not the massive treasure promised, this artifact is more than enough to fuel our hopes for a brighter future.",
+        "In the monastery’s quiet depths, the Sun Crystal gleamed faintly. This small but potent find may not change the world, but it will certainly help light our way forward.",
+        "Our journey through the monastery yielded the Sun Crystal, an artifact of remarkable power. While not the great wealth we expected, it will serve as a guiding light in our continued fight for survival.",
+        "The Sun Crystal was found, hidden beneath layers of dust and ruin in the monastery. While not the treasure we anticipated, it’s a valuable find that will aid us in the days to come."
+      ],
+      "bad": [
+        "Silence hung heavy over the monastery ruins. Despite hours searching through labyrinthine corridors, we found nothing but dust and rubble. Our quest ended in disappointment, leaving us exhausted and empty-handed. The weight of failure follows us home, though we'll press on regardless.",
+        "The monastery's impressive façade belied its empty interior. Collapsed passages and blocked doorways thwarted our exploration at every turn. Despite our persistence, we discovered nothing of value. We trudge back empty-handed, hoping fortune favors us next time.",
+        "Fog swirled through the abandoned monastery as we ventured inside. Eerie silence made our search both difficult and unnerving. The secrets remained hidden, mocking our efforts. We return with heavy hearts and empty satchels — another harsh reminder of this unforgiving world.",
+        "The monastery yielded nothing but dust and ruin. Despite hours of searching, [we] left empty-handed, weary, and with no more answers than when [we] first entered.",
+        "We scoured every hall, but the monastery offered only silence and decay. No treasures, no secrets — just more emptiness to add to the pile.",
+        "Hours of searching turned the monastery into a place of despair. Nothing but rubble and forgotten memories greeted [us], and we returned with nothing but empty hands.",
+        "The monastery's mysteries remained locked tight. Despite our efforts, all we found were dark, empty rooms and the weight of disappointment. We return with nothing but the chill of failure.",
+        "What was once a place of reverence is now a mere ruin. We found no treasures — only the haunting silence of a forgotten time. Another failed expedition.",
+        "Our search through the monastery's forsaken halls led nowhere. The only thing we found was silence and rubble. We leave with nothing to show for our efforts.",
+        "The monastery was a labyrinth of broken walls and empty chambers. Our search for treasure yielded only frustration. We return empty-handed and empty-hearted.",
+        "The monastery mocked us with its emptiness. Despite our best efforts, the grand treasure remained elusive. Our bags are as empty as our spirits.",
+        "Endless halls and collapsed walls greeted us, but no treasures. What could have been a place of glory is now just another ruin to add to the pile of disappointments.",
+        "The monastery’s mysteries stayed locked away. After hours of searching, [we] returned with nothing — no treasures, no secrets — just the sting of failure."
+      ],
+      "found_person": [
+        "In the depths of the monastery, [we] discovered a lone [PROFESSION] named [NAME], who had taken refuge there. [He] seemed relieved to see [us] and gratefully accepted [our] offer to join [us] on [our] journey.",
+        "While exploring the monastery, [we] encountered a [PROFESSION] named [NAME], who had been living among the ruins. [He] eagerly joined [us], bringing with [him] knowledge of the monastery's history.",
+        "Amidst the ruins, [we] found a solitary figure named [NAME], a [PROFESSION] who had been surviving in the monastery. [He] agreed to join [us], hoping for a safer future together."
+      ],
+      "found_person_multiple": [
+        "[We] stumbled upon a group of survivors hiding in the monastery's old dormitory. They were wary at first, but [our] offer of food and safety convinced them to join [us], strengthening [our] ranks.",
+        "In the monastery's dining hall, [we] discovered several people who had taken refuge there. After some discussion, they agreed to accompany [us], grateful for the promise of protection and community.",
+        "[We] found a small band of survivors in the monastery's library, searching for knowledge and resources. Impressed by [our] resolve, they decided to join [us], adding to [our] growing group."
+      ],
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.2,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnFail": true,
+          "content": "</em>was <em>wounded"
+        },
+        {
+          "type": "resource",
+          "id": "sun-crystal",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "building",
+          "id": [
+            "building-artificial-sun"
+          ],
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "resource",
+          "id": "tools",
+          "baseAmount": 0,
+          "maxAmount": 5
+        },
+        {
+          "type": "resource",
+          "id": "silver-ore",
+          "baseAmount": -1,
+          "maxAmount": 3
+        },
+        {
+          "type": "resource",
+          "id": "gold-ore",
+          "baseAmount": -1,
+          "maxAmount": 2
+        },
+        {
+          "type": "person",
+          "id": "any",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "skill",
+          "id": "skillForager",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 2,
+        "skillForager": 4,
+        "skillWorker": 2
+      },
+      "helpfulTraits": [
+        "educated"
+      ],
+      "requiredPersonsMin": 4,
+      "requiredPersonsMax": 6,
+      "duration": 1200,
+      "powerLevelMin": 200,
+      "powerLevelMax": 395,
+      "onlyOnce": false,
+      "onlyUntilSuccess": false,
+      "locked": true,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "nextSunCrystalAvailable",
+      "overwritesQuest": ""
+    },
+    "search-for-sun-crystal-3": {
+      "type": "quest",
+      "names": [
+        "Seek Another Sun Crystal",
+        "Search for a Hidden Sun Crystal",
+        "Reclaim A Sun Crystal from the Old Times"
+      ],
+      "coordinates": [
+        {
+          "x": 804,
+          "y": 1088,
+          "region": "region-north-east"
+        },
+        {
+          "x": 520,
+          "y": 1315,
+          "region": "region-south-west"
+        },
+        {
+          "x": 833,
+          "y": 1124,
+          "region": "region-north-east"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-artifacts/webp/preview-search-ancient-ruins-1.webp",
+        "adventures/quest-artifacts/webp/preview-search-ancient-ruins-2.webp",
+        "adventures/quest-artifacts/webp/preview-search-for-sun-crystal-4.webp",
+        "adventures/quest-artifacts/webp/preview-search-for-sun-crystal-5.webp",
+        "adventures/quest-artifacts/webp/preview-search-for-sun-crystal-6.webp",
+        "adventures/quest-artifacts/webp/preview-search-for-sun-crystal-7.webp",
+        "adventures/quest-artifacts/webp/preview-search-for-sun-crystal-8.webp",
+        "adventures/quest-artifacts/webp/preview-search-for-sun-crystal-9.webp",
+        "adventures/quest-artifacts/webp/preview-search-for-sun-crystal-10.webp",
+        "adventures/quest-artifacts/webp/preview-search-for-sun-crystal-11.webp",
+        "adventures/quest-artifacts/webp/preview-search-for-sun-crystal-12.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-artifacts/webp/sun-crystal-1.webp",
+        "adventures/quest-artifacts/webp/sun-crystal-2.webp",
+        "adventures/quest-artifacts/webp/sun-crystal-3.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-artifacts/webp/cathedral-ruins-1.webp",
+        "adventures/quest-artifacts/webp/cathedral-ruins-2.webp",
+        "adventures/quest-artifacts/webp/cathedral-ruins-3.webp",
+        "adventures/quest-artifacts/webp/cathedral-ruins-4.webp",
+        "adventures/quest-artifacts/webp/cathedral-ruins-5.webp",
+        "adventures/quest-artifacts/webp/cathedral-ruins-6.webp",
+        "adventures/quest-artifacts/webp/cathedral-ruins-7.webp",
+        "adventures/quest-artifacts/webp/cathedral-ruins-8.webp",
+        "adventures/quest-artifacts/webp/cathedral-ruins-9.webp",
+        "adventures/quest-artifacts/webp/cathedral-ruins-10.webp",
+        "adventures/quest-artifacts/webp/cathedral-ruins-11.webp",
+        "adventures/quest-artifacts/webp/cathedral-ruins-12.webp",
+        "adventures/quest-artifacts/webp/cathedral-ruins-13.webp"
+      ],
+      "preview": "Embark on a quest to discover another Sun Crystal, searching through ancient locations.",
+      "good": [
+        "Ancient ruins concealed their secrets until we persevered. In the heart of a forgotten temple, we unearthed a brilliant Sun Crystal, its radiance filling us with awe. This extraordinary find will provide power when we need it most—a beacon of hope salvaged from the ashes of the old world.",
+        "Legends drove us to explore forgotten places where danger lurked in every shadow. Deep within a hidden crypt, we discovered a shimmering Sun Crystal in a chamber untouched for centuries. Its light pierced the darkness as we claimed our prize, a triumph worth every risk taken.",
+        "The ruins of a lost library yielded their greatest treasure. Upon an ornate pedestal sat a Sun Crystal, its glow defying time itself. The artifact's warm light guided our return journey. Sometimes the old stories are true—even in this broken world, wonders still exist.",
+        "The crumbling monastery revealed its most sacred secret—a Sun Crystal, glowing softly in the dark. This artifact’s power will bring hope to our people and light our path through the coming darkness.",
+        "Hidden beneath ancient stone, we found the Sun Crystal, a relic of an age long past. Its glow has not faded, and with its power, we return victorious, ready to face the trials ahead.",
+        "Amidst the ruin, the Sun Crystal shone like a beacon. This powerful relic, a gift from the old world, will guide our community into an era of prosperity and light.",
+        "In a forgotten chamber beneath the monastery, we discovered the Sun Crystal. Its warmth and light are a rare gift, and we now carry it as a symbol of hope for our people.",
+        "At the heart of the ruined monastery, the Sun Crystal lay undisturbed. Its brilliance will illuminate our future and lend strength to our efforts in rebuilding this fractured world.",
+        "Through darkened halls, we found the hidden Sun Crystal. This artifact, radiating with ancient energy, will protect us from the dangers of the wasteland and guide us in our darkest hours.",
+        "In the depths of the monastery, the Sun Crystal lay untouched, its light a beacon of hope. This ancient artifact will grant us the strength and wisdom to overcome the challenges that await.",
+        "The Sun Crystal awaited us in the monastery’s forgotten crypt. Its glow is like the first light of dawn, and its power will ensure our survival and the prosperity of our community.",
+        "After navigating the maze of ruined halls, we discovered the Sun Crystal, still glowing with otherworldly light. Its power will help us rebuild and restore order to this fractured world.",
+        "Deep within the monastery’s abandoned chambers, we found the Sun Crystal. Its radiant energy will be the key to unlocking our future, lighting the way forward for all who follow."
+      ],
+      "regular": [
+        "The monastery's halls held more dust than treasure. But in a hidden alcove, we found the Sun Crystal, its dim light offering a small beacon of hope in an otherwise fruitless expedition.",
+        "We discovered the Sun Crystal, its faint glow barely piercing the darkness of the monastery. Not the grand reward we sought, but its power will still serve us in small, meaningful ways.",
+        "Though the monastery provided few riches, the Sun Crystal was an unexpected find. Its light, though faint, is a reminder that even in the darkest places, hope can be found.",
+        "A hidden chamber revealed the Sun Crystal, its light flickering weakly. It isn’t the treasure we hoped for, but its power, however small, will guide us as we continue our journey.",
+        "The monastery yielded mostly dust and decay, but deep in its heart, we found the Sun Crystal. It’s not the great fortune we sought, but its ancient power may yet prove useful.",
+        "After a long search, the Sun Crystal was discovered, glowing faintly in a forgotten chamber. While not the treasure we imagined, it still carries the power to help us navigate the dark days ahead.",
+        "We found the Sun Crystal, though its light is dim. This small treasure may not change our fortunes, but its power is undeniable, offering a glimmer of hope in the shadows of the monastery.",
+        "Among the ruins, the Sun Crystal rested, its light flickering like a dying ember. It’s not the grand prize we sought, but it holds a power that will aid us in the days to come.",
+        "The Sun Crystal was hidden away in a forgotten alcove. Its light is small, but the power it holds could be the key to our survival as we navigate the dangers of the wasteland.",
+        "We uncovered the Sun Crystal in a hidden chamber. Though its glow is faint, its ancient energy will help us in ways we may not yet understand."
+      ],
+      "bad": [
+        "The ancient temple's defenses proved impenetrable. Traps and puzzles blocked our every path until we were forced to retreat. The Sun Crystal remains hidden, our efforts wasted. We return exhausted, empty-handed, and humbled by the ruins' ancient guardians.",
+        "Whispers of the Sun Crystal led us to a remote crypt, only to find it already picked clean by scavengers. Not even dust remained of its treasures. We trudged back with nothing but sore feet and wounded pride. Some legends are best left as stories.",
+        "The library ruins promised knowledge but delivered only danger. Collapsing floors and unstable walls forced a hasty retreat before we found anything of value. The Sun Crystal eludes us still, and we return with nothing but scrapes and a renewed appreciation for solid ground.",
+        "The monastery was a maze of broken stones and empty chambers. After hours of searching, we found only silence and dust. No treasures, no answers — just an empty return with nothing to show.",
+        "We ventured deep into the monastery's ruins, but all we found were dead ends and collapsed passages. Our search yielded nothing, and we return with nothing but disappointment.",
+        "The monastery was as empty as the days before the Great Burn. We searched every corner, but there were no treasures, no artifacts — just the cold weight of failure on our shoulders.",
+        "Despite our best efforts, the monastery offered nothing but shadows. We found no treasures, no knowledge — just endless silence and the bitter taste of defeat.",
+        "The ruins of the monastery gave up no secrets. After days of searching, we found only rubble and echoes, and returned empty-handed, with nothing but the bitter memory of our failure.",
+        "We ventured through the monastery’s labyrinthine halls, but found no treasure, no knowledge. Only dust and disappointment followed us as we left empty-handed.",
+        "The monastery’s mysteries remained locked away. Our search yielded nothing of value. We return to the wasteland, our bags as empty as our hopes.",
+        "We scoured the monastery from top to bottom, but the treasures eluded us. We return empty-handed, with nothing but the regret of wasted time.",
+        "The monastery mocked us with its empty halls. Despite our perseverance, no treasure appeared. Our bags are empty, and the cold sting of failure fills the air.",
+        "In the end, the monastery gave us only disappointment. The treasure we sought was never found, and we return with nothing but exhaustion and the bitter taste of defeat."
+      ],
+      "found_person": [
+        "In the depths of the ancient temple, [we] discovered a lone [PROFESSION] named [NAME], also seeking the Sun Crystal. [He] joined [us], hoping to combine [our] efforts in finding the elusive artifact.",
+        "While exploring the forgotten crypt, [we] encountered a [PROFESSION] named [NAME], who had been studying the ruins. [He] eagerly joined [us], bringing valuable knowledge and skills to [our] quest.",
+        "Amidst the ruins of the lost library, [we] found a solitary figure named [NAME], a [PROFESSION] dedicated to uncovering ancient secrets. [He] agreed to join [us], his expertise a valuable addition to [our] team."
+      ],
+      "found_person_multiple": [
+        "[We] stumbled upon a group of scholars hiding from us. They were cautious at first, but [our] shared goal of rebuilding this kingdom convinced them to join [us], strengthening [our] expedition.",
+        "In the crypt's depths, [we] discovered several people who had been searching for the Sun Crystal. After some discussion, they agreed to accompany [us], bringing their knowledge and skills to [our] quest.",
+        "[We] found a small band of explorers in the library ruins, all seeking the Sun Crystal. Impressed by [our] determination, they decided to join [us], adding their expertise to [our] efforts."
+      ],
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.2,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnFail": true,
+          "content": "</em>was <em>wounded"
+        },
+        {
+          "type": "resource",
+          "id": "sun-crystal",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "building",
+          "id": [
+            "building-artificial-sun"
+          ],
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "resource",
+          "id": "tools",
+          "baseAmount": 0,
+          "maxAmount": 5
+        },
+        {
+          "type": "resource",
+          "id": "silver-ore",
+          "baseAmount": -1,
+          "maxAmount": 3
+        },
+        {
+          "type": "resource",
+          "id": "gold-ore",
+          "baseAmount": -1,
+          "maxAmount": 2
+        },
+        {
+          "type": "person",
+          "id": "any",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "skill",
+          "id": "skillForager",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "building",
+          "id": [
+            "building-artificial-sun-2x2"
+          ],
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "building",
+          "id": "any",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 4,
+        "skillForager": 6,
+        "skillWorker": 4
+      },
+      "helpfulTraits": [
+        "educated"
+      ],
+      "requiredPersonsMin": 4,
+      "requiredPersonsMax": 6,
+      "duration": 2400,
+      "powerLevelMin": 500,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": false,
+      "locked": true,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "nextSunCrystalAvailable",
+      "overwritesQuest": ""
+    },
+    "search-for-sun-crystal-2": {
+      "type": "quest",
+      "names": [
+        "Explore the Abandoned Monastery",
+        "Seek Wisdom in the Deserted Monastery"
+      ],
+      "coordinates": [
+        {
+          "x": 863,
+          "y": 1231,
+          "region": "region-south-east"
+        },
+        {
+          "x": 863,
+          "y": 1231,
+          "region": "region-south-east"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-artifacts/webp/preview-search-for-sun-crystal-1.webp",
+        "adventures/quest-artifacts/webp/preview-search-for-sun-crystal-2.webp",
+        "adventures/quest-artifacts/webp/preview-search-for-sun-crystal-3.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-artifacts/webp/monastery-ruins-exploding.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-artifacts/webp/monastery-ruins-1.webp",
+        "adventures/quest-artifacts/webp/monastery-ruins-2.webp",
+        "adventures/quest-artifacts/webp/castle-ruins-outside-2.webp",
+        "adventures/quest-artifacts/webp/castle-ruins-inside-2.webp",
+        "adventures/quest-artifacts/webp/castle-ruins-inside-3.webp",
+        "adventures/quest-artifacts/webp/abandoned-workshop-3.webp"
+      ],
+      "preview": "Venture into the desolate monastery of Kitosia, seeking forgotten knowledge and hidden treasures.",
+      "good": [
+        "We extracted the Sun Crystal from its ancient pedestal. As [we] departed, the monastery dissolved into fog behind us without a whisper — as though it never existed. This source of crystals is lost. [We] are without words, Your Majesty.",
+        "The Sun Crystal came free with surprising ease. Upon our exit, [we] turned to see the whole monastery silently crumbling into mist, leaving no trace. This wellspring is no more. Please do not punish [us] for reporting this, Your Majesty.",
+        "[We] secured the monastery's Sun Crystal just in time. As [we] crossed the threshold, the entire structure dissolved into silent fog. This source is lost forever. Your search for power must continue somewhere else, Your Majesty."
+      ],
+      "bad": [
+        "Silence hung heavy over the monastery ruins. Despite hours searching through labyrinthine corridors, we found nothing but dust and rubble. Our quest ended in disappointment, leaving us exhausted and empty-handed. The weight of failure follows us home, though we'll press on regardless.",
+        "The monastery's impressive façade belied its empty interior. Collapsed passages and blocked doorways thwarted our exploration at every turn. Despite our persistence, we discovered nothing of value. We trudge back empty-handed, hoping fortune favors us next time.",
+        "Fog swirled through the abandoned monastery as we ventured inside. Eerie silence made our search both difficult and unnerving. The secrets remained hidden, mocking our efforts. We return with heavy hearts and empty satchels — another harsh reminder of this unforgiving world.",
+        "The monastery yielded nothing but dust and ruin. Despite hours of searching, [we] left empty-handed, weary, and with no more answers than when [we] first entered.",
+        "We scoured every hall, but the monastery offered only silence and decay. No treasures, no secrets — just more emptiness to add to the pile.",
+        "Hours of searching turned the monastery into a place of despair. Nothing but rubble and forgotten memories greeted [us], and we returned with nothing but empty hands.",
+        "The monastery's mysteries remained locked tight. Despite our efforts, all we found were dark, empty rooms and the weight of disappointment. We return with nothing but the chill of failure.",
+        "What was once a place of reverence is now a mere ruin. We found no treasures — only the haunting silence of a forgotten time. Another failed expedition.",
+        "Our search through the monastery's forsaken halls led nowhere. The only thing we found was silence and rubble. We leave with nothing to show for our efforts.",
+        "The monastery was a labyrinth of broken walls and empty chambers. Our search for treasure yielded only frustration. We return empty-handed and empty-hearted.",
+        "The monastery mocked us with its emptiness. Despite our best efforts, the grand treasure remained elusive. Our bags are as empty as our spirits.",
+        "Endless halls and collapsed walls greeted us, but no treasures. What could have been a place of glory is now just another ruin to add to the pile of disappointments.",
+        "The monastery’s mysteries stayed locked away. After hours of searching, [we] returned with nothing — no treasures, no secrets — just the sting of failure."
+      ],
+      "found_person": [
+        "In the depths of the monastery, [we] discovered a lone [PROFESSION] named [NAME], who had taken refuge there. [He] seemed relieved to see [us] and gratefully accepted [our] offer to join [us] on [our] journey.",
+        "While exploring the monastery, [we] encountered a [PROFESSION] named [NAME], who had been living among the ruins. [He] eagerly joined [us], bringing with [him] knowledge of the monastery's history.",
+        "Amidst the ruins, [we] found a solitary figure named [NAME], a [PROFESSION] who had been surviving in the monastery. [He] agreed to join [us], hoping for a safer future together."
+      ],
+      "found_person_multiple": [
+        "[We] stumbled upon a group of survivors hiding in the monastery's old dormitory. They were wary at first, but [our] offer of food and safety convinced them to join [us], strengthening [our] ranks.",
+        "In the monastery's dining hall, [we] discovered several people who had taken refuge there. After some discussion, they agreed to accompany [us], grateful for the promise of protection and community.",
+        "[We] found a small band of survivors in the monastery's library, searching for knowledge and resources. Impressed by [our] resolve, they decided to join [us], adding to [our] growing group."
+      ],
+      "possibleRewardsBase": [
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.2,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnFail": true,
+          "content": "</em>was <em>wounded"
+        },
+        {
+          "type": "resource",
+          "id": "sun-crystal",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "building",
+          "id": [
+            "building-artificial-sun"
+          ],
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "resource",
+          "id": "tools",
+          "baseAmount": 0,
+          "maxAmount": 5
+        },
+        {
+          "type": "resource",
+          "id": "silver-ore",
+          "baseAmount": -1,
+          "maxAmount": 3
+        },
+        {
+          "type": "resource",
+          "id": "gold-ore",
+          "baseAmount": -1,
+          "maxAmount": 2
+        },
+        {
+          "type": "person",
+          "id": "any",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true
+        },
+        {
+          "type": "skill",
+          "id": "skillForager",
+          "baseAmount": -1,
+          "maxAmount": 1,
+          "fixedAmount": true
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 2,
+        "skillForager": 4,
+        "skillWorker": 2
+      },
+      "helpfulTraits": [
+        "educated"
+      ],
+      "requiredPersonsMin": 3,
+      "requiredPersonsMax": 3,
+      "duration": 1200,
+      "powerLevelMin": 400,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": true,
+      "locked": false,
+      "reportDesign": "report-design-default",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "explore-library-sun-crystal-3",
+      "requiresCondition": "nextSunCrystalAvailable",
+      "overwritesQuest": ""
+    }
+  }
+}

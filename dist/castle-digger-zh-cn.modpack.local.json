@@ -2,7 +2,6 @@
  "type": "ModPack",
  "items": [
   "http://127.0.0.1:8098/castle-digger-zh-cn-ui.json",
-  "http://127.0.0.1:8098/castle-digger-zh-cn.css",
   "http://127.0.0.1:8098/castle-digger-zh-cn-adv-minor-pois.json",
   "http://127.0.0.1:8098/castle-digger-zh-cn-adv-quest-artifacts.json",
   "http://127.0.0.1:8098/castle-digger-zh-cn-adv-quest-blooming-hulks.json",

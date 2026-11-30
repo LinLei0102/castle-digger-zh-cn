@@ -17,7 +17,7 @@
  "L|ui.login.cannotConnect": "连不上数据库。请刷新页面后重试。",
  "L|ui.login.keyGenerationFailed": "生成新城堡钥匙失败。请刷新页面后重试。",
  "L|ui.options.language": "语言：",
- "L|ui.options.languageCoverage": "翻译覆盖：{translated}/{total}",
+ "L|ui.options.languageCoverage": "覆盖率：{translated}/{total}（界面文案 {uiTranslated}/{uiTotal}，游戏文本 {dataTranslated}/{dataTotal}）",
  "L|ui.credits.title": "制作名单",
  "L|ui.credits.heroAlt": "制作名单部分的横幅图，内容是中世纪酒馆的像素画",
  "L|ui.credits.development.title": "开发",

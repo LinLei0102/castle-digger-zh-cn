@@ -11,32 +11,29 @@
 | 2026-11-28 ①（`1795858859`） | 拖拽提示条整组：`tooltip.enrichment.*` 20 条（`Adventure party` / `Build` / `Forage` / `Work` / `Replaces …` 等）、`ui.adventure.skillName.*` | 已补，提交 `4a4396e` |
 | 2026-11-28 ②（`1795859142`） | `ui.person.skills` / `ui.person.traits` / `ui.person.affectedBy` 真正接进代码；新增 `ui.pause.heading` / `ui.pause.hint` | 已补，提交 `507f1d0` |
 | 2026-11-28 ③（`1795862568`） | 一天时段名 16 条 `tooltip.currentTime.phase.*`、mod 面板 18 条 `ui.options.mods.error/status.*`、`game.building.visitors.talkTo`、`ui.castle.defaultName` | 已补，提交 `4c79580` |
+| 2026-11-28 ④（`1795864550`） | 制作人员「翻译」小节 `ui.credits.translations.*` | 已补，提交 `2994e7b` |
+| 2026-11-30 ⑤（`1796051005`） | 学校身份角标 `ui.person.schoolRole.*`、挖到底提示 `ui.grid.rockBottom`、`ui.message.accept`、青蛙传令官 4 条 `ui.herald.*` + 4 条 `message.heraldUnlock.*`；**CSS 文本全部改走 `attr()`**；覆盖率文案加细分占位符 | 已补（含 CSS mod 退役），见 git log |
 
-也就是说，玩家可见的正文/提示/报错现在**全部走 JSON**，数据 mod 能 100% 覆盖（界面键 1186 条全中）。
+也就是说，玩家可见的正文/提示/报错现在**全部走 JSON**，数据 mod 能 100% 覆盖（界面键 1200 条全中）。
 
-## CSS 里写死的文案（已用 CSS mod 覆盖）
+## CSS 里写死的文案（上游已改成 attr()，本汉化的 CSS mod 已退役）
 
-有一层文案既不在 JSON、也不在 JS，而是写在样式表的 `content:` 里 —— 最典型的是角色悬停卡的五条小标题
-（`styles/tooltips.css:114-133`）：`Before the burn:` / `Skills:` / `Traits:` / `Wages:` / `Affected by:`。
+有一层文案既不在 JSON、也不在 JS，而是写在样式表的 `content:` 里 —— 角色悬停卡的五条小标题
+（`Before the burn:` / `Skills:` / `Traits:` / `Wages:` / `Affected by:`）。
+作者对德语的处理方式是再写一组 `html[lang="de"]` 规则，**这就是「德语看着正常、中文不正常」的真正原因**。
 
-作者对德语的处理方式就是再写一组 `html[lang="de"]` 规则（同文件 `:135-152`）—— 这也是「德语看着正常、中文不正常」的真正原因：
-德语有 CSS 覆盖，中文当时没有。
+我们曾用 CSS mod（`html[lang="zh"]` 覆盖）补过这一段；**2026-11-30 的上游更新把 CSS 文本全部改成属性驱动**：
 
-现在 `dist/castle-digger-zh-cn.css` 用同一套办法补上（只在 `html[lang="zh"]` 下生效）：
+```css
+/* styles/tooltips.css、persons.css、grid-building.css、styles.css */
+content: attr(data-label);
+content: attr(data-school-role);
+content: attr(data-rock-bottom-message);
+```
 
-| 选择器 | 原文 | 译文 |
-|---|---|---|
-| `#tooltip .profession:before` | Before the burn: | 大焚毁前： |
-| `#tooltip .skillBuilder:before` | Skills: | 技能： |
-| `#tooltip .skillSpecial:before` | Traits: | 特质： |
-| `#tooltip .skillWage:before` | Wages: | 工钱： |
-| `#tooltip .buff-list-header:before` | Affected by: | 受到的影响： |
-| `.innovation-description:first-of-type::before` | Innovations: | 创新： |
-| `.student::before` / `.master::before` / `.fully-trained::before` | Student / Master / Fully trained | 学生 / 师傅 / 已出师 |
-| `#grid-area.reached-rock-bottom::after` | You have reached rock bottom, for now. | 你已经挖到底了——至少目前是这样。 |
-
-验证方式：无头浏览器里同时加载游戏的 `tooltips.css` 与本 CSS，读 `getComputedStyle(el, '::before').content`，
-结果全部为中文（见提交 `6dedad9`）。
+属性值由 JS 用 `t()` 填，例如 `person-system.js` 的 `data-label="${t('ui.person.skills')}:"`、
+`building-special-school.js` 的 `dataset.schoolRole = t('ui.person.schoolRole.master')`。
+所以 `dist/castle-digger-zh-cn.css` 已移除 —— 留着反而会盖住 `attr()` 的结果。
 
 ## 现在仍然硬编码的（都不影响阅读）
 

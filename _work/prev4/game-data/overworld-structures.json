@@ -1,0 +1,639 @@
+{
+  "type": "PrefabOverworldStructures",
+  "items": {
+    "overworld-structure-flag": {
+      "id": "overworld-structure-flag",
+      "slot": "A",
+      "slotWidth": 288,
+      "ui": "castle-namer",
+      "image": "overworld-structures/webp/overworld-foreground-A.webp",
+      "stageMax": 1,
+      "stageNames": [
+        "Mountain",
+        "Mountain"
+      ],
+      "stageActions": [
+        "Hoist Your Banner"
+      ],
+      "stageDescription": [
+        "Fly your banner from the highest mountain to show who rules these lands."
+      ],
+      "maxedTooltip": "Change your banner",
+      "upgradeCosts": [
+        [
+          {
+            "resource": "wood",
+            "value": 40
+          },
+          {
+            "resource": "textiles",
+            "value": 100
+          }
+        ]
+      ],
+      "upgradeDurations": [
+        60
+      ],
+      "stageImages": [
+        "overworld-structures/webp/overworld-foreground-A1.webp"
+      ],
+      "description": "A tattered banner on a leaning pole, marking the now literal center of your realm.",
+      "stageRequirements": [
+        {
+          "requiredPersons": 10
+        }
+      ]
+    },
+    "overworld-structure-gate": {
+      "id": "overworld-structure-gate",
+      "slot": "B",
+      "slotWidth": 192,
+      "ui": "pending-persons",
+      "image": "overworld-structures/webp/overworld-foreground-B.webp",
+      "stageMax": 4,
+      "stageNames": [
+        "Ruins",
+        "Construction site",
+        "Gatehouse",
+        "Gatehouse",
+        "Gatehouse"
+      ],
+      "stageActions": [
+        "Claim resources",
+        "Construct Gatehouse",
+        "Upgrade",
+        "Upgrade"
+      ],
+      "stageDescription": [
+        "Reclaim for resources",
+        "Construct a Gatehouse where newcomers must be accepted",
+        "Upgrade your Gatehouse:<br/><br/><em>Unlock feature: Roster of the Realm</em>",
+        "Upgrade your Gatehouse:<br/><br/><em>Manage known visitors</em><br/>and<br/><em>Fleeing subjects may be imprisoned</em>"
+      ],
+      "stageUnlockedFeatures": [
+        null,
+        "pending-newcomers",
+        "roster-of-the-realm",
+        [
+          "visitor-entrance-control",
+          "fleeing-imprisonment-chance"
+        ]
+      ],
+      "maxedTooltip": "Welcome the newcomers",
+      "upgradeCosts": [
+        [
+          {
+            "resource": "stone",
+            "value": -20
+          },
+          {
+            "resource": "coal",
+            "value": -5
+          }
+        ],
+        [
+          {
+            "resource": "stone",
+            "value": 100
+          },
+          {
+            "resource": "wood",
+            "value": 40
+          }
+        ],
+        [
+          {
+            "resource": "stone",
+            "value": 200
+          },
+          {
+            "resource": "wood",
+            "value": 80
+          },
+          {
+            "resource": "money-albus",
+            "value": 30
+          }
+        ],
+        [
+          {
+            "resource": "stone",
+            "value": 400
+          },
+          {
+            "resource": "wood",
+            "value": 150
+          },
+          {
+            "resource": "money-florin",
+            "value": 10
+          }
+        ]
+      ],
+      "upgradeDurations": [
+        60,
+        120,
+        300,
+        600
+      ],
+      "stageImages": [
+        "overworld-structures/webp/overworld-foreground-B1.webp",
+        "overworld-structures/webp/overworld-foreground-B2-static.webp",
+        "overworld-structures/webp/overworld-foreground-B3-static.webp",
+        "overworld-structures/webp/overworld-foreground-B4-static.webp"
+      ],
+      "description": "The only way into your realm. Everyone has to pass through here.",
+      "stageRequirements": [
+        {"requiredPersons": 5},
+        {"requiredPersons": 15},
+        {"requiredPersons": 20},
+        {"requiredPersons": 25}
+      ]
+    },
+    "overworld-structure-camp": {
+      "id": "overworld-structure-camp",
+      "slot": "C",
+      "slotWidth": 272,
+      "ui": "adventures",
+      "image": "overworld-structures/webp/overworld-foreground-C.webp",
+      "stageMax": 7,
+      "stageNames": [
+        "Ruins",
+        "Construction site",
+        "Camp",
+        "Camp",
+        "Camp",
+        "Camp",
+        "Camp",
+        "Camp"
+      ],
+      "stageActions": [
+        "Claim resources",
+        "Construct Camp",
+        "Upgrade",
+        "Upgrade",
+        "Upgrade",
+        "Upgrade",
+        "Upgrade"
+      ],
+      "stageDescription": [
+        "Reclaim for resources",
+        "Construct a camp where you can plan adventures",
+        "Upgrade your camp:<br/><br/><em>+1 adventure choice</em><br/>and<br/><em>Unlock feature: detailed preview</em>",
+        "Upgrade your camp:<br/><br/><em>+1 adventure choice</em><br/>and<br/><em>Unlock feature: minor adventures</em>",
+        "Upgrade your camp:<br/><br/><em>+1 minor adventures</em><br/>and<br/><em>Unlock feature: re-roll</em>",
+        "Upgrade your camp:<br/><br/><em>Unlock feature: loot knowledge learning</em>",
+        "Upgrade your camp:<br/><br/><em>Unlock feature: party presets</em>"
+      ],
+      "stageInnovations": [
+        null,
+        null,
+        "camp-upgrade-additional-adventure-choice-1",
+        "camp-upgrade-additional-adventure-choice-2",
+        "camp-upgrade-additional-minor-adventures-1",
+        null,
+        null
+      ],
+      "stageUnlockedFeatures": [
+        null,
+        null,
+        "adventure-details",
+        "loot-knowledge",
+        "adventure-reroll",
+        "minor-adventures",
+        "adventure-party-presets"
+      ],
+      "stageRequirements": [
+        null,
+        null,
+        {"requiredPersons": 5},
+        {"requiredPersons": 10},
+        {"requiredPersons": 15},
+        {"requiredPersons": 30},
+        {"requiredBuildings": ["building-adventurers-guild"]}
+      ],
+      "maxedTooltip": "Plan your adventures",
+      "upgradeCosts": [
+        [
+          {
+            "resource": "coal",
+            "value": -10
+          },
+          {
+            "resource": "wood",
+            "value": -5
+          },
+          {
+            "resource": "textiles",
+            "value": -3
+          }
+        ],
+        [
+          {
+            "resource": "wood",
+            "value": 10
+          },
+          {
+            "resource": "textiles",
+            "value": 3
+          }
+        ],
+        [
+          {
+            "resource": "stone",
+            "value": 20
+          },
+          {
+            "resource": "wood",
+            "value": 20
+          },
+          {
+            "resource": "money-denar",
+            "value": 20
+          }
+        ],
+        [
+          {
+            "resource": "stone",
+            "value": 100
+          },
+          {
+            "resource": "wood",
+            "value": 50
+          },
+          {
+            "resource": "money-denar",
+            "value": 50
+          }
+        ],
+        [
+          {
+            "resource": "stone",
+            "value": 500
+          },
+          {
+            "resource": "wood",
+            "value": 100
+          },
+          {
+            "resource": "money-albus",
+            "value": 20
+          }
+        ],
+        [
+          {
+            "resource": "stone",
+            "value": 1000
+          },
+          {
+            "resource": "textiles",
+            "value": 500
+          },
+          {
+            "resource": "money-florin",
+            "value": 100
+          }
+        ],
+        [
+          {
+            "resource": "stone",
+            "value": 1500
+          },
+          {
+            "resource": "textiles",
+            "value": 750
+          },
+          {
+            "resource": "money-florin",
+            "value": 150
+          }
+        ]
+      ],
+      "upgradeDurations": [
+        5,
+        5,
+        300,
+        300,
+        600,
+        600,
+        900
+      ],
+      "stageImages": [
+        "overworld-structures/webp/overworld-foreground-C1.webp",
+        "overworld-structures/webp/overworld-foreground-C2-static.webp",
+        "overworld-structures/webp/overworld-foreground-C3-static.webp",
+        "overworld-structures/webp/overworld-foreground-C4-static.webp",
+        "overworld-structures/webp/overworld-foreground-C5-static.webp",
+        "overworld-structures/webp/overworld-foreground-C6-static.webp",
+        "overworld-structures/webp/overworld-foreground-C7-static.webp"
+      ],
+      "description": "A place where adventurers gather before setting out."
+    },
+    "overworld-structure-archive": {
+      "id": "overworld-structure-archive",
+      "slot": "D",
+      "slotWidth": 336,
+      "ui": "progress",
+      "image": "overworld-structures/webp/overworld-foreground-D.webp",
+      "stageMax": 4,
+      "stageNames": [
+        "Ruins",
+        "Construction site",
+        "Archive",
+        "Archive",
+        "Archive"
+      ],
+      "stageActions": [
+        "Claim resources",
+        "Construct Archive",
+        "Upgrade",
+        "Upgrade"
+      ],
+      "stageDescription": [
+        "Reclaim for resources",
+        "Construct Archive",
+        "Expand the Archive with an annex for a peculiar guest<br/><br/><em>Unlock Visitor: Drifter</em>",
+        "Expand the Archive to store <b>ULTIMATE</b> knowledge"
+      ],
+      "maxedTooltip": "Progress reports",
+      "upgradeCosts": [
+        [
+          {
+            "resource": "stone",
+            "value": -20
+          },
+          {
+            "resource": "wood",
+            "value": -10
+          },
+          {
+            "resource": "coal",
+            "value": -20
+          }
+        ],
+        [
+          {
+            "resource": "stone",
+            "value": 100
+          },
+          {
+            "resource": "wood",
+            "value": 50
+          },
+          {
+            "resource": "money-albus",
+            "value": 100
+          }
+        ],
+        [
+          {
+            "resource": "stone",
+            "value": 150
+          },
+          {
+            "resource": "silver",
+            "value": 15
+          },
+          {
+            "resource": "money-albus",
+            "value": 15
+          }
+        ],
+        [
+          {
+            "resource": "stone",
+            "value": 1500
+          },
+          {
+            "resource": "gold",
+            "value": 15
+          },
+          {
+            "resource": "money-florin",
+            "value": 150
+          }
+        ]
+      ],
+      "upgradeDurations": [
+        60,
+        120,
+        300,
+        600
+      ],
+      "stageImages": [
+        "overworld-structures/webp/overworld-foreground-D1.webp",
+        "overworld-structures/webp/overworld-foreground-D2-static.webp",
+        "overworld-structures/webp/overworld-foreground-D3-static.webp",
+        "overworld-structures/webp/overworld-foreground-D4-static.webp"
+      ],
+      "stageRequirements": [
+        {"requiredPersons": 20},
+        null,
+        {"requiredBuildings": ["building-visitors-hall"]},
+        {
+          "requiredInnovations": 5,
+          "requiredBuildings": [
+            "building-school-build",
+            "building-school-forage",
+            "building-school-work"
+          ]
+        }
+      ],
+      "stageUnlockedFeatures": [
+        null,
+        null,
+        "unlock-visitor-drifter",
+        "ultimate-building-innovations"
+      ],
+      "description": "This is where your scribes keep the royal records of your new world order."
+    },
+    "overworld-structure-unused-e": {
+      "id": "overworld-structure-unused-e",
+      "slot": "E",
+      "slotWidth": 256,
+      "image": "overworld-structures/webp/overworld-foreground-E.webp",
+      "stageMax": 1,
+      "stageNames": [
+        "Ruins",
+        "Empty"
+      ],
+      "stageActions": [
+        "Claim resources"
+      ],
+      "stageDescription": [
+        "Reclaim for resources"
+      ],
+      "maxedTooltip": "All ruins claimed - nothing to do here",
+      "upgradeCosts": [
+        [
+          {
+            "resource": "stone",
+            "value": -9
+          },
+          {
+            "resource": "coal",
+            "value": -9
+          },
+          {
+            "resource": "coal",
+            "value": -9
+          }
+        ]
+      ],
+      "upgradeDurations": [
+        20
+      ],
+      "stageImages": [
+        "overworld-structures/webp/overworld-foreground-E1.webp"
+      ],
+      "description": "An empty space, carefully arranged. Experts call it 'minimalism'.",
+      "stageRequirements": [
+        {
+          "requiredStructures": [
+            {
+              "structureId": "overworld-structure-archive",
+              "stage": 2
+            }
+          ]
+        }
+      ]
+    },
+    "overworld-structure-unused-f": {
+      "id": "overworld-structure-unused-f",
+      "slot": "F",
+      "slotWidth": 160,
+      "image": "overworld-structures/webp/overworld-foreground-F.webp",
+      "stageMax": 1,
+      "stageNames": [
+        "Ruins",
+        "Empty"
+      ],
+      "stageActions": [
+        "Claim resources"
+      ],
+      "stageDescription": [
+        "Reclaim for resources"
+      ],
+      "maxedTooltip": "All ruins claimed - nothing to do here",
+      "upgradeCosts": [
+        [
+          {
+            "resource": "stone",
+            "value": -80
+          },
+          {
+            "resource": "coal",
+            "value": -40
+          },
+          {
+            "resource": "wood",
+            "value": -4
+          }
+        ]
+      ],
+      "upgradeDurations": [
+        20
+      ],
+      "stageImages": [
+        "overworld-structures/webp/overworld-foreground-F1.webp"
+      ],
+      "description": "Nothing to see here. Believe us, we looked everywhere.",
+      "stageRequirements": [
+        {
+          "requiredStructures": [
+            {
+              "structureId": "overworld-structure-unused-e",
+              "stage": 1
+            }
+          ]
+        }
+      ]
+    },
+    "overworld-structure-unused-g": {
+      "id": "overworld-structure-unused-g",
+      "slot": "G",
+      "slotWidth": 352,
+      "image": "overworld-structures/webp/overworld-foreground-G.webp",
+      "stageMax": 1,
+      "stageNames": [
+        "Ruins",
+        "Empty"
+      ],
+      "stageActions": [
+        "Claim resources"
+      ],
+      "stageDescription": [
+        "Reclaim for resources"
+      ],
+      "maxedTooltip": "All ruins claimed - nothing to do here",
+      "upgradeCosts": [
+        [
+          {
+            "resource": "stone",
+            "value": -100
+          },
+          {
+            "resource": "coal",
+            "value": -100
+          },
+          {
+            "resource": "money-florin",
+            "value": -1
+          }
+        ]
+      ],
+      "upgradeDurations": [
+        20
+      ],
+      "stageImages": [
+        "overworld-structures/webp/overworld-foreground-G1.webp"
+      ],
+      "description": "This site has been thoroughly reclaimed. Please stop poking it.",
+      "stageRequirements": [
+        {
+          "requiredStructures": [
+            {
+              "structureId": "overworld-structure-unused-f",
+              "stage": 1
+            }
+          ]
+        }
+      ]
+    },
+    "overworld-structure-unused-h": {
+      "id": "overworld-structure-unused-h",
+      "slot": "H",
+      "slotWidth": 352,
+      "image": "overworld-structures/webp/overworld-foreground-H.webp",
+      "stageMax": 0,
+      "stageNames": [
+        "Statue of Judgement"
+      ],
+      "stageActions": [],
+      "stageDescription": [],
+      "maxedTooltip": "An old statue - nothing to do here",
+      "upgradeCosts": [],
+      "upgradeDurations": [],
+      "stageImages": [],
+      "description": "A stern stone figure, silently judging your life choices. Mostly the bad ones."
+    },
+    "overworld-structure-garden": {
+      "id": "overworld-structure-garden",
+      "slot": "I",
+      "slotWidth": 1152,
+      "ui": "structure",
+      "image": "overworld-structures/webp/overworld-foreground-I.webp",
+      "stageMax": 0,
+      "stageNames": [
+        "Old Shrine"
+      ],
+      "stageActions": [],
+      "stageDescription": [],
+      "maxedTooltip": "Old Shrine - nothing to do here",
+      "upgradeCosts": [],
+      "upgradeDurations": [],
+      "stageImages": [],
+      "description": "A shrine to nothing in particular. Attendance has been consistently zero."
+    }
+  }
+}

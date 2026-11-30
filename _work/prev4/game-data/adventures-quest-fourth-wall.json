@@ -1,0 +1,1259 @@
+{
+  "type": "PrefabAdventures",
+  "items": {
+    "fourth-wall-seiryuu": {
+      "type": "quest",
+      "names": [
+        "The Subterranean Specialist"
+      ],
+      "coordinates": [
+        {
+          "x": 641,
+          "y": 1203,
+          "region": "region-castle"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-fourth-wall/webp/preview-cubbyhole.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-fourth-wall/webp/fourth-wall-dices.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-fourth-wall/webp/fourth-wall-dices.webp"
+      ],
+      "preview": "Track down the mysterious person that's lurking in the dark tunnels.",
+      "good": [
+        "Rumors had been circulating about a peculiar ranger who seemed more comfortable with dirt and tunnels than sunlight. [We] knew this was going to be an... interesting investigation. [We] found a ranger that called himself Seiryuu in a narrow tunnel, surrounded by meticulously labeled soil samples and underground ecosystem diagrams. 'Ah, adventurers!' he exclaimed. 'I've been expecting you... or at least, a group of adventurers. The last three parties got lost before reaching this point.' Seiryuu joined [our] party, muttering about 'finally having surface allies who appreciate underground complexity'. His excitement was palpable — or at least, as palpable as a highly specialized ranger could manage.",
+        "[We] had heard whispers of a ranger so specialized in underground tracking that he was practically useless anywhere else. Challenge accepted. Deep in the castle's underground passages, [we] discovered Seiryuu, dressed like a ranger, mapping out an intricate network of earthworm migration routes. He looked up, completely unsurprised. 'Finally! Someone who might appreciate the complex social structures of subterranean ecosystems!' 'Consider me your subterranean specialist,' Seiryuu announced. 'Just don't ask me to navigate using stars. Or roads. Or anything above ground, really.'",
+        "The castle staff spoke in hushed tones about a ranger who could track a mole through solid rock but would get lost on a straight road. [We] were intrigued. A hooded ranger called by the strange name Seiryuu greeted [us] with a precise geological chart of the castle's foundations. 'Welcome!' he said. 'I bet you thought tracking underground was easy. Spoiler alert: it's basically quantum mechanics with more dirt.' With Seiryuu now part of [our] team, [we] gained not just a tracker, but a walking encyclopedia of underground ecosystems. His joy was evident, though expressed through a detailed geological lecture.",
+        "Rumors had been circulating about a peculiar ranger who seemed more comfortable with dirt and tunnels than sunlight. [We] knew this was going to be an... interesting investigation. [We] found a hooded person mid-conversation with a rock. '...and that's how we'll retake Jerusalem,' he whispered, before turning to [us] with a completely straight face. 'Ah, adventurers! I'm Seiryuu. Shall [we] discuss earthworm migration patterns?' Seiryuu joined [our] party, muttering about 'finally having surface allies who appreciate underground complexity'. His excitement was palpable — or at least, as palpable as a highly specialized ranger could manage.",
+        "[We] had heard whispers of a ranger so specialized in underground tracking that he was practically useless anywhere else. Challenge accepted. Deep in the tunnels, a man named Seiryuu was arranging soil samples into what appeared to be a medieval battle formation. 'The Franks would approve,' he muttered, then loudly announced, 'Welcome to my underground kingdom!' 'Consider me your subterranean specialist,' Seiryuu announced. 'Just don't ask me to navigate using stars. Or roads. Or anything above ground, really.'",
+        "The castle staff spoke in hushed tones about a ranger who could track a mole through solid rock but would get lost on a straight road. [We] were intrigued. A strange man greeted [us] from the shadows. He carried a complex geological chart that seemed to double as a star map. 'Earthly coordinates or galactic positioning?' he mused. 'Sometimes I forget which reality I'm in. You may call me Seiryuu.' With Seiryuu now part of [our] team, [we] gained not just a tracker, but a walking encyclopedia of underground ecosystems. His joy was evident, though expressed through a detailed geological lecture."
+      ],
+      "regular": [
+        "Rumors had been circulating about a peculiar ranger who seemed more comfortable with dirt and tunnels than sunlight. [We] knew this was going to be an... interesting investigation. [We] encountered a hooded man looking slightly disappointed. 'Oh, surface dwellers,' he sighed. 'I was hoping for a mole delegation. They're much more punctual. You can call me Seiryuu. If you want to.' Seiryuu reluctantly joined [our] party, clearly more excited about potential underground territories than actual adventuring.",
+        "[We] had heard whispers of a ranger so specialized in underground tracking that he was practically useless anywhere else. Challenge accepted. The strange man seemed more interested in a rare fungal growth than [our] arrival. 'Another adventuring party? Great. I suppose you want the standard underground tour. Try not to disturb the ecosystem. I'm Seiryuu.' 'I suppose someone needs to keep you surface dwellers from destroying delicate underground ecosystems,' Seiryuu sighed, adding himself to [our] group.",
+        "The castle staff spoke in hushed tones about a ranger who could track a mole through solid rock but would get lost on a straight road. [We] were intrigued. 'I can track anything that moves underground,' the man named Seiryuu declared proudly. Then he paused. 'Anything except my own sense of direction in daylight, that is.' With a mix of academic curiosity and mild resignation, Seiryuu agreed to accompany [our] adventure. His true excitement remained reserved for potential soil samples.",
+        "Rumors had been circulating about a peculiar ranger who seemed more comfortable with dirt and tunnels than sunlight. [We] knew this was going to be an... interesting investigation. [We] encountered a person that called themself Seiryuu muttering to himself, '...and then the Franks would have positioned the siege engines just so...' He caught [our] eye. 'Oh, surface dwellers. I was hoping for a crusader delegation.' Seiryuu reluctantly joined [our] party, clearly more excited about potential underground territories than actual adventuring.",
+        "[We] had heard whispers of a ranger so specialized in underground tracking that he was practically useless anywhere else. Challenge accepted. A man named Seiryuu seemed lost in thought, whispering, 'My extraterrestrial mapping protocols are far superior to human navigation...' When he noticed [us], he quickly composed himself. 'I suppose someone needs to keep you surface dwellers from destroying delicate underground ecosystems,' Seiryuu sighed, adding himself to [our] group.",
+        "The castle staff spoke in hushed tones about a ranger who could track a mole through solid rock but would get lost on a straight road. [We] were intrigued. 'In another life, I was a king,' a man dressed like a ranger declared cryptically. 'Now, I'm just a ranger who can track moles better than human conversation. You may call me Seiryuu.' With a mix of academic curiosity and mild resignation, Seiryuu agreed to accompany [our] adventure. His true excitement remained reserved for potential soil samples."
+      ],
+      "bad": [
+        "Rumors had been circulating about a peculiar ranger who seemed more comfortable with dirt and tunnels than sunlight. [We] knew this was going to be an... interesting investigation. [We] searched the tunnels, but the mysterious man seemed to have vanished — leaving behind only a meticulously organized collection of rock samples and a note that read: 'Gone tracking. Back in a geological epoch.' [We] lost track almost immediately after their initial encounter. Somewhere, a mole probably knew exactly where he was.",
+        "[We] had heard whispers of a ranger so specialized in underground tracking that he was practically useless anywhere else. Challenge accepted. The underground passages revealed no trace of the person. Just a complex map with cryptic annotations about underground creature migration patterns. His farewell was a complicated geological chart that [we] couldn't quite decipher. Par for the course.",
+        "The castle staff spoke in hushed tones about a ranger who could track a mole through solid rock but would get lost on a straight road. [We] were intrigued. All [we] found was evidence of someones passage: perfectly measured tunnel markings and a half-completed geological survey. The ranger himself was conspicuously absent. As quickly as he appeared, he seemed to sink back into the underground, leaving behind only a meticulously labeled rock sample.",
+        "Rumors had been circulating about a peculiar ranger who seemed more comfortable with dirt and tunnels than sunlight. [We] knew this was going to be an... interesting investigation. [We] searched the tunnels, but the mysterious man seemed to have vanished — leaving behind only a meticulously organized collection of rock samples and a note that read: 'Gone tracking. Back in a geological epoch.' [We] lost track almost immediately after their initial encounter. Somewhere, a mole probably knew exactly where he was.",
+        "[We] had heard whispers of a ranger so specialized in underground tracking that he was practically useless anywhere else. Challenge accepted. The underground passages revealed no trace of the person. Just a complex map with cryptic annotations about underground creature migration patterns. His farewell was a complicated geological chart that [we] couldn't quite decipher. Par for the course.",
+        "The castle staff spoke in hushed tones about a ranger who could track a mole through solid rock but would get lost on a straight road. [We] were intrigued. All [we] found was evidence of someones passage: perfectly measured tunnel markings and a half-completed geological survey. The ranger himself was conspicuously absent. As quickly as he appeared, he seemed to sink back into the underground, leaving behind only a meticulously labeled rock sample."
+      ],
+      "found_person": [
+        "Seiryuu grinned, or at least made a geological approximation of a grin. 'Looks like I'm joining the expedition! Try to keep up with my underground navigation skills.'",
+        "'Another party? Excellent. I've been looking for test subjects for my underground ecosystem research,' Seiryuu declared with academic enthusiasm.",
+        "Seiryuu clapped his hands. 'Oh, this will be scientifically fascinating! A chance to study surface dwellers in their natural habitat!'"
+      ],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "person",
+          "id": [
+            "male-112"
+          ],
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Compass of Profound Confusion"
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "One Loot Box"
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Mole Tracking Whistle"
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Rock Sample Collection Kit"
+        },
+        {
+          "type": "trait",
+          "id": "survivalist",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 6,
+        "skillForager": 6,
+        "skillWorker": 6
+      },
+      "helpfulTraits": [
+        "educated",
+        "underground-navigation"
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "powerLevelMin": 250,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": true,
+      "locked": false,
+      "reportDesign": "report-design-fourth-wall",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "cubbyholeStillExists",
+      "overwritesQuest": ""
+    },
+    "fourth-wall-soso": {
+      "type": "quest",
+      "names": [
+        "The Cubbyhole Conundrum"
+      ],
+      "coordinates": [
+        {
+          "x": 641,
+          "y": 1203,
+          "region": "region-castle"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-fourth-wall/webp/preview-cubbyhole.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-fourth-wall/webp/fourth-wall-dices.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-fourth-wall/webp/fourth-wall-dices.webp"
+      ],
+      "preview": "Investigate strange voices coming from inside the castle.",
+      "good": [
+        "As [we] approached the old cubbyhole room, strange voices echoed from within. [We] exchanged puzzled glances, wondering if [we] were all hearing the same thing. With a deep breath, [we] pushed open the door, ready to face whatever lay beyond. As soon as [we] entered the room, a shimmering portal materialized in the air. Without thinking, [we] stepped through and found [ourselves] in a strange, two-dimensional version of the castle. A woman named Soso greeted [us] with a knowing smile. 'Welcome to the other side of the fourth wall,' she said, gesturing to an invisible audience. 'Your readers have been waiting for you.' After a mind-bending tour of [our] two-dimensional world, Soso decided to join [our] adventure. 'It'll be fun to be part of the story,' she said with a wink, 'instead of just watching it unfold.' As [we] stepped back through the portal, [we] couldn't help but wonder who else might be watching [our] journey.",
+        "The cubbyhole room had always been a bit odd, but today it was downright bizarre. Whispers and giggles seemed to emanate from the very walls. [We] steeled [ourselves] and entered, unprepared for the mind-bending journey that awaited. [We] barely had time to register the cubbyhole room before reality seemed to fold in on itself. Suddenly, [we] were standing in a flattened version of the castle, where a cheerful woman introduced herself as Soso. 'Oh good, you're here!' she exclaimed, waving at something over [our] shoulders. 'Say hello to your audience!' Soso guided [us] through the flat castle, showing [us] how [our] world looked to the 'players' on the other side. Fascinated by the idea of being part of the story, she agreed to come with [us]. 'Besides,' she added, 'someone needs to explain all the game mechanics to you!'",
+        "A peculiar energy radiated from the cubbyhole room, drawing [us] in like moths to a flame. The voices [we] heard seemed to be discussing... [us]? Curiosity overcame caution as [we] stepped inside, about to embark on a quest that would challenge [our] very perception of reality. The cubbyhole room dissolved around [us], replaced by a surreal, side-view version of the castle. A woman named Soso appeared, grinning from ear to ear. 'Congratulations!' she said, pointing to an unseen presence. 'You've just broken the fourth wall. Wave to your fans — they've been controlling your every move!' With a newfound awareness of [our] world as a 'game', [we] prepared to return. Soso surprised [us] by announcing she'd join the adventure. 'The developers probably intended me as a tutorial NPC,' she mused, 'but I think I'll be more useful in your party. Let's give the players a real show!'"
+      ],
+      "regular": [
+        "As [we] approached the old cubbyhole room, strange voices echoed from within. [We] exchanged puzzled glances, wondering if [we] were all hearing the same thing. With a deep breath, [we] pushed open the door, ready to face whatever lay beyond. [We] stumbled through a ripple in the air and found [ourselves] in a bizarre, flat version of the castle. A woman named Soso approached, looking slightly disappointed. 'Oh, it's you,' she said, glancing at an invisible camera. 'I was hoping for the protagonist. No offense, but the readers prefer the main character.' [We] spent some time exploring the two-dimensional castle with Soso, marveling at how different everything looked. As [we] prepared to leave, Soso sighed. 'I suppose I should come with you,' she said. 'Someone needs to make sure you don't break the game... more than you already have, anyway.'",
+        "The cubbyhole room had always been a bit odd, but today it was downright bizarre. Whispers and giggles seemed to emanate from the very walls. [We] steeled [ourselves] and entered, unprepared for the mind-bending journey that awaited. The room swirled around [us], and suddenly [we] were in a two-dimensional castle. A woman called Soso materialized, muttering to herself. 'Side characters? Really?' She sighed and addressed [us] directly. 'Well, I suppose you'll have to do. Welcome to the world behind the fourth wall.' After an awkward tour of the flattened castle, Soso shrugged and decided to join [us]. 'The main character's probably busy with the plot anyway,' she reasoned. 'Might as well tag along with you lot. Who knows? Maybe we'll stumble into a side quest or two.'",
+        "A peculiar energy radiated from the cubbyhole room, drawing [us] in like moths to a flame. The voices [we] heard seemed to be discussing... [us]? Curiosity overcame caution as [we] stepped inside, about to embark on a quest that would challenge [our] very perception of reality. Reality hiccupped, and [we] found [ourselves] in a flattened castle. A woman named Soso appeared, looking slightly confused. 'Huh, the RNG must be acting up again,' she mused, eyeing [us] critically. 'Well, since you're here, want to see how your world looks from the outside?' Soso showed [us] around the 2D world, explaining how [our] actions affected the 'game'. When it was time to go, she surprised [us] by tagging along. 'Your gameplay could use some work,' she said dryly. 'Consider me your new strategy guide.'"
+      ],
+      "bad": [
+        "As [we] approached the old cubbyhole room, strange voices echoed from within. [We] exchanged puzzled glances, wondering if [we] were all hearing the same thing. With a deep breath, [we] pushed open the door, ready to face whatever lay beyond. [We] reached for the door handle, but it refused to budge. The voices from within grew louder, then suddenly cut off. An eerie silence fell over the cubbyhole room, leaving [us] with an unsettling feeling that [we]'d just missed something extraordinary. [We] left the cubbyhole room feeling strangely deflated. For a moment, [we]'d thought [we] were on the verge of something amazing. As [we] walked away, [we] could have sworn [we] heard a faint voice say, 'Aw, they missed it. Maybe in the next playthrough.'",
+        "The cubbyhole room had always been a bit odd, but today it was downright bizarre. Whispers and giggles seemed to emanate from the very walls. [We] steeled [ourselves] and entered, unprepared for the mind-bending journey that awaited. As [we] entered the cubbyhole room, the voices abruptly ceased. The air shimmered for a moment, as if something was about to happen, then... nothing. [We] were left with the distinct impression that [we]'d arrived a moment too late for a once-in-a-lifetime experience. Disappointed, [we] exited the cubbyhole room. The voices were gone, and with them, any chance of an extraordinary adventure. As [we] turned to leave, a fleeting image of a woman's face — looking equally disappointed — flashed in the corner of [our] vision, then vanished.",
+        "A peculiar energy radiated from the cubbyhole room, drawing [us] in like moths to a flame. The voices [we] heard seemed to be discussing... [us]? Curiosity overcame caution as [we] stepped inside, about to embark on a quest that would challenge [our] very perception of reality. The door to the cubbyhole room swung open easily, revealing... an ordinary storage space. The voices [we]'d heard were gone, and no amount of searching revealed anything unusual. [We] couldn't shake the feeling that [we]'d somehow failed a test [we] didn't know [we] were taking. [We] searched the cubbyhole room thoroughly but found nothing out of the ordinary. As [we] left, a sense of missed opportunity weighed heavily on [us]. Somewhere, beyond an invisible wall [we] couldn't perceive, it felt like someone had just sighed and hit the 'reset' button."
+      ],
+      "found_person": [
+        "Soso beamed at [us], then at the invisible direction she called 'camera'. 'Looks like I'm joining the party!' she announced. 'I hope you don't mind if we never talk about this again!'",
+        "'Well, this is new,' Soso mused, looking directly at something over [our] shoulders. 'Usually, I just watch the hero fumble through the tutorial. But I suppose joining your ragtag band could be fun.'",
+        "Soso clapped her hands excitedly. 'Oh, this is going to be great!' she exclaimed. 'I've always wanted to be a playable character. Hope that's not a problem!'"
+      ],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "person",
+          "id": [
+            "female-100"
+          ],
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "9 Inch Ladder"
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Ring of Grammatical Pedantry"
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Potion of Wall Detection"
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Horn of Silent Alarm"
+        },
+        {
+          "type": "trait",
+          "id": "educated",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 3,
+        "skillForager": 3,
+        "skillWorker": 3
+      },
+      "helpfulTraits": [
+        "educated",
+        "trope-awareness"
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "powerLevelMin": 100,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": true,
+      "locked": false,
+      "reportDesign": "report-design-fourth-wall",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "cubbyholeStillExists",
+      "overwritesQuest": ""
+    },
+    "fourth-wall-tarte": {
+      "type": "quest",
+      "names": [
+        "Something's Rotten in the Cubbyhole"
+      ],
+      "coordinates": [
+        {
+          "x": 641,
+          "y": 1203,
+          "region": "region-castle"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-fourth-wall/webp/preview-cubbyhole.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-fourth-wall/webp/fourth-wall-dices.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-fourth-wall/webp/fourth-wall-dices.webp"
+      ],
+      "preview": "Investigate a peculiar odor emanating from the old cubbyhole.",
+      "good": [
+        "A pungent aroma wafted from the direction of the old cubbyhole, drawing [our] attention. Was it the smell of adventure, or just some forgotten cheese? Either way, [we] knew [we] had to investigate. As [we] entered the cubbyhole, [we] were greeted by a peculiar fellow named Tarte. 'Ah, the protagonist arrives!' he exclaimed. He then proceeded to give [us] a tour, pointing at each wall in turn. 'North, East, South, and... you there! Yes, you, the one holding the controller!' Tarte was looking directly at... the player? Mind thoroughly blown, [we] left the cubbyhole with Tarte in tow. He kept winking at the 'camera' and making references to 'side quests' and 'character development'. [We] couldn't shake the feeling that [our] entire existence was just some cosmic game of The Sims.",
+        "The castle staff had been complaining about a mysterious odor coming from the cubbyhole. As [we] approached, [we] couldn't help but wonder if [we] were walking into another 'fetch the air freshener' side quest. [We] found a man named Tarte in the cubbyhole, surrounded by an assortment of cheeses. 'Welcome to my secret cheese aging room... I mean, the tutorial level!' he said with a wink. He then pointed at each wall, naming them, until he got to the fourth wall and pointed straight at... you, dear player. 'And that's where the real puppet master resides!' As [we] exited the cubbyhole, Tarte shouted, 'Don't forget to save your game!' He joined [our] party, promising to be the 'comic relief NPC with surprising depth'. [We] just nodded, still trying to process the fact that apparently, someone out there was controlling [our] every move.",
+        "'I swear, if this is another goblin infestation...' [We] muttered, following [our] nose to the old cubbyhole. Little did [we] know, [we] were about to get a whiff of something far stranger than [we] could imagine. The cubbyhole door creaked open, revealing a bizarre scene. A man introduced himself as Tarte and began a strange monologue. 'Let me give you the grand tour!' he said, pointing around the room. 'Here's where the rendering ends, here's where the texture's glitched, and right there... that's where your puppeteer sits!' He was looking directly at you, the person controlling this whole adventure! Tarte decided to join [our] adventure, citing a need to 'improve player engagement metrics'. As [we] left the cubbyhole, he whispered, 'Between you and me, I think the player's doing a pretty good job so far.' [We] weren't sure whether to feel flattered or existentially terrified."
+      ],
+      "regular": [
+        "A pungent aroma wafted from the direction of the old cubbyhole, drawing [our] attention. Was it the smell of adventure, or just some forgotten cheese? Either way, [we] knew [we] had to investigate. [We] discovered Tarte in the cubbyhole, surrounded by strange gadgets. 'Oh, you're not the one I was expecting,' he said, looking disappointed. He halfheartedly pointed at the walls, mumbling directions, until he got to the fourth wall. His eyes lit up as he looked past [us], directly at... you? 'Ah, there you are! The one with the real control!' [We] emerged from the cubbyhole with Tarte, who kept making odd comments about 'game balance' and 'narrative pacing'. He joined [our] party, promising to 'keep an eye on the player'. [We] just hoped he wouldn't make a habit of talking to thin air.",
+        "The castle staff had been complaining about a mysterious odor coming from the cubbyhole. As [we] approached, [we] couldn't help but wonder if [we] were walking into another 'fetch the air freshener' side quest. The cubbyhole contained a disheveled man named Tarte, who seemed to be in the middle of an existential crisis. 'Let me show you the boundaries of our reality,' he sighed, pointing listlessly at each wall. When he got to the fourth wall, he perked up, looking straight at... wait, is he looking at you, the player? 'Finally, someone who might understand!' Tarte accompanied [us] out of the cubbyhole, muttering about 'breaking genre conventions' and 'subverting player expectations'. He seemed disappointed that [we] couldn't see what he saw, but decided to join [us] anyway. 'Someone needs to be the bridge between worlds,' he sighed.",
+        "'I swear, if this is another goblin infestation...' [We] muttered, following [our] nose to the old cubbyhole. Little did [we] know, [we] were about to get a whiff of something far stranger than [we] could imagine. Tarte greeted [us] in the cubbyhole with a lukewarm welcome. 'Another NPC? Fine, let's get this over with,' he grumbled, half-heartedly pointing at the walls. 'North, East, South, and... oh?' His demeanor changed as he looked past [us], right at you, the player. 'Now that's interesting. Someone's pulling the strings!' As [we] left the cubbyhole, Tarte tagged along, continually glancing at something over [our] shoulder. 'I'll come with you,' he said. 'Someone needs to make sure the player doesn't sequence break or use cheat codes.' [We] nodded politely, wondering if all that cheese had gone to his head."
+      ],
+      "bad": [
+        "A pungent aroma wafted from the direction of the old cubbyhole, drawing [our] attention. Was it the smell of adventure, or just some forgotten cheese? Either way, [we] knew [we] had to investigate. [We] found Tarte in the cubbyhole, but he seemed to be in a world of his own. He kept pointing at the walls and talking to them, completely ignoring [our] presence. When he got to the fourth wall, he stared intently at a spot just over [our] shoulder, but [we] couldn't see anything there. [We] decided it was best to leave Tarte in the cubbyhole. As [we] closed the door, [we] could have sworn [we] heard him shout, 'Fine! I'll start my own game! With blackjack! And hookers!' Some mysteries are best left unsolved.",
+        "The castle staff had been complaining about a mysterious odor coming from the cubbyhole. As [we] approached, [we] couldn't help but wonder if [we] were walking into another 'fetch the air freshener' side quest. The cubbyhole was empty except for a man named Tarte, who was engaged in a heated argument with the walls. He pointed accusingly at each one, spouting nonsense about 'players' and 'fourth walls'. When he got to the last wall, he tried to grab something invisible, failing miserably. [We] began to worry about his mental state. Concluding that Tarte was a few cards short of a full deck, [we] made [our] excuses and left. As [we] walked away, [we] heard him yell, 'You can't just rage quit like this! I haven't even explained the crafting system yet!' [We] quickened [our] pace.",
+        "'I swear, if this is another goblin infestation...' [We] muttered, following [our] nose to the old cubbyhole. Little did [we] know, [we] were about to get a whiff of something far stranger than [we] could imagine. Tarte was in the cubbyhole, but he was clearly having an off day. He mumbled something about a tour and halfheartedly waved at the walls. When he got to the fourth wall, he squinted hard and said, 'I know you're there!' But no matter how much [we] looked, [we] couldn't see anything unusual. [We] backed slowly out of the cubbyhole, leaving Tarte to his... unique perspectives. The last thing [we] heard as [we] closed the door was, 'Wait! Don't you want to know about the DLC?' Sometimes, ignorance truly is bliss."
+      ],
+      "found_person": [
+        "Tarte grinned at [us], then winked at... something else. 'Looks like I'm joining the party!' he announced. 'I hope you've got room in your inventory for a slightly unhinged mentor figure with genre-savvy quips!'",
+        "'Well, well, well,' Tarte mused, looking directly at something over [our] shoulders. 'Guess I'm being promoted from NPC to party member. I bet the player didn't see that coming... or did you?' He waggled his eyebrows suggestively at thin air.",
+        "Tarte clapped his hands excitedly. 'Oh, this is going to be great!' he exclaimed. 'I've always wanted to be a playable character. Now, which button do I press to access my skill tree?' He started poking himself, looking for invisible buttons."
+      ],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "person",
+          "id": [
+            "male-100"
+          ],
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "10 Foot Pole"
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Bag of Holding Grudges"
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Vicious Butter Knife"
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Stone of Weather Detection"
+        },
+        {
+          "type": "trait",
+          "id": "educated",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 4,
+        "skillForager": 4,
+        "skillWorker": 4
+      },
+      "helpfulTraits": [
+        "educated",
+        "cheese-connoisseur"
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "powerLevelMin": 150,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": true,
+      "locked": false,
+      "reportDesign": "report-design-fourth-wall",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "cubbyholeStillExists",
+      "overwritesQuest": ""
+    },
+    "fourth-wall-gala": {
+      "type": "quest",
+      "names": [
+        "The Artist's Studio of Impossibilities"
+      ],
+      "coordinates": [
+        {
+          "x": 641,
+          "y": 1203,
+          "region": "region-castle"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-fourth-wall/webp/preview-cubbyhole.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-fourth-wall/webp/fourth-wall-dices.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-fourth-wall/webp/fourth-wall-dices.webp"
+      ],
+      "preview": "Investigate strange noises and flashes of light coming from the abandoned cubbyhole.",
+      "good": [
+        "Flickering lights spilled from beneath the forgotten cubbyhole door, casting strange shadows on the underground corridor walls. From inside came the sound of someone enthusiastically narrating their every move, occasionally punctuated by shouts of 'GOAL!' Curiosity getting the better of [us], [we] approached the mysterious chamber. Inside, [we] found a flamboyant man in paint-splattered robes gesturing wildly at blank canvases. 'Behold!' he exclaimed, introducing himself as Gala. 'My audience — ' he gestured to an empty corner of the room, ' — and I welcome you to this episode!' He winked directly at you, the player, then grinned at [us]. 'The protagonist has arrived! Perfect timing!' Gala decided to join [our] adventure, declaring it 'the perfect crossover episode.' As [we] left the tower, he winked at you, the player, and whispered, 'The plot thickens! Will our heroes overcome the challenges you set before them? Keep watching to find out!' Somehow, [we] felt like [our] adventures had just become much more... observed.",
+        "The castle servants whispered of peculiar happenings in the abandoned cubbyhole. 'It's been empty for years,' they said, 'but now someone's in there talking to the walls as if they're windows to another world.' As [we] neared the door, [we] heard animated chatter about 'composition' and 'the perfect harvest season.' [We] entered to find Gala, a thin man with wild eyes, narrating his painting process to thin air. 'And now, dear viewers, I add a stroke of vermilion — ' He paused, spotting [us]. 'Ah! A special guest character appears!' He rushed over, then looked past [us] straight at you. 'Did you send them here? Marvelous casting choice!' Packing his 'paintings' and an impressive collection of games, Gala eagerly joined [our] party. 'A change of scenery will boost our ratings!' he declared. As [we] descended the tower steps, he looked directly at you and announced, 'Next time on \"The Adventures of Gala and Friends\"  —  danger, intrigue, and perhaps a side quest involving that suspicious-looking chicken!'",
+        "'And now I shall mix the cerulean with just a hint of midnight blue!' proclaimed a voice from the old cubbyhole, followed by a dramatic pause. Then: 'Notice how the audience leans forward in anticipation  —  just like when watching knights compete with their horsecarts!' [We] exchanged bewildered glances before deciding to investigate this most peculiar subterranean mystery. The tower studio was filled with 'paintings' — blank canvases with elaborate descriptions pinned beneath each one. Gala, their creator, turned to [us] excitedly. '[Our] heroes have arrived!' He paused dramatically, then whispered, 'The viewers at home are so invested in your storyline, you know.' He pointed directly at you. 'Especially that one!' 'The artist's storyline converges with the heroes'!' Gala narrated as he joined [our] group. He brought along his cooking utensils and massive game collection. On the way out, he paused dramatically, turned to face you, and stage-whispered, 'Don't worry, dear viewer, I'll make sure they don't miss any of the hidden collectibles you've placed in their path!'"
+      ],
+      "regular": [
+        "Flickering lights spilled from beneath the forgotten cubbyhole door, casting strange shadows on the underground corridor walls. From inside came the sound of someone enthusiastically narrating their every move, occasionally punctuated by shouts of 'GOAL!' Curiosity getting the better of [us], [we] approached the mysterious chamber. Gala welcomed [us] with a theatrical bow. 'New characters enter the scene!' he announced to no one in particular. He showed [us] around his 'gallery' — blank canvases with detailed descriptions of what they supposedly depicted. Occasionally, he'd pause mid-sentence and stare expectantly past [us]. 'They're waiting for a joke,' he whispered, nodding toward... you? Gala agreed to accompany [us], bringing his invisible paintings and very real cooking skills. 'A new story arc begins!' he proclaimed. He continued narrating [our] journey as if it were a performance, frequently pausing for dramatic effect and glancing sideways as if seeking approval from some unseen entity. [We] decided his cooking talents outweighed his eccentricities.",
+        "The castle servants whispered of peculiar happenings in the abandoned cubbyhole. 'It's been empty for years,' they said, 'but now someone's in there talking to the walls as if they're windows to another world.' As [we] neared the door, [we] heard animated chatter about 'composition' and 'the perfect harvest season.' The artist Gala was arranging a feast on a paint-splattered table when [we] entered. 'Ah, just in time for the dinner scene!' he declared. As he described each invisible dish, he kept glancing over [our] shoulders, nodding as if receiving approval. 'The viewers always love a good feast,' he explained, looking straight at you. 'Especially that one. Very food-motivated.' [We] left with Gala in tow, who insisted on packing his entire game collection 'for the inevitable filler episode.' He kept describing [our] every move as if narrating for someone's benefit, leaving awkward pauses where he clearly expected reactions. Occasionally, he'd look over [our] shoulders and nod, as if receiving silent encouragement from thin air.",
+        "'And now I shall mix the cerulean with just a hint of midnight blue!' proclaimed a voice from the old cubbyhole, followed by a dramatic pause. Then: 'Notice how the audience leans forward in anticipation  —  just like when watching knights compete with their horsecarts!' [We] exchanged bewildered glances before deciding to investigate this most peculiar subterranean mystery. [We] found Gala organizing a collection of game boards and pieces. 'For my upcoming tournament episode,' he explained. Some games [we] recognized; others seemed completely made up. 'The audience loves games within games,' he whispered conspiratorially, then paused, as if waiting for a reaction from... someone beyond [us]. 'See? That one gets it.' He was looking at you. Gala joined [our] group, muttering about 'expanding the cast for season two.' While his constant narration and unexplained pauses were odd, his knowledge of cooking and games proved useful. He frequently addressed comments to an invisible entity he called 'the viewer,' but [we] learned to ignore it when he stared meaningfully past [us] at nothing."
+      ],
+      "bad": [
+        "Flickering lights spilled from beneath the forgotten cubbyhole door, casting strange shadows on the underground corridor walls. From inside came the sound of someone enthusiastically narrating their every move, occasionally punctuated by shouts of 'GOAL!' Curiosity getting the better of [us], [we] approached the mysterious chamber. The tower contained a disheveled man — Gala — surrounded by blank canvases. 'And now I add a majestic dragon to the skyline!' he proclaimed, waving his empty brush at an empty canvas. He paused frequently in conversation, as if waiting for laughs or gasps that never came. He kept glancing past [us], but whenever [we] turned to look, there was nothing there. [We] made [our] excuses and backed slowly toward the door. Gala hardly seemed to notice, already narrating [our] departure to his imaginary audience. 'And thus our special guests make their exit, perhaps to return in a future episode!' he declared, followed by an awkward silence where he clearly expected some reaction. [We] closed the door quietly, leaving him to his delusions.",
+        "The castle servants whispered of peculiar happenings in the abandoned cubbyhole. 'It's been empty for years,' they said, 'but now someone's in there talking to the walls as if they're windows to another world.' As [we] neared the door, [we] heard animated chatter about 'composition' and 'the perfect harvest season.' Gala barely acknowledged [our] entrance, too busy narrating his cooking process to an invisible audience. 'Notice how I sear the meat to lock in the flavors!' he exclaimed to an empty corner. The 'meal' was just painted stones arranged on plates. Whenever he made what he thought was a joke, he'd pause expectantly, looking past [us] at absolutely nothing. Deciding that Gala was too unstable for [our] journey, [we] politely declined his company. 'Plot twist!' he gasped to the empty air. 'The heroes reject their comedic relief character!' As [we] left, [we] heard him reassuring his non-existent viewers, 'Don't worry, folks! I'll be back for the season finale! They always bring back fan favorites!'",
+        "'And now I shall mix the cerulean with just a hint of midnight blue!' proclaimed a voice from the old cubbyhole, followed by a dramatic pause. Then: 'Notice how the audience leans forward in anticipation  —  just like when watching knights compete with their horsecarts!' [We] exchanged bewildered glances before deciding to investigate this most peculiar subterranean mystery. [We] interrupted Gala in the middle of what seemed to be a game tournament with himself. 'And the crowd goes wild!' he shouted, moving pieces on both sides of the board. He kept leaving awkward pauses in conversation, as if waiting for reactions from people who weren't there. [We] couldn't help but feel sorry for the delusional artist. [We] had seen enough. As [we] retreated from the tower, Gala called after [us], 'The protagonists leave, building suspense for their inevitable return!' followed by a long pause. Then, in a stage whisper to absolutely no one: 'They'll be back. The writers always bring threads like this full circle.' Some mysteries of the realm are best left unexplored."
+      ],
+      "found_person": [
+        "'A companion character unlocked!' Gala announced, looking directly at you, the player. He bowed with a flourish, then gathered his cooking utensils and favorite games. 'The audience will love this development,' he assured [us]. 'Especially that one.' He pointed straight at the screen."
+      ],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "person",
+          "id": [
+            "male-113"
+          ],
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Invisible Masterpiece"
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Plot Armor Pauldrons"
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Streaming Equipment"
+        },
+        {
+          "type": "trait",
+          "id": "educated",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 6,
+        "skillForager": 6,
+        "skillWorker": 6
+      },
+      "helpfulTraits": [
+        "educated",
+        "creative"
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "powerLevelMin": 300,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": true,
+      "locked": false,
+      "reportDesign": "report-design-fourth-wall",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "cubbyholeStillExists",
+      "overwritesQuest": ""
+    },
+    "fourth-wall-wine-cellar-1": {
+      "type": "quest",
+      "names": [
+        "Escort the Wine Merchant"
+      ],
+      "coordinates": [
+        {
+          "x": 641,
+          "y": 1203,
+          "region": "region-castle"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-fourth-wall/webp/preview-wandering-merchant-4.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-fourth-wall/webp/fourth-wall-wine-cellar.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-fourth-wall/webp/fourth-wall-dices.webp"
+      ],
+      "preview": "A wandering wine merchant arrives at your castle, seeking an escort. He promises you nothing in return for your protection.",
+      "good": [
+        "[We] were dutifully heading out on [our] assigned mission when a peculiar aroma wafted from the old wine cellar. 'Just a quick investigation,' [we] told [ourselves]. What [we] found was a forgotten cache of the finest vintage wine, practically begging to be quality-tested. Hours later, thoroughly... educated about wine appreciation, [we] had a brilliant epiphany! Between hiccups and philosophical debates about the aerodynamic properties of cheese wheels, [we] sketched out plans for 'The Ultimate Feast Hall of Legendary Proportions.' The blueprint (wine-stained but legible) detailed a magnificent chamber with self-refilling goblets, dancing tables, and walls lined with portrait holes for sneaky food delivery. 'Player!' [we] called out to you through our wine-induced clarity, 'This room will boost happiness by at least 200%! Also, do you happen to have any crackers? [We're] asking for a friend.' The blueprint was so ingenious that [we] immediately forgot [our] original mission entirely.",
+        "As [we] prepared to depart on [our] duties, an intriguing bouquet led [us] to investigate the wine cellar. 'Purely for safety reasons,' [we] assured [ourselves]. The cellar contained row upon row of dusty bottles that clearly needed immediate sampling to ensure they hadn't turned to vinegar. Several 'quality control tests' later, [our] minds were brilliantly illuminated with architectural inspiration! Through the creative haze of excellent wine, [we] designed 'The Grand Library of Edible Knowledge' - a room where cookbooks could be consulted while actually eating the recipes described within. The blueprint (featuring artistic wine ring stains) included reading nooks shaped like giant soup bowls, bookshelf ladders that doubled as spice racks, and a center table that rotated to match whatever dish was being studied. 'Dear player controlling our destiny,' [we] giggled while adding finishing touches to the design, 'this room will make your subjects 47% more educated AND well-fed! Also, [we] may have accidentally drawn a tiny dragon in the corner, but that's probably just the wine talking. Or is it?'",
+        "A mysterious and decidedly grape-like fragrance interrupted [our] departure, leading [us] straight to the wine cellar. 'One cannot ignore potential threats to castle security,' [we] reasoned responsibly. The cellar revealed an impressive collection of wines that absolutely required immediate testing for... structural integrity. Many structural integrity tests later, [our] enhanced creative faculties produced the blueprint for 'The Chamber of Infinite Relaxation' - a room designed with hammocks suspended over small pools of warm water, walls that changed color based on occupant mood, and a ceiling that projected calming images of sheep (normal sheep, not the suspicious kind). The wine-blessed blueprint included detailed notes about 'maximum chill zones' and 'strategic nap alcoves.' 'Oh mighty clicker of mouse buttons!' [we] declared while adding purple flourishes to the design, 'this room will reduce stress levels by 300%! Plus, look at this adorable doodle of a cat [we] drew in the margin! Wait, that might be a horse. The wine has made [us] remarkably artistic but slightly... interpretive.'"
+      ],
+      "regular": [
+        "[We] were heading out as ordered when a wine-like smell caught [our] attention from the cellar. Investigation seemed prudent. The cellar contained old wine that [we] felt obligated to test for spoilage. After thorough testing, [we] had what felt like a decent idea for a new room design. The resulting blueprint (slightly wine-stained) depicted a basic 'Improved Storage Chamber' with better ventilation and organized shelving. 'Player, if you're paying attention,' [we] noted while sketching, '[we] think this room might be moderately useful. The wine may have influenced the exact measurements, though. Also, [we] forgot what [our] original mission was. Was it important?'",
+        "As [we] prepared to leave, suspicious aromas from the wine cellar demanded investigation. The cellar held wine that required immediate evaluation for safety purposes. Several evaluations later, [we] conceived a room design of questionable brilliance. The wine-influenced blueprint showed a 'Multi-Purpose Activity Space' with furniture that could serve multiple functions. 'Dear controller of [our] fates,' [we] mumbled while drawing, 'this room will probably increase efficiency by some percentage. [We] can't remember exactly what percentage because the wine was surprisingly effective at enhancing [our] mathematical abilities. In a creative way.'",
+        "A grape-scented distraction from the wine cellar interrupted [our] departure. Professional duty required [us] to investigate potential fermentation hazards. The hazards turned out to be quite pleasant and required extensive sampling. Through wine-enhanced thinking, [we] developed plans for a 'Reasonably Adequate Gathering Room' with standard furniture and adequate lighting. 'Player person watching [us],' [we] observed while sketching, '[we] believe this room will serve its intended purpose acceptably. Also, [we] may have drawn what appears to be either a very geometric tree or a very organic chandelier. The wine has made [our] artistic vision... flexible.'"
+      ],
+      "bad": [
+        "[We] were departing when wine cellar odors demanded investigation. The investigation involved significant wine sampling that led to [us] drawing incomprehensible squiggles on parchment while insisting they represented 'The Ultimate Everything Room.' The 'blueprint' looked more like abstract art created by intoxicated chickens. '[We] are architectural geniuses!' [we] declared to the bemused cellar rats. Upon sobering up, [we] realized [our] 'masterpiece' was completely illegible and [our] original mission remained forgotten. The wine cellar claimed another victim of ambitious planning.",
+        "Wine cellar investigation seemed necessary during [our] departure. The investigation concluded with [us] sprawled on the floor, enthusiastically explaining to wine barrels how [we] would design 'The Room of All Rooms That Room.' [Our] 'blueprint' resembled a child's finger painting mixed with spilled wine and featured what might have been either architectural elements or abstract interpretations of farm animals. 'Player!' [we] shouted at the ceiling, '[we] have unlocked the secrets of... of... what were [we] talking about?' The next morning, [we] found [ourselves] in the cellar with a headache and a parchment that looked like it had been used as a napkin.",
+        "Suspicious wine cellar smells interrupted [our] mission departure. Hours later, [we] were found singing sea shanties to empty wine bottles while attempting to draw building plans with [our] fingers dipped in wine. The resulting 'architectural marvel' looked like a toddler had tried to draw a house during an earthquake. '[We] are revolutionizing construction!' [we] announced to a confused spider. 'Player, you should build this immediately! It will... it will do... room things!' The morning revealed [our] 'revolutionary design' was completely unusable and [we] had no memory of [our] original assignment."
+      ],
+      "found_person": [],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "building",
+          "id": [
+            "clutter-ruins"
+          ],
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnFail": true,
+          "content": "Well, that was not the mission..."
+        },
+        {
+          "type": "trait",
+          "id": "drunkard",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 2,
+        "skillForager": 2,
+        "skillWorker": 1
+      },
+      "helpfulTraits": [
+        "educated",
+        "creative"
+      ],
+      "requiredPersonsMin": 3,
+      "requiredPersonsMax": 4,
+      "duration": 240,
+      "powerLevelMin": 130,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": true,
+      "locked": false,
+      "reportDesign": "report-design-fourth-wall",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "fourth-wall-wine-cellar-2",
+      "requiresCondition": "wineCellarStillExists",
+      "overwritesQuest": "escort-merchant-1"
+    },
+    "fourth-wall-wine-cellar-2": {
+      "type": "quest",
+      "names": [
+        "The Round Table"
+      ],
+      "coordinates": [
+        {
+          "x": 641,
+          "y": 1203,
+          "region": "region-castle"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-fourth-wall/webp/preview-wine-cellar.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-fourth-wall/webp/fourth-wall-wine-cellar.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-fourth-wall/webp/fourth-wall-dices.webp"
+      ],
+      "preview": "We discovered that there is still wine left in one of the barrels.",
+      "good": [
+        "[We] ascended into the wine cellar, ready to celebrate the realm with a proper toast. The atmosphere was jovial as [we] arranged [ourselves] around the old wooden table, sharing stories and passing around the finest vintages. Then, somewhere between the third toast and the fourth bottle, [we] noticed something peculiar: there was an extra person at [our] table. 'Has Perignon always been here?' someone wondered aloud. The grizzled cellarer raised his mug cheerfully. 'Aye, been sitting right here the whole time! Pass the cheese!' [We] all exchanged confused glances. How had [we] not noticed him before? He'd apparently been contributing to [our] conversations, knew all [our] inside jokes, and had somehow already become part of [our] group photo from last week. What followed can only be described as legendary debauchery involving singing contests, impromptu wrestling matches, and someone teaching a rat to dance. 'Player,' [we] collectively declared while swaying slightly, 'what happens in the wine cellar STAYS in the wine cellar. [We] swear a solemn oath never to speak of this night again. Hopefully, we did not damage your browser window.' Strange thoughts. Strange words.",
+        "The wine cellar echoed with laughter as almost the entire castle gathered for an epic celebration of merriment and brotherhood. [We] had barely gotten settled when [we] realized there was an unfamiliar face among [us]. 'Perignon?' [we] asked uncertainly. The cellarer grinned and raised his tankard. 'Been here all along, friends! Who do you think's been keeping this room in such fine condition?' Had he really been there the whole time? [We] could swear [we] would have remembered his distinctive laugh and his habit of punctuating every sentence with wine-related puns. Yet somehow, he fit in perfectly, as if he'd always been part of [our] merry band. The celebration escalated magnificently from there - someone started a conga line that somehow involved the wine barrels, [we] discovered that three team members could harmonize beautifully when sufficiently lubricated, and Perignon revealed an impressive collection of drinking songs that [we] definitely hadn't heard before but somehow already knew the words to. 'Dear player behind the screen,' [we] announced in unison during a brief moment of clarity, '[we] hereby invoke the sacred code of discretion. This night never happened. [We] were all at home reading educational books about... about proper cellar maintenance. Yes. That's [our] story and [we're] sticking to it.'",
+        "What began as a simple festivity in the wine cellar quickly transformed into something that can only be described as 'aggressively wholesome chaos.' [We] had formed a perfect circle around the ancient table, sharing tales of [our] adventures, when [we] suddenly became aware of an additional presence. 'Perignon, old friend!' someone called out, though none of [us] could quite remember when he'd joined the circle. The unknown cellarer chuckled warmly. 'Wouldn't miss it for the world! I've been looking forward to this gathering for... well, apparently longer than any of you realized!' The strange thing was, he seemed to know everyone's favorite drinks, had inside knowledge of [our] previous adventures, and somehow had matching friendship tattoos that none of [us] remembered getting. The festivities that followed involved interpretive dancing, a surprisingly competitive cheese-tasting tournament, and the collective composition of an epic ballad about the therapeutic properties of aged wine. At some point, [we] formed a human pyramid that defied several laws of physics. 'Listen here, oh mighty manipulator of [our] digital destinies,' [we] declared while performing what could generously be called synchronized swimming on dry land, '[we] invoke the ancient right of party amnesia. This gathering is classified above your clearance level. If anyone asks, [we] spent the evening organizing the user interface. In alphabetical order. Very educational.'"
+      ],
+      "bad": [
+        "[We] gathered in the wine cellar for a simple team celebration. Everyone sat around the table, shared some wine, told a few stories, and had a perfectly normal evening of camaraderie. [We] all had a pleasant time, nothing unusual happened whatsoever. Just a regular gathering of people enjoying each other's company. 'Player,' [we] noted matter-of-factly, 'it was just a simple festivity. Nothing out of the ordinary occurred. [We] drank some wine and [we] all went to bed at a reasonable hour. Completely unremarkable evening.' The next morning, [we] woke up refreshed and continued with [our] regular duties."
+      ],
+      "found_person": [
+        "The next morning, [we] found seventeen new songs written on the walls, three friendship bracelets none of [us] remembered making, and Perignon somehow officially added to [our] roster.",
+        "The morning brought mysterious new lyrics carved into the cellar door and the inexplicable addition of Perignon to [our] official headcount.",
+        "At dawn Perignon had mysteriously integrated into [our] group roster as if he'd always belonged there."
+      ],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "You vow never to enter the wine cellar again. It can now be demolished, seriously."
+        },
+        {
+          "type": "person",
+          "id": [
+            "male-115"
+          ],
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnSuccess": true,
+          "content": "</em> tried to joust with a broom and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnSuccess": true,
+          "content": "</em> was hit by falling barstool and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnSuccess": true,
+          "content": "</em> failed to dance on an extremely tiny table and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyFirstRewardWithThisTag": true,
+          "onlyOnSuccess": true,
+          "content": "</em> tried to kiss a goat and was <em>wounded</em>. Where did the goat come from? <em>Where is it now?"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyOnSuccess": true,
+          "content": "</em> tried to catch an arrow with their hand and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyOnSuccess": true,
+          "content": "</em> tried to swordfight a chair and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyOnSuccess": true,
+          "content": "</em> wanted to become a human torch and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyOnSuccess": true,
+          "content": "</em> tried to juggle knives and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyOnSuccess": true,
+          "content": "</em> tried to headbutt the door and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyOnSuccess": true,
+          "content": "</em> tried to wrestle a barrel and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyOnSuccess": true,
+          "content": "</em> tried to leap over nine other persons and was <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyOnSuccess": true,
+          "content": "</em> was hit by a falling barrel and thereby <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyOnSuccess": true,
+          "content": "</em> was smacked by a broom and <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "wounded-x",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyOnSuccess": true,
+          "content": "</em> somehow started eating every single candle in the room which left him <em>wounded"
+        },
+        {
+          "type": "buff",
+          "id": "party-champion-1",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "buff",
+          "id": "party-champion-2",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "buff",
+          "id": "party-champion-3",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "buff",
+          "id": "party-champion-4",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "buff",
+          "id": "party-champion-5",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "buff",
+          "id": "party-champion-6",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "buff",
+          "id": "party-champion-7",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "buff",
+          "id": "party-champion-8",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "buff",
+          "id": "party-champion-9",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "buff",
+          "id": "party-champion-10",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "buff",
+          "id": "party-champion-11",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "randomChance": 0.3,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "trait",
+          "id": "musician",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "trait",
+          "id": "drunkard",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 2,
+        "skillForager": 3,
+        "skillWorker": 3
+      },
+      "helpfulTraits": [
+        "animal",
+        "musician",
+        "creative",
+        "drunkard"
+      ],
+      "requiredPersonsMin": 10,
+      "requiredPersonsMax": 10,
+      "duration": 1200,
+      "powerLevelMin": 200,
+      "powerLevelMax": 99999,
+      "onlyOnce": true,
+      "onlyUntilSuccess": true,
+      "locked": false,
+      "reportDesign": "report-design-fourth-wall",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "wineCellarStillExists",
+      "overwritesQuest": ""
+    },
+    "fourth-wall-rania": {
+      "type": "quest",
+      "names": [
+        "The Case of the Vanishing Coin Purse"
+      ],
+      "coordinates": [
+        {
+          "x": 641,
+          "y": 1203,
+          "region": "region-castle"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-fourth-wall/webp/preview-cubbyhole.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-fourth-wall/webp/fourth-wall-dices.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-fourth-wall/webp/fourth-wall-dices.webp"
+      ],
+      "preview": "Investigate the mysterious disappearance of coins from the castle.",
+      "good": [
+        "The royal accountant approached [us] with a perplexing problem: coins were vanishing throughout the castle. All clues pointed to the old cubbyhole. [We] sighed, wondering if [we]'d accidentally stumbled into a low-level fetch quest again. Inside the cubbyhole, [we] found a woman surrounded by floating coins and hourglasses. 'Oh thank Gygax, you're here!' he exclaimed. 'I'm Rania, and before you ask — no, this isn't a Treasure Type H hoard. We're stuck in a time loop, and I've had this conversation with you 1d100 times already!' Mind thoroughly boggled, [we] left the cubbyhole with Rania in tow. She kept muttering about 'saving throws against temporal displacement' and 'rolling for initiative against the space-time continuum'. [We] couldn't shake the feeling that [our] entire existence was just some cosmic DM's failed NaNoWriMo project.",
+        "'I swear, if this is another mimic infestation...' [We] grumbled, heading towards the cubbyhole to investigate the case of the disappearing coins. Little did [we] know, [we] were about to roll a natural 20 on [our] perception check. [We] entered the cubbyhole to find a woman furiously scribbling on a character sheet. 'Rania's the name, timeline manipulation's the game,' he said without looking up. 'Quick, what's your THAC0? No, wait, wrong edition. Listen, this whole world is just a badly designed campaign, and we're stuck in the worst TPK loop ever.' As [we] exited the cubbyhole, Rania shouted, 'Don't forget to update your character sheet!' Hhe joined [our] party, promising to be the 'genre-savvy wizard-rogue with a penchant for breaking reality'. [We] just nodded, still trying to process the fact that apparently, [our] entire world was just a badly optimized video game port of an unfinished tabletop campaign.",
+        "As [we] approached the cubbyhole, [we] couldn't shake the feeling of déjà vu. 'Probably just the game reusing assets,' [we] thought, reaching for the door handle. [We] were about to discover that this particular side quest had a lot more layers than your average fetch-the-magic-macguffin mission. The cubbyhole door opened to reveal a woman sitting cross-legged, surrounded by rulebooks from every tabletop system imaginable. 'Finally! Player Character #254, I presume? I'm Rania. Don't bother with introductions, I've heard them all before. Yes, even the one where you think you're a reincarnated toaster. Now, let me explain how we're going to break this time loop and escape Fantasy Groundhog Day.' Rania decided to join [our] adventure, citing a need to 'min-max our chances of breaking the time loop'. As [we] left the cubbyhole, he whispered, 'Between you and me, I think we're finally on the right timeline. Your Wisdom score seems higher this loop.' [We] weren't sure whether to feel flattered or existentially terrified."
+      ],
+      "regular": [
+        "The royal accountant approached [us] with a perplexing problem: coins were vanishing throughout the castle. All clues pointed to the old cubbyhole. [We] sighed, wondering if [we]'d accidentally stumbled into a low-level fetch quest again. [We] discovered Rania in the cubbyhole, playing solitaire with tarot cards and twenty-sided dice. 'Ah, right on cue,' he sighed. 'Let me guess, you're here about the coins? Well, buckle up, buttercup. You're actually here to learn that your entire world is just a badly written homebrew campaign, and we're all stuck in the DM's time loop while they figure out the plot.' [We] emerged from the cubbyhole with Rania, who kept making odd comments about 'retconning the campaign setting' and 'house-ruling reality'. He joined [our] party, promising to 'keep track of the loop variables'. [We] just hoped he wouldn't make a habit of trying to 'reload last save' every time something went wrong.",
+        "'I swear, if this is another mimic infestation...' [We] grumbled, heading towards the cubbyhole to investigate the case of the disappearing coins. Little did [we] know, [we] were about to roll a natural 20 on [our] perception check. The cubbyhole contained a disheveled man named Rania, who was attempting to build a scale model of the castle using copper pieces. 'Before you say anything,' he interrupted, 'yes, I'm responsible for the missing coins. No, it's not for nefarious purposes. I'm trying to map out the changes in each loop to find our escape route from this quantum bogaloo.' Rania accompanied [us] out of the cubbyhole, muttering about 'critical role-playing moments' and 'failing his save vs. time loop'. He seemed disappointed that [we] couldn't remember the 'previous playthroughs', but decided to join [us] anyway. 'Someone needs to be the party's loremaster of paradox,' he sighed.",
+        "As [we] approached the cubbyhole, [we] couldn't shake the feeling of déjà vu. 'Probably just the game reusing assets,' [we] thought, reaching for the door handle. [We] were about to discover that this particular side quest had a lot more layers than your average fetch-the-magic-macguffin mission. Rania greeted [us] with a weary wave. 'Welcome back, although you don't remember the last time. Or the time before that. Or the... you get the idea.' He gestured to a wall covered in tally marks. 'I've been trying to explain that this world is a construct, the Great Burn never happened, and we're all just pixels in some cosmic dev's unfinished early access game. Ready to have your mind blown? Again?' As [we] left the cubbyhole, Rania tagged along, continually checking his notes and rolling dice. 'I'll come with you,' he said. 'Someone needs to make sure [we] don't accidentally trigger a random encounter with the Chronovore again.' [We] nodded politely, wondering if all those time loops had scrambled his brains."
+      ],
+      "bad": [
+        "The royal accountant approached [us] with a perplexing problem: coins were vanishing throughout the castle. All clues pointed to the old cubbyhole. [We] sighed, wondering if [we]'d accidentally stumbled into a low-level fetch quest again. [We] found Rania in the cubbyhole, but he seemed to be in a world of his own. He was arranging and rearranging coins in complex patterns, muttering about 'temporal flux' and 'narrative causality'. When [we] tried to ask about the missing money, he just shouted, 'You never have the right dialogue options!' and went back to his coins. [We] decided it was best to leave Rania in the cubbyhole. As [we] closed the door, [we] could have sworn [we] heard his shout, 'Fine! I'll start my own timeline! With blackjack! And hookers!' Some mysteries are best left unsolved, and some side quests are best left unfinished.",
+        "'I swear, if this is another mimic infestation...' [We] grumbled, heading towards the cubbyhole to investigate the case of the disappearing coins. Little did [we] know, [we] were about to roll a natural 20 on [our] perception check. The cubbyhole was a mess of scattered coins, hourglasses, and crumpled character sheets. Rania sat in the middle, rolling a d20 over and over. 'Come on, natural 20 to break the loop!' he pleaded. When [we] asked about the missing coins, he just laughed hysterically. 'Missing? They're right here! They've always been here! They'll always BE here!' Concluding that Rania had clearly failed his Sanity check, [we] made [our] excuses and left. As [we] walked away, [we] heard his yell, 'You can't just ignore the main plot like this! I haven't even explained about the Deck of Many Time Streams yet!' [We] quickened [our] pace, pretending not to hear.",
+        "As [we] approached the cubbyhole, [we] couldn't shake the feeling of déjà vu. 'Probably just the game reusing assets,' [we] thought, reaching for the door handle. [We] were about to discover that this particular side quest had a lot more layers than your average fetch-the-magic-macguffin mission. Rania was in the cubbyhole, but he was clearly having an off loop. He kept trying to cast 'Temporal Rewind' using copper pieces as material components. When [we] mentioned the missing coins, he just sighed heavily. 'Your Intelligence score is clearly too low for this conversation. Come back when you've leveled up your cosmic awareness.' [We] backed slowly out of the cubbyhole, leaving Rania to his... unique perspectives on reality. The last thing [we] heard as [we] closed the door was, 'Wait! Don't you want to know about the secret time traveler class?' Sometimes, staying in character means knowing when to avoid the plot hooks."
+      ],
+      "found_person": [
+        "Rania grinned at [us], then rolled a die. 'Nat 20! Looks like I'm joining the party!' he announced. 'I hope you've got room in your inventory for a slightly unhinged chronomancer with meta-knowledge and a penchant for breaking causality!'",
+        "'Well, well, well,' Rania mused, checking his notes. 'Guess I'm being promoted from 'enigmatic time loop NPC' to 'quirky party member'. I bet you didn't see that coming... or maybe you did, if you've been paying attention to the foreshadowing.' He waggled his eyebrows suggestively.",
+        "Rania clapped his hands excitedly. 'Oh, this is going to be great!' he exclaimed. 'I've always wanted to be a GMPC. Now, which feat should I take? Improved Paradox Resistance or Greater Time Loop Awareness?' He started flipping through a rulebook that definitely wasn't from any official source."
+      ],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "person",
+          "id": [
+            "male-111"
+          ],
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Bagpipe of Stealth"
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Orb of Slope Detection"
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Bag of Borrowed Holding"
+        },
+        {
+          "type": "text",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "D21"
+        },
+        {
+          "type": "trait",
+          "id": "educated",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 5,
+        "skillForager": 5,
+        "skillWorker": 5
+      },
+      "helpfulTraits": [
+        "educated",
+        "quantum-uncertainty"
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "powerLevelMin": 200,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": true,
+      "locked": false,
+      "reportDesign": "report-design-fourth-wall",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "cubbyholeStillExists",
+      "overwritesQuest": ""
+    },
+    "fourth-wall-potato": {
+      "type": "quest",
+      "names": [
+        "Is there more?"
+      ],
+      "coordinates": [
+        {
+          "x": 641,
+          "y": 1203,
+          "region": "region-castle"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-fourth-wall/webp/preview-cubbyhole.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-fourth-wall/webp/fourth-wall-dices.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-fourth-wall/webp/fourth-wall-dices.webp"
+      ],
+      "preview": "Do a thorough search of the mysterious cubbyhole with as many people as we can spare.",
+      "good": [
+        "After so many strange encounters in the old cubbyhole, [we] couldn't shake the feeling that there was more to discover. Surely, such a nexus of oddities couldn't be exhausted so easily. Armed with determination and a faint sense of deja vu, [we] decided to conduct one final, thorough investigation. After searching the empty cubbyhole, [we] found a simple burlap sack of potatoes. Disappointed, [we] carved a face into one. 'I dub thee Sir Spud,' [we] joked, placing it on a shelf. To [our] astonishment, the potato turned to face [us]. 'Sir Spud? Really? I prefer to be called Kykydoodles. Or even better: Just address me as Master. Yes, yes.' The potato spoke without a mouth. 'And yes, I'm fully aware I'm just a prop in your adventure game. The player must be desperate for content if they're still clicking on this cubbyhole. I was a very good beta tester before they turned me into... this.' The potato rolled into [our] pack with surprising enthusiasm. 'This'll make a great addition to my autobiography,' it mused. 'The player's going to love this character arc. From common tuber to adventuring companion! Though keep me away from boiling water.' As [we] left, the potato whispered, 'Between us, I think the developer's out of ideas. A talking potato called Master? Really?'",
+        "'I swear, if [we] find another reality-bending weirdo in there...' [We] sighed, approaching the cubbyhole yet again. The castle staff had begun taking bets on what [we]'d find this time. The smart money was on 'nothing,' but [we] had learned never to underestimate the narrative convenience of a good side quest location. The cubbyhole contained only dust and a forgotten sack of potatoes. [We] carved a face into one. 'Well, at least [we] found something,' [we] chuckled. 'Something?' the potato suddenly spoke. 'I'm not a something, I'm a someone. You may call me Master, tuber extraordinaire.' The potato rotated to look directly at... you? 'Oh hello! Yes, you clicking dialogue options. I know all about this game's issues — I was a beta tester before they digitized my consciousness into this potato model.' Against all logic, [we] left with a talking potato as [our] newest companion. 'Don't look embarrassed,' it consoled [us]. 'You think this is weird? Wait for the expansion pack. I've read the script.' The potato somehow winked at the player. 'Hotkey me to your quick slot. I've got excellent one-liners for boss fights.'",
+        "The cubbyhole had already yielded several unusual recruits, each stranger than the last. [We] approached it again, wondering if perhaps this well of weirdness had finally run dry. 'One last check,' [we] promised. 'Then we'll let this plot device rest.' After a fruitless search, [we] discovered only a sack of potatoes. [We] carved a face into one. 'Behold our discovery!' [we] joked. To [our] shock, the potato cleared its nonexistent throat. 'Well, this is awkward,' it said. 'You shall address me as Master. Yes, I'm a talking potato. Whoever's controlling this game must be committed to exploring every cubbyhole. Completionist, are we?' The potato pivoted to stare at you. 'I respect that. I was the same as a beta tester. Never thought I'd end up as content though.' The potato joined [our] adventure, rolling beside [us]. 'What's my class?' it asked. 'Root Mage? Tuber Warrior?' It somehow sighed without lungs. 'I hope I'm not relegated to a crafting ingredient. That would be tragically short. You wouldn't do that, would you? You're still reading, so you must be invested in my potato potential.'"
+      ],
+      "regular": [
+        "After so many strange encounters in the old cubbyhole, [we] couldn't shake the feeling that there was more to discover. Surely, such a nexus of oddities couldn't be exhausted so easily. Armed with determination and a faint sense of deja vu, [we] decided to conduct one final, thorough investigation. The cubbyhole yielded only a sack of potatoes. Bored, [we] carved a face into one. 'Well, at least [we] didn't waste a trip,' [we] sighed. After a moment, it spoke with an underwhelmed tone. 'So this is my existence? A half-hearted NPC in a mediocre quest? Address me as Master.' The potato rotated slightly, looking past [us]. 'And you, player, clicking through this dialogue — don't you have anything better to do? I reported this cubbyhole as lacking content during beta testing. And what did they do? Turned me into the content.' The potato reluctantly joined [our] party, muttering about 'the indignity of being a sentient prop' and 'the clear bankruptcy of this game's writers.' As [we] left, it grumbled, 'I suppose adventuring is better than being mashed. I reserve the right to critique the player's decisions.'",
+        "'I swear, if [we] find another reality-bending weirdo in there...' [We] sighed, approaching the cubbyhole yet again. The castle staff had begun taking bets on what [we]'d find this time. The smart money was on 'nothing,' but [we] had learned never to underestimate the narrative convenience of a good side quest location. Finding only potatoes in the cubbyhole, [we] carved a face into one. [We] were about to leave when it spoke. 'If you're expecting witty banter, I've little to offer,' it said flatly. 'I am potato. You carved a face into me. You should totally call me Master. Someone out there is reading this and wondering why they're still playing. This isn't even the worst part of the game — I was a beta tester. Logged forty bugs in this cubbyhole alone. My reward? Consciousness in a vegetable.' The talking potato accompanied [us], rolling with minimal enthusiasm. 'So what's the plan?' it asked flatly. 'Carry me until the novelty wears off, then forget me in your inventory? That's what the player will do. No offense,' it pivoted to address the screen, 'but [we] both know how this ends. I'm a literal potato.'",
+        "The cubbyhole had already yielded several unusual recruits, each stranger than the last. [We] approached it again, wondering if perhaps this well of weirdness had finally run dry. 'One last check,' [we] promised. 'Then we'll let this plot device rest.' The search revealed only forgotten potatoes. [We] carved a face into one out of frustration. 'Behold, our discovery,' [we] said sarcastically. 'Look, I get it,' the potato replied, its voice dry as its skin. 'You expected a quirky character, not a talking vegetable. Call me... Kykydoodles. No. Better: Call me Master. And you,' it turned toward the fourth wall, 'probably didn't expect potato dialogue today. I'd give this encounter a C-minus. I'm being generous as I used to beta test this game myself.' As [we] left, the potato came along more from boredom than enthusiasm. 'This beats sitting on a shelf,' it conceded. 'Though I'm just here to pad the character roster. ‘Look, [we] even have a talking potato who wants to be called Master!’ they'll say in marketing.' It glanced knowingly at you. 'Let's hope they gave me decent combat abilities, or this'll be very short.'"
+      ],
+      "bad": [
+        "After so many strange encounters in the old cubbyhole, [we] couldn't shake the feeling that there was more to discover. Surely, such a nexus of oddities couldn't be exhausted so easily. Armed with determination and a faint sense of deja vu, [we] decided to conduct one final, thorough investigation. The cubbyhole was empty except for old potatoes. [We] carved a face into one, trying to salvage the expedition. [We] pretended it could talk: 'Oh look at me, I'm Potato Person, the coolest NPC ever!' But the potato remained stubbornly inanimate. Apparently, there are limits to even this game's absurdity. [We] left the mute potato in the cubbyhole, feeling foolish for expecting more. As [we] closed the door, [we] could have sworn [we] heard, 'And that's how you avoid a terrible side quest, folks.' But when [we] checked again, it was just a potato, and [we] had clearly been playing this game too long.",
+        "'I swear, if [we] find another reality-bending weirdo in there...' [We] sighed, approaching the cubbyhole yet again. The castle staff had begun taking bets on what [we]'d find this time. The smart money was on 'nothing,' but [we] had learned never to underestimate the narrative convenience of a good side quest location. Finding only potatoes, [we] carved a face into one out of boredom. 'Behold, the mighty Potato Warrior!' [we] announced with forced enthusiasm. [We] waited for something magical, but the potato just sat there. [We] tried wiggling it: 'Hello adventurer! I am definitely a sentient vegetable and not just a sad attempt to justify a pointless quest!' The other party members exchanged concerned glances. Deciding [we] had lost [our] mind, [we] placed the potato back and left. As [we] closed the door, [we] made a mental note to suggest the player stop clicking here. Nothing good comes from expecting narrative satisfaction from an empty room and a root vegetable.",
+        "The cubbyhole had already yielded several unusual recruits, each stranger than the last. [We] approached it again, wondering if perhaps this well of weirdness had finally run dry. 'One last check,' [we] promised. 'Then we'll let this plot device rest.' The cubbyhole yielded only ordinary potatoes. [We] carved a face into one, hoping for a reaction, but it remained stubbornly potato-like. 'Maybe if I give it a backstory,' [we] suggested desperately. 'This is Sir Spudsworth, veteran of the Great Tuber War!' Nothing happened. [We] couldn't help but feel the game designer had finally run out of fourth-wall-breaking ideas. Concluding this expedition had reached new lows of desperation, [we] put the potato back and closed the door. [We] felt the player was probably questioning their life choices, having spent actual minutes on a quest involving a potato with a face carved into it. Some adventures aren't meant to be."
+      ],
+      "found_person": [
+        "The potato somehow rolled itself into [our] inventory. 'Adventure awaits!' it declared. 'Or more likely, a long period in your castle while the player forgets I exist. You are the chef, but do address me as Master. But hey, that's show business!'",
+        "'Well, well,' the potato mused, finding its way into [our] castle. 'Promoted from random object to companion NPC. I bet the player didn't see that coming... or maybe they did.'",
+        "The potato somehow maneuvered into [our] castle. 'This will be interesting,' it declared. 'I've always wanted to see beyond this cubbyhole and become master of all potatoes... please don't eat me. That would be a rather anticlimactic end to such a great character arc.'"
+      ],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "person",
+          "id": [
+            "special-potato-master"
+          ],
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Peeler of Destiny"
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Recipe: Glitch Gnocchi"
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Beta Tester Handbook"
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Completionist’s Compass"
+        },
+        {
+          "type": "trait",
+          "id": "gardener",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 7,
+        "skillForager": 7,
+        "skillWorker": 7
+      },
+      "helpfulTraits": [
+        "educated",
+        "undergrounder",
+        "creative"
+      ],
+      "requiredPersonsMin": 10,
+      "requiredPersonsMax": 10,
+      "duration": 60,
+      "powerLevelMin": 400,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": true,
+      "locked": false,
+      "reportDesign": "report-design-fourth-wall",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "cubbyholeStillExists",
+      "overwritesQuest": ""
+    },
+    "fourth-wall-dormeus": {
+      "type": "quest",
+      "names": [
+        "A Tune Beyond the Veil"
+      ],
+      "coordinates": [
+        {
+          "x": 641,
+          "y": 1203,
+          "region": "region-castle"
+        }
+      ],
+      "imageNamePreview": [
+        "adventures/quest-fourth-wall/webp/preview-cubbyhole.webp"
+      ],
+      "imageNameGood": [
+        "adventures/quest-fourth-wall/webp/fourth-wall-dices.webp"
+      ],
+      "imageNameBad": [
+        "adventures/quest-fourth-wall/webp/fourth-wall-dices.webp"
+      ],
+      "preview": "Investigate melodious sounds coming from the old cubbyhole.",
+      "good": [
+        "The haunting strains of a lute drifted through the castle corridors, leading [our] curious ears toward the old cubbyhole. It wasn't the usual castle minstrel — this melody had a certain... agricultural quality to it. Inside the cubbyhole, [we] discovered a bard named Dormeus, strumming his lute with dramatic flair. 'Ah! My audience grows!' he exclaimed, before launching into 'The Ballad of Wooly Wonder.' Strangely, he kept looking past [us], directly at... wait, is he singing to you, the person controlling this game? 'Yes, noble player, this verse is especially for you!' Dormeus joined [our] party with a flourish, declaring himself 'the soundtrack to [our] adventure.' As [we] left the cubbyhole, he whispered, 'Between us, I'm writing a special sheep-herding sonata for the one with the mouse and keyboard. I think they'll give [us] better quest rewards if I butter them up!'",
+        "A peculiar song about the joys of sheep shearing echoed from the direction of the old cubbyhole. [We] exchanged puzzled glances, wondering who could be performing such rustic ballads in this forgotten corner of the castle. [We] found Dormeus in the cubbyhole, surrounded by musical instruments. 'Perfect timing!' he declared. 'I was just about to debut my masterpiece: \"Cluck Cluck Revolution\"!' As he performed, his eyes darted between [us] and... something beyond. 'The one with the mouse and keyboard deserves my finest chorus!' he announced, staring directly at you, the player, with a knowing wink. As [we] exited the cubbyhole, Dormeus followed, lute in hand. 'I shall score your epic journey!' he declared. Then, with a wink toward you, the player, he added, 'And I'll be watching how you distribute those skill points. Nothing says \"I appreciate fine music about poultry\" like maxing out my character stats!'",
+        "'By the gods, is that someone singing about chicken feed?' [We] followed the oddly captivating melody to the old cubbyhole, bracing [ourselves] for whatever eccentric performer awaited within. The cubbyhole revealed a bard named Dormeus, who jumped up excitedly upon [our] arrival. 'My in-game audience arrives!' he cheered, before pointing his lute toward... you? 'And let's not forget the REAL hero who's been clicking all those buttons! This next song, \"Shepherd's Lament in D Minor,\" is for YOU, oh controller of fates!' [We] gained a musical companion as Dormeus eagerly joined [our] group. 'This will make an excellent addition to my saga: \"The Player, The Party, and The Perfectly Pastoral Parables,\"' he announced, strumming triumphantly. He kept glancing at you through the screen, humming, 'Oh player dear, don't use that save file, I'm quite attached to my current stats...'"
+      ],
+      "regular": [
+        "The haunting strains of a lute drifted through the castle corridors, leading [our] curious ears toward the old cubbyhole. It wasn't the usual castle minstrel — this melody had a certain... agricultural quality to it. Inside the cubbyhole, Dormeus was tuning his lute. 'Oh, hello NPCs,' he said with mild interest. 'Just preparing for my REAL audience.' He gestured vaguely at the wall behind [us], then squinted. 'Are you there, player? I'm sensing you might be rushing through dialogue boxes again. My sheep ballads deserve full attention, you know!' Dormeus decided to accompany [us], though he seemed more interested in performing for his 'real audience.' As [we] left the cubbyhole, he kept glancing over his shoulder, muttering, 'They're still watching, you know. The one with the controller. I can feel their cursor hovering over my dialogue options.'",
+        "A peculiar song about the joys of sheep shearing echoed from the direction of the old cubbyhole. [We] exchanged puzzled glances, wondering who could be performing such rustic ballads in this forgotten corner of the castle. Dormeus acknowledged [our] presence with a quick nod before returning his focus to an apparently empty space beyond [us]. 'The sheep go baa, the chickens cluck, and the player goes click-click-click,' he sang, somewhat off-key. 'Do you like that one? I wrote it for whoever's really pulling the strings around here.' [We] gained a somewhat distracted bard as Dormeus joined [our] party. 'I'll come along,' he sighed, 'but only because the player probably selected the \"recruit\" option.' He strummed a melancholy chord. 'I wonder if they'll enjoy my twelve-verse epic about proper sheep vaccination techniques...'",
+        "'By the gods, is that someone singing about chicken feed?' [We] followed the oddly captivating melody to the old cubbyhole, bracing [ourselves] for whatever eccentric performer awaited within. The cubbyhole housed Dormeus, who seemed more interested in the wall than in [us]. 'Ah, the supporting cast arrives,' he muttered. 'But where is my star audience?' He peered intensely past [our] shoulders. 'You there! Person staring at the screen! Are you enjoying my agricultural opus? I have seventeen more verses about proper chicken coop maintenance!' As Dormeus followed [us] out of the cubbyhole, he kept stopping to address someone [we] couldn't see. 'Are you coming too, oh clicker of mice?' he'd ask the empty air. 'I've got a new composition about egg-collecting baskets that I think you'll find both informative and emotionally moving!'"
+      ],
+      "bad": [
+        "The haunting strains of a lute drifted through the castle corridors, leading [our] curious ears toward the old cubbyhole. It wasn't the usual castle minstrel — this melody had a certain... agricultural quality to it. [We] found Dormeus in the cubbyhole, singing enthusiastically to the wall. 'And this is where the sheep gets its first haircut!' he belted out, completely ignoring [our] entrance. He kept pointing his lute at various spots in the air, insisting someone called 'the player' could hear him, though [we] saw nothing there but dusty cobwebs. [We] decided to leave Dormeus in the cubbyhole, still serenading the wall. As [we] closed the door, [we] heard him shout, 'Fine! The player and I will have our own adventure! With sheep! And chickens!' Some performers are just too avant-garde for mainstream adventuring.",
+        "A peculiar song about the joys of sheep shearing echoed from the direction of the old cubbyhole. [We] exchanged puzzled glances, wondering who could be performing such rustic ballads in this forgotten corner of the castle. The cubbyhole contained Dormeus, who was engaged in a one-sided conversation with thin air. 'Do you prefer songs about sheep or chickens?' he asked the empty space, waiting as if for an answer. 'What's that? Both? Excellent choice, oh mighty controller of this reality!' [We] exchanged concerned glances, wondering if the poor bard had inhaled too much musty cubbyhole air. Concluding that Dormeus had spent too much time in isolation, [we] made a tactful exit. Behind [us], his voice rose in indignation: 'They're leaving? Can you believe it, player? After I prepared my epic \"Clucky the Brave Hen\" rock ballad with three lute solos!' [We] quickened [our] pace down the corridor.",
+        "'By the gods, is that someone singing about chicken feed?' [We] followed the oddly captivating melody to the old cubbyhole, bracing [ourselves] for whatever eccentric performer awaited within. Dormeus barely noticed [us] enter the cubbyhole, too busy performing for an invisible audience. 'This next one's called \"Baa Baa Black Sheep: The Unauthorized Biography,\"' he announced to nobody. He kept pausing as if waiting for applause from the empty corner. 'The player loves my farming songs,' he insisted when [we] tried to get his attention. 'You just can't see them controlling everything!' [We] backed slowly out of the cubbyhole, leaving Dormeus to his imaginary audience. 'Wait!' he called after [us]. 'Don't you want to hear my magnum opus about sustainable wool production?' The last thing [we] heard was him consoling thin air: 'At least YOU appreciate agricultural music, don't you, player?'"
+      ],
+      "found_person": [
+        "Dormeus bowed deeply to [us], then more deeply toward... something else? 'The supporting cast AND the audience, all in one day!' he exclaimed. 'I shall compose \"The Ballad of This Momentous Recruitment\" immediately. It will feature three verses about lamb feeding techniques!'",
+        "'Well met, fellow NPCs!' Dormeus declared, slinging his lute over his shoulder. 'And well met to you too, O Manipulator of Menus!' he added, winking at the empty space behind [us]. 'I sense great adventures ahead—adventures that will inspire many, many songs about proper chicken coop ventilation!'",
+        "Dormeus struck a dramatic pose. 'It is decided! I shall join your questline!' he announced. Then, leaning conspiratorially toward you, the player, he whispered, 'This is the part where you should feel very fortunate. My sheep-shearing sonatas have been known to increase gameplay experience by at least 17%!'"
+      ],
+      "found_person_multiple": [],
+      "possibleRewardsBase": [
+        {
+          "type": "person",
+          "id": [
+            "male-114"
+          ],
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Lute of Questionable Quality"
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Metronome of Unpredictable Tempos"
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Pitch-Perfect Pitchfork"
+        },
+        {
+          "type": "text",
+          "baseAmount": 1,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true,
+          "content": "Cluck-Along Songbook"
+        },
+        {
+          "type": "trait",
+          "id": "educated",
+          "baseAmount": 0,
+          "maxAmount": 1,
+          "fixedAmount": true,
+          "onlyOnSuccess": true
+        }
+      ],
+      "skillRequirementsBase": {
+        "skillBuilder": 6,
+        "skillForager": 6,
+        "skillWorker": 6
+      },
+      "helpfulTraits": [
+        "animal",
+        "musician"
+      ],
+      "requiredPersonsMin": 1,
+      "requiredPersonsMax": 1,
+      "duration": 120,
+      "powerLevelMin": 350,
+      "powerLevelMax": 99999,
+      "onlyOnce": false,
+      "onlyUntilSuccess": true,
+      "locked": false,
+      "reportDesign": "report-design-fourth-wall",
+      "reporterCannotBeRuler": false,
+      "successUnlocksQuest": "",
+      "requiresCondition": "cubbyholeStillExists",
+      "overwritesQuest": ""
+    }
+  }
+}

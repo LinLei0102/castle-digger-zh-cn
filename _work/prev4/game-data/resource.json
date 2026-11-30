@@ -1,0 +1,119 @@
+{
+  "type": "Resources",
+  "items": {
+    "money-florin": {
+      "name": "Florin",
+      "description": "1&nbsp;Florin = 30&nbsp;Albus",
+      "imageName": "images/webp/resource-money-florin.webp",
+      "priceInDenar": 240
+    },
+    "money-albus": {
+      "name": "Albus",
+      "description": "1&nbsp;Albus = 8&nbsp;Denar",
+      "imageName": "images/webp/resource-money-albus.webp",
+      "priceInDenar": 8
+    },
+    "money-denar": {
+      "name": "Denar",
+      "description": "1&nbsp;Denar is the smallest coin I know. It's what I pay my subjects at the end of each day. Underpaid subjects work slower but are motivated to forage better.",
+      "imageName": "images/webp/resource-money-denar.webp",
+      "priceInDenar": 1
+    },
+    "bedsCapacity": {
+      "name": "Beds usage",
+      "description": "Tired subjects, who don't have a bed to sleep in, work at half speed.",
+      "imageName": "images/webp/resource-bedsCapacity.webp",
+      "priceInDenar": 0
+    },
+    "bedsUsage": {
+      "name": "Beds usage",
+      "description": "Tired subjects, who don't have a bed to sleep in, work at half speed.",
+      "imageName": "images/webp/resource-bedsUsage.webp",
+      "priceInDenar": 0
+    },
+    "food": {
+      "name": "Food",
+      "description": "Subjects work gradually slower as their hunger increases. People eat throughout the day.",
+      "imageName": "images/webp/resource-food.webp",
+      "priceInDenar": 1
+    },
+    "stone": {
+      "name": "Stone",
+      "description": "Gained by digging. Used for constructions.",
+      "imageName": "images/webp/resource-stone.webp",
+      "priceInDenar": 0.5
+    },
+    "wood": {
+      "name": "Wood",
+      "description": "Rare resource since the great burn. Has to be collected outside.",
+      "imageName": "images/webp/resource-wood.webp",
+      "priceInDenar": 5
+    },
+    "textiles": {
+      "name": "Textiles",
+      "description": "Mostly an intermediate product.",
+      "imageName": "images/webp/resource-textiles.webp",
+      "priceInDenar": 10
+    },
+    "travel-rations": {
+      "name": "Travel Rations",
+      "description": "Speeds up adventure time by 50%. One ration per five minutes is issued at departure per adventurer.",
+      "imageName": "images/webp/resource-travel-rations.webp",
+      "priceInDenar": 11
+    },
+    "tools": {
+      "name": "Tools",
+      "description": "Unlocks better recipes for buildings next to a workshop.",
+      "imageName": "images/webp/resource-tools.webp",
+      "priceInDenar": 3
+    },
+    "coal": {
+      "name": "Coal",
+      "description": "Gained by digging or by collecting it outside. Since the great burn there is lots of charcoal outside.",
+      "imageName": "images/webp/resource-coal.webp",
+      "priceInDenar": 3
+    },
+    "iron-ore": {
+      "name": "Iron Ore",
+      "description": "Gained by digging. Can be smelted into iron.",
+      "imageName": "images/webp/resource-iron-ore.webp",
+      "priceInDenar": 5
+    },
+    "silver-ore": {
+      "name": "Silver Ore",
+      "description": "Gained by digging. Can be smelted into silver.",
+      "imageName": "images/webp/resource-silver-ore.webp",
+      "priceInDenar": 12
+    },
+    "gold-ore": {
+      "name": "Gold Ore",
+      "description": "Gained by digging. Can be smelted into gold.",
+      "imageName": "images/webp/resource-gold-ore.webp",
+      "priceInDenar": 60
+    },
+    "iron": {
+      "name": "Iron",
+      "description": "Used to craft tools and equipment.",
+      "imageName": "images/webp/resource-iron.webp",
+      "priceInDenar": 12
+    },
+    "silver": {
+      "name": "Silver",
+      "description": "Used to mint coins and for some buildings.",
+      "imageName": "images/webp/resource-silver.webp",
+      "priceInDenar": 96
+    },
+    "gold": {
+      "name": "Gold",
+      "description": "Used to mint coins and for some buildings.",
+      "imageName": "images/webp/resource-gold.webp",
+      "priceInDenar": 720
+    },
+    "sun-crystal": {
+      "name": "Sun Crystal",
+      "description": "A relict of the old world. Can be used to establish underground agriculture and specialized industry.",
+      "imageName": "images/webp/resource-sun-crystal.webp",
+      "priceInDenar": 2400
+    }
+  }
+}
